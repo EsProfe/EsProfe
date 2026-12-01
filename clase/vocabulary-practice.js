@@ -19,6 +19,7 @@ function rate(session,known){
  return id;
 }
 function create({entries,storage,key,language,picture,speak,change,overview,rule,rng=Math.random}){
+ const pairSize=entries.length<=5?5:4;
  const byId=new Map(entries.map(e=>[e.id,e]));let saved={},mode='overview',direction='reverse',sessions={},stats={},pair=null;
  function fresh(dir=direction){const priority=id=>{const s=stats[id+':'+dir];return s?.needsReview?0:!s?1:2};return {queue:shuffle(entries.map(e=>e.id),rng).sort((a,b)=>priority(a)-priority(b)).slice(0,5),recalled:0,deferred:[],attempts:{},flipped:false}}
  function read(){
@@ -31,7 +32,7 @@ function create({entries,storage,key,language,picture,speak,change,overview,rule
   pair=null;mode='overview';direction='reverse';
  }
  function persist(){try{storage.setItem(key(),JSON.stringify({version:1,sessions,stats}))}catch(_){} }
- function beginPairs(){pair={ids:shuffle(entries.map(e=>e.id),rng),at:0,matched:[],selected:null,message:''};pair.order=shuffle(pair.ids.slice(0,4),rng)}
+ function beginPairs(){pair={ids:shuffle(entries.map(e=>e.id),rng),at:0,matched:[],selected:null,message:''};pair.order=shuffle(pair.ids.slice(0,pairSize),rng)}
  function setMode(next){mode=next;if(mode==='pairs'&&!pair)beginPairs();change()}
  function status(id,known){const k=id+':'+direction,old=stats[k]||{};stats[k]={attempts:(old.attempts||0)+1,needsReview:!known,lastPractised:Date.now()};persist()}
  function choose(id){if(pair.matched.includes(id))return;pair.selected=id;pair.message='';change()}
@@ -52,8 +53,8 @@ function create({entries,storage,key,language,picture,speak,change,overview,rule
     body+=`<p class="vp-instruction">${c.think}</p><div class="vp-card ${s.flipped?'is-flipped':''}">${picture(entry.visual,direction==='reverse'&&!s.flipped)}<button type="button" id="vp-flip" aria-expanded="${s.flipped}"><span class="vp-prompt" ${direction==='forward'?'lang="es"':''}>${esc(front)}</span><span class="vp-answer" ${direction==='reverse'?'lang="es"':''}>${s.flipped?esc(back):c.flip+' ↻'}</span></button></div><div class="vp-actions">${s.flipped?`<button type="button" id="vp-again">${c.again}</button><button type="button" id="vp-know" class="primary">${c.know}</button><button type="button" id="vp-listen">🔊 ${c.listen}</button>`:''}</div><p class="vp-status" role="status">${c.left}: ${s.queue.length}${s.deferred.length?' · '+c.again+': '+s.deferred.length:''}</p>`;
    }else body+=`<div class="vp-finished"><h2>${c.done}</h2><p>${c.doneNote}</p>${s.deferred.length?`<p>${c.again}: ${s.deferred.map(id=>esc(byId.get(id).word)).join(', ')}</p>`:''}<button type="button" id="vp-restart">${c.restart}</button></div>`;
   }else{
-   const ids=pair.ids.slice(pair.at,pair.at+4),complete=ids.every(id=>pair.matched.includes(id));
-   body=`<p class="vp-instruction">${c.pairHint}</p><div class="vp-pairs"><div>${ids.map(id=>`<button type="button" lang="es" draggable="${!pair.matched.includes(id)}" data-vp-word="${id}" aria-pressed="${pair.selected===id}" ${pair.matched.includes(id)?'disabled':''}><span>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id).word)}</span></button>`).join('')}</div><div>${pair.order.map(id=>`<button type="button" data-vp-target="${id}" ${pair.matched.includes(id)?'disabled':''}>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id)[lang])}</button>`).join('')}</div></div><p class="vp-status" role="status">${pair.message?c[pair.message]+' ':''}${c.matched}: ${pair.matched.length} / ${entries.length}</p>${complete?(pair.at+4<entries.length?`<button type="button" id="vp-next-pairs" class="primary">${c.next} →</button>`:`<p>${c.done}</p>`):''}`;
+   const ids=pair.ids.slice(pair.at,pair.at+pairSize),complete=ids.every(id=>pair.matched.includes(id));
+   body=`<p class="vp-instruction">${c.pairHint}</p><div class="vp-pairs"><div>${ids.map(id=>`<button type="button" lang="es" draggable="${!pair.matched.includes(id)}" data-vp-word="${id}" aria-pressed="${pair.selected===id}" ${pair.matched.includes(id)?'disabled':''}><span>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id).word)}</span></button>`).join('')}</div><div>${pair.order.map(id=>`<button type="button" data-vp-target="${id}" ${pair.matched.includes(id)?'disabled':''}>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id)[lang])}</button>`).join('')}</div></div><p class="vp-status" role="status">${pair.message?c[pair.message]+' ':''}${c.matched}: ${pair.matched.length} / ${entries.length}</p>${complete?(pair.at+pairSize<entries.length?`<button type="button" id="vp-next-pairs" class="primary">${c.next} →</button>`:`<p>${c.done}</p>`):''}`;
   }
   return `<section class="vocabulary-practice">${toolbar(c)}<small>${c.self}</small><div class="vp-content">${body}</div><div class="vp-footer"><button type="button" id="vp-overview">← ${c.overview}</button><button type="button" id="vp-rule" class="primary">${c.rule}</button></div></section>`;
  }
@@ -65,9 +66,9 @@ function create({entries,storage,key,language,picture,speak,change,overview,rule
   for(const [id,known] of [['vp-again',false],['vp-know',true]])on(id,()=>{const entry=rate(sessions[direction],known);if(entry)status(entry,known);change()});
   on('vp-listen',()=>{const entry=byId.get(sessions[direction].queue[0]);if(entry)speak(entry.word)});
   on('vp-restart',()=>{sessions[direction]=fresh();persist();change()});on('vp-overview',overview);on('vp-rule',rule);
-  on('vp-next-pairs',()=>{pair.at+=4;pair.selected=null;pair.message='';pair.order=shuffle(pair.ids.slice(pair.at,pair.at+4),rng);change()});
+  on('vp-next-pairs',()=>{pair.at+=pairSize;pair.selected=null;pair.message='';pair.order=shuffle(pair.ids.slice(pair.at,pair.at+pairSize),rng);change()});
   el.querySelectorAll('[data-vp-word]').forEach(b=>{b.onclick=()=>choose(b.dataset.vpWord);b.ondragstart=e=>{pair.selected=b.dataset.vpWord;pair.message='';e.dataTransfer.setData('text/plain',b.dataset.vpWord)}});
-  el.querySelectorAll('[data-vp-target]').forEach(b=>{b.onclick=()=>match(b.dataset.vpTarget);b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();const id=e.dataTransfer.getData('text/plain');if(pair.ids.slice(pair.at,pair.at+4).includes(id)&&!pair.matched.includes(id)){pair.selected=id;match(b.dataset.vpTarget)}}});
+  el.querySelectorAll('[data-vp-target]').forEach(b=>{b.onclick=()=>match(b.dataset.vpTarget);b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();const id=e.dataTransfer.getData('text/plain');if(pair.ids.slice(pair.at,pair.at+pairSize).includes(id)&&!pair.matched.includes(id)){pair.selected=id;match(b.dataset.vpTarget)}}});
  }
  read();return {render,bind,reset:read,setMode,get active(){return mode!=='overview'}};
 }
