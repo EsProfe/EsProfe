@@ -1,0 +1,35 @@
+#esprofe-football .football-visual{margin:0;display:flex;align-items:stretch;justify-content:center;min-height:0;width:100%;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#d9f2fe,#b7dff5);box-sizing:border-box}
+#esprofe-football .match-scene{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:12px;max-width:740px;width:100%;box-sizing:border-box;min-height:0}
+#esprofe-football .match-heading{text-align:center;font-size:16px;color:#234862}
+#esprofe-football .match-score{display:flex;align-items:center;justify-content:space-evenly;gap:12px;background:#12364b;border:3px solid #2d6079;border-radius:20px;color:#fff;padding:16px 10px;box-shadow:0 6px 0 #92c3dc}
+#esprofe-football .match-team{display:flex;align-items:center;flex-direction:column;gap:6px;max-width:27%;text-align:center;font-size:18px}
+#esprofe-football .match-team svg{height:clamp(34px,10vh,90px);width:100%;max-width:90px}
+#esprofe-football .match-digits{font-size:clamp(36px,8vw,82px);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:2px;color:#ffdd6b}
+#esprofe-football .match-digits span{color:#fff;padding:0 8px}
+#esprofe-football .match-pitch{background:#70b882;border:2px solid #fff;min-height:24px;border-radius:10px;text-align:center;position:relative;font-size:24px}
+#esprofe-football .match-pitch i{position:absolute;height:100%;border-left:2px solid #fff;left:50%}
+#esprofe-football .discipline-scene{display:flex;align-items:center;justify-content:center;gap:20px;position:relative;padding:14px;min-height:0;max-height:100%;width:100%;box-sizing:border-box}
+#esprofe-football .referee-card{height:min(24vh,180px);max-height:85%;aspect-ratio:2/3;border-radius:10px;border:2px solid #cb990b;box-shadow:5px 7px 0 #12364b26;background:linear-gradient(135deg,#fff19a,#ffcc25);flex-shrink:0;transform:rotate(7deg)}
+#esprofe-football .referee-card.red{background:linear-gradient(135deg,#ff7168,#d92430);border-color:#b21c28}
+#esprofe-football img.discipline-player{width:auto;height:auto;max-height:100%;max-width:47%;object-fit:contain;min-height:0;align-self:stretch;border-radius:12px;background:#d9eef9}
+#esprofe-football .pitch-exit{display:flex;flex-direction:column;align-items:center;color:#234862;gap:4px;text-align:center;max-width:24%;font-size:16px}
+#esprofe-football .pitch-exit>span{font-size:64px;line-height:1}
+#esprofe-football .photo-task .football-visual{flex:1;min-height:100px}
+#esprofe-football .kit-word .football-visual{height:100%;min-height:0}
+#esprofe-football .kit-word .match-scene{gap:4px;padding:6px}
+#esprofe-football .kit-word .match-heading,#esprofe-football .kit-word .match-pitch{display:none}
+#esprofe-football .kit-word .match-score{padding:8px 4px;gap:4px;border-radius:12px}
+#esprofe-football .kit-word .match-team{font-size:12px;gap:2px}
+#esprofe-football .kit-word .match-team svg{height:42px}
+#esprofe-football .kit-word .match-digits{font-size:30px;letter-spacing:0}
+#esprofe-football .kit-word .match-digits span{padding:0 3px}
+#esprofe-football .kit-word .referee-card{height:90px}
+#esprofe-football .kit-word .discipline-scene{gap:8px;padding:8px}
+#esprofe-football .kit-word .pitch-exit{font-size:12px}
+#esprofe-football .kit-word .pitch-exit>span{font-size:32px}
+#esprofe-football .vp-card .football-visual{flex:1;min-height:100px}
+@media(max-width:650px){#esprofe-football .match-scene{gap:8px;padding:8px}#esprofe-football .match-team{font-size:16px}#esprofe-football .match-heading{font-size:14px}#esprofe-football .discipline-scene{gap:12px;padding:10px}#esprofe-football .pitch-exit{font-size:14px}#esprofe-football .pitch-exit>span{font-size:40px}}
+@media(max-height:500px){#esprofe-football .match-heading,#esprofe-football .match-pitch{display:none}#esprofe-football .match-team svg{height:30px}#esprofe-football .match-score{padding:5px}#esprofe-football .referee-card{height:85px}}
+/* Leave room for the word and translation beneath each overview picture. */
+#esprofe-football.photo-words .kit-word .football-visual{flex:1;height:auto;max-height:160px}
+#esprofe-football .kit-word .discipline-player{height:100%;width:40%;max-height:140px;align-self:center}

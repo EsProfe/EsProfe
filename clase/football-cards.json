@@ -1,0 +1,847 @@
+{
+  "lessonId": "football-cards-a1",
+  "version": 1,
+  "D": {
+    "ru": {
+      "lang": "Язык",
+      "preview": "Уроки с преподавателем",
+      "names": [
+        "Начало",
+        "Слова с картинками",
+        "Вспоминаем модель",
+        "Разминка",
+        "Первый тайм",
+        "Второй тайм",
+        "Разбор ошибок",
+        "Ты — тренер!",
+        "Итоги матча"
+      ],
+      "title": "Футбол 10. Карточки и удаление",
+      "intro": "Жёлтая и красная карточки, он и она. Скажи, кто получает карточку и кто удалён с поля. До 12 голов!",
+      "goal": "Короткий урок · 15–20 минут практики",
+      "start": "Начать урок",
+      "next": "Далее",
+      "back": "Назад",
+      "check": "Проверить",
+      "continue": "Следующее задание",
+      "ready": "Готово — дальше",
+      "task": "Задание",
+      "of": "из",
+      "goals": "Голы",
+      "pick": "Выбери ответ.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Пока неверно. Правильный ответ:",
+      "why": "Для él и ella: recibe. Для ellos/ellas: reciben. Он — expulsado, она — expulsada.",
+      "read": "Прочитай предложение вслух.",
+      "words": "Рассмотри карточки и новые слова. Затем переворачивай карточки для запоминания или найди пары.",
+      "rule": "Él — он, ella — она. Recibir — получать. Él recibe и ella recibe — он получает и она получает: глагол не меняется по полу. Ellos/ellas reciben — они получают.",
+      "one": "Один",
+      "many": "Несколько",
+      "masc": "Мужской род",
+      "fem": "Женский род",
+      "unchanged": "В ответе по картинке достаточно слова, короткой фразы или полного предложения. В сборке используй все слова.",
+      "warm": "Посмотри на рисунок и выбери ответ.",
+      "match": "Выбери форму или окончание.",
+      "newintro": "Ответь, собери фразу и переведи на испанский.",
+      "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
+      "note": "Estar уже знаком: él está expulsado — он удалён; ella está expulsada — она удалена. Здесь меняется -o / -a. Красная карточка означает удаление с поля; одна жёлтая сама по себе — предупреждение.",
+      "selectType": "Выбери форму",
+      "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
+      "write": "Ответь коротко или полным предложением.",
+      "fix": "Исправь фразу по картинке. Можно написать исправленное слово, номер или предложение.",
+      "answer": "Твой ответ",
+      "own": "Напиши три фразы: о нём, о ней и об удалении с поля.",
+      "ownnote": "Эти ответы проверяет преподаватель: автоматическая проверка свободных примеров не выполняется.",
+      "finish": "Завершить урок",
+      "result": "Матч завершён!",
+      "first": "Верно с первой попытки",
+      "attempts": "Проверено заданий",
+      "review": "Повторить ошибки",
+      "allright": "Все проверенные задания выполнены правильно!",
+      "pending": "Не все задания пройдены. Можно вернуться к любому этапу.",
+      "home": "Домашнее задание",
+      "hw": "Назови карточки и составь фразы с él recibe, ella recibe и está expulsado/expulsada.",
+      "saved": "Прогресс и ошибки сохраняются в этом браузере на этом устройстве.",
+      "repeat": "Повторение ошибок",
+      "reviewdone": "Ошибки разобраны!",
+      "empty": "Сначала введи ответ.",
+      "ownempty": "Напиши три предложения перед завершением.",
+      "viewown": "Твои предложения",
+      "reset": "Пройти заново",
+      "resetask": "Начать заново и очистить ответы?",
+      "reveal": "Перевод",
+      "scorehint": "Голы считаются за первый правильный ответ в блоке «Матч».",
+      "speech": "Скажи вслух",
+      "practice": "Практика",
+      "modelstart": "Перейти к упражнениям",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Él recibe una tarjeta amarilla.",
+        "Ella recibe una tarjeta roja.",
+        "Ella está expulsada."
+      ],
+      "ownRule": "Три короткие фразы. Можно повторять знакомые слова."
+    },
+    "uk": {
+      "lang": "Мова",
+      "preview": "Уроки з викладачем",
+      "names": [
+        "Початок",
+        "Слова з малюнками",
+        "Згадуємо модель",
+        "Розминка",
+        "Перший тайм",
+        "Другий тайм",
+        "Розбір помилок",
+        "Ти — тренер!",
+        "Підсумки матчу"
+      ],
+      "title": "Футбол 10. Картки та вилучення",
+      "intro": "Жовта й червона картки, він і вона. Скажи, хто отримує картку та хто вилучений з поля. До 12 голів!",
+      "goal": "Короткий урок · 15–20 хвилин практики",
+      "start": "Почати урок",
+      "next": "Далі",
+      "back": "Назад",
+      "check": "Перевірити",
+      "continue": "Наступне завдання",
+      "ready": "Готово — далі",
+      "task": "Завдання",
+      "of": "із",
+      "goals": "Голи",
+      "pick": "Обери відповідь.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Поки неправильно. Правильна відповідь:",
+      "why": "Для él та ella: recibe. Для ellos/ellas: reciben. Він — expulsado, вона — expulsada.",
+      "read": "Прочитай речення вголос.",
+      "words": "Розглянь картки й нові слова. Потім перевертай картки для запам’ятовування або знайди пари.",
+      "rule": "Él — він, ella — вона. Recibir — отримувати. Él recibe та ella recibe — він отримує й вона отримує: дієслово не змінюється за статтю. Ellos/ellas reciben — вони отримують.",
+      "one": "Один",
+      "many": "Кілька",
+      "masc": "Чоловічий рід",
+      "fem": "Жіночий рід",
+      "unchanged": "У відповіді за малюнком достатньо слова, короткої фрази або повного речення. У складанні використовуй усі слова.",
+      "warm": "Подивись на малюнок і обери відповідь.",
+      "match": "Обери форму або закінчення.",
+      "newintro": "Дай відповідь, склади фразу й переклади іспанською.",
+      "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
+      "note": "Estar уже знайомий: él está expulsado — він вилучений; ella está expulsada — вона вилучена. Тут змінюється -o / -a. Червона картка означає вилучення з поля; одна жовта сама по собі — попередження.",
+      "selectType": "Обери форму",
+      "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
+      "write": "Дай коротку відповідь або повне речення.",
+      "fix": "Виправ фразу за малюнком. Можна написати виправлене слово, номер або речення.",
+      "answer": "Твоя відповідь",
+      "own": "Напиши три фрази: про нього, про неї та про вилучення з поля.",
+      "ownnote": "Ці відповіді перевіряє викладач: автоматичної перевірки власних прикладів немає.",
+      "finish": "Завершити урок",
+      "result": "Матч завершено!",
+      "first": "Правильно з першої спроби",
+      "attempts": "Перевірено завдань",
+      "review": "Повторити помилки",
+      "allright": "Усі перевірені завдання виконано правильно!",
+      "pending": "Пройдено не всі завдання. Можна повернутися до будь-якого етапу.",
+      "home": "Домашнє завдання",
+      "hw": "Назви картки й склади фрази з él recibe, ella recibe та está expulsado/expulsada.",
+      "saved": "Прогрес і помилки зберігаються в цьому браузері на цьому пристрої.",
+      "repeat": "Повторення помилок",
+      "reviewdone": "Помилки опрацьовано!",
+      "empty": "Спочатку введи відповідь.",
+      "ownempty": "Напиши три речення перед завершенням.",
+      "viewown": "Твої речення",
+      "reset": "Пройти ще раз",
+      "resetask": "Почати знову та очистити відповіді?",
+      "reveal": "Переклад",
+      "scorehint": "Голи нараховуються за першу правильну відповідь у блоці «Матч».",
+      "speech": "Скажи вголос",
+      "practice": "Практика",
+      "modelstart": "Перейти до вправ",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Él recibe una tarjeta amarilla.",
+        "Ella recibe una tarjeta roja.",
+        "Ella está expulsada."
+      ],
+      "ownRule": "Три короткі фрази. Знайомі слова можна повторювати."
+    },
+    "en": {
+      "lang": "Language",
+      "preview": "Teacher-led lessons",
+      "names": [
+        "Kick-off",
+        "Picture vocabulary",
+        "Review the pattern",
+        "Warm-up",
+        "First half",
+        "Second half",
+        "Review mistakes",
+        "You are the coach!",
+        "Match results"
+      ],
+      "title": "Football 10. Cards and sending off",
+      "intro": "Yellow and red cards, he and she. Say who receives a card and who is sent off. Score up to 12 goals!",
+      "goal": "Short lesson · 15–20 minutes of practice",
+      "start": "Start lesson",
+      "next": "Next",
+      "back": "Back",
+      "check": "Check answer",
+      "continue": "Next question",
+      "ready": "Ready — continue",
+      "task": "Question",
+      "of": "of",
+      "goals": "Goals",
+      "pick": "Choose an answer.",
+      "correct": "Goal! Correct.",
+      "wrong": "Not quite. The correct answer is:",
+      "why": "Use recibe with él/ella, reciben with ellos/ellas. Use expulsado for he and expulsada for she.",
+      "read": "Read the sentence aloud.",
+      "words": "Look at the cards and new words. Then try flashcards or match pairs.",
+      "rule": "Él means he; ella means she. Recibir means to receive. Él recibe and ella recibe use the same verb form: he/she receives. Ellos/ellas reciben means they receive.",
+      "one": "One",
+      "many": "More than one",
+      "masc": "Masculine",
+      "fem": "Feminine",
+      "unchanged": "A word, a short phrase or a full sentence is fine for picture answers. Use every token in sentence building.",
+      "warm": "Look at the picture and choose the answer.",
+      "match": "Choose the correct form or ending.",
+      "newintro": "Answer, build a sentence and translate into Spanish.",
+      "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
+      "note": "Use familiar estar: él está expulsado — he is sent off; ella está expulsada — she is sent off. The ending changes: -o / -a. A red card sends a player off; a single yellow card is a warning.",
+      "selectType": "Choose the form",
+      "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
+      "write": "Use a short answer or a full sentence.",
+      "fix": "Correct the sentence using the picture. You may write the corrected word, number or sentence.",
+      "answer": "Your answer",
+      "own": "Write three sentences: about him, about her and about a sending off.",
+      "ownnote": "Your teacher checks these answers. Original sentences are not graded automatically.",
+      "finish": "Finish lesson",
+      "result": "Full time!",
+      "first": "Correct on the first try",
+      "attempts": "Questions checked",
+      "review": "Practise mistakes",
+      "allright": "All checked questions were answered correctly!",
+      "pending": "Some questions are still unfinished. You can return to any stage.",
+      "home": "Homework",
+      "hw": "Name the cards and make sentences with él recibe, ella recibe and está expulsado/expulsada.",
+      "saved": "Progress and mistakes are saved in this browser on this device.",
+      "repeat": "Mistake practice",
+      "reviewdone": "Mistake practice complete!",
+      "empty": "Enter an answer first.",
+      "ownempty": "Write three sentences before finishing.",
+      "viewown": "Your sentences",
+      "reset": "Start again",
+      "resetask": "Restart and clear all answers?",
+      "reveal": "Translation",
+      "scorehint": "Goals count first-attempt correct answers in the Match section.",
+      "speech": "Say it aloud",
+      "practice": "Practice",
+      "modelstart": "Start the exercises",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Él recibe una tarjeta amarilla.",
+        "Ella recibe una tarjeta roja.",
+        "Ella está expulsada."
+      ],
+      "ownRule": "Three short sentences. You may reuse familiar words."
+    }
+  },
+  "vocab": [
+    [
+      "la tarjeta amarilla",
+      "жовта картка",
+      "yellow card",
+      "жёлтая карточка"
+    ],
+    [
+      "la tarjeta roja",
+      "червона картка",
+      "red card",
+      "красная карточка"
+    ],
+    [
+      "recibir / recibe",
+      "отримувати / отримує",
+      "to receive / receives",
+      "получать / получает"
+    ],
+    [
+      "expulsado / expulsada",
+      "вилучений / вилучена з поля",
+      "sent off (male / female)",
+      "удалён / удалена с поля"
+    ]
+  ],
+  "football": [
+    [
+      "la tarjeta amarilla",
+      "жовта картка",
+      "yellow card",
+      "жёлтая карточка"
+    ],
+    [
+      "la tarjeta roja",
+      "червона картка",
+      "red card",
+      "красная карточка"
+    ],
+    [
+      "recibir / recibe",
+      "отримувати / отримує",
+      "to receive / receives",
+      "получать / получает"
+    ],
+    [
+      "expulsado / expulsada",
+      "вилучений / вилучена з поля",
+      "sent off (male / female)",
+      "удалён / удалена с поля"
+    ]
+  ],
+  "groups": {
+    "3": [
+      {
+        "id": "fc1-w0",
+        "p": "¿Qué es?",
+        "a": "Es una tarjeta amarilla.",
+        "type": "choice",
+        "o": [
+          "Es una tarjeta amarilla.",
+          "Es una tarjeta roja."
+        ],
+        "meaning": {
+          "ru": "Это жёлтая карточка.",
+          "uk": "Це жовта картка.",
+          "en": "It is a yellow card."
+        },
+        "visual": {
+          "card": {
+            "color": "yellow"
+          }
+        }
+      },
+      {
+        "id": "fc1-w1",
+        "p": "¿Qué es?",
+        "a": "Es una tarjeta roja.",
+        "type": "choice",
+        "o": [
+          "Es una tarjeta roja.",
+          "Es una tarjeta amarilla."
+        ],
+        "meaning": {
+          "ru": "Это красная карточка.",
+          "uk": "Це червона картка.",
+          "en": "It is a red card."
+        },
+        "visual": {
+          "card": {
+            "color": "red"
+          }
+        }
+      },
+      {
+        "id": "fc1-w2",
+        "p": "¿Qué recibe él?",
+        "a": "Recibe una tarjeta amarilla.",
+        "type": "choice",
+        "o": [
+          "Recibe una tarjeta amarilla.",
+          "Recibe una tarjeta roja."
+        ],
+        "meaning": {
+          "ru": "Он получает жёлтую карточку.",
+          "uk": "Він отримує жовту картку.",
+          "en": "He receives a yellow card."
+        },
+        "visual": {
+          "card": {
+            "color": "yellow",
+            "player": "male"
+          }
+        }
+      },
+      {
+        "id": "fc1-w3",
+        "p": "¿Qué recibe ella?",
+        "a": "Recibe una tarjeta roja.",
+        "type": "choice",
+        "o": [
+          "Recibe una tarjeta roja.",
+          "Recibe una tarjeta amarilla."
+        ],
+        "meaning": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female"
+          }
+        }
+      }
+    ],
+    "4": [
+      {
+        "id": "fc1-m0",
+        "p": "Él ___ una tarjeta amarilla. (recibir)",
+        "a": "recibe",
+        "type": "choice",
+        "o": [
+          "recibe",
+          "reciben"
+        ],
+        "meaning": {
+          "ru": "Он получает жёлтую карточку.",
+          "uk": "Він отримує жовту картку.",
+          "en": "He receives a yellow card."
+        },
+        "visual": {
+          "card": {
+            "color": "yellow",
+            "player": "male"
+          }
+        },
+        "sentence": "Él recibe una tarjeta amarilla."
+      },
+      {
+        "id": "fc1-m1",
+        "p": "Ella ___ una tarjeta roja. (recibir)",
+        "a": "recibe",
+        "type": "choice",
+        "o": [
+          "recibe",
+          "reciben"
+        ],
+        "meaning": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female"
+          }
+        },
+        "sentence": "Ella recibe una tarjeta roja."
+      },
+      {
+        "id": "fc1-m2",
+        "p": "Ellos ___ tarjetas. (recibir)",
+        "a": "reciben",
+        "type": "choice",
+        "o": [
+          "reciben",
+          "recibe"
+        ],
+        "meaning": {
+          "ru": "Они получают карточки.",
+          "uk": "Вони отримують картки.",
+          "en": "They receive cards."
+        },
+        "sentence": "Ellos reciben tarjetas."
+      },
+      {
+        "id": "fc1-m3",
+        "p": "Él está ___.",
+        "a": "expulsado",
+        "type": "choice",
+        "o": [
+          "expulsado",
+          "expulsada"
+        ],
+        "meaning": {
+          "ru": "Он удалён с поля.",
+          "uk": "Він вилучений з поля.",
+          "en": "He is sent off."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "male",
+            "sentOff": true
+          }
+        },
+        "sentence": "Él está expulsado."
+      },
+      {
+        "id": "fc1-m4",
+        "p": "Ella está ___.",
+        "a": "expulsada",
+        "type": "choice",
+        "o": [
+          "expulsada",
+          "expulsado"
+        ],
+        "meaning": {
+          "ru": "Она удалена с поля.",
+          "uk": "Вона вилучена з поля.",
+          "en": "She is sent off."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female",
+            "sentOff": true
+          }
+        },
+        "sentence": "Ella está expulsada."
+      },
+      {
+        "id": "fc1-m5",
+        "p": "Las tarjetas son ___.",
+        "a": "rojas",
+        "type": "choice",
+        "o": [
+          "rojas",
+          "roja"
+        ],
+        "meaning": {
+          "ru": "Карточки красные.",
+          "uk": "Картки червоні.",
+          "en": "The cards are red."
+        },
+        "sentence": "Las tarjetas son rojas."
+      }
+    ],
+    "5": [
+      {
+        "id": "fc1-q0",
+        "p": "¿Qué es?",
+        "a": "Es una tarjeta amarilla.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Это жёлтая карточка.",
+          "uk": "Це жовта картка.",
+          "en": "It is a yellow card."
+        },
+        "accepted": [
+          "amarilla",
+          "tarjeta amarilla",
+          "la tarjeta amarilla",
+          "una tarjeta amarilla",
+          "Es la tarjeta amarilla."
+        ],
+        "visual": {
+          "card": {
+            "color": "yellow"
+          }
+        }
+      },
+      {
+        "id": "fc1-q1",
+        "p": "¿Qué recibe ella?",
+        "a": "Recibe una tarjeta roja.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "accepted": [
+          "una tarjeta roja",
+          "la tarjeta roja",
+          "tarjeta roja",
+          "roja",
+          "Ella recibe una tarjeta roja."
+        ],
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female"
+          }
+        }
+      },
+      {
+        "id": "fc1-q2",
+        "p": "Él recibe una tarjeta roja. ¿Cómo está él?",
+        "a": "Está expulsado.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Он удалён с поля.",
+          "uk": "Він вилучений з поля.",
+          "en": "He is sent off."
+        },
+        "accepted": [
+          "expulsado",
+          "Él está expulsado.",
+          "El jugador está expulsado."
+        ],
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "male",
+            "sentOff": true
+          }
+        }
+      },
+      {
+        "id": "fc1-b0",
+        "p": "Ella · estar · expulsada",
+        "a": "Ella está expulsada.",
+        "type": "build",
+        "o": [
+          "Ella",
+          "está",
+          "expulsada."
+        ],
+        "meaning": {
+          "ru": "Она удалена с поля.",
+          "uk": "Вона вилучена з поля.",
+          "en": "She is sent off."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female",
+            "sentOff": true
+          }
+        }
+      },
+      {
+        "id": "fc1-tr0",
+        "p": "Он получает жёлтую карточку.",
+        "a": "Él recibe una tarjeta amarilla.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Он получает жёлтую карточку.",
+          "uk": "Він отримує жовту картку.",
+          "en": "He receives a yellow card."
+        },
+        "accepted": [
+          "El jugador recibe una tarjeta amarilla."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Он получает жёлтую карточку.",
+          "uk": "Він отримує жовту картку.",
+          "en": "He receives a yellow card."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      },
+      {
+        "id": "fc1-tr1",
+        "p": "Она получает красную карточку.",
+        "a": "Ella recibe una tarjeta roja.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "accepted": [
+          "La jugadora recibe una tarjeta roja."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      }
+    ],
+    "6": [
+      {
+        "id": "fc1-f0",
+        "p": "Ella reciben una tarjeta roja.",
+        "a": "Ella recibe una tarjeta roja.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она получает красную карточку.",
+          "uk": "Вона отримує червону картку.",
+          "en": "She receives a red card."
+        },
+        "accepted": [
+          "recibe"
+        ],
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female"
+          }
+        }
+      },
+      {
+        "id": "fc1-f1",
+        "p": "Ella está expulsado.",
+        "a": "Ella está expulsada.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она удалена с поля.",
+          "uk": "Вона вилучена з поля.",
+          "en": "She is sent off."
+        },
+        "accepted": [
+          "expulsada",
+          "Está expulsada."
+        ],
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "female",
+            "sentOff": true
+          }
+        }
+      }
+    ]
+  },
+  "X": {
+    "ru": {
+      "goal": "Ворота",
+      "drag": "Перетащи слово в ворота. На телефоне: нажми слово, затем ворота.",
+      "dropdown": "Или выбери из списка",
+      "choose": "— выбери —",
+      "selected": "В воротах",
+      "your": "Твой вариант",
+      "literal": "Буквально, с сохранением ошибки",
+      "right": "Правильное предложение",
+      "meaning": "Перевод",
+      "contrast": "¿Qué número tiene? — Какой у него/неё номер? Tiene el número… — У него/неё номер… Учим эту фразу целиком об одном человеке.",
+      "explain": "В учебном составе: нападающий — 9, полузащитник — 10, защитник — 11. 9 = nueve; 10 = diez; 11 = once. В свободном ответе подходят цифра, слово или полная фраза.",
+      "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
+    },
+    "uk": {
+      "goal": "Ворота",
+      "drag": "Перетягни слово у ворота. На телефоні: натисни слово, потім ворота.",
+      "dropdown": "Або обери зі списку",
+      "choose": "— обери —",
+      "selected": "У воротах",
+      "your": "Твій варіант",
+      "literal": "Буквально, зі збереженням помилки",
+      "right": "Правильне речення",
+      "meaning": "Переклад",
+      "contrast": "¿Qué número tiene? — Який у нього/неї номер? Tiene el número… — У нього/неї номер… Вчимо цю фразу цілком про одну людину.",
+      "explain": "У навчальному складі: нападник — 9, півзахисник — 10, захисник — 11. 9 = nueve; 10 = diez; 11 = once. У вільній відповіді підходять цифра, слово або повна фраза.",
+      "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
+    },
+    "en": {
+      "goal": "Goal",
+      "drag": "Drag a word into the goal. On a phone: tap a word, then the goal.",
+      "dropdown": "Or choose from the list",
+      "choose": "— choose —",
+      "selected": "In the goal",
+      "your": "Your answer",
+      "literal": "Literal meaning, retaining the error where possible",
+      "right": "Correct sentence",
+      "meaning": "Translation",
+      "contrast": "¿Qué número tiene? — What number does he/she have? Tiene el número… — He/she has number… Learn this phrase as a whole for one person.",
+      "explain": "In this fictional line-up: forward — 9, midfielder — 10, defender — 11. 9 = nueve; 10 = diez; 11 = once. Free answers may use digits, a word or a full sentence.",
+      "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
+    }
+  },
+  "A": {
+    "ru": {
+      "listen": "Прослушать ещё раз",
+      "missing": "Испанский голос недоступен в этом браузере.",
+      "failed": "Не удалось воспроизвести. Нажмите «Прослушать ещё раз»."
+    },
+    "uk": {
+      "listen": "Прослухати ще раз",
+      "missing": "Іспанський голос недоступний у цьому браузері.",
+      "failed": "Не вдалося відтворити. Натисніть «Прослухати ще раз»."
+    },
+    "en": {
+      "listen": "Listen again",
+      "missing": "A Spanish voice is unavailable in this browser.",
+      "failed": "Playback failed. Press “Listen again”."
+    }
+  },
+  "subjects": {},
+  "adjectiveData": {},
+  "colors": [],
+  "ownPrompts": [
+    "Él recibe …",
+    "Ella recibe …",
+    "Él / Ella está …"
+  ],
+  "photos": {},
+  "vocabVisuals": [
+    {
+      "card": {
+        "color": "yellow"
+      }
+    },
+    {
+      "card": {
+        "color": "red"
+      }
+    },
+    {
+      "card": {
+        "color": "yellow",
+        "player": "male"
+      }
+    },
+    {
+      "card": {
+        "color": "red",
+        "player": "female",
+        "sentOff": true
+      }
+    }
+  ],
+  "vocabIds": [
+    "cards-v0",
+    "cards-v1",
+    "cards-v2",
+    "cards-v3"
+  ],
+  "completion": {
+    "ru": {
+      "title": "Урок завершён! Ты — чемпион!",
+      "text": "Ты выучил новые слова и использовал их в своих фразах. Отличная работа!"
+    },
+    "uk": {
+      "title": "Урок завершено! Ти — чемпіон!",
+      "text": "Ти вивчив нові слова й використав їх у власних фразах. Чудова робота!"
+    },
+    "en": {
+      "title": "Lesson complete! You are a champion!",
+      "text": "You practised new words and used them in your own sentences. Great work!"
+    }
+  },
+  "layout": "visual",
+  "startWords": [
+    "la tarjeta amarilla",
+    "la tarjeta roja",
+    "recibir / recibe",
+    "expulsado / expulsada"
+  ],
+  "scenes": {},
+  "ruleExamples": [
+    "Él recibe una tarjeta amarilla.",
+    "Ella recibe una tarjeta roja.",
+    "Él está expulsado.",
+    "Ella está expulsada."
+  ],
+  "illustrations": {},
+  "vocabularyOverview": {}
+}

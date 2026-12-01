@@ -1,0 +1,874 @@
+{
+  "lessonId": "football-results-a1",
+  "version": 1,
+  "D": {
+    "ru": {
+      "lang": "Язык",
+      "preview": "Уроки с преподавателем",
+      "names": [
+        "Начало",
+        "Слова с картинками",
+        "Вспоминаем модель",
+        "Разминка",
+        "Первый тайм",
+        "Второй тайм",
+        "Разбор ошибок",
+        "Ты — тренер!",
+        "Итоги матча"
+      ],
+      "title": "Футбол 9. Результат матча",
+      "intro": "Выигрываем, проигрываем и играем вничью. Читай табло, рассказывай о командах и забей до 12 голов!",
+      "goal": "Короткий урок · 15–20 минут практики",
+      "start": "Начать урок",
+      "next": "Далее",
+      "back": "Назад",
+      "check": "Проверить",
+      "continue": "Следующее задание",
+      "ready": "Готово — дальше",
+      "task": "Задание",
+      "of": "из",
+      "goals": "Голы",
+      "pick": "Выбери ответ.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Пока неверно. Правильный ответ:",
+      "why": "Проверь, кто действует: один или несколько. Затем проверь форму и смысл.",
+      "read": "Прочитай предложение вслух.",
+      "words": "Сначала новые слова с переводом. На табло слева синие, справа красные. Затем карточки или пары.",
+      "rule": "Ganar — выигрывать: él/ella gana — он/она выигрывает. Perder — проигрывать: él/ella pierde — он/она проигрывает. Empatar — играть вничью: él/ella empata. Для él и ella форма одинакова.",
+      "one": "Один",
+      "many": "Несколько",
+      "masc": "Мужской род",
+      "fem": "Женский род",
+      "unchanged": "В ответе по картинке достаточно слова, короткой фразы или полного предложения. В сборке используй все слова.",
+      "warm": "Посмотри на рисунок и выбери ответ.",
+      "match": "Выбери форму или окончание.",
+      "newintro": "Ответь, собери фразу и переведи на испанский.",
+      "formula": "El equipo gana / pierde / empata.",
+      "note": "El equipo — одна команда: gana, pierde, empata. Los equipos — несколько команд: ganan, pierden, empatan. Perder → pierde — особая форма, учим целиком. El empate — ничья; если счёт равный, обе команды играют вничью.",
+      "selectType": "Выбери форму",
+      "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
+      "write": "Ответь коротко или полным предложением.",
+      "fix": "Исправь фразу по картинке. Можно написать исправленное слово, номер или предложение.",
+      "answer": "Твой ответ",
+      "own": "Напиши три фразы: о победе, поражении и ничьей.",
+      "ownnote": "Эти ответы проверяет преподаватель: автоматическая проверка свободных примеров не выполняется.",
+      "finish": "Завершить урок",
+      "result": "Матч завершён!",
+      "first": "Верно с первой попытки",
+      "attempts": "Проверено заданий",
+      "review": "Повторить ошибки",
+      "allright": "Все проверенные задания выполнены правильно!",
+      "pending": "Не все задания пройдены. Можно вернуться к любому этапу.",
+      "home": "Домашнее задание",
+      "hw": "Назови три результата матча и опиши счёт 2:1 и 1:1.",
+      "saved": "Прогресс и ошибки сохраняются в этом браузере на этом устройстве.",
+      "repeat": "Повторение ошибок",
+      "reviewdone": "Ошибки разобраны!",
+      "empty": "Сначала введи ответ.",
+      "ownempty": "Напиши три предложения перед завершением.",
+      "viewown": "Твои предложения",
+      "reset": "Пройти заново",
+      "resetask": "Начать заново и очистить ответы?",
+      "reveal": "Перевод",
+      "scorehint": "Голы считаются за первый правильный ответ в блоке «Матч».",
+      "speech": "Скажи вслух",
+      "practice": "Практика",
+      "modelstart": "Перейти к упражнениям",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "El equipo azul gana.",
+        "El equipo rojo pierde.",
+        "Los equipos empatan."
+      ],
+      "ownRule": "Три короткие фразы. Можно повторять знакомые слова."
+    },
+    "uk": {
+      "lang": "Мова",
+      "preview": "Уроки з викладачем",
+      "names": [
+        "Початок",
+        "Слова з малюнками",
+        "Згадуємо модель",
+        "Розминка",
+        "Перший тайм",
+        "Другий тайм",
+        "Розбір помилок",
+        "Ти — тренер!",
+        "Підсумки матчу"
+      ],
+      "title": "Футбол 9. Результат матчу",
+      "intro": "Виграємо, програємо й граємо внічию. Читай табло, розповідай про команди та забий до 12 голів!",
+      "goal": "Короткий урок · 15–20 хвилин практики",
+      "start": "Почати урок",
+      "next": "Далі",
+      "back": "Назад",
+      "check": "Перевірити",
+      "continue": "Наступне завдання",
+      "ready": "Готово — далі",
+      "task": "Завдання",
+      "of": "із",
+      "goals": "Голи",
+      "pick": "Обери відповідь.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Поки неправильно. Правильна відповідь:",
+      "why": "Перевір, хто діє: один чи кілька. Потім перевір форму та зміст.",
+      "read": "Прочитай речення вголос.",
+      "words": "Спочатку нові слова з перекладом. На табло ліворуч сині, праворуч червоні. Потім картки або пари.",
+      "rule": "Ganar — вигравати: él/ella gana — він/вона виграє. Perder — програвати: él/ella pierde — він/вона програє. Empatar — грати внічию: él/ella empata. Для él та ella форма однакова.",
+      "one": "Один",
+      "many": "Кілька",
+      "masc": "Чоловічий рід",
+      "fem": "Жіночий рід",
+      "unchanged": "У відповіді за малюнком достатньо слова, короткої фрази або повного речення. У складанні використовуй усі слова.",
+      "warm": "Подивись на малюнок і обери відповідь.",
+      "match": "Обери форму або закінчення.",
+      "newintro": "Дай відповідь, склади фразу й переклади іспанською.",
+      "formula": "El equipo gana / pierde / empata.",
+      "note": "El equipo — одна команда: gana, pierde, empata. Los equipos — кілька команд: ganan, pierden, empatan. Perder → pierde — особлива форма, вчимо цілком. El empate — нічия; за рівного рахунку обидві команди грають унічию.",
+      "selectType": "Обери форму",
+      "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
+      "write": "Дай коротку відповідь або повне речення.",
+      "fix": "Виправ фразу за малюнком. Можна написати виправлене слово, номер або речення.",
+      "answer": "Твоя відповідь",
+      "own": "Напиши три фрази: про перемогу, поразку й нічию.",
+      "ownnote": "Ці відповіді перевіряє викладач: автоматичної перевірки власних прикладів немає.",
+      "finish": "Завершити урок",
+      "result": "Матч завершено!",
+      "first": "Правильно з першої спроби",
+      "attempts": "Перевірено завдань",
+      "review": "Повторити помилки",
+      "allright": "Усі перевірені завдання виконано правильно!",
+      "pending": "Пройдено не всі завдання. Можна повернутися до будь-якого етапу.",
+      "home": "Домашнє завдання",
+      "hw": "Назви три результати матчу й опиши рахунок 2:1 та 1:1.",
+      "saved": "Прогрес і помилки зберігаються в цьому браузері на цьому пристрої.",
+      "repeat": "Повторення помилок",
+      "reviewdone": "Помилки опрацьовано!",
+      "empty": "Спочатку введи відповідь.",
+      "ownempty": "Напиши три речення перед завершенням.",
+      "viewown": "Твої речення",
+      "reset": "Пройти ще раз",
+      "resetask": "Почати знову та очистити відповіді?",
+      "reveal": "Переклад",
+      "scorehint": "Голи нараховуються за першу правильну відповідь у блоці «Матч».",
+      "speech": "Скажи вголос",
+      "practice": "Практика",
+      "modelstart": "Перейти до вправ",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "El equipo azul gana.",
+        "El equipo rojo pierde.",
+        "Los equipos empatan."
+      ],
+      "ownRule": "Три короткі фрази. Знайомі слова можна повторювати."
+    },
+    "en": {
+      "lang": "Language",
+      "preview": "Teacher-led lessons",
+      "names": [
+        "Kick-off",
+        "Picture vocabulary",
+        "Review the pattern",
+        "Warm-up",
+        "First half",
+        "Second half",
+        "Review mistakes",
+        "You are the coach!",
+        "Match results"
+      ],
+      "title": "Football 9. Match results",
+      "intro": "Win, lose or draw. Read the scoreboard, talk about teams and score up to 12 goals!",
+      "goal": "Short lesson · 15–20 minutes of practice",
+      "start": "Start lesson",
+      "next": "Next",
+      "back": "Back",
+      "check": "Check answer",
+      "continue": "Next question",
+      "ready": "Ready — continue",
+      "task": "Question",
+      "of": "of",
+      "goals": "Goals",
+      "pick": "Choose an answer.",
+      "correct": "Goal! Correct.",
+      "wrong": "Not quite. The correct answer is:",
+      "why": "Check who acts: one or more. Then check the form and meaning.",
+      "read": "Read the sentence aloud.",
+      "words": "Learn the new words first. Blue is on the left of the scoreboard; red is on the right. Then try flashcards or pairs.",
+      "rule": "Ganar means to win: él/ella gana — he/she wins. Perder means to lose: él/ella pierde — he/she loses. Empatar means to draw: él/ella empata. Él and ella use the same verb form.",
+      "one": "One",
+      "many": "More than one",
+      "masc": "Masculine",
+      "fem": "Feminine",
+      "unchanged": "A word, a short phrase or a full sentence is fine for picture answers. Use every token in sentence building.",
+      "warm": "Look at the picture and choose the answer.",
+      "match": "Choose the correct form or ending.",
+      "newintro": "Answer, build a sentence and translate into Spanish.",
+      "formula": "El equipo gana / pierde / empata.",
+      "note": "El equipo is one team: gana, pierde, empata. Los equipos means several teams: ganan, pierden, empatan. Perder → pierde is a special form to learn as a whole. El empate is a draw: both teams have the same score.",
+      "selectType": "Choose the form",
+      "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
+      "write": "Use a short answer or a full sentence.",
+      "fix": "Correct the sentence using the picture. You may write the corrected word, number or sentence.",
+      "answer": "Your answer",
+      "own": "Write three sentences: about a win, a loss and a draw.",
+      "ownnote": "Your teacher checks these answers. Original sentences are not graded automatically.",
+      "finish": "Finish lesson",
+      "result": "Full time!",
+      "first": "Correct on the first try",
+      "attempts": "Questions checked",
+      "review": "Practise mistakes",
+      "allright": "All checked questions were answered correctly!",
+      "pending": "Some questions are still unfinished. You can return to any stage.",
+      "home": "Homework",
+      "hw": "Recall the three match results and describe scores of 2:1 and 1:1.",
+      "saved": "Progress and mistakes are saved in this browser on this device.",
+      "repeat": "Mistake practice",
+      "reviewdone": "Mistake practice complete!",
+      "empty": "Enter an answer first.",
+      "ownempty": "Write three sentences before finishing.",
+      "viewown": "Your sentences",
+      "reset": "Start again",
+      "resetask": "Restart and clear all answers?",
+      "reveal": "Translation",
+      "scorehint": "Goals count first-attempt correct answers in the Match section.",
+      "speech": "Say it aloud",
+      "practice": "Practice",
+      "modelstart": "Start the exercises",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "El equipo azul gana.",
+        "El equipo rojo pierde.",
+        "Los equipos empatan."
+      ],
+      "ownRule": "Three short sentences. You may reuse familiar words."
+    }
+  },
+  "vocab": [
+    [
+      "el partido",
+      "матч",
+      "match",
+      "матч"
+    ],
+    [
+      "ganar / gana",
+      "вигравати / виграє",
+      "to win / wins",
+      "выигрывать / выигрывает"
+    ],
+    [
+      "perder / pierde",
+      "програвати / програє",
+      "to lose / loses",
+      "проигрывать / проигрывает"
+    ],
+    [
+      "empatar / empata",
+      "грати внічию / грає внічию",
+      "to draw / draws",
+      "играть вничью / играет вничью"
+    ],
+    [
+      "el empate",
+      "нічия",
+      "a draw",
+      "ничья"
+    ]
+  ],
+  "football": [
+    [
+      "el partido",
+      "матч",
+      "match",
+      "матч"
+    ],
+    [
+      "ganar / gana",
+      "вигравати / виграє",
+      "to win / wins",
+      "выигрывать / выигрывает"
+    ],
+    [
+      "perder / pierde",
+      "програвати / програє",
+      "to lose / loses",
+      "проигрывать / проигрывает"
+    ],
+    [
+      "empatar / empata",
+      "грати внічию / грає внічию",
+      "to draw / draws",
+      "играть вничью / играет вничью"
+    ],
+    [
+      "el empate",
+      "нічия",
+      "a draw",
+      "ничья"
+    ]
+  ],
+  "groups": {
+    "3": [
+      {
+        "id": "fr1-w0",
+        "p": "¿Qué es?",
+        "a": "Es un partido.",
+        "type": "choice",
+        "o": [
+          "Es un partido.",
+          "Es una camiseta."
+        ],
+        "meaning": {
+          "ru": "Это матч.",
+          "uk": "Це матч.",
+          "en": "It is a match."
+        },
+        "visual": {
+          "match": {
+            "blue": 0,
+            "red": 0
+          }
+        }
+      },
+      {
+        "id": "fr1-w1",
+        "p": "¿Qué hace el equipo azul?",
+        "a": "Gana.",
+        "type": "choice",
+        "o": [
+          "Gana.",
+          "Pierde."
+        ],
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-w2",
+        "p": "¿Qué hace el equipo rojo?",
+        "a": "Pierde.",
+        "type": "choice",
+        "o": [
+          "Pierde.",
+          "Gana."
+        ],
+        "meaning": {
+          "ru": "Красная команда проигрывает.",
+          "uk": "Червона команда програє.",
+          "en": "The red team loses."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-w3",
+        "p": "¿Qué es?",
+        "a": "Es un empate.",
+        "type": "choice",
+        "o": [
+          "Es un empate.",
+          "Es una copa."
+        ],
+        "meaning": {
+          "ru": "Это ничья.",
+          "uk": "Це нічия.",
+          "en": "It is a draw."
+        },
+        "visual": {
+          "match": {
+            "blue": 1,
+            "red": 1
+          }
+        }
+      }
+    ],
+    "4": [
+      {
+        "id": "fr1-m0",
+        "p": "El equipo azul ___ el partido. (ganar)",
+        "a": "gana",
+        "type": "choice",
+        "o": [
+          "gana",
+          "ganan"
+        ],
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        },
+        "sentence": "El equipo azul gana el partido."
+      },
+      {
+        "id": "fr1-m1",
+        "p": "El equipo rojo ___ el partido. (perder)",
+        "a": "pierde",
+        "type": "choice",
+        "o": [
+          "pierde",
+          "pierden"
+        ],
+        "meaning": {
+          "ru": "Красная команда проигрывает.",
+          "uk": "Червона команда програє.",
+          "en": "The red team loses."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        },
+        "sentence": "El equipo rojo pierde el partido."
+      },
+      {
+        "id": "fr1-m2",
+        "p": "El equipo azul ___ el partido. (empatar)",
+        "a": "empata",
+        "type": "choice",
+        "o": [
+          "empata",
+          "empatan"
+        ],
+        "meaning": {
+          "ru": "Синяя команда играет вничью.",
+          "uk": "Синя команда грає внічию.",
+          "en": "The blue team draws."
+        },
+        "visual": {
+          "match": {
+            "blue": 1,
+            "red": 1
+          }
+        },
+        "sentence": "El equipo azul empata el partido."
+      },
+      {
+        "id": "fr1-m3",
+        "p": "Los equipos ___. (empatar)",
+        "a": "empatan",
+        "type": "choice",
+        "o": [
+          "empatan",
+          "empata"
+        ],
+        "meaning": {
+          "ru": "Команды играют вничью.",
+          "uk": "Команди грають унічию.",
+          "en": "The teams draw."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 2
+          }
+        },
+        "sentence": "Los equipos empatan."
+      },
+      {
+        "id": "fr1-m4",
+        "p": "Ella ___ el partido. (ganar)",
+        "a": "gana",
+        "type": "choice",
+        "o": [
+          "gana",
+          "ganan"
+        ],
+        "meaning": {
+          "ru": "Она выигрывает матч.",
+          "uk": "Вона виграє матч.",
+          "en": "She wins the match."
+        },
+        "sentence": "Ella gana el partido."
+      },
+      {
+        "id": "fr1-m5",
+        "p": "Él ___ el partido. (perder)",
+        "a": "pierde",
+        "type": "choice",
+        "o": [
+          "pierde",
+          "pierden"
+        ],
+        "meaning": {
+          "ru": "Он проигрывает матч.",
+          "uk": "Він програє матч.",
+          "en": "He loses the match."
+        },
+        "sentence": "Él pierde el partido."
+      }
+    ],
+    "5": [
+      {
+        "id": "fr1-q0",
+        "p": "¿Qué hace el equipo azul?",
+        "a": "Gana.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "accepted": [
+          "Gana el partido.",
+          "El equipo gana.",
+          "El equipo azul gana.",
+          "El equipo azul gana el partido.",
+          "El equipo gana el partido.",
+          "El equipo azul vence."
+        ],
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-q1",
+        "p": "¿Qué hace el equipo rojo?",
+        "a": "Pierde.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Красная команда проигрывает.",
+          "uk": "Червона команда програє.",
+          "en": "The red team loses."
+        },
+        "accepted": [
+          "Pierde el partido.",
+          "El equipo pierde.",
+          "El equipo rojo pierde.",
+          "El equipo rojo pierde el partido.",
+          "El equipo pierde el partido."
+        ],
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-q2",
+        "p": "¿Qué hace el equipo azul?",
+        "a": "Empata.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Синяя команда играет вничью.",
+          "uk": "Синя команда грає внічию.",
+          "en": "The blue team draws."
+        },
+        "accepted": [
+          "Empata el partido.",
+          "El equipo empata.",
+          "El equipo azul empata.",
+          "El equipo azul empata el partido.",
+          "Juega en tablas.",
+          "El equipo azul juega en tablas."
+        ],
+        "visual": {
+          "match": {
+            "blue": 1,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-b0",
+        "p": "El equipo azul · ganar · el partido",
+        "a": "El equipo azul gana el partido.",
+        "type": "build",
+        "o": [
+          "El",
+          "equipo",
+          "azul",
+          "gana",
+          "el",
+          "partido."
+        ],
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-tr0",
+        "p": "Красная команда проигрывает.",
+        "a": "El equipo rojo pierde.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Красная команда проигрывает.",
+          "uk": "Червона команда програє.",
+          "en": "The red team loses."
+        },
+        "accepted": [
+          "El equipo rojo pierde el partido."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Красная команда проигрывает.",
+          "uk": "Червона команда програє.",
+          "en": "The red team loses."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      },
+      {
+        "id": "fr1-tr1",
+        "p": "Команды играют вничью.",
+        "a": "Los equipos empatan.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Команды играют вничью.",
+          "uk": "Команди грають унічию.",
+          "en": "The teams draw."
+        },
+        "accepted": [
+          "Los equipos empatan el partido."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Команды играют вничью.",
+          "uk": "Команди грають унічию.",
+          "en": "The teams draw."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      }
+    ],
+    "6": [
+      {
+        "id": "fr1-f0",
+        "p": "El equipo azul ganan.",
+        "a": "El equipo azul gana.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "accepted": [
+          "gana",
+          "Gana."
+        ],
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        }
+      },
+      {
+        "id": "fr1-f1",
+        "p": "Los equipos empata.",
+        "a": "Los equipos empatan.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Команды играют вничью.",
+          "uk": "Команди грають унічию.",
+          "en": "The teams draw."
+        },
+        "accepted": [
+          "empatan",
+          "Empatan."
+        ],
+        "visual": {
+          "match": {
+            "blue": 1,
+            "red": 1
+          }
+        }
+      }
+    ]
+  },
+  "X": {
+    "ru": {
+      "goal": "Ворота",
+      "drag": "Перетащи слово в ворота. На телефоне: нажми слово, затем ворота.",
+      "dropdown": "Или выбери из списка",
+      "choose": "— выбери —",
+      "selected": "В воротах",
+      "your": "Твой вариант",
+      "literal": "Буквально, с сохранением ошибки",
+      "right": "Правильное предложение",
+      "meaning": "Перевод",
+      "contrast": "¿Qué número tiene? — Какой у него/неё номер? Tiene el número… — У него/неё номер… Учим эту фразу целиком об одном человеке.",
+      "explain": "В учебном составе: нападающий — 9, полузащитник — 10, защитник — 11. 9 = nueve; 10 = diez; 11 = once. В свободном ответе подходят цифра, слово или полная фраза.",
+      "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
+    },
+    "uk": {
+      "goal": "Ворота",
+      "drag": "Перетягни слово у ворота. На телефоні: натисни слово, потім ворота.",
+      "dropdown": "Або обери зі списку",
+      "choose": "— обери —",
+      "selected": "У воротах",
+      "your": "Твій варіант",
+      "literal": "Буквально, зі збереженням помилки",
+      "right": "Правильне речення",
+      "meaning": "Переклад",
+      "contrast": "¿Qué número tiene? — Який у нього/неї номер? Tiene el número… — У нього/неї номер… Вчимо цю фразу цілком про одну людину.",
+      "explain": "У навчальному складі: нападник — 9, півзахисник — 10, захисник — 11. 9 = nueve; 10 = diez; 11 = once. У вільній відповіді підходять цифра, слово або повна фраза.",
+      "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
+    },
+    "en": {
+      "goal": "Goal",
+      "drag": "Drag a word into the goal. On a phone: tap a word, then the goal.",
+      "dropdown": "Or choose from the list",
+      "choose": "— choose —",
+      "selected": "In the goal",
+      "your": "Your answer",
+      "literal": "Literal meaning, retaining the error where possible",
+      "right": "Correct sentence",
+      "meaning": "Translation",
+      "contrast": "¿Qué número tiene? — What number does he/she have? Tiene el número… — He/she has number… Learn this phrase as a whole for one person.",
+      "explain": "In this fictional line-up: forward — 9, midfielder — 10, defender — 11. 9 = nueve; 10 = diez; 11 = once. Free answers may use digits, a word or a full sentence.",
+      "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
+    }
+  },
+  "A": {
+    "ru": {
+      "listen": "Прослушать ещё раз",
+      "missing": "Испанский голос недоступен в этом браузере.",
+      "failed": "Не удалось воспроизвести. Нажмите «Прослушать ещё раз»."
+    },
+    "uk": {
+      "listen": "Прослухати ще раз",
+      "missing": "Іспанський голос недоступний у цьому браузері.",
+      "failed": "Не вдалося відтворити. Натисніть «Прослухати ще раз»."
+    },
+    "en": {
+      "listen": "Listen again",
+      "missing": "A Spanish voice is unavailable in this browser.",
+      "failed": "Playback failed. Press “Listen again”."
+    }
+  },
+  "subjects": {},
+  "adjectiveData": {},
+  "colors": [],
+  "ownPrompts": [
+    "El equipo azul …",
+    "El equipo rojo …",
+    "Los equipos …"
+  ],
+  "photos": {},
+  "vocabVisuals": [
+    {
+      "match": {
+        "blue": 0,
+        "red": 0
+      }
+    },
+    {
+      "match": {
+        "blue": 2,
+        "red": 1
+      }
+    },
+    {
+      "match": {
+        "blue": 0,
+        "red": 2
+      }
+    },
+    {
+      "match": {
+        "blue": 1,
+        "red": 1
+      }
+    },
+    {
+      "match": {
+        "blue": 2,
+        "red": 2
+      }
+    }
+  ],
+  "vocabIds": [
+    "results-v0",
+    "results-v1",
+    "results-v2",
+    "results-v3",
+    "results-v4"
+  ],
+  "completion": {
+    "ru": {
+      "title": "Урок завершён! Ты — чемпион!",
+      "text": "Ты выучил новые слова и использовал их в своих фразах. Отличная работа!"
+    },
+    "uk": {
+      "title": "Урок завершено! Ти — чемпіон!",
+      "text": "Ти вивчив нові слова й використав їх у власних фразах. Чудова робота!"
+    },
+    "en": {
+      "title": "Lesson complete! You are a champion!",
+      "text": "You practised new words and used them in your own sentences. Great work!"
+    }
+  },
+  "layout": "visual",
+  "startWords": [
+    "el partido",
+    "ganar / gana",
+    "perder / pierde",
+    "empatar / empata",
+    "el empate"
+  ],
+  "scenes": {},
+  "ruleExamples": [
+    "Él gana el partido.",
+    "Ella pierde el partido.",
+    "El equipo azul gana.",
+    "Los equipos empatan."
+  ],
+  "illustrations": {},
+  "vocabularyOverview": {}
+}

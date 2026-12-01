@@ -109,7 +109,7 @@ async function lessonSetup(state,lessonId,options={}){
   const account={user:owner,available:true,init:async()=>owner,subscribe:fn=>{subscriber=fn},history:async()=>[],saveAttempt:async a=>{saved.push(a);return a.id}};
   const context={window:{EsProfeLessonAccount:account,location:{search:lessonId?'?lesson='+lessonId:''},addEventListener(){}},document:{getElementById:()=>root,fonts:null},fetch:async url=>({ok:true,json:async()=>require('../clase/lesson-catalog.js').lessons.some(l=>l.file===url.split('?')[0])?data:copyData}),crypto,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},URLSearchParams,console,setTimeout,confirm:()=>true};
   const spoken=[];if(options.captureSpeech){context.SpeechSynthesisUtterance=function(text){this.text=text};context.window.speechSynthesis={cancel(){},getVoices:()=>[{lang:'es-ES'}],speak:u=>spoken.push(u.text)}}
-  for(const file of ['lesson-catalog.js','kit-visuals.js','scene-visuals.js','vocabulary-practice.js'])vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../clase/'+file),'utf8'),context);
+  for(const file of ['lesson-catalog.js','kit-visuals.js','scene-visuals.js','football-visuals.js','vocabulary-practice.js'])vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../clase/'+file),'utf8'),context);
   await vm.runInNewContext(lessonSource,context);
   return {root,storage,saved,account,key,spoken,switchUser(next){account.user=next;subscriber()}};
 }
@@ -297,7 +297,7 @@ test('goalkeeper identity accepts role, name and full sentences; hay stays in a 
 });
 
 test('current illustrated lessons grade every supported response and keep independent completion',async()=>{
- for(const lessonId of ['football-kit-a1','football-location-a1','football-training-a1','football-stadium-a1','football-actions-a1','football-feelings-a1','football-numbers-a1']){
+ for(const lessonId of ['football-kit-a1','football-location-a1','football-training-a1','football-stadium-a1','football-actions-a1','football-feelings-a1','football-numbers-a1','football-results-a1','football-cards-a1']){
   const meta=require('../clase/lesson-catalog.js').get(lessonId),data=JSON.parse(fs.readFileSync(path.join(__dirname,'../clase',meta.file)));
   for(const [stage,items] of Object.entries(data.groups))for(const [index,item] of items.entries())for(const answer of [item.a,...(item.accepted||[])]){
    const state={...completedState(),stage:Number(stage),modelSeen:true,positions:{3:0,4:0,5:0,6:0,[stage]:index},records:{},drafts:item.type==='choice'?{[item.id]:answer}:{},tokens:item.type==='build'?{[item.id]:item.o.map((_,i)=>i)}:{}};
@@ -341,5 +341,21 @@ test('plural football practice rejects singular verbs and mismatched shirt endin
   const state={...completedState(),stage:4,modelSeen:true,positions:{3:0,4:data.groups[4].findIndex(q=>q.id===id),5:0,6:0},records:{},drafts:{[id]:wrong}};
   const s=await lessonSetup(state,lessonId);s.root.querySelector('#ep-check').onclick();
   assert.equal(JSON.parse(s.storage.get(s.key)).records[id].ok,false,id);
+ }
+});
+
+test('new results and card questions reject wrong outcomes, verbs, gender and sending off after a yellow card',async()=>{
+ for(const [lessonId,stage,index,answer] of [
+ ['football-results-a1',5,0,'Pierde.'],['football-results-a1',5,1,'Gana.'],['football-results-a1',5,2,'Gana.'],
+ ['football-results-a1',4,0,'ganan'],['football-results-a1',4,3,'empata'],
+ ['football-cards-a1',5,0,'roja'],['football-cards-a1',5,1,'amarilla'],['football-cards-a1',5,2,'Está expulsada.'],
+ ['football-cards-a1',4,0,'reciben'],['football-cards-a1',4,2,'recibe'],['football-cards-a1',6,1,'expulsado']]){
+  const meta=require('../clase/lesson-catalog.js').get(lessonId),d=require('../clase/'+meta.file),item=d.groups[stage][index];
+  const state={...completedState(),stage,modelSeen:true,positions:{3:0,4:0,5:0,6:0,[stage]:index},records:{},drafts:item.type==='choice'?{[item.id]:answer}:{},tokens:{}};
+  const s=await lessonSetup(state,lessonId),input=s.root.querySelector('#ep-answer');if(input)input.value=answer;s.root.querySelector('#ep-check').onclick();assert.equal(JSON.parse(s.storage.get(s.key)).records[item.id].ok,false,lessonId+': '+answer);
+ }
+ for(const lessonId of ['football-results-a1','football-cards-a1'])for(const lang of ['ru','uk','en']){
+  const d=require('../clase/'+require('../clase/lesson-catalog.js').get(lessonId).file);
+  const s=await lessonSetup({...completedState(),lang,stage:2,records:{}},lessonId);assert(s.root.innerHTML.includes(d.D[lang].rule));assert(s.root.innerHTML.includes(d.D[lang].note));
  }
 });

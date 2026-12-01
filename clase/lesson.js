@@ -2,14 +2,14 @@
 (async()=>{
 const root=document.getElementById('esprofe-football');
 const lesson=window.EsProfeLessonCatalog.current();
-const response=await fetch(lesson.file+'?v=20261111-written-rules');if(!response.ok)throw new Error('Lesson data unavailable');
+const response=await fetch(lesson.file+'?v=20261201-football910');if(!response.ok)throw new Error('Lesson data unavailable');
 const data=await response.json();
 const {D,vocab,football,groups,X,A,subjects,adjectiveData}=data;
 document.title=(D[new URLSearchParams(window.location.search).get('lang')]||D.ru).title+' — EsProfe';
 const kit=lesson.id==='football-kit-a1'||data.layout==='visual';
 const photoLesson=data.layout==='visual'||kit&&data.version===2;
 window.EsProfeKitPhotos=data.photos||{};window.EsProfeLessonIllustrations=data.illustrations||{};
-const picture=(v,conceal=false)=>v?.scene?window.EsProfeSceneVisuals.picture(data.scenes?.[v.scene],v,lang,conceal):window.EsProfeKitVisuals.picture(v);
+const picture=(v,conceal=false)=>v?.match||v?.card?window.EsProfeFootballVisuals.picture(v,lang):v?.scene?window.EsProfeSceneVisuals.picture(data.scenes?.[v.scene],v,lang,conceal):window.EsProfeKitVisuals.picture(v);
 const copyResponse=await fetch('account-copy.json?v=20261020-reports1');if(!copyResponse.ok)throw new Error('Account copy unavailable');
 const accountCopy=await copyResponse.json();
 const account=window.EsProfeLessonAccount;
