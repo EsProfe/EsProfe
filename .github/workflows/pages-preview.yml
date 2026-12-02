@@ -27,6 +27,8 @@ jobs:
       - name: Validate A1, account isolation and teacher reports
         run: |
           node scripts/validate-a1.mjs
+          node scripts/build-search-index.cjs
+          git diff --exit-code -- data/search-index.json
           npm test
           git diff --check
 

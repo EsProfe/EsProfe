@@ -90,12 +90,20 @@
     });
   }
 
+  async function searchContent(query) {
+    const value = plain(query).trim();
+    if (value.length < 2) return [];
+    const data = await fetchJson("data/search-index.json?v=20261202-search2");
+    return (data.lessons || []).map(item => ({...item, matches:(item.matches || []).filter(match => plain(match.text).includes(value))})).filter(item => item.matches.length);
+  }
+
   window.EsProfeCourseCatalog = {
     structure,
     levelCatalog,
     lessons,
     byTrack,
     search,
+    searchContent,
     localized
   };
 })();

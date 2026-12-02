@@ -27,11 +27,14 @@
     async function render(query, version) {
       if (query.trim().length < 2) { close(); box.innerHTML = ""; return; }
       try {
-        const results = await window.EsProfeCourseCatalog.search(query, { level: "A1" });
+        const results = await (window.EsProfeCourseCatalog.searchContent ? window.EsProfeCourseCatalog.searchContent(query) : window.EsProfeCourseCatalog.search(query, { level: "A1" }));
         if (version !== revision) return;
-        box.innerHTML = results.length ? results.slice(0, 6).map(item => {
+        const sectionNames={ru:{explanation:"Объяснение",examples:"Примеры",practice:"Практика",vocabulary:"Словарь"},uk:{explanation:"Пояснення",examples:"Приклади",practice:"Практика",vocabulary:"Словник"},en:{explanation:"Explanation",examples:"Examples",practice:"Practice",vocabulary:"Vocabulary"},es:{explanation:"Explicación",examples:"Ejemplos",practice:"Práctica",vocabulary:"Vocabulario"}};
+        box.innerHTML = results.length ? results.map(item => {
           const title = window.EsProfeCourseCatalog.localized(item.title, language());
-          return `<button type="button" class="site-search-result" data-lesson="${esc(item.id)}"><strong>${esc(title[0])}</strong><small>${esc(title[1])}</small></button>`;
+          const labels=sectionNames[language()]||sectionNames.ru;
+          const details=(item.matches||[]).map(hit=>`<li><b>${esc(labels[hit.section]||hit.section)}:</b> ${esc(hit.text)}</li>`).join("");
+          return `<div class="site-search-group"><button type="button" class="site-search-result" data-lesson="${esc(item.id)}" data-level="${esc(item.level||'A1')}"><strong>${esc(item.level||'A1')} · ${esc(title[0])}</strong><small>${esc(title[1])}</small></button>${details?`<details><summary>${esc(({ru:'Совпадения',uk:'Збіги',en:'Matches',es:'Coincidencias'})[language()]||'Совпадения')} (${item.matches.length})</summary><ul>${details}</ul></details>`:''}</div>`;
         }).join("") : `<div class="site-search-empty">${esc(text().empty)}</div>`;
         box.hidden = false; labels();
       } catch (error) {
@@ -46,10 +49,10 @@
       if (input.value.trim().length < 2) { close(); box.innerHTML = ""; return; }
       timer = setTimeout(() => render(input.value, version), 140);
     }
-    async function open(id) {
+    async function open(id, level = "A1") {
       close(); input.value = "";
       // Open the shared lesson directly: no intermediate curriculum request or timed delay.
-      try { await window.EsProfePlatform.openLesson(id); }
+      try { if (level === "A2") await window.EsProfePlatform.openSharedLesson("A2", id); else await window.EsProfePlatform.openLesson(id); }
       catch (error) { console.error("EsProfe search navigation failed", error); }
     }
     input.addEventListener("input", search);
@@ -60,12 +63,12 @@
       }
       if (event.key === "Enter" && !box.hidden) {
         const result = box.querySelector("[data-lesson]");
-        if (result) { event.preventDefault(); open(result.dataset.lesson); }
+        if (result) { event.preventDefault(); open(result.dataset.lesson, result.dataset.level); }
       }
     });
     box.addEventListener("click", event => {
       const result = event.target.closest("[data-lesson]");
-      if (result) open(result.dataset.lesson);
+      if (result) open(result.dataset.lesson, result.dataset.level);
     });
     box.addEventListener("keydown", event => { if (event.key === "Escape") { close(); input.focus(); } });
     document.addEventListener("click", event => { if (!event.target.closest(".site-search")) close(); });
