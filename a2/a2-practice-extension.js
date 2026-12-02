@@ -40,8 +40,8 @@
   for (const [id, rows] of Object.entries(added)) {
     const lesson = window['A2_LESSON_' + id];
     if (!lesson || !Array.isArray(lesson.questionBank)) continue;
-    for (const [text, answer, wrong1, wrong2] of rows) {
-      lesson.questionBank.push({prompt:{ru:text,uk:text,en:text,es:text},answer,options:[answer,wrong1,wrong2]});
+    for (const [index, [text, answer, wrong1, wrong2]] of rows.entries()) {
+      lesson.questionBank.push({id:`a2-src-${String(id).padStart(2, '0')}-practice-${String(index + 1).padStart(3, '0')}`,prompt:{ru:text,uk:text,en:text,es:text},answer,options:[answer,wrong1,wrong2]});
     }
   }
 })();
