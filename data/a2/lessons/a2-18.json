@@ -512,7 +512,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Ana se puso nerviosa.",
+        "Yo me puse triste.",
+        "Con los años se volvió más paciente."
+      ],
+      "notes": {
+        "ru": [
+          "Ана разволновалась.",
+          "Я загрустил(а).",
+          "С годами он стал терпеливее."
+        ],
+        "uk": [
+          "Ана схвилювалася.",
+          "Я засмутився / засмутилася.",
+          "З роками він став терплячішим."
+        ],
+        "en": [
+          "Ana became nervous.",
+          "I became sad.",
+          "Over the years he became more patient."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-17-santander.webp",
       "alt": {
@@ -527,6 +550,28 @@
         "en": "SANTANDER",
         "es": "SANTANDER"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><div class=\"rule\"><b>Ponerse + состояние</b><p>Изменение эмоции или состояния: часто временное и вызванное конкретной ситуацией. Перед экзаменом: Ana se puso nerviosa — Ана разволновалась. При хорошей новости: se puso contenta — она обрадовалась.</p></div><div class=\"rule\"><b>Volverse + качество</b><p>Изменение характера или качества, воспринимаемое как более устойчивое. Con los años se volvió más paciente — с годами он стал терпеливее. Se volvió desconfiada — она стала недоверчивой.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><div class=\"rule\"><b>Сравни смысл</b><p>Se puso triste — ему стало грустно в конкретный момент. Se volvió más triste — он стал более грустным человеком. Первый пример описывает состояние, второй — изменение характера.</p></div><div class=\"rule\"><b>Как выбрать?</b><p>Спроси себя: речь о состоянии в ситуации или об изменении качества? Это подсказка, а не строгое правило: длительность сама по себе не определяет выбор. Прилагательное согласуется с человеком: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><h3>Формы в Pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><div class=\"rule\"><b>Ponerse + стан</b><p>Зміна емоції чи стану: часто тимчасова й викликана конкретною ситуацією. Ana se puso nerviosa — Ана схвилювалася. Se puso contenta — вона зраділа.</p></div><div class=\"rule\"><b>Volverse + риса</b><p>Зміна характеру або якості, яку сприймають як більш стійку. Con los años se volvió más paciente — з роками він став терплячішим. Se volvió desconfiada — вона стала недовірливою.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><div class=\"rule\"><b>Порівняй зміст</b><p>Se puso triste — йому стало сумно в певний момент. Se volvió más triste — він став сумнішою людиною. Перший приклад описує стан, другий — зміну характеру.</p></div><div class=\"rule\"><b>Як обрати?</b><p>Запитай себе: ідеться про стан у ситуації чи про зміну якості? Це підказка, а не суворе правило: сама тривалість не визначає вибір. Прикметник узгоджується з особою: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><h3>Форми Pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/3</h2><p>Ponerse and volverse express changes in different contexts.</p><div class=\"rule\"><b>Ponerse + state</b><p>A change of emotion or state, often temporary and caused by a specific situation. Ana se puso nerviosa — Ana became nervous. Se puso contenta — she became happy.</p></div><div class=\"rule\"><b>Volverse + quality</b><p>A change in character or quality viewed as more lasting. Con los años se volvió más paciente — over the years he became more patient. Se volvió desconfiada — she became distrustful.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/3</h2><p>Ponerse and volverse express changes in different contexts.</p><div class=\"rule\"><b>Compare the meaning</b><p>Se puso triste — he became sad at a particular moment. Se volvió más triste — he became a sadder person. The first describes a state; the second, a change in character.</p></div><div class=\"rule\"><b>How to choose</b><p>Ask whether you are describing a state in a situation or a change in a quality. This is a guide, not an absolute rule: duration alone does not decide. The adjective agrees with the person: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/3</h2><p>Ponerse and volverse express changes in different contexts.</p><h3>Pretérito indefinido forms</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><div class=\"rule\"><b>Ponerse + estado</b><p>Expresa un cambio de emoción o estado, a menudo temporal y provocado por una situación concreta. Antes del examen, Ana se puso nerviosa. Al recibir una buena noticia, se puso contenta.</p></div><div class=\"rule\"><b>Volverse + cualidad</b><p>Expresa un cambio de carácter o cualidad que se percibe como más duradero. Con los años se volvió más paciente. Después de varias decepciones, se volvió desconfiada.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><div class=\"rule\"><b>Compara el sentido</b><p>Se puso triste: sintió tristeza en un momento concreto. Se volvió más triste: llegó a ser una persona más triste. El primer ejemplo describe un estado; el segundo, un cambio de carácter.</p></div><div class=\"rule\"><b>¿Cómo elegir?</b><p>Piensa si describes un estado en una situación o un cambio de cualidad. Es una orientación, no una regla absoluta: la duración por sí sola no determina la elección. El adjetivo concuerda con la persona: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><h3>Formas del pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

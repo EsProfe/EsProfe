@@ -510,7 +510,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Mira el puente de Zaragoza. Míralo.",
+        "Compra la entrada. Cómprala.",
+        "Mirad el puente. Miradlo."
+      ],
+      "notes": {
+        "ru": [
+          "Посмотри на мост Сарагосы. Посмотри на него.",
+          "Купи билет. Купи его.",
+          "Посмотрите на мост. Посмотрите на него."
+        ],
+        "uk": [
+          "Подивися на міст Сарагоси. Подивися на нього.",
+          "Купи квиток. Купи його.",
+          "Подивіться на міст. Подивіться на нього."
+        ],
+        "en": [
+          "Look at the bridge in Zaragoza. Look at it.",
+          "Buy the ticket. Buy it.",
+          "Look at the bridge (you plural). Look at it."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-11-zaragoza.webp",
       "alt": {
@@ -525,6 +548,20 @@
         "en": "ZARAGOZA",
         "es": "ZARAGOZA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>В утвердительной форме местоимения присоединяются к концу глагола и пишутся с ним вместе.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Одно местоимение</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Обращение к нескольким: mirad → miradlo.</p></div><div class=\"rule\"><b>Два местоимения</b><p>Сначала кому, затем что: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se.</p></div><div class=\"rule\"><b>Ударение</b><p>При добавлении местоимений иногда нужен знак ударения: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Пример</b><p>Da el mapa a Ana → Dáselo (ей его). Отрицательные формы изучим позже.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>У стверджувальній формі займенники приєднуються в кінці дієслова і пишуться разом із ним.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Один займенник</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Звернення до кількох: mirad → miradlo.</p></div><div class=\"rule\"><b>Два займенники</b><p>Спочатку кому, потім що: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se.</p></div><div class=\"rule\"><b>Наголос</b><p>Після додавання займенників іноді потрібен знак наголосу: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Приклад</b><p>Da el mapa a Ana → Dáselo (їй його). Заперечні форми вивчимо пізніше.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>In affirmative commands, pronouns attach to the end of the verb as one word.</p><div class=\"compact-rules\"><div class=\"rule\"><b>One pronoun</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Addressing a group: mirad → miradlo.</p></div><div class=\"rule\"><b>Two pronouns</b><p>Recipient first, then object: da + me + lo → dámelo. Before lo, la, los, las, le / les changes to se.</p></div><div class=\"rule\"><b>Accent marks</b><p>Adding pronouns can require an accent mark: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Example</b><p>Da el mapa a Ana → Dáselo (give it to her). Negative commands come later.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>En el imperativo afirmativo, los pronombres se añaden al final del verbo y se escriben unidos a él.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Un pronombre</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Para un grupo: mirad → miradlo.</p></div><div class=\"rule\"><b>Dos pronombres</b><p>Primero el destinatario, después el objeto: da + me + lo → dámelo. Ante lo, la, los, las, le / les cambia a se.</p></div><div class=\"rule\"><b>La tilde</b><p>Al añadir pronombres puede ser necesaria una tilde: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Ejemplo</b><p>Da el mapa a Ana → Dáselo. Estudiaremos el imperativo negativo más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

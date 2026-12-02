@@ -426,7 +426,30 @@
         "answer": "La mochila es mía."
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Este libro es mío.",
+        "La mochila es tuya.",
+        "Mi libro es rojo; el tuyo es azul."
+      ],
+      "notes": {
+        "ru": [
+          "Эта книга моя.",
+          "Рюкзак твой.",
+          "Моя книга красная, а твоя — синяя."
+        ],
+        "uk": [
+          "Ця книга моя.",
+          "Рюкзак твій.",
+          "Моя книга червона, а твоя — синя."
+        ],
+        "en": [
+          "This book is mine.",
+          "The backpack is yours.",
+          "My book is red; yours is blue."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-34-cuenca.webp",
       "alt": {
@@ -441,6 +464,20 @@
         "en": "CUENCA",
         "es": "CUENCA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Говорить, кому принадлежит предмет.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Когда говорим о принадлежности</b><p>После ser: El libro es mío — книга моя. Без артикля мы сообщаем, кому она принадлежит.</p></div><div class=\"rule\"><b>Формы и согласование</b><p>mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Род и число зависят от предмета или человека, а не от владельца.</p></div><div class=\"rule\"><b>Чтобы не повторять слово</b><p>Артикль + форма mío, tuyo и т. д. заменяет уже названное существительное: Tu niño estudia en el colegio y el mío no. — Твой ребёнок учится в школе, а мой — нет. El mío = mi niño.</p></div><div class=\"rule\"><b>После существительного</b><p>Un amigo mío — один из моих друзей; mi amigo — мой друг. Форма mío стоит после существительного. Подробнее такие конструкции изучим на B1. Suyo может означать его, её, Ваш или их; уточняем: de él, de ella, de usted, de ellos.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Говорити, кому належить предмет.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Коли говоримо про належність</b><p>Після ser: El libro es mío — книга моя. Без артикля ми повідомляємо, кому вона належить.</p></div><div class=\"rule\"><b>Форми та узгодження</b><p>mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Рід і число залежать від предмета чи людини, а не від власника.</p></div><div class=\"rule\"><b>Щоб не повторювати слово</b><p>Артикль + форма mío, tuyo тощо замінює вже названий іменник: Tu niño estudia en el colegio y el mío no. — Твоя дитина навчається в школі, а моя — ні. El mío = mi niño.</p></div><div class=\"rule\"><b>Після іменника</b><p>Un amigo mío — один із моїх друзів; mi amigo — мій друг. Форма mío стоїть після іменника. Докладніше такі конструкції вивчимо на B1. Suyo може означати його, її, Ваш або їхній; уточнюємо: de él, de ella, de usted, de ellos.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Say who something belongs to.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Expressing possession</b><p>After ser: El libro es mío — the book is mine. Without an article, the phrase states who it belongs to.</p></div><div class=\"rule\"><b>Forms and agreement</b><p>mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Gender and number agree with the thing or person referred to, not the owner.</p></div><div class=\"rule\"><b>Avoiding repetition</b><p>Article + mío, tuyo, etc. stands for an already mentioned noun: Tu niño estudia en el colegio y el mío no. — Your child goes to school, and mine does not. El mío = mi niño.</p></div><div class=\"rule\"><b>After a noun</b><p>Un amigo mío — a friend of mine; mi amigo — my friend. Mío follows the noun. We will explore these constructions in more detail at B1. Suyo can mean his, hers, yours or theirs; clarify with de él, de ella, de usted or de ellos.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Decir a quién pertenece algo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Para expresar posesión</b><p>Después de ser: El libro es mío. Sin artículo indicamos a quién pertenece.</p></div><div class=\"rule\"><b>Formas y concordancia</b><p>mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>El género y el número concuerdan con lo poseído o la persona mencionada, no con el poseedor.</p></div><div class=\"rule\"><b>Para evitar repeticiones</b><p>Artículo + mío, tuyo, etc. permite omitir un sustantivo ya mencionado: Tu niño estudia en el colegio y el mío no. El mío = mi niño.</p></div><div class=\"rule\"><b>Después del sustantivo</b><p>Un amigo mío — uno de mis amigos; mi amigo. Mío va después del sustantivo. Estudiaremos estas construcciones con más detalle en B1. Suyo puede referirse a él, ella, usted o ellos; aclara con de él, de ella, de usted o de ellos.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

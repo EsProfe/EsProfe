@@ -433,7 +433,30 @@
         "answer": "¿A qué hora quedamos?"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "¿Te apetece pasear?",
+        "¿A qué hora quedamos?",
+        "Sí, me va bien."
+      ],
+      "notes": {
+        "ru": [
+          "Хочешь прогуляться?",
+          "Во сколько встречаемся?",
+          "Да, мне подходит."
+        ],
+        "uk": [
+          "Хочеш прогулятися?",
+          "О котрій зустрічаємося?",
+          "Так, мені підходить."
+        ],
+        "en": [
+          "Would you like to go for a walk?",
+          "What time shall we meet?",
+          "Yes, that works for me."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-19-cadiz.webp",
       "alt": {
@@ -448,6 +471,28 @@
         "en": "CÁDIZ",
         "es": "CÁDIZ"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Договориться о встрече · 1/3</h2><div class=\"rule\"><b>Приглашение</b><p>¿Te apetece pasear? — Хочешь прогуляться? ¿Quedamos mañana? — Встретимся завтра?</p></div><div class=\"rule\"><b>Время и место</b><p>¿A qué hora quedamos? — Во сколько встречаемся? A las seis, delante de la estación. — В шесть, перед станцией.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Договориться о встрече · 2/3</h2><div class=\"rule\"><b>Согласие</b><p>Sí, me va bien. / Sí, me viene bien. — Да, мне подходит. Оба выражения употребляются, когда договариваются о времени. Perfecto, hasta mañana. — Отлично, до завтра.</p></div><div class=\"rule\"><b>Изменение планов</b><p>Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Извини, не могу в шесть. Можем встретиться в семь?</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Договориться о встрече · 3/3</h2><div class=\"rule\"><p><b>¿Te apetece tomar un café?</b> — Хочешь выпить кофе?</p><p><b>¿Dónde quedamos?</b> — Где встречаемся?</p><p><b>Hoy no me va bien.</b> — Сегодня мне неудобно.</p><p><b>¿Podemos quedar a las siete?</b> — Можем встретиться в семь?</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Домовитися про зустріч · 1/3</h2><div class=\"rule\"><b>Запрошення</b><p>¿Te apetece pasear? — Хочеш прогулятися? ¿Quedamos mañana? — Зустрінемося завтра?</p></div><div class=\"rule\"><b>Час і місце</b><p>¿A qué hora quedamos? — О котрій зустрічаємося? A las seis, delante de la estación. — О шостій, перед станцією.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Домовитися про зустріч · 2/3</h2><div class=\"rule\"><b>Згода</b><p>Sí, me va bien. / Sí, me viene bien. — Так, мені підходить. Обидва вирази вживають, коли домовляються про час. Perfecto, hasta mañana. — Чудово, до завтра.</p></div><div class=\"rule\"><b>Зміна планів</b><p>Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Вибач, не можу о шостій. Можемо зустрітися о сьомій?</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Домовитися про зустріч · 3/3</h2><div class=\"rule\"><p><b>¿Te apetece tomar un café?</b> — Хочеш випити кави?</p><p><b>¿Dónde quedamos?</b> — Де зустрічаємося?</p><p><b>Hoy no me va bien.</b> — Сьогодні мені незручно.</p><p><b>¿Podemos quedar a las siete?</b> — Можемо зустрітися о сьомій?</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>Making plans · 1/3</h2><div class=\"rule\"><b>Inviting</b><p>¿Te apetece pasear? — Would you like to go for a walk? ¿Quedamos mañana? — Shall we meet tomorrow?</p></div><div class=\"rule\"><b>Time and place</b><p>¿A qué hora quedamos? — What time shall we meet? A las seis, delante de la estación. — At six, in front of the station.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>Making plans · 2/3</h2><div class=\"rule\"><b>Accepting</b><p>Sí, me va bien. / Sí, me viene bien. — Yes, that works for me. Both expressions are used when agreeing on a time. Perfecto, hasta mañana. — Great, see you tomorrow.</p></div><div class=\"rule\"><b>Changing plans</b><p>Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Sorry, I cannot make six. Can we meet at seven?</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>Making plans · 3/3</h2><div class=\"rule\"><p><b>¿Te apetece tomar un café?</b> — Would you like to have a coffee?</p><p><b>¿Dónde quedamos?</b> — Where shall we meet?</p><p><b>Hoy no me va bien.</b> — Today does not work for me.</p><p><b>¿Podemos quedar a las siete?</b> — Can we meet at seven?</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Quedar · 1/3</h2><div class=\"rule\"><b>Invitar</b><p>¿Te apetece pasear? ¿Quedamos mañana?</p></div><div class=\"rule\"><b>Hora y lugar</b><p>¿A qué hora quedamos? A las seis, delante de la estación.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Quedar · 2/3</h2><div class=\"rule\"><b>Aceptar</b><p>Sí, me va bien. / Sí, me viene bien. Ambas expresiones se usan para aceptar una hora propuesta. Perfecto, hasta mañana.</p></div><div class=\"rule\"><b>Cambiar planes</b><p>Lo siento, no puedo a las seis. ¿Podemos quedar a las siete?</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Quedar · 3/3</h2><div class=\"rule\"><p><b>¿Te apetece tomar un café?</b></p><p><b>¿Dónde quedamos?</b></p><p><b>Hoy no me va bien.</b></p><p><b>¿Podemos quedar a las siete?</b></p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

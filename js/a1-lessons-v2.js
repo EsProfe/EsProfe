@@ -11,6 +11,8 @@
     weak = {},
     usedQuestionIds = new Set(),
     lastOpen = "",
+    explanationPageIndex = 0,
+    listeningState = null,
     currentView = null,
     viewEpoch = 0,
     practiceTotal = 6,
@@ -256,7 +258,7 @@
     const spokenSpanish = rawText.replace(
       /(^|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])sale(?=$|[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ])/gi,
       "$1sále",
-    );
+    ).replace(/\s*\/\s*/g, ". ");
     const text = syllable
       ? teachingSyllables[rawText.toLowerCase()] || rawText
       : spokenSpanish;
@@ -808,6 +810,38 @@
       layout.tens || [],
     )}${table(t.rules?.[2]?.[0] || "", layout.hundreds || [])}</div>`;
   }
+  function sanitizeExplanationMarkup(markup) {
+    const allowed = new Set(['div','section','span','p','strong','b','em','s','small','h2','h3','h4','table','thead','tbody','tr','th','td','figure','figcaption','img','br']);
+    const blocked = new Set(['script','style','iframe','object','embed','form','button','input','svg','math']);
+    const template = document.createElement('template');
+    template.innerHTML = String(markup || '');
+    const fragment = document.createDocumentFragment();
+    function copy(source, parent) {
+      if (source.nodeType === 3) { parent.appendChild(document.createTextNode(source.nodeValue || '')); return; }
+      if (source.nodeType !== 1) return;
+      const tag = source.tagName.toLowerCase();
+      if (blocked.has(tag) || source.classList?.contains('actions')) return;
+      if (!allowed.has(tag)) { for (const child of source.childNodes) copy(child, parent); return; }
+      const out = document.createElement(tag);
+      const cls = source.getAttribute('class');
+      if (cls && /^[a-zA-Z0-9_ -]{1,200}$/.test(cls)) out.setAttribute('class', cls);
+      for (const attr of ['alt','aria-label','role','scope']) {
+        const value = source.getAttribute(attr); if (value) out.setAttribute(attr, value);
+      }
+      const rowspan = source.getAttribute('rowspan');
+      if (rowspan && /^[1-9][0-9]?$/.test(rowspan)) out.setAttribute('rowspan', rowspan);
+      if (tag === 'img') {
+        const src = source.getAttribute('src') || '';
+        if (/^assets\/[a-zA-Z0-9_.\/-]+$/.test(src) && !src.split('/').includes('..')) out.setAttribute('src', `a2/${src}`);
+        else return;
+        out.setAttribute('loading', 'lazy');
+      }
+      for (const child of source.childNodes) copy(child, out);
+      parent.appendChild(out);
+    }
+    for (const child of template.content.childNodes) copy(child, fragment);
+    return fragment;
+  }
   function renderExplanation() {
     if (!lesson) return;
     remember("explanation");
@@ -816,6 +850,16 @@
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
     if (!t) return;
+    const pages = lesson.explanationPages?.[lang()] || lesson.explanationPages?.ru;
+    if (Array.isArray(pages) && pages.length) {
+      explanationPageIndex = Math.min(explanationPageIndex, pages.length - 1);
+      const labels = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
+      r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p>${lessonIllustrationHTML(t)}<div class="a2-source-explanation" id="courseExplanation"></div><div class="a1-result-actions"><button type="button" id="courseExplanationPrev" ${explanationPageIndex === 0 ? 'disabled' : ''}>${esc(labels[0])}</button><span>${explanationPageIndex + 1} / ${pages.length}</span><button type="button" class="grammar-primary" id="courseExplanationNext">${esc(explanationPageIndex + 1 < pages.length ? labels[1] : labels[2])}</button></div></div>`;
+      document.getElementById('courseExplanation').appendChild(sanitizeExplanationMarkup(pages[explanationPageIndex]));
+      document.getElementById('courseExplanationPrev').onclick = () => { if (explanationPageIndex > 0) { explanationPageIndex--; renderExplanation(); } };
+      document.getElementById('courseExplanationNext').onclick = () => { if (explanationPageIndex + 1 < pages.length) { explanationPageIndex++; renderExplanation(); } else renderExamples(); };
+      return;
+    }
     r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p>${lessonIllustrationHTML(t)}${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
     document.getElementById("a1Examples").onclick = renderExamples;
     initSupplements();
@@ -839,7 +883,43 @@
     r.querySelectorAll("[data-word]").forEach(
       (b) => (b.onclick = () => speak(b.dataset.word)),
     );
-    document.getElementById("a1Start").onclick = () => lesson.flashcards ? runVocabularyDrill() : runStage("practice", 6);
+    document.getElementById("a1Start").onclick = () => lesson.listening ? startListening() : lesson.flashcards ? runVocabularyDrill() : runStage("practice", 6);
+  }
+  function startListening() {
+    listeningState = { index:0, played:false, reading:false, answer:null, order:shuffle([0,1,2]) };
+    renderListening();
+  }
+  function renderListening() {
+    if (!lesson?.listening || !listeningState) return;
+    remember("examples");
+    currentView = renderListening;
+    const r = root(), data = lesson.listening, state = listeningState;
+    const labels = ({
+      ru:['Послушай и выбери перевод','Слушать по-испански','Слушать ещё раз','Показать фразу','Перейти к практике','Продолжить','Испанская фраза'],
+      uk:['Послухай та обери переклад','Слухати іспанською','Слухати ще раз','Показати фразу','Перейти до практики','Продовжити','Іспанська фраза'],
+      en:['Listen and choose the translation','Listen in Spanish','Listen again','Show the sentence','Go to practice','Continue','Spanish sentence'],
+      es:['Escucha y elige la frase','Escuchar en español','Escuchar otra vez','Mostrar la frase','Ir a la práctica','Continuar','Frase en español']
+    })[lang()] || [];
+    const options = lang() === 'es' ? data.words : data.notes?.[lang()] || data.notes?.ru || [];
+    const supported = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+    const words = data.words || [], index = state.index;
+    if (words.length !== 3 || options.length !== 3 || index >= 3) { listeningState=null; return runStage('practice',6); }
+    const feedback = state.answer === null ? '' : `<p>${esc(state.answer === index ? U().correct : U().wrong + ': ' + options[index])}<br>${esc(labels[6])}: <b>${esc(words[index])}</b></p>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper('examples')}<div class="a1-kicker">${esc(currentLevel())} · ${esc(labels[0])}</div><h2>${esc(labels[0])}</h2><p>${index+1} / 3</p>${state.reading ? `<p><b>${esc(words[index])}</b></p>` : ''}<button type="button" class="grammar-primary" id="courseListen" ${supported ? '' : 'disabled'}>${esc(state.played ? labels[2] : labels[1])}</button> <button type="button" id="courseRead">${esc(labels[3])}</button><div class="a1-options">${state.order.map(i=>`<button type="button" class="a1-option" data-listening-index="${i}" ${!state.played || state.answer !== null ? 'disabled' : ''}>${esc(options[i])}</button>`).join('')}</div>${feedback}<button type="button" id="courseListenNext">${esc(state.answer === null ? labels[4] : labels[5])}</button></div>`;
+    document.getElementById('courseListen').onclick = () => { if (!supported) return; state.played=true; renderListening(); speak(words[index]); };
+    document.getElementById('courseRead').onclick = () => { state.played=true; state.reading=true; renderListening(); };
+    const next = () => {
+      if (state.answer !== null && state.index < 2) { state.index++; state.played=false; state.reading=false; state.answer=null; state.order=shuffle([0,1,2]); renderListening(); }
+      else { listeningState=null; lesson.flashcards ? runVocabularyDrill() : runStage('practice',6); }
+    };
+    document.getElementById('courseListenNext').onclick = next;
+    r.querySelectorAll('[data-listening-index]').forEach(button => button.onclick = () => {
+      if (!state.played || state.answer !== null) return;
+      state.answer=Number(button.dataset.listeningIndex);
+      window.speechSynthesis?.cancel?.();
+      renderListening();
+      schedule(next,2000);
+    });
   }
   function runVocabularyDrill() {
     return runActiveRecallDrill();
@@ -1025,6 +1105,8 @@
       usedQuestionIds = new Set();
       stageTrail = [];
       stage = "";
+      explanationPageIndex = 0;
+      listeningState = null;
       renderExplanation();
     };
     document.getElementById("a1Route").onclick = () =>
@@ -1129,6 +1211,8 @@
       if (lastOpen !== token) return;
       if (!x || (x.level && x.level !== level)) throw new Error(`Lesson not found: ${level}/${id}`);
       lesson = { ...x, level };
+      explanationPageIndex = 0;
+      listeningState = null;
       // Every vocabulary lesson uses the same sequence: preview with translation,
       // then active recall in both directions with delayed retries for mistakes.
       if (Array.isArray(lesson.flashcards)) lesson.activeRecall = true;

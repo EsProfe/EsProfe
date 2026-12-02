@@ -510,7 +510,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Veo el museo de Bilbao. Lo veo.",
+        "Compramos las entradas. Las compramos.",
+        "Doy el mapa a Ana. Le doy el mapa."
+      ],
+      "notes": {
+        "ru": [
+          "Я вижу музей Бильбао. Я вижу его.",
+          "Мы покупаем билеты. Мы покупаем их.",
+          "Я даю карту Ане. Я даю ей карту."
+        ],
+        "uk": [
+          "Я бачу музей Більбао. Я бачу його.",
+          "Ми купуємо квитки. Ми купуємо їх.",
+          "Я даю мапу Ані. Я даю їй мапу."
+        ],
+        "en": [
+          "I see the Bilbao museum. I see it.",
+          "We buy the tickets. We buy them.",
+          "I give the map to Ana. I give her the map."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-12-bilbao.webp",
       "alt": {
@@ -525,6 +548,24 @@
         "en": "BILBAO",
         "es": "BILBAO"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Местоимение помогает не повторять слово: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Лицо</th><th scope=\"col\">Кому?</th><th scope=\"col\">Кого? Что?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Местоимения me, te, nos и os совпадают в обоих столбцах; в 3-м лице формы различаются.</p><div class=\"pronoun-examples\"><b>Сравни:</b><span>Le doy el mapa — я даю ему / ей карту.</span><span>Lo veo — я вижу его / это.</span></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Местоимение помогает не повторять слово: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Кого? Что?</b><p>lo — его / это; la — её; los — их (м. р.); las — их (ж. р.). Согласуем с существительным: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Где стоит?</b><p>Обычно перед спрягаемым глаголом: Veo el museo → Lo veo. С инфинитивом местоимение присоединяется к нему слитно: Quiero verlo. В сочетании спрягаемого глагола с инфинитивом возможны оба варианта: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>Кому?</b><p>le — ему / ей / Вам; les — им / Вам (нескольким). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Сравнение</b><p>La veo — я вижу её. Le doy el mapa — я даю ей карту. Сочетания местоимений и императив изучим позже.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Займенник допомагає не повторювати слово: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Особа</th><th scope=\"col\">Кому?</th><th scope=\"col\">Кого? Що?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Займенники me, te, nos і os збігаються в обох стовпцях; у 3-й особі форми різняться.</p><div class=\"pronoun-examples\"><b>Порівняй:</b><span>Le doy el mapa — я даю йому / їй мапу.</span><span>Lo veo — я бачу його / це.</span></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Займенник допомагає не повторювати слово: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Кого? Що?</b><p>lo — його / це; la — її; los — їх (ч. р.); las — їх (ж. р.). Узгоджуємо з іменником: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Де стоїть?</b><p>Зазвичай перед дієсловом у особовій формі: Veo el museo → Lo veo. До інфінітива займенник приєднується разом: Quiero verlo. У сполученні особової форми дієслова з інфінітивом можливі обидва варіанти: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>Кому?</b><p>le — йому / їй / Вам; les — їм / Вам (кільком). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Порівняння</b><p>La veo — я бачу її. Le doy el mapa — я даю їй карту. Сполучення займенників та імператив вивчимо пізніше.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>A pronoun avoids repeating a noun: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Person</th><th scope=\"col\">To whom?</th><th scope=\"col\">Whom? What?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Me, te, nos and os are the same in both columns; third-person forms differ.</p><div class=\"pronoun-examples\"><b>Compare:</b><span>Le doy el mapa — I give him / her the map.</span><span>Lo veo — I see him / it.</span></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>A pronoun avoids repeating a noun: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Who? What?</b><p>lo = him / it; la = her / it; los and las = them. Match the noun: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Where does it go?</b><p>Usually before the conjugated verb: Veo el museo → Lo veo. A pronoun can attach to the infinitive as one word: Quiero verlo. With a conjugated verb plus infinitive, both positions are possible: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>To whom?</b><p>le = to him / her / you (usted); les = to them / you (ustedes). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Compare</b><p>La veo = I see her. Le doy el mapa = I give her the map. Pronoun combinations and commands come later.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Persona</th><th scope=\"col\">¿A quién?</th><th scope=\"col\">¿A quién? ¿Qué?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Me, te, nos y os coinciden en ambas columnas; en tercera persona las formas son distintas.</p><div class=\"pronoun-examples\"><b>Compara:</b><span>Le doy el mapa — a él / ella.</span><span>Lo veo — veo el mapa.</span></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Complemento directo</b><p>lo, la, los y las concuerdan con el sustantivo: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>¿Dónde se coloca?</b><p>Normalmente va antes del verbo conjugado: Veo el museo → Lo veo. Con un infinitivo, el pronombre puede ir unido a él: Quiero verlo. Con un verbo conjugado seguido de infinitivo son posibles ambas posiciones: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>¿A quién?</b><p>le = a él / ella / usted; les = a ellos / ellas / ustedes. Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Compara</b><p>La veo: complemento directo. Le doy el mapa: complemento indirecto. Las combinaciones y el imperativo se estudian más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

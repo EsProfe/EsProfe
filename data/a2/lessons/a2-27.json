@@ -480,7 +480,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Estoy paseando por Alicante.",
+        "Estamos comiendo en casa.",
+        "Ella está leyendo."
+      ],
+      "notes": {
+        "ru": [
+          "Я гуляю по Аликанте.",
+          "Мы едим дома.",
+          "Она читает."
+        ],
+        "uk": [
+          "Я гуляю Аліканте.",
+          "Ми їмо вдома.",
+          "Вона читає."
+        ],
+        "en": [
+          "I am walking around Alicante.",
+          "We are eating at home.",
+          "She is reading."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-26-alicante.webp",
       "alt": {
@@ -495,6 +518,24 @@
         "en": "ALICANTE",
         "es": "ALICANTE"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Estar + gerundio показывает действие в процессе, часто в момент речи.</p><div class=\"rule\"><b>Сравни</b><p>Estudio español — я изучаю испанский вообще. Estoy estudiando español — я сейчас изучаю испанский, действие в процессе.</p></div><div class=\"rule\"><b>Как строится</b><p>Личная форма estar + gerundio: Estoy paseando por Alicante — я гуляю по Аликанте. Меняется estar, а герундий остаётся неизменным.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Estar + gerundio показывает действие в процессе, часто в момент речи.</p><div class=\"rule\"><b>Образование герундия</b><p>У правильных глаголов: -ar → -ando (hablar → hablando); -er и -ir → -iendo (comer → comiendo; vivir → viviendo).</p></div><div class=\"rule\"><b>Неправильные формы</b><p>leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Отрицание: No estoy trabajando — я сейчас не работаю.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Estar + gerundio показує дію в процесі, часто в момент мовлення.</p><div class=\"rule\"><b>Порівняй</b><p>Estudio español — я вивчаю іспанську загалом. Estoy estudiando español — я зараз вивчаю іспанську, дія триває.</p></div><div class=\"rule\"><b>Як утворюється</b><p>Особова форма estar + gerundio: Estoy paseando por Alicante — я гуляю Аліканте. Змінюється estar, а герундій залишається незмінним.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Estar + gerundio показує дію в процесі, часто в момент мовлення.</p><div class=\"rule\"><b>Утворення герундія</b><p>У правильних дієсловах: -ar → -ando (hablar → hablando); -er та -ir → -iendo (comer → comiendo; vivir → viviendo).</p></div><div class=\"rule\"><b>Неправильні форми</b><p>leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Заперечення: No estoy trabajando — я зараз не працюю.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>Estar + gerundio describes an action in progress, often at the moment of speaking.</p><div class=\"rule\"><b>Compare</b><p>Estudio español — I study Spanish in general. Estoy estudiando español — I am studying Spanish now, with focus on the ongoing action.</p></div><div class=\"rule\"><b>The structure</b><p>A personal form of estar + gerundio: Estoy paseando por Alicante — I am walking around Alicante. Estar changes; the gerund stays the same.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>Estar + gerundio describes an action in progress, often at the moment of speaking.</p><div class=\"rule\"><b>Forming the gerund</b><p>For regular verbs: -ar → -ando (hablar → hablando); -er and -ir → -iendo (comer → comiendo; vivir → viviendo).</p></div><div class=\"rule\"><b>Irregular forms</b><p>leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Negative: No estoy trabajando — I am not working now.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar.</p><div class=\"rule\"><b>Compara</b><p>Estudio español expresa una actividad habitual o general. Estoy estudiando español destaca la acción en desarrollo.</p></div><div class=\"rule\"><b>La estructura</b><p>Forma personal de estar + gerundio: Estoy paseando por Alicante. Estar se conjuga y el gerundio permanece invariable.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar.</p><div class=\"rule\"><b>Formación del gerundio</b><p>En los verbos regulares: -ar → -ando (hablar → hablando); -er e -ir → -iendo (comer → comiendo; vivir → viviendo).</p></div><div class=\"rule\"><b>Formas irregulares</b><p>leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Negación: No estoy trabajando.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

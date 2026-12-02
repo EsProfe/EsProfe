@@ -3,8 +3,9 @@
 // Output remains planned until all question and explanation types are supported.
 const fs = require('node:fs');
 const path = require('node:path');
-const input = process.argv[2], output = process.argv[3];
-if (!input || !output) throw new Error('Usage: node build-a2-lessons.cjs <source-export.json> <output-directory>');
+const input = process.argv[2], output = process.argv[3], explanationFile = process.argv[4];
+if (!input || !output || !explanationFile) throw new Error('Usage: node build-a2-lessons.cjs <source-export.json> <output-directory> <explanations.json>');
+const explanationPages = JSON.parse(fs.readFileSync(explanationFile, 'utf8'));
 const source = JSON.parse(fs.readFileSync(input, 'utf8'));
 const languages = ['ru','uk','en','es'];
 const stages = {
@@ -59,7 +60,18 @@ for (const item of source.lessons) {
  const exampleNotes = lesson.exampleNotes || item.listening?.notes;
  const examples = originalExamples.map((value,index) => ({...value, translations:exampleNotes ? Object.fromEntries(languages.map(lang=>[lang,exampleNotes[lang]?.[index]||''])) : undefined}));
  const illustration = item.illustration?.src ? {src:`a2/${item.illustration.src}`,alt:Object.fromEntries(languages.map(lang=>[lang,item.illustration.alt || item.illustration.city || ''])),caption:Object.fromEntries(languages.map(lang=>[lang,item.illustration.city || '']))} : undefined;
- const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening:item.listening,illustration};
+ const pages = explanationPages[displayNumber];
+ if (!pages || languages.some(lang => !Array.isArray(pages[lang]) || !pages[lang].length)) throw new Error(`${id}: missing explanation pages`);
+ const simplify = value => {
+   const text = String(value || '');
+   return [12,13,14].includes(item.sourceNumber) ? text.replace(' → ',' ') : text.split(' → ')[0];
+ };
+ const listening = item.listening || (lesson.examples && lesson.exampleNotes ? {
+   words:lesson.examples.slice(0,3).map(example => simplify(example.word)),
+   notes:Object.fromEntries(['ru','uk','en'].map(lang => [lang,(lesson.exampleNotes[lang] || []).slice(0,3).map(simplify)]))
+ } : null);
+ if (!listening || listening.words.length !== 3 || ['ru','uk','en'].some(lang => listening.notes?.[lang]?.length !== 3)) throw new Error(`${id}: missing listening data`);
+ const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening,illustration,explanationPages:pages};
  fs.writeFileSync(path.join(output,'lessons',id+'.json'),JSON.stringify({[id]:entry},null,2)+'\n');
  catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'planned',icon:'📘',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
 }

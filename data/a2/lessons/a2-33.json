@@ -752,7 +752,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Quisiera pedir una cita, por favor.",
+        "Me duele la garganta desde ayer.",
+        "Tengo fiebre y estoy cansado / cansada."
+      ],
+      "notes": {
+        "ru": [
+          "Я хотел(а) бы записаться на приём.",
+          "У меня болит горло со вчерашнего дня.",
+          "У меня температура и я устал(а)."
+        ],
+        "uk": [
+          "Я хотів / хотіла б записатися на прийом.",
+          "У мене болить горло від учора.",
+          "У мене температура і я втомився / втомилася."
+        ],
+        "en": [
+          "I would like to make an appointment.",
+          "My throat has hurt since yesterday.",
+          "I have a fever and feel tired."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-07-granada.webp",
       "alt": {
@@ -767,6 +790,20 @@
         "en": "GRANADA",
         "es": "GRANADA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Кратко описать самочувствие и попросить запись.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Запись</b><p>Quisiera pedir una cita, por favor. — Я хотел(а) бы записаться на приём.</p></div><div class=\"rule\"><b>Симптом</b><p>Me duele la garganta desde ayer. — У меня болит горло со вчерашнего дня.</p></div><div class=\"rule\"><b>Самочувствие</b><p>Tengo fiebre y estoy cansado / cansada. — У меня температура и я устал(а).</p></div><div class=\"rule\"><b>Время</b><p>¿Tiene una cita para mañana? — У вас есть запись на завтра?</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Коротко описати самопочуття та попросити запис.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Запис</b><p>Quisiera pedir una cita, por favor. — Я хотів / хотіла б записатися на прийом.</p></div><div class=\"rule\"><b>Симптом</b><p>Me duele la garganta desde ayer. — У мене болить горло від учора.</p></div><div class=\"rule\"><b>Самопочуття</b><p>Tengo fiebre y estoy cansado / cansada. — У мене температура і я втомився / втомилася.</p></div><div class=\"rule\"><b>Час</b><p>¿Tiene una cita para mañana? — У вас є запис на завтра?</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Describe how you feel and ask for an appointment.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Appointment</b><p>Quisiera pedir una cita, por favor. — I would like to make an appointment.</p></div><div class=\"rule\"><b>Symptom</b><p>Me duele la garganta desde ayer. — My throat has hurt since yesterday.</p></div><div class=\"rule\"><b>How you feel</b><p>Tengo fiebre y estoy cansado / cansada. — I have a fever and feel tired.</p></div><div class=\"rule\"><b>Time</b><p>¿Tiene una cita para mañana? — Is there an appointment available tomorrow?</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Describir cómo te encuentras y pedir una cita.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Cita</b><p>Quisiera pedir una cita, por favor.</p></div><div class=\"rule\"><b>Síntoma</b><p>Me duele la garganta desde ayer.</p></div><div class=\"rule\"><b>Cómo te encuentras</b><p>Tengo fiebre y estoy cansado / cansada.</p></div><div class=\"rule\"><b>Fecha</b><p>¿Tiene una cita para mañana?</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

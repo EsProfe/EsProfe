@@ -515,7 +515,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Si tengo tiempo, te llamo.",
+        "Si hace sol, iremos a la playa.",
+        "Te llamo si llego temprano."
+      ],
+      "notes": {
+        "ru": [
+          "Если будет время, я тебе позвоню.",
+          "Если будет солнечно, мы пойдём на пляж.",
+          "Позвоню тебе, если приеду рано."
+        ],
+        "uk": [
+          "Якщо буде час, я тобі зателефоную.",
+          "Якщо буде сонячно, ми підемо на пляж.",
+          "Зателефоную тобі, якщо приїду рано."
+        ],
+        "en": [
+          "If I have time, I will call you.",
+          "If it is sunny, we will go to the beach.",
+          "I will call you if I arrive early."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-19-cadiz.webp",
       "alt": {
@@ -530,6 +553,20 @@
         "en": "CADIZ",
         "es": "CADIZ"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Для реального условия используем si + presente; результат может быть в настоящем или будущем времени.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, visito Cádiz. — Если у меня есть время, я посещаю Кадис.</p></div><div class=\"rule\"><b>Будущий результат</b><p>Si mañana hace sol, iremos a la playa. — Если завтра будет солнечно, мы пойдём на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Условие можно поставить первым или вторым: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важно</b><p>В этой модели после si используется presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, visito Cádiz. — Якщо маю час, я відвідую Кадіс.</p></div><div class=\"rule\"><b>Майбутній результат</b><p>Si mañana hace sol, iremos a la playa. — Якщо завтра буде сонячно, ми підемо на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Умову можна поставити першою чи другою: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важливо</b><p>У цій моделі після si вживаємо presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>For a real condition use si + present; the result may be in the present or future.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, visito Cádiz. — If I have time, I visit Cádiz.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana hace sol, iremos a la playa. — If it is sunny tomorrow, we will go to the beach.</p></div><div class=\"rule\"><b>Order</b><p>The condition can come first or second: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Remember</b><p>In this pattern use present after si: si tengo tiempo, iré, not si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, visito Cádiz.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana hace sol, iremos a la playa.</p></div><div class=\"rule\"><b>Orden</b><p>La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Recuerda</b><p>En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

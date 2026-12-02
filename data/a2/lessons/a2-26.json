@@ -595,7 +595,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Esta semana he estudiado.",
+        "Ayer estudié en casa.",
+        "Si tengo tiempo, te llamo."
+      ],
+      "notes": {
+        "ru": [
+          "На этой неделе я учился / училась.",
+          "Вчера я занимался / занималась дома.",
+          "Если будет время, я тебе позвоню."
+        ],
+        "uk": [
+          "Цього тижня я навчався / навчалася.",
+          "Учора я навчався / навчалася вдома.",
+          "Якщо буде час, я тобі зателефоную."
+        ],
+        "en": [
+          "I have studied this week.",
+          "I studied at home yesterday.",
+          "If I have time, I will call you."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-22-leon.webp",
       "alt": {
@@ -610,6 +633,20 @@
         "en": "LEÓN",
         "es": "LEÓN"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Прошедшее</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Будущее и просьбы</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Местоимения и сравнения</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Обязанность и условия</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Минулий час</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Майбутнє і прохання</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Займенники й порівняння</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Обов’язок і умови</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Review the constructions, then check yourself with mixed exercises.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Past tenses</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Future and requests</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronouns and comparisons</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligation and conditions</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Repasa las construcciones y comprueba lo aprendido con ejercicios variados.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Pasados</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Futuro y peticiones</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronombres y comparaciones</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligación y condiciones</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

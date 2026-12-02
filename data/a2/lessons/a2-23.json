@@ -510,7 +510,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "No hables tan rápido.",
+        "No comáis aquí.",
+        "No vayas solo."
+      ],
+      "notes": {
+        "ru": [
+          "Не говори так быстро.",
+          "Не ешьте здесь.",
+          "Не иди один."
+        ],
+        "uk": [
+          "Не говори так швидко.",
+          "Не їжте тут.",
+          "Не йди сам."
+        ],
+        "en": [
+          "Do not speak so fast.",
+          "Do not eat here.",
+          "Do not go alone."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-11-zaragoza.webp",
       "alt": {
@@ -525,6 +548,28 @@
         "en": "ZARAGOZA",
         "es": "ZARAGOZA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/3</h2><p>Отрицательный императив строится с no и формой presente de subjuntivo.</p><div class=\"rule\"><b>Tú</b><p>No hables — не говори; no comas — не ешь; no vivas — не живи.</p></div><div class=\"rule\"><b>Vosotros</b><p>No habléis — не говорите; no comáis — не ешьте; no viváis — не живите.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/3</h2><p>Отрицательный императив строится с no и формой presente de subjuntivo.</p><div class=\"rule\"><b>Неправильные формы</b><p>ir: no vayas / no vayáis; ser: no seas / no seáis.</p></div><div class=\"rule\"><b>Местоимение</b><p>В отрицании местоимение стоит перед глаголом: ¡No lo mires! — Не смотри на него.</p></div><div class=\"neg-examples\"><figure class=\"neg-example\"><div class=\"neg-picture\" role=\"img\" aria-label=\"No me digas\"><span class=\"neg-bubble\">¡No me digas!</span></div><figcaption><strong>¡No me digas!</strong><br>Не говори мне.<small>me — мне; перед глаголом.</small></figcaption></figure><figure class=\"neg-example\"><div class=\"neg-picture neg-picture-look\" role=\"img\" aria-label=\"No lo mires\"><span class=\"neg-bubble\">¡No lo mires!</span></div><figcaption><strong>¡No lo mires!</strong><br>Не смотри на это.<small>lo — это / его; перед глаголом.</small></figcaption></figure></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/3</h2><p>Отрицательный императив строится с no и формой presente de subjuntivo.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>tú</span><b>no hables</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no habléis</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>tú</span><b>no comas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no comáis</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>tú</span><b>no vivas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no viváis</b></div></section></div><div class=\"rule\"><p>ir: <b>no vayas / no vayáis</b></p><p>ser: <b>no seas / no seáis</b></p><p>¡No lo mires!</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/3</h2><p>Заперечний імператив утворюється з no і формою presente de subjuntivo.</p><div class=\"rule\"><b>Tú</b><p>No hables — не говори; no comas — не їж; no vivas — не живи.</p></div><div class=\"rule\"><b>Vosotros</b><p>No habléis — не говоріть; no comáis — не їжте; no viváis — не живіть.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/3</h2><p>Заперечний імператив утворюється з no і формою presente de subjuntivo.</p><div class=\"rule\"><b>Неправильні форми</b><p>ir: no vayas / no vayáis; ser: no seas / no seáis.</p></div><div class=\"rule\"><b>Займенник</b><p>У запереченні займенник стоїть перед дієсловом: ¡No lo mires! — Не дивися на нього.</p></div><div class=\"neg-examples\"><figure class=\"neg-example\"><div class=\"neg-picture\" role=\"img\" aria-label=\"No me digas\"><span class=\"neg-bubble\">¡No me digas!</span></div><figcaption><strong>¡No me digas!</strong><br>Не кажи мені.<small>me — мені; перед дієсловом.</small></figcaption></figure><figure class=\"neg-example\"><div class=\"neg-picture neg-picture-look\" role=\"img\" aria-label=\"No lo mires\"><span class=\"neg-bubble\">¡No lo mires!</span></div><figcaption><strong>¡No lo mires!</strong><br>Не дивись на це.<small>lo — це / його; перед дієсловом.</small></figcaption></figure></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/3</h2><p>Заперечний імператив утворюється з no і формою presente de subjuntivo.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>tú</span><b>no hables</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no habléis</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>tú</span><b>no comas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no comáis</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>tú</span><b>no vivas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no viváis</b></div></section></div><div class=\"rule\"><p>ir: <b>no vayas / no vayáis</b></p><p>ser: <b>no seas / no seáis</b></p><p>¡No lo mires!</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/3</h2><p>Negative commands use no and the present subjunctive form.</p><div class=\"rule\"><b>Tú</b><p>No hables — do not speak; no comas — do not eat; no vivas — do not live.</p></div><div class=\"rule\"><b>Vosotros</b><p>No habléis — do not speak; no comáis — do not eat; no viváis — do not live.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/3</h2><p>Negative commands use no and the present subjunctive form.</p><div class=\"rule\"><b>Irregular forms</b><p>ir: no vayas / no vayáis; ser: no seas / no seáis.</p></div><div class=\"rule\"><b>Pronoun</b><p>In a negative command the pronoun comes before the verb: ¡No lo mires! — Do not look at it.</p></div><div class=\"neg-examples\"><figure class=\"neg-example\"><div class=\"neg-picture\" role=\"img\" aria-label=\"No me digas\"><span class=\"neg-bubble\">¡No me digas!</span></div><figcaption><strong>¡No me digas!</strong><br>Don’t tell me.<small>me — to me; before the verb.</small></figcaption></figure><figure class=\"neg-example\"><div class=\"neg-picture neg-picture-look\" role=\"img\" aria-label=\"No lo mires\"><span class=\"neg-bubble\">¡No lo mires!</span></div><figcaption><strong>¡No lo mires!</strong><br>Don’t look at it.<small>lo — it / him; before the verb.</small></figcaption></figure></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/3</h2><p>Negative commands use no and the present subjunctive form.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>tú</span><b>no hables</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no habléis</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>tú</span><b>no comas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no comáis</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>tú</span><b>no vivas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no viváis</b></div></section></div><div class=\"rule\"><p>ir: <b>no vayas / no vayáis</b></p><p>ser: <b>no seas / no seáis</b></p><p>¡No lo mires!</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/3</h2><p>El imperativo negativo se forma con no y el presente de subjuntivo.</p><div class=\"rule\"><b>Tú</b><p>No hables; no comas; no vivas.</p></div><div class=\"rule\"><b>Vosotros</b><p>No habléis; no comáis; no viváis.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>El imperativo negativo se forma con no y el presente de subjuntivo.</p><div class=\"rule\"><b>Formas irregulares</b><p>ir: no vayas / no vayáis; ser: no seas / no seáis.</p></div><div class=\"rule\"><b>Pronombre</b><p>En la forma negativa el pronombre va antes del verbo: ¡No lo mires!</p></div><div class=\"neg-examples\"><figure class=\"neg-example\"><div class=\"neg-picture\" role=\"img\" aria-label=\"No me digas\"><span class=\"neg-bubble\">¡No me digas!</span></div><figcaption><strong>¡No me digas!</strong><br>No me digas.<small>me se coloca delante del verbo.</small></figcaption></figure><figure class=\"neg-example\"><div class=\"neg-picture neg-picture-look\" role=\"img\" aria-label=\"No lo mires\"><span class=\"neg-bubble\">¡No lo mires!</span></div><figcaption><strong>¡No lo mires!</strong><br>No lo mires.<small>lo se coloca delante del verbo.</small></figcaption></figure></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>El imperativo negativo se forma con no y el presente de subjuntivo.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>tú</span><b>no hables</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no habléis</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>tú</span><b>no comas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no comáis</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>tú</span><b>no vivas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no viváis</b></div></section></div><div class=\"rule\"><p>ir: <b>no vayas / no vayáis</b></p><p>ser: <b>no seas / no seáis</b></p><p>¡No lo mires!</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

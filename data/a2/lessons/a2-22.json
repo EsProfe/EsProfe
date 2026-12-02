@@ -511,7 +511,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Espero que tengas tiempo.",
+        "Te pido que hagas la tarea.",
+        "Dudo que vengas mañana."
+      ],
+      "notes": {
+        "ru": [
+          "Надеюсь, что у тебя будет время.",
+          "Я прошу тебя сделать задание.",
+          "Я сомневаюсь, что ты придёшь завтра."
+        ],
+        "uk": [
+          "Сподіваюся, що в тебе буде час.",
+          "Я прошу тебе виконати завдання.",
+          "Я сумніваюся, що ти прийдеш завтра."
+        ],
+        "en": [
+          "I hope you have time.",
+          "I ask you to do the task.",
+          "I doubt you will come tomorrow."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-21-segovia.webp",
       "alt": {
@@ -526,6 +549,28 @@
         "en": "SEGOVIA",
         "es": "SEGOVIA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/3</h2><p>Некоторые глаголы меняют основу или имеют особые формы. Начнём с часто употребляемых.</p><div class=\"rule\"><b>От формы yo</b><p>У многих глаголов основа связана с yo настоящего времени: tengo → tenga; hago → haga; digo → diga.</p></div><div class=\"rule\"><b>Другие основы</b><p>vengo → venga; pongo → ponga; salgo → salga. Дальше добавляются окончания subjuntivo.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/3</h2><p>Некоторые глаголы меняют основу или имеют особые формы. Начнём с часто употребляемых.</p><div class=\"rule\"><b>Особые глаголы</b><p>ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé.</p></div><div class=\"rule\"><b>Пример</b><p>Просьба, надежда, сомнение и эмоция: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Подробнее другие конструкции рассмотрим на следующих уровнях.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/3</h2><p>Некоторые глаголы меняют основу или имеют особые формы. Начнём с часто употребляемых.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener</h3><div class=\"conjugation-row\"><span>yo</span><b>tenga</b></div><div class=\"conjugation-row\"><span>tú</span><b>tengas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tenga</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tengamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tengáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tengan</b></div></section><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>sea</b></div><div class=\"conjugation-row\"><span>tú</span><b>seas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>sea</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>seamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>seáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>sean</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/3</h2><p>Деякі дієслова змінюють основу або мають особливі форми. Почнімо з частотних.</p><div class=\"rule\"><b>Від форми yo</b><p>У багатьох дієслів основа пов’язана з yo теперішнього часу: tengo → tenga; hago → haga; digo → diga.</p></div><div class=\"rule\"><b>Інші основи</b><p>vengo → venga; pongo → ponga; salgo → salga. Далі додаємо закінчення subjuntivo.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/3</h2><p>Деякі дієслова змінюють основу або мають особливі форми. Почнімо з частотних.</p><div class=\"rule\"><b>Особливі дієслова</b><p>ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé.</p></div><div class=\"rule\"><b>Приклад</b><p>Прохання, надія, сумнів та емоція: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Інші конструкції докладніше розглянемо на наступних рівнях.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/3</h2><p>Деякі дієслова змінюють основу або мають особливі форми. Почнімо з частотних.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener</h3><div class=\"conjugation-row\"><span>yo</span><b>tenga</b></div><div class=\"conjugation-row\"><span>tú</span><b>tengas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tenga</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tengamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tengáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tengan</b></div></section><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>sea</b></div><div class=\"conjugation-row\"><span>tú</span><b>seas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>sea</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>seamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>seáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>sean</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/3</h2><p>Some verbs change their stem or have special forms. Start with frequent examples.</p><div class=\"rule\"><b>From the yo form</b><p>For many verbs the stem relates to present yo: tengo → tenga; hago → haga; digo → diga.</p></div><div class=\"rule\"><b>Other stems</b><p>vengo → venga; pongo → ponga; salgo → salga. Then add subjunctive endings.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/3</h2><p>Some verbs change their stem or have special forms. Start with frequent examples.</p><div class=\"rule\"><b>Special verbs</b><p>ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé.</p></div><div class=\"rule\"><b>Example</b><p>Requests, hopes, doubts and emotions: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Other constructions will be explored at later levels.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/3</h2><p>Some verbs change their stem or have special forms. Start with frequent examples.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener</h3><div class=\"conjugation-row\"><span>yo</span><b>tenga</b></div><div class=\"conjugation-row\"><span>tú</span><b>tengas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tenga</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tengamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tengáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tengan</b></div></section><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>sea</b></div><div class=\"conjugation-row\"><span>tú</span><b>seas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>sea</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>seamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>seáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>sean</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/3</h2><p>Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.</p><div class=\"rule\"><b>Desde la forma yo</b><p>En muchos verbos la raíz se relaciona con el yo del presente: tengo → tenga; hago → haga; digo → diga.</p></div><div class=\"rule\"><b>Otras raíces</b><p>vengo → venga; pongo → ponga; salgo → salga. Después se añaden las terminaciones del subjuntivo.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.</p><div class=\"rule\"><b>Verbos especiales</b><p>ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé.</p></div><div class=\"rule\"><b>Ejemplo</b><p>Petición, esperanza, duda y emoción: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Otras construcciones se estudiarán en niveles posteriores.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener</h3><div class=\"conjugation-row\"><span>yo</span><b>tenga</b></div><div class=\"conjugation-row\"><span>tú</span><b>tengas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tenga</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tengamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tengáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tengan</b></div></section><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>sea</b></div><div class=\"conjugation-row\"><span>tú</span><b>seas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>sea</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>seamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>seáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>sean</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

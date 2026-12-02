@@ -510,7 +510,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Doy el mapa a Ana. Se lo doy.",
+        "Doy la entrada a Luis. Se la doy.",
+        "Damos los mapas a Ana y Luis. Se los damos."
+      ],
+      "notes": {
+        "ru": [
+          "Я даю Ане карту. Я даю её ей.",
+          "Я даю Луису билет. Я даю его ему.",
+          "Мы даём Ане и Луису карты. Мы даём их им."
+        ],
+        "uk": [
+          "Я даю Ані мапу. Я даю її їй.",
+          "Я даю Луїсу квиток. Я даю його йому.",
+          "Ми даємо Ані та Луїсу мапи. Ми даємо їх їм."
+        ],
+        "en": [
+          "I give Ana the map. I give it to her.",
+          "I give Luis the ticket. I give it to him.",
+          "We give Ana and Luis the maps. We give them to them."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-12-bilbao.webp",
       "alt": {
@@ -525,6 +548,20 @@
         "en": "BILBAO",
         "es": "BILBAO"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Два местоимения могут заменять получателя и предмет: кому? + что? + глагол.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Порядок</b><p>Me das el mapa → Me lo das. Сначала получатель: me; затем предмет: lo; затем глагол.</p></div><div class=\"rule\"><b>Le и les → se</b><p>Перед lo, la, los и las местоимения le и les превращаются в se: Le doy el mapa → Se lo doy.</p></div><div class=\"rule\"><b>Примеры</b><p>Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy.</p></div><div class=\"rule\"><b>Кому именно?</b><p>Se может означать ему, ей, Вам или им; контекст или a Ana / a ellos уточняет получателя.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Два займенники можуть замінити отримувача і предмет: кому? + що? + дієслово.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Порядок</b><p>Me das el mapa → Me lo das. Спочатку отримувач: me; потім предмет: lo; потім дієслово.</p></div><div class=\"rule\"><b>Le і les → se</b><p>Перед lo, la, los і las займенники le та les змінюються на se: Le doy el mapa → Se lo doy.</p></div><div class=\"rule\"><b>Приклади</b><p>Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy.</p></div><div class=\"rule\"><b>Кому саме?</b><p>Se може означати йому, їй, Вам або їм; контекст чи a Ana / a ellos уточнює отримувача.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Two pronouns can replace the recipient and the object: to whom? + what? + verb.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Order</b><p>Me das el mapa → Me lo das. Recipient first (me), then object (lo), then verb.</p></div><div class=\"rule\"><b>Le and les → se</b><p>Before lo, la, los or las, le and les change to se: Le doy el mapa → Se lo doy.</p></div><div class=\"rule\"><b>Examples</b><p>Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy.</p></div><div class=\"rule\"><b>To whom?</b><p>Se can mean to him, her, you or them; context or a Ana / a ellos makes the recipient clear.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Dos pronombres pueden sustituir al destinatario y al objeto: ¿a quién? + ¿qué? + verbo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Orden</b><p>Me das el mapa → Me lo das. Primero el destinatario (me), luego el objeto (lo) y después el verbo.</p></div><div class=\"rule\"><b>Le y les → se</b><p>Ante lo, la, los o las, le y les cambian a se: Le doy el mapa → Se lo doy.</p></div><div class=\"rule\"><b>Ejemplos</b><p>Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy.</p></div><div class=\"rule\"><b>¿A quién?</b><p>Se puede referirse a él, ella, usted o ellos; el contexto o a Ana / a ellos aclara el destinatario.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

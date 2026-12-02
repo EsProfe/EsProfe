@@ -612,7 +612,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "El edificio es antiguo.",
+        "La puerta está abierta.",
+        "Hay un museo aquí."
+      ],
+      "notes": {
+        "ru": [
+          "Здание старинное.",
+          "Дверь открыта.",
+          "Здесь есть музей."
+        ],
+        "uk": [
+          "Будівля старовинна.",
+          "Двері відчинені.",
+          "Тут є музей."
+        ],
+        "en": [
+          "The building is old.",
+          "The door is open.",
+          "There is a museum here."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-17-santander.webp",
       "alt": {
@@ -627,6 +650,24 @@
         "en": "SANTANDER",
         "es": "SANTANDER"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Выбор глагола зависит от того, какую информацию мы сообщаем.</p><div class=\"rule\"><b>Ser: характеристика</b><p>El edificio es antiguo — здание старинное. Ana es médica — Ана врач.</p></div><div class=\"rule\"><b>Estar: состояние и место</b><p>La puerta está abierta — дверь открыта. El museo está en el centro — музей в центре.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Выбор глагола зависит от того, какую информацию мы сообщаем.</p><div class=\"rule\"><b>Hay: наличие</b><p>Hay показывает наличие: Hay un museo en el centro — в центре есть музей.<br>Единственное число: с исчисляемым существительным часто используем un / una: Hay un museo; hay una tienda.<br>Множественное число: часто без артикля — Hay museos. Unos / unas тоже возможны: Hay unas tiendas — есть несколько магазинов.<br>С неисчисляемыми словами артикль может отсутствовать: Hay agua.</p></div><div class=\"rule\"><b>Сравни</b><p>Hay un museo. El museo está en el centro. La ciudad es tranquila.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Вибір дієслова залежить від того, яку інформацію ми повідомляємо.</p><div class=\"rule\"><b>Ser: характеристика</b><p>El edificio es antiguo — будівля старовинна. Ana es médica — Ана лікарка.</p></div><div class=\"rule\"><b>Estar: стан і місце</b><p>La puerta está abierta — двері відчинені. El museo está en el centro — музей у центрі.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Вибір дієслова залежить від того, яку інформацію ми повідомляємо.</p><div class=\"rule\"><b>Hay: наявність</b><p>Hay виражає наявність: Hay un museo en el centro — у центрі є музей.<br>Однина: зі злічуваним іменником часто вживаємо un / una: Hay un museo; hay una tienda.<br>Множина: часто без артикля — Hay museos. Unos / unas теж можливі: Hay unas tiendas — є кілька магазинів.<br>З незлічуваними словами артикль може бути відсутній: Hay agua.</p></div><div class=\"rule\"><b>Порівняй</b><p>Hay un museo. El museo está en el centro. La ciudad es tranquila.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>The choice depends on what information you want to express.</p><div class=\"rule\"><b>Ser: characteristics</b><p>El edificio es antiguo — the building is old. Ana es médica — Ana is a doctor.</p></div><div class=\"rule\"><b>Estar: state and location</b><p>La puerta está abierta — the door is open. El museo está en el centro — the museum is downtown.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>The choice depends on what information you want to express.</p><div class=\"rule\"><b>Hay: existence</b><p>Hay expresses existence: Hay un museo en el centro — there is a museum in the centre.<br>Singular: a countable noun often takes un / una: Hay un museo; hay una tienda.<br>Plural: often no article — Hay museos. Unos / unas are also possible: Hay unas tiendas — there are a few shops.<br>Uncountable nouns can have no article: Hay agua.</p></div><div class=\"rule\"><b>Compare</b><p>Hay un museo. El museo está en el centro. La ciudad es tranquila.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>La elección depende de la información que queremos dar.</p><div class=\"rule\"><b>Ser: características</b><p>El edificio es antiguo. Ana es médica.</p></div><div class=\"rule\"><b>Estar: estado y ubicación</b><p>La puerta está abierta. El museo está en el centro.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>La elección depende de la información que queremos dar.</p><div class=\"rule\"><b>Hay: existencia</b><p>Hay expresa existencia: Hay un museo en el centro.<br>Singular: con un sustantivo contable se usa frecuentemente un / una: Hay un museo; hay una tienda.<br>Plural: a menudo sin artículo — Hay museos. También son posibles unos / unas: Hay unas tiendas — hay varias tiendas.<br>Los sustantivos incontables pueden aparecer sin artículo: Hay agua.</p></div><div class=\"rule\"><b>Compara</b><p>Hay un museo. El museo está en el centro. La ciudad es tranquila.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

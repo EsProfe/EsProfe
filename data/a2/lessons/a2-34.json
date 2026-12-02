@@ -809,7 +809,30 @@
         "answer": "Llegaré diez minutos tarde."
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Quedamos a las seis en la plaza.",
+        "Llegaré diez minutos tarde.",
+        "No puedo ir porque trabajo."
+      ],
+      "notes": {
+        "ru": [
+          "Встречаемся в шесть на площади.",
+          "Я опоздаю на десять минут.",
+          "Я не могу пойти, потому что работаю."
+        ],
+        "uk": [
+          "Зустрічаємося о шостій на площі.",
+          "Я запізнюся на десять хвилин.",
+          "Я не можу піти, бо працюю."
+        ],
+        "en": [
+          "We are meeting at six in the square.",
+          "I will be ten minutes late.",
+          "I cannot go because I am working."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-22-leon.webp",
       "alt": {
@@ -824,6 +847,20 @@
         "en": "LEÓN",
         "es": "LEÓN"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Прочитай сообщение целиком, затем обрати внимание на время, место и изменения планов.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Время</b><p>«Quedamos a las seis» — встречаемся в шесть. «Llegaré diez minutos tarde» — я опоздаю на десять минут.</p></div><div class=\"rule\"><b>Место</b><p>«Te espero delante de la estación» — я жду тебя перед станцией. «Nos vemos en la plaza» — увидимся на площади.</p></div><div class=\"rule\"><b>Изменение планов</b><p>«No puedo ir porque trabajo» — я не могу пойти, потому что работаю. «¿Podemos quedar mañana?» — можем встретиться завтра?</p></div><div class=\"rule\"><b>При чтении</b><p>Ищи в тексте кто, где, когда и почему. В ответе используй информацию из сообщения.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Прочитай повідомлення повністю, потім зверни увагу на час, місце та зміни планів.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Час</b><p>«Quedamos a las seis» — зустрічаємося о шостій. «Llegaré diez minutos tarde» — я запізнюся на десять хвилин.</p></div><div class=\"rule\"><b>Місце</b><p>«Te espero delante de la estación» — я чекаю на тебе перед станцією. «Nos vemos en la plaza» — побачимося на площі.</p></div><div class=\"rule\"><b>Зміна планів</b><p>«No puedo ir porque trabajo» — я не можу піти, бо працюю. «¿Podemos quedar mañana?» — можемо зустрітися завтра?</p></div><div class=\"rule\"><b>Під час читання</b><p>Шукай у тексті хто, де, коли і чому. Відповідай за інформацією з повідомлення.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Read the whole message, then notice the time, place and any changes to the plans.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Time</b><p>«Quedamos a las seis» — we are meeting at six. «Llegaré diez minutos tarde» — I will be ten minutes late.</p></div><div class=\"rule\"><b>Place</b><p>«Te espero delante de la estación» — I am waiting for you in front of the station. «Nos vemos en la plaza» — see you in the square.</p></div><div class=\"rule\"><b>Changes</b><p>«No puedo ir porque trabajo» — I cannot go because I am working. «¿Podemos quedar mañana?» — can we meet tomorrow?</p></div><div class=\"rule\"><b>While reading</b><p>Look for who, where, when and why. Base your answer on the message.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Lee el mensaje completo y presta atención a la hora, el lugar y los cambios de planes.</p><div class=\"compact-rules\"><div class=\"rule\"><b>La hora</b><p>«Quedamos a las seis». «Llegaré diez minutos tarde».</p></div><div class=\"rule\"><b>El lugar</b><p>«Te espero delante de la estación». «Nos vemos en la plaza».</p></div><div class=\"rule\"><b>Cambio de planes</b><p>«No puedo ir porque trabajo». «¿Podemos quedar mañana?».</p></div><div class=\"rule\"><b>Al leer</b><p>Busca quién, dónde, cuándo y por qué. Responde con la información del mensaje.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

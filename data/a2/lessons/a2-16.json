@@ -510,7 +510,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Tengo que estudiar.",
+        "Hay que comprar entradas.",
+        "Podemos entrar ahora."
+      ],
+      "notes": {
+        "ru": [
+          "Мне нужно учиться.",
+          "Нужно купить билеты.",
+          "Мы можем войти сейчас."
+        ],
+        "uk": [
+          "Мені потрібно вчитися.",
+          "Потрібно купити квитки.",
+          "Ми можемо увійти зараз."
+        ],
+        "en": [
+          "I have to study.",
+          "One must buy tickets.",
+          "We can enter now."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-16-salamanca.webp",
       "alt": {
@@ -525,6 +548,24 @@
         "en": "SALAMANCA",
         "es": "SALAMANCA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Сравни конструкции: личная обязанность, необходимость вообще и возможность.</p><div class=\"rule\"><b>Личная обязанность</b><p>tener que + инфинитив: Tengo que estudiar — мне нужно учиться. Спрягается только tener.</p></div><div class=\"rule\"><b>Необходимость вообще</b><p>hay que + инфинитив: Hay que estudiar — нужно учиться. Hay не меняется по лицам.</p></div><div class=\"rule\"><b>Возможность</b><p>poder + инфинитив: Podemos entrar — мы можем войти.</p></div><div class=\"rule\"><b>Совет и запрет</b><p>deber + инфинитив: Debes descansar — тебе следует отдохнуть. No se puede entrar — входить нельзя.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Сравни конструкции: личная обязанность, необходимость вообще и возможность.</p><h3>Формы в настоящем времени</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener que</h3><div class=\"conjugation-row\"><span>yo</span><b>tengo que</b></div><div class=\"conjugation-row\"><span>tú</span><b>tienes que</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tiene que</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tenemos que</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tenéis que</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tienen que</b></div></section><section class=\"conjugation\"><h3>poder</h3><div class=\"conjugation-row\"><span>yo</span><b>puedo</b></div><div class=\"conjugation-row\"><span>tú</span><b>puedes</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>puede</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>podemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>podéis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>pueden</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Порівняй особистий обов’язок, загальну необхідність і можливість.</p><div class=\"rule\"><b>Особистий обов’язок</b><p>tener que + інфінітив: Tengo que estudiar — мені потрібно вчитися. Відмінюється лише tener.</p></div><div class=\"rule\"><b>Загальна необхідність</b><p>hay que + інфінітив: Hay que estudiar — потрібно вчитися. Hay не змінюється за особами.</p></div><div class=\"rule\"><b>Можливість</b><p>poder + інфінітив: Podemos entrar — ми можемо увійти.</p></div><div class=\"rule\"><b>Порада й заборона</b><p>deber + інфінітив: Debes descansar — тобі варто відпочити. No se puede entrar — входити не можна.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Порівняй особистий обов’язок, загальну необхідність і можливість.</p><h3>Форми теперішнього часу</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener que</h3><div class=\"conjugation-row\"><span>yo</span><b>tengo que</b></div><div class=\"conjugation-row\"><span>tú</span><b>tienes que</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tiene que</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tenemos que</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tenéis que</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tienen que</b></div></section><section class=\"conjugation\"><h3>poder</h3><div class=\"conjugation-row\"><span>yo</span><b>puedo</b></div><div class=\"conjugation-row\"><span>tú</span><b>puedes</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>puede</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>podemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>podéis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>pueden</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>Compare personal obligation, general necessity and possibility.</p><div class=\"rule\"><b>Personal obligation</b><p>tener que + infinitive: Tengo que estudiar — I have to study. Only tener changes.</p></div><div class=\"rule\"><b>General necessity</b><p>hay que + infinitive: Hay que estudiar — one must study. Hay does not change for person.</p></div><div class=\"rule\"><b>Possibility</b><p>poder + infinitive: Podemos entrar — we can enter.</p></div><div class=\"rule\"><b>Advice and prohibition</b><p>deber + infinitive: Debes descansar — you should rest. No se puede entrar — entry is prohibited.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>Compare personal obligation, general necessity and possibility.</p><h3>Present-tense forms</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener que</h3><div class=\"conjugation-row\"><span>yo</span><b>tengo que</b></div><div class=\"conjugation-row\"><span>tú</span><b>tienes que</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tiene que</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tenemos que</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tenéis que</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tienen que</b></div></section><section class=\"conjugation\"><h3>poder</h3><div class=\"conjugation-row\"><span>yo</span><b>puedo</b></div><div class=\"conjugation-row\"><span>tú</span><b>puedes</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>puede</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>podemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>podéis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>pueden</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Comparamos obligación personal, necesidad general y posibilidad.</p><div class=\"rule\"><b>Obligación personal</b><p>tener que + infinitivo: Tengo que estudiar. Solo se conjuga tener.</p></div><div class=\"rule\"><b>Necesidad general</b><p>hay que + infinitivo: Hay que estudiar. Hay no cambia según la persona.</p></div><div class=\"rule\"><b>Posibilidad</b><p>poder + infinitivo: Podemos entrar.</p></div><div class=\"rule\"><b>Consejo y prohibición</b><p>deber + infinitivo: Debes descansar. No se puede entrar expresa prohibición.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Comparamos obligación personal, necesidad general y posibilidad.</p><h3>Formas del presente</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener que</h3><div class=\"conjugation-row\"><span>yo</span><b>tengo que</b></div><div class=\"conjugation-row\"><span>tú</span><b>tienes que</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tiene que</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tenemos que</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tenéis que</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tienen que</b></div></section><section class=\"conjugation\"><h3>poder</h3><div class=\"conjugation-row\"><span>yo</span><b>puedo</b></div><div class=\"conjugation-row\"><span>tú</span><b>puedes</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>puede</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>podemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>podéis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>pueden</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

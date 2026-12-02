@@ -511,7 +511,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Estudio porque quiero aprender.",
+        "Estudio para aprender español.",
+        "¿Por qué trabajas?"
+      ],
+      "notes": {
+        "ru": [
+          "Я учусь, потому что хочу научиться.",
+          "Я учусь, чтобы выучить испанский.",
+          "Почему ты работаешь?"
+        ],
+        "uk": [
+          "Я вчуся, бо хочу навчитися.",
+          "Я вчуся, щоб вивчити іспанську.",
+          "Чому ти працюєш?"
+        ],
+        "en": [
+          "I study because I want to learn.",
+          "I study to learn Spanish.",
+          "Why do you work?"
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-19-cadiz.webp",
       "alt": {
@@ -526,6 +549,20 @@
         "en": "CADIZ",
         "es": "CADIZ"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Причина отвечает на вопрос «почему?», цель — «зачем?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Причина: porque</b><p>Estudio porque quiero aprender — я учусь, потому что хочу научиться. Porque вводит предложение.</p></div><div class=\"rule\"><b>Цель: para + инфинитив</b><p>Estudio para aprender español — я учусь, чтобы выучить испанский. Если исполнитель тот же, используем инфинитив.</p></div><div class=\"rule\"><b>Вопросы</b><p>¿Por qué estudias? — Почему ты учишься? ¿Para qué estudias? — Зачем ты учишься?</p></div><div class=\"rule\"><b>Разные акценты</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Причина відповідає на запитання «чому?», мета — «навіщо?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Причина: porque</b><p>Estudio porque quiero aprender — я вчуся, бо хочу навчитися. Porque вводить речення.</p></div><div class=\"rule\"><b>Мета: para + інфінітив</b><p>Estudio para aprender español — я вчуся, щоб вивчити іспанську. Коли виконавець той самий, вживаємо інфінітив.</p></div><div class=\"rule\"><b>Запитання</b><p>¿Por qué estudias? — Чому ти вчишся? ¿Para qué estudias? — Навіщо ти вчишся?</p></div><div class=\"rule\"><b>Різні акценти</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>A reason answers “why?”, and a purpose answers “what for?”.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Reason: porque</b><p>Estudio porque quiero aprender — I study because I want to learn. Porque introduces a clause.</p></div><div class=\"rule\"><b>Purpose: para + infinitive</b><p>Estudio para aprender español — I study to learn Spanish. Use the infinitive when the subject is the same.</p></div><div class=\"rule\"><b>Questions</b><p>¿Por qué estudias? — Why do you study? ¿Para qué estudias? — What do you study for?</p></div><div class=\"rule\"><b>Different focus</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>La causa responde a «¿por qué?» y la finalidad a «¿para qué?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Causa: porque</b><p>Estudio porque quiero aprender. Porque introduce una oración.</p></div><div class=\"rule\"><b>Finalidad: para + infinitivo</b><p>Estudio para aprender español. Si el sujeto es el mismo, usamos el infinitivo.</p></div><div class=\"rule\"><b>Preguntas</b><p>¿Por qué estudias? ¿Para qué estudias?</p></div><div class=\"rule\"><b>Dos enfoques</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

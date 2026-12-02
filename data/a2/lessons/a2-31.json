@@ -746,7 +746,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "Quisiera un billete a Toledo.",
+        "¿A qué hora sale el tren?",
+        "¿Hay que hacer transbordo?"
+      ],
+      "notes": {
+        "ru": [
+          "Мне билет до Толедо.",
+          "Во сколько отправляется поезд?",
+          "Нужна пересадка?"
+        ],
+        "uk": [
+          "Мені квиток до Толедо.",
+          "О котрій відправляється потяг?",
+          "Потрібна пересадка?"
+        ],
+        "en": [
+          "I would like a ticket to Toledo.",
+          "What time does the train leave?",
+          "Do I have to change?"
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-15-toledo.webp",
       "alt": {
@@ -761,6 +784,20 @@
         "en": "TOLEDO",
         "es": "TOLEDO"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Купить билет и уточнить время отправления и пересадку.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Билет</b><p>Quisiera un billete a Toledo, por favor. — Мне билет в Толедо, пожалуйста. ¿Solo ida o ida y vuelta? — В одну сторону или туда и обратно?</p></div><div class=\"rule\"><b>Отправление</b><p>¿A qué hora sale el tren? — Во сколько отправляется поезд? Sale a las diez. — Он отправляется в десять.</p></div><div class=\"rule\"><b>Пересадка</b><p>¿Es directo o hay que hacer transbordo? — Он прямой или нужна пересадка? Hay que cambiar en Madrid. — Нужно пересесть в Мадриде.</p></div><div class=\"rule\"><b>Платформа</b><p>¿De qué andén sale? — С какой платформы он отправляется? Del andén dos. — Со второй платформы.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Купити квиток та уточнити час відправлення і пересадку.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Квиток</b><p>Quisiera un billete a Toledo, por favor. — Мені квиток до Толедо, будь ласка. ¿Solo ida o ida y vuelta? — В один бік чи туди й назад?</p></div><div class=\"rule\"><b>Відправлення</b><p>¿A qué hora sale el tren? — О котрій відправляється потяг? Sale a las diez. — Він відправляється о десятій.</p></div><div class=\"rule\"><b>Пересадка</b><p>¿Es directo o hay que hacer transbordo? — Він прямий чи потрібна пересадка? Hay que cambiar en Madrid. — Треба пересісти в Мадриді.</p></div><div class=\"rule\"><b>Платформа</b><p>¿De qué andén sale? — З якої платформи він відправляється? Del andén dos. — З другої платформи.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Buy a ticket and ask about departure and connections.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Ticket</b><p>Quisiera un billete a Toledo, por favor. — I would like a ticket to Toledo, please. ¿Solo ida o ida y vuelta? — One-way or return?</p></div><div class=\"rule\"><b>Departure</b><p>¿A qué hora sale el tren? — What time does the train leave? Sale a las diez. — It leaves at ten.</p></div><div class=\"rule\"><b>Connection</b><p>¿Es directo o hay que hacer transbordo? — Is it direct or must I change? Hay que cambiar en Madrid. — You have to change in Madrid.</p></div><div class=\"rule\"><b>Platform</b><p>¿De qué andén sale? — Which platform does it leave from? Del andén dos. — From platform two.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Comprar un billete y preguntar por la salida y el transbordo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Billete</b><p>Quisiera un billete a Toledo, por favor. ¿Solo ida o ida y vuelta?</p></div><div class=\"rule\"><b>Salida</b><p>¿A qué hora sale el tren? Sale a las diez.</p></div><div class=\"rule\"><b>Transbordo</b><p>¿Es directo o hay que hacer transbordo? Hay que cambiar en Madrid.</p></div><div class=\"rule\"><b>Andén</b><p>¿De qué andén sale? Del andén dos.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

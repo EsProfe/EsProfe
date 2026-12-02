@@ -753,7 +753,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "¿Cuánto cuesta el alquiler al mes?",
+        "¿Los gastos están incluidos?",
+        "No funciona el agua caliente."
+      ],
+      "notes": {
+        "ru": [
+          "Сколько стоит аренда в месяц?",
+          "Коммунальные расходы включены?",
+          "Не работает горячая вода."
+        ],
+        "uk": [
+          "Скільки коштує оренда на місяць?",
+          "Комунальні витрати включені?",
+          "Не працює гаряча вода."
+        ],
+        "en": [
+          "How much is the monthly rent?",
+          "Are utilities included?",
+          "The hot water is not working."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-05-sevilla.webp",
       "alt": {
@@ -768,6 +791,20 @@
         "en": "SEVILLA",
         "es": "SEVILLA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Уточнить условия аренды и сообщить о неполадке.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Аренда</b><p>¿Cuánto cuesta el alquiler al mes? — Сколько стоит аренда в месяц?</p></div><div class=\"rule\"><b>Вопрос</b><p>¿Los gastos están incluidos? — Коммунальные расходы включены?</p></div><div class=\"rule\"><b>Неполадка</b><p>No funciona el agua caliente. — Не работает горячая вода.</p></div><div class=\"rule\"><b>Просьба</b><p>¿Puede venir a revisarlo? — Вы можете прийти и проверить это?</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Уточнити умови оренди та повідомити про несправність.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Оренда</b><p>¿Cuánto cuesta el alquiler al mes? — Скільки коштує оренда на місяць?</p></div><div class=\"rule\"><b>Запитання</b><p>¿Los gastos están incluidos? — Комунальні витрати включені?</p></div><div class=\"rule\"><b>Несправність</b><p>No funciona el agua caliente. — Не працює гаряча вода.</p></div><div class=\"rule\"><b>Прохання</b><p>¿Puede venir a revisarlo? — Ви можете прийти та перевірити це?</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Ask about a rental and report a problem.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Rent</b><p>¿Cuánto cuesta el alquiler al mes? — How much is the monthly rent?</p></div><div class=\"rule\"><b>Question</b><p>¿Los gastos están incluidos? — Are utilities included?</p></div><div class=\"rule\"><b>Problem</b><p>No funciona el agua caliente. — The hot water is not working.</p></div><div class=\"rule\"><b>Request</b><p>¿Puede venir a revisarlo? — Can you come and check it?</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Preguntar por un alquiler y comunicar una avería.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Alquiler</b><p>¿Cuánto cuesta el alquiler al mes?</p></div><div class=\"rule\"><b>Consulta</b><p>¿Los gastos están incluidos?</p></div><div class=\"rule\"><b>Avería</b><p>No funciona el agua caliente.</p></div><div class=\"rule\"><b>Petición</b><p>¿Puede venir a revisarlo?</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }

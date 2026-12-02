@@ -6,12 +6,14 @@ const {execFileSync} = require('node:child_process');
 const os = require('node:os');
 const root = fs.existsSync('a2/lesson2-data.js') ? '.' : 'site22/dist';
 const exporter = fs.existsSync('scripts/export-a2-source.cjs') ? 'scripts/export-a2-source.cjs' : 'a2-work/scripts/export-a2-source.cjs';
+const capture = fs.existsSync('scripts/capture-a2-explanations.cjs') ? 'scripts/capture-a2-explanations.cjs' : 'a2-work/scripts/capture-a2-explanations.cjs';
 const builder = fs.existsSync('scripts/build-a2-lessons.cjs') ? 'scripts/build-a2-lessons.cjs' : 'a2-work/scripts/build-a2-lessons.cjs';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(),'a2-built-'));
 try {
- const source = path.join(tmp,'source.json'), out = path.join(tmp,'output');
+ const source = path.join(tmp,'source.json'), pages = path.join(tmp,'pages.json'), out = path.join(tmp,'output');
  execFileSync(process.execPath,[exporter,path.join(root,'a2'),source]);
- execFileSync(process.execPath,[builder,source,out]);
+ execFileSync(process.execPath,[capture,path.join(root,'a2'),pages]);
+ execFileSync(process.execPath,[builder,source,out,pages]);
  const raw = JSON.parse(fs.readFileSync(source)); const cat = JSON.parse(fs.readFileSync(path.join(out,'catalog.json')));
  assert.equal(Object.keys(cat.lessons).length,34);
  for (const [i,rawLesson] of raw.lessons.entries()) {
@@ -20,6 +22,9 @@ try {
    const file=JSON.parse(fs.readFileSync(path.join(out,'lessons',id+'.json')))[id];
    const original=[...(rawLesson.lesson.questionBank||rawLesson.lesson.questions||[]),...rawLesson.additionalQuestions];
    assert.ok(file.illustration?.src && fs.existsSync(path.join(root,file.illustration.src)), `${id}: missing city illustration`);
+   for(const lang of ['ru','uk','en','es']) assert.ok(file.explanationPages[lang].length,`${id}: missing explanation pages ${lang}`);
+   if (i===9) assert.match(file.explanationPages.ru.join(' '),/У некоторых глаголов основа будущего времени/);
+   if (i===15) assert.match(file.explanationPages.ru[0],/Личная обязанность/);
    if (i === 23) assert.match(file.illustration.caption.ru,/CUENCA/);
    if (i === 28) assert.match(file.illustration.caption.ru,/SALAMANCA/);
    if (i < 2) { assert.ok(file.examples.length >= 3, `${id}: listening examples`); assert.ok(file.listening?.notes?.ru?.length >= 3, `${id}: translations`); }

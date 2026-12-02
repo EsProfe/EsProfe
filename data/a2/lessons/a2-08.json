@@ -514,7 +514,30 @@
         "tag": "topic"
       }
     ],
-    "listening": null,
+    "listening": {
+      "words": [
+        "De niño, iba al parque cada día.",
+        "Ayer fui al parque.",
+        "Leía cuando sonó el teléfono."
+      ],
+      "notes": {
+        "ru": [
+          "В детстве я каждый день ходил(а) в парк.",
+          "Вчера я сходил(а) в парк.",
+          "Я читал(а), когда зазвонил телефон."
+        ],
+        "uk": [
+          "У дитинстві я щодня ходив(ла) до парку.",
+          "Учора я сходив(ла) до парку.",
+          "Я читав(ла), коли задзвонив телефон."
+        ],
+        "en": [
+          "As a child, I went to the park every day.",
+          "I went to the park yesterday.",
+          "I was reading when the phone rang."
+        ]
+      }
+    },
     "illustration": {
       "src": "a2/assets/a2-08-cordoba.webp",
       "alt": {
@@ -529,6 +552,20 @@
         "en": "CÓRDOBA",
         "es": "CÓRDOBA"
       }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content lesson-three\"><h2>Как строится форма</h2><p>Выбор времени зависит от того, как говорящий представляет ситуацию.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Привычка</b><p>De niño, iba al parque cada día. — В детстве я каждый день ходил(а) в парк. Imperfecto показывает привычку.</p></div><div class=\"rule\"><b>Событие</b><p>Ayer fui al parque. — Вчера я сходил(а) в парк. Indefinido показывает завершённое событие.</p></div><div class=\"rule\"><b>Фон и событие</b><p>Leía cuando sonó el teléfono. — Я читал(а), когда зазвонил телефон. Leía — действие в процессе; sonó — произошедшее событие.</p></div><div class=\"rule\"><b>Описание и действие</b><p>Hacía frío, así que cerré la ventana. — Было холодно, поэтому я закрыл(а) окно. Описание — imperfecto; действие — indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content lesson-three\"><h2>Як утворюється форма</h2><p>Вибір часу залежить від того, як мовець представляє ситуацію.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Звичка</b><p>De niño, iba al parque cada día. — У дитинстві я щодня ходив(ла) до парку. Imperfecto показує звичку.</p></div><div class=\"rule\"><b>Подія</b><p>Ayer fui al parque. — Учора я сходив(ла) до парку. Indefinido показує завершену подію.</p></div><div class=\"rule\"><b>Тло і подія</b><p>Leía cuando sonó el teléfono. — Я читав(ла), коли задзвонив телефон. Leía — дія в процесі; sonó — подія.</p></div><div class=\"rule\"><b>Опис і дія</b><p>Hacía frío, así que cerré la ventana. — Було холодно, тому я зачинив(ла) вікно. Опис — imperfecto; дія — indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content lesson-three\"><h2>How to form it</h2><p>The choice of tense depends on how the speaker presents the situation.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Habit</b><p>De niño, iba al parque cada día. — As a child, I went to the park every day. Imperfecto expresses a habit.</p></div><div class=\"rule\"><b>Event</b><p>Ayer fui al parque. — I went to the park yesterday. Indefinido presents a completed event.</p></div><div class=\"rule\"><b>Background and event</b><p>Leía cuando sonó el teléfono. — I was reading when the phone rang. Leía is the ongoing action; sonó is the event.</p></div><div class=\"rule\"><b>Description and action</b><p>Hacía frío, así que cerré la ventana. — It was cold, so I closed the window. Description: imperfecto; action: indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>La elección del tiempo depende de cómo el hablante presenta la situación.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hábito</b><p>De niño, iba al parque cada día. Imperfecto expresa una costumbre.</p></div><div class=\"rule\"><b>Hecho</b><p>Ayer fui al parque. Indefinido presenta un hecho terminado.</p></div><div class=\"rule\"><b>Fondo y hecho</b><p>Leía cuando sonó el teléfono. Leía presenta la acción en desarrollo; sonó, el hecho que ocurrió.</p></div><div class=\"rule\"><b>Descripción y acción</b><p>Hacía frío, así que cerré la ventana. Descripción: imperfecto; acción: indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
     }
   }
 }
