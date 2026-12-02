@@ -307,7 +307,7 @@
   function stepper(active) {
     const labels = STEP_LABELS[lang()] || STEP_LABELS.ru,
       current = STEPS.indexOf(active);
-    return `<div class="a1-lesson-navigation"><button type="button" class="a1-previous" data-a1-go-back ${stageTrail.length ? "" : "disabled"}>${esc(U().previous)}</button><button type="button" class="a1-route-link" data-a1-go-route>${esc(U().back)}</button></div><div class="a1-stepper a1-stepper-seven">${STEPS.map((s, i) => `<button type="button" class="${s === active ? "active" : ""}" data-a1-step="${s}" title="${esc(labels[i])}" aria-label="${esc(labels[i])}" ${i > current || s === "result" || s === "review" ? "disabled" : ""}>${esc(labels[i])}</button>`).join("")}</div>`;
+    return `<div class="a1-lesson-navigation"><button type="button" class="a1-previous" data-a1-go-back ${stageTrail.length ? "" : "disabled"}>${esc(U().previous)}</button><button type="button" class="a1-route-link" data-a1-go-route>${esc(U().back.replace("A1", currentLevel()))}</button></div><div class="a1-stepper a1-stepper-seven">${STEPS.map((s, i) => `<button type="button" class="${s === active ? "active" : ""}" data-a1-step="${s}" title="${esc(labels[i])}" aria-label="${esc(labels[i])}" ${i > current || s === "result" || s === "review" ? "disabled" : ""}>${esc(labels[i])}</button>`).join("")}</div>`;
   }
   function openStage(next) {
     if (next === "explanation") return renderExplanation();
@@ -317,12 +317,16 @@
     if (next === "assessment") return runStage("assessment", 10);
     if (next === "review") return renderReview();
   }
+  function currentLevel() { return lesson?.level || "A1"; }
+  function openCurrentRoute() {
+    const mode = document.documentElement.dataset.learningMode;
+    if (currentLevel() === "A1") return window.openA1Curriculum?.({ mode });
+    return window.EsProfeCourseRoutes?.[currentLevel()]?.({ mode });
+  }
   function goBack() {
     const previous = stageTrail.pop();
     if (!previous)
-      return window.openA1Curriculum?.({
-        mode: document.documentElement.dataset.learningMode,
-      });
+      return openCurrentRoute();
     suppressTrail = true;
     openStage(previous);
     suppressTrail = false;
@@ -812,7 +816,7 @@
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
     if (!t) return;
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">A1 · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p>${lessonIllustrationHTML(t)}${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p>${lessonIllustrationHTML(t)}${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
     document.getElementById("a1Examples").onclick = renderExamples;
     initSupplements();
     const vocabCards=[...r.querySelectorAll(".a1-vocab-card")];
@@ -824,14 +828,14 @@
       vocabCards.forEach((card,index)=>{const translation=lesson.flashcards?.[index]?.[n]||"";card.classList.add("is-study");const small=card.querySelector("small");if(small)small.textContent=`${translation} · 🔊`});
     }
     vocabCards.forEach((card)=>card.onclick=()=>{if(!lesson.activeRecall)card.classList.toggle("is-flipped");speak(card.querySelector("b")?.textContent||"")});
-    window.EsProfeA1CountryReference?.render?.(lesson, r);
+    if (currentLevel() === "A1") window.EsProfeA1CountryReference?.render?.(lesson, r);
   }
   function renderExamples() {
     remember("examples");
     currentView = renderExamples;
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">A1 · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid">${(lesson.examples || []).map((x) => `<button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${U().listen}</small></button>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid">${(lesson.examples || []).map((x) => `<button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${U().listen}</small></button>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
     r.querySelectorAll("[data-word]").forEach(
       (b) => (b.onclick = () => speak(b.dataset.word)),
     );
@@ -868,7 +872,7 @@
         answer = item.forward ? card[n] : card[0], prompt = item.forward ? card[0] : card[n],
         options = shuffle([...new Set([answer, ...shuffle(cards.filter(x => x !== card).map(x => item.forward ? x[n] : x[0]))])].slice(0, 3));
       currentView = show;
-      r.innerHTML = `<div class="a1-lesson">${stepper("practice")}<div class="a1-kicker">A1 · ${esc((lesson.i18n?.[lang()] || lesson.i18n?.ru).practiceTitle)}</div><div class="a1-question-card"><div class="a1-counter">${shown} / ${initialTotal}${retries ? ` · 🔁 ${retries}` : ""}</div><span class="a1-vocab-drill-icon">${esc(card[5])}</span><button type="button" class="a1-audio" id="a1VocabListen">🔊 ${esc(U().listen)}</button><h2>${esc(prompt)}</h2><p>${esc(item.forward ? text.toTranslation : text.toSpanish)}</p><div class="a1-options">${options.map((o, k) => `<button class="a1-option" data-vocab="${k}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback" aria-live="polite">${answered === null ? "" : esc(answered ? `✅ ${U().correct}: ${answer}` : `❌ ${U().wrong}: ${answer} · ${text.retry}`)}</p></div></div>`;
+      r.innerHTML = `<div class="a1-lesson">${stepper("practice")}<div class="a1-kicker">${esc(currentLevel())} · ${esc((lesson.i18n?.[lang()] || lesson.i18n?.ru).practiceTitle)}</div><div class="a1-question-card"><div class="a1-counter">${shown} / ${initialTotal}${retries ? ` · 🔁 ${retries}` : ""}</div><span class="a1-vocab-drill-icon">${esc(card[5])}</span><button type="button" class="a1-audio" id="a1VocabListen">🔊 ${esc(U().listen)}</button><h2>${esc(prompt)}</h2><p>${esc(item.forward ? text.toTranslation : text.toSpanish)}</p><div class="a1-options">${options.map((o, k) => `<button class="a1-option" data-vocab="${k}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback" aria-live="polite">${answered === null ? "" : esc(answered ? `✅ ${U().correct}: ${answer}` : `❌ ${U().wrong}: ${answer} · ${text.retry}`)}</p></div></div>`;
       document.getElementById("a1VocabListen")?.addEventListener("click", () => speak(card[0]));
       r.querySelectorAll("[data-vocab]").forEach(b => b.onclick = () => {
         if (answered !== null) return;
@@ -931,7 +935,7 @@
       const taskHint = q.speakOut
         ? ({ru:"Прослушайте реплику, выберите ответ и произнесите весь диалог вслух.",uk:"Прослухайте репліку, оберіть відповідь і промовте весь діалог уголос.",en:"Listen to the line, choose a reply and say the whole dialogue aloud.",es:"Escucha la frase, elige una respuesta y di todo el diálogo en voz alta."})[lang()]
         : ({ru:"Выберите один правильный вариант.",uk:"Оберіть один правильний варіант.",en:"Choose one correct answer.",es:"Elige una respuesta correcta."})[lang()];
-      r.innerHTML = `<div class="a1-lesson">${stepper(kind)}<div class="a1-kicker">A1 · ${esc(title)}</div><div class="a1-question-card"><div class="a1-counter">${i + 1} / ${items.length}</div>${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><p class="a1-task-hint">${esc(taskHint||"")}</p><div class="a1-options">${opts.map((o, n) => `<button type="button" class="a1-option" data-option-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p></div></div>`;
+      r.innerHTML = `<div class="a1-lesson">${stepper(kind)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(title)}</div><div class="a1-question-card"><div class="a1-counter">${i + 1} / ${items.length}</div>${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><p class="a1-task-hint">${esc(taskHint||"")}</p><div class="a1-options">${opts.map((o, n) => `<button type="button" class="a1-option" data-option-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p></div></div>`;
       document.getElementById("a1Listen")?.addEventListener("click", () => speak(q.audio));
       if (q.audio && answered === null) schedule(() => speak(q.audio), 0);
       r.querySelectorAll("[data-option-index]").forEach(
@@ -974,7 +978,7 @@
       weakTags = Object.entries(weak).sort((a, b) => b[1] - a[1]),
       passed = percent >= PASS(),
       msg = passed ? (weakTags.length ? U().almost : U().mastered) : U().again;
-    if (save) window.EsProfeLearningProgress?.recordLessonResult?.("A1", lesson.id, {
+    if (save) window.EsProfeLearningProgress?.recordLessonResult?.(currentLevel(), lesson.id, {
       percent,
       practice: practiceScore,
       trainer: trainerScore,
@@ -982,7 +986,7 @@
       weakSpots: Object.fromEntries(weakTags),
       nextLessonId: lesson.nextLessonId,
     });
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div><div class="a1-result-actions">${weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route}</button></div></div></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div><div class="a1-result-actions">${weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div></div></div>`;
     document
       .getElementById("a1Review")
       ?.addEventListener("click", renderReview);
@@ -995,9 +999,7 @@
       renderExplanation();
     };
     document.getElementById("a1Route").onclick = () =>
-      window.openA1Curriculum?.({
-        mode: document.documentElement.dataset.learningMode,
-      });
+      openCurrentRoute();
   }
   function ruleForTag(tag) {
     const t = lesson.i18n?.[lang()] || lesson.i18n?.ru,
@@ -1015,14 +1017,12 @@
         const rule = ruleForTag(tag);
         return `<article class="a1-review-card"><h3>${esc(rule[0])} <small>× ${count}</small></h3><p>${esc(rule[1])}</p><button type="button" class="grammar-primary" data-fix-tag="${esc(tag)}">${U().fix}</button></article>`;
       })
-      .join("")}<button id="a1Route">${U().route}</button></div>`;
+      .join("")}<button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div>`;
     r.querySelectorAll("[data-fix-tag]").forEach(
       (b) => (b.onclick = () => runWeak(b.dataset.fixTag)),
     );
     document.getElementById("a1Route").onclick = () =>
-      window.openA1Curriculum?.({
-        mode: document.documentElement.dataset.learningMode,
-      });
+      openCurrentRoute();
   }
   function runWeak(tag, { focus = true } = {}) {
     remember("review");
@@ -1058,7 +1058,7 @@
             if (ok) {
               delete weak[tag];
               window.EsProfeLearningProgress?.clearWeakSpot?.(
-                "A1",
+                currentLevel(),
                 lesson.id,
                 tag,
               );
@@ -1070,16 +1070,18 @@
     }
     show();
   }
-  async function open(id, { reviewTag } = {}) {
+  async function open(id, { reviewTag, level = "A1" } = {}) {
     if (!id) return;
     leaveView();
     const token = {};
     lastOpen = token;
     try {
-      const x = await window.EsProfeA1Catalog.lesson(id);
+      const catalog = level === "A1" ? window.EsProfeA1Catalog : window.EsProfeCourseCatalogs?.[level];
+      if (!catalog?.lesson) throw new Error(`Catalog not available: ${level}`);
+      const x = await catalog.lesson(id);
       if (lastOpen !== token) return;
-      if (!x) throw new Error(`A1 lesson not found: ${id}`);
-      lesson = x;
+      if (!x || (x.level && x.level !== level)) throw new Error(`Lesson not found: ${level}/${id}`);
+      lesson = { ...x, level };
       // Every vocabulary lesson uses the same sequence: preview with translation,
       // then active recall in both directions with delayed retries for mistakes.
       if (Array.isArray(lesson.flashcards)) lesson.activeRecall = true;
@@ -1094,7 +1096,7 @@
         setView();
         const saved = window.getProgressData?.();
         for (const item of Object.values(saved?.reviewQueue || {})) {
-          if (item.level === "A1" && item.lessonId === id && item.active !== false && item.mistakes > 0) weak[item.tag] = item.mistakes;
+          if (item.level === level && item.lessonId === id && item.active !== false && item.mistakes > 0) weak[item.tag] = item.mistakes;
         }
         renderReview();
         if (weak[reviewTag]) runWeak(reviewTag, { focus: true });
@@ -1121,9 +1123,7 @@
     if (route) {
       leaveView();
       lastOpen = null;
-      window.openA1Curriculum?.({
-        mode: document.documentElement.dataset.learningMode,
-      });
+      openCurrentRoute();
       return;
     }
     const target = e.target.closest("[data-a1-step]");
@@ -1132,15 +1132,16 @@
   document.addEventListener("esprofe:a1Topic", onTopic);
   document.addEventListener("esprofe:reviewWeakSpot", (event) => {
     const { level, lessonId, tag } = event.detail || {};
-    if (level === "A1" && lessonId && tag) {
+    if (level && lessonId && tag && (level === "A1" || window.EsProfeCourseCatalogs?.[level])) {
       // The personal-course button must open this precise retry. Do not let
       // later generic navigation listeners replace it with the A1 catalogue.
       event.stopImmediatePropagation?.();
-      open(lessonId, { reviewTag: tag });
+      open(lessonId, { reviewTag: tag, level });
     }
   });
   document.addEventListener("esprofe:languageChanged", () => {
     if (lesson && currentView && document.querySelector(".a1-lesson")) currentView();
   });
   window.openA1Lesson = open;
+  window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
