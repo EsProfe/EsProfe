@@ -229,7 +229,7 @@ function journeyStopState(id, index, data, currentId) {
 }
 
 function renderA1Journey(data,code,labels,currentId){
-  const cities=A1_LESSON_ORDER.map((_,i)=>A1_ROUTE_CITIES[i]||`A1 · ${i+1}`);
+  const cities=A1_LESSON_ORDER.map((id,i)=>catalogLessonNames[id]?.city || A1_ROUTE_CITIES[i] || `A1 · ${i+1}`);
   const currentIndex=Math.max(0,A1_LESSON_ORDER.indexOf(currentId)),currentCity=cities[currentIndex];
   const route=A1_ROUTE_LANDMARKS.map(stop=>`${stop.x},${stop.y}`).join(" ");
   const passed=A1_ROUTE_LANDMARKS.filter(stop=>stop.index<=currentIndex).map(stop=>`${stop.x},${stop.y}`).join(" ");
@@ -287,6 +287,7 @@ function renderProgress() {
 window.ESPROFE_LESSON_PASS_PERCENT = ESPROFE_LESSON_PASS_PERCENT;
 window.A1_LESSON_ORDER = A1_LESSON_ORDER;
 window.setA1LessonCatalog = setA1LessonCatalog;
+window.getA1LessonCity = id => catalogLessonNames[id]?.city || "";
 window.getProgressData = getProgressData;
 window.getLegacyProgressData = getLegacyProgressData;
 window.replaceProgressData = replaceProgressData;

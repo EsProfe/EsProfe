@@ -128,7 +128,8 @@
           "en": "Observe, listen and connect spelling with sound.",
           "es": "Observa, escucha y relaciona la escritura con el sonido."
         }
-      }
+      },
+      "city": "A Coruña"
     },
     "greetings-farewells": {
       "file": "data/a1-lessons-foundations.json",
@@ -164,7 +165,8 @@
           "en": "First hear the situation, then choose a natural greeting or farewell.",
           "es": "Primero escucha la situación y después elige un saludo o una despedida natural."
         }
-      }
+      },
+      "city": "Santiago"
     },
     "introductions-personal-data": {
       "file": "data/a1-lessons-foundations.json",
@@ -200,7 +202,8 @@
           "en": "Build a short introduction: name, country, age and profession.",
           "es": "Prepara una presentación breve: nombre, país, edad y profesión."
         }
-      }
+      },
+      "city": "Vigo"
     },
     "numbers": {
       "file": "data/a1-numbers.json",
@@ -236,7 +239,8 @@
           "en": "Connect the words with a real situation: day, date and meeting time.",
           "es": "Relaciona las palabras con una situación real: día, fecha y hora de la cita."
         }
-      }
+      },
+      "city": "Lugo"
     },
     "date-time": {
       "file": "data/a1-date-time.json",
@@ -272,7 +276,8 @@
           "en": "Connect the words with a real situation: day, date and meeting time.",
           "es": "Relaciona las palabras con una situación real: día, fecha y hora de la cita."
         }
-      }
+      },
+      "city": "Ourense"
     },
     "countries-nationalities": {
       "file": "data/a1-countries-nationalities.json",
@@ -308,7 +313,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Oviedo"
     },
     "definite-articles": {
       "file": "data/a1-articles.json",
@@ -344,7 +350,8 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Gijón"
     },
     "indefinite-articles": {
       "file": "data/a1-indefinite-articles.json",
@@ -380,7 +387,9 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Santander",
+      "cityImage": "a2/assets/a2-17-santander.webp"
     },
     "noun-gender": {
       "file": "data/a1-noun-gender.json",
@@ -416,7 +425,9 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Bilbao",
+      "cityImage": "a2/assets/a2-12-bilbao.webp"
     },
     "noun-plural": {
       "file": "data/a1-noun-plural.json",
@@ -452,7 +463,8 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "San Sebastián"
     },
     "article-noun-agreement": {
       "file": "data/a1-article-noun-agreement.json",
@@ -488,7 +500,8 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Vitoria"
     },
     "subject-pronouns": {
       "file": "data/a1-subject-pronouns.json",
@@ -524,7 +537,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Pamplona"
     },
     "basic-word-order": {
       "file": "data/a1-basic-word-order.json",
@@ -560,7 +574,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Logroño"
     },
     "negation-no": {
       "file": "data/a1-negation-no.json",
@@ -596,7 +611,9 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "León",
+      "cityImage": "a2/assets/a2-22-leon.webp"
     },
     "basic-questions": {
       "file": "data/a1-basic-questions.json",
@@ -632,7 +649,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Burgos"
     },
     "question-words": {
       "file": "data/a1-question-words.json",
@@ -668,7 +686,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Valladolid"
     },
     "ser-present": {
       "file": "data/a1-ser-estar-hay.json",
@@ -704,7 +723,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Zamora"
     },
     "ser-basic-uses": {
       "file": "data/a1-ser-estar-hay.json",
@@ -740,7 +760,9 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Salamanca",
+      "cityImage": "a2/assets/a2-16-salamanca.webp"
     },
     "estar-present": {
       "file": "data/a1-ser-estar-hay.json",
@@ -776,7 +798,9 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Segovia",
+      "cityImage": "a2/assets/a2-21-segovia.webp"
     },
     "estar-basic-uses": {
       "file": "data/a1-ser-estar-hay.json",
@@ -812,7 +836,8 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Ávila"
     },
     "hay": {
       "file": "data/a1-ser-estar-hay.json",
@@ -848,7 +873,9 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Madrid",
+      "cityImage": "a2/assets/a2-03-madrid.webp"
     },
     "ser-estar-hay": {
       "file": "data/a1-ser-estar-hay.json",
@@ -884,7 +911,9 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Toledo",
+      "cityImage": "a2/assets/a2-15-toledo.webp"
     },
     "present-ar": {
       "file": "data/a1-regular-present.json",
@@ -920,7 +949,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Guadalajara"
     },
     "present-er": {
       "file": "data/a1-regular-present.json",
@@ -956,7 +986,9 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Cuenca",
+      "cityImage": "a2/assets/a2-34-cuenca.webp"
     },
     "present-ir": {
       "file": "data/a1-regular-present.json",
@@ -992,7 +1024,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Soria"
     },
     "present-mixed-regular": {
       "file": "data/a1-regular-present.json",
@@ -1028,7 +1061,9 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Zaragoza",
+      "cityImage": "a2/assets/a2-11-zaragoza.webp"
     },
     "present-regular-trainer": {
       "file": "data/a1-regular-present.json",
@@ -1064,7 +1099,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Huesca"
     },
     "tener": {
       "file": "data/a1-irregular-present.json",
@@ -1100,7 +1136,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Teruel"
     },
     "ir": {
       "file": "data/a1-irregular-present.json",
@@ -1136,7 +1173,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Lleida"
     },
     "hacer": {
       "file": "data/a1-irregular-present.json",
@@ -1172,7 +1210,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Girona"
     },
     "venir": {
       "file": "data/a1-irregular-present.json",
@@ -1208,7 +1247,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Barcelona"
     },
     "querer": {
       "file": "data/a1-irregular-present.json",
@@ -1244,7 +1284,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Tarragona"
     },
     "poder": {
       "file": "data/a1-irregular-present.json",
@@ -1280,7 +1321,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Castellón"
     },
     "decir": {
       "file": "data/a1-irregular-present.json",
@@ -1316,7 +1358,9 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Valencia",
+      "cityImage": "a2/assets/a2-01-valencia.webp"
     },
     "irregular-present-mixed": {
       "file": "data/a1-irregular-present.json",
@@ -1352,7 +1396,9 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Alicante",
+      "cityImage": "a2/assets/a2-26-alicante.webp"
     },
     "reflexive-pronouns": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1388,7 +1434,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Murcia"
     },
     "reflexive-present": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1424,7 +1471,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Albacete"
     },
     "daily-routine": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1460,7 +1508,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Ciudad Real"
     },
     "reflexive-practice": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1496,7 +1545,9 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Córdoba",
+      "cityImage": "a2/assets/a2-08-cordoba.webp"
     },
     "adjectives": {
       "file": "data/a1-adjectives.json",
@@ -1532,7 +1583,8 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Jaén"
     },
     "adjective-agreement": {
       "file": "data/a1-adjectives.json",
@@ -1568,7 +1620,9 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Granada",
+      "cityImage": "a2/assets/a2-07-granada.webp"
     },
     "possessives": {
       "file": "data/a1-possessives.json",
@@ -1604,7 +1658,8 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Almería"
     },
     "demonstratives": {
       "file": "data/a1-demonstratives.json",
@@ -1640,7 +1695,9 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Málaga",
+      "cityImage": "a2/assets/a2-09-malaga.webp"
     },
     "comparisons-basic": {
       "file": "data/a1-comparisons.json",
@@ -1676,7 +1733,9 @@
           "en": "Notice the objects and quantity: connect grammar with meaning.",
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
-      }
+      },
+      "city": "Cádiz",
+      "cityImage": "a2/assets/a2-19-cadiz.webp"
     },
     "prepositions-basic": {
       "file": "data/a1-prepositions.json",
@@ -1712,7 +1771,9 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Sevilla",
+      "cityImage": "a2/assets/a2-05-sevilla.webp"
     },
     "location-prepositions": {
       "file": "data/a1-location-prepositions.json",
@@ -1748,7 +1809,8 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Huelva"
     },
     "a-de-contractions": {
       "file": "data/a1-contractions.json",
@@ -1784,7 +1846,8 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Badajoz"
     },
     "city-directions": {
       "file": "data/a1-city-directions.json",
@@ -1820,7 +1883,8 @@
           "en": "Use a city situation: place, direction, transport and a plan.",
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
-      }
+      },
+      "city": "Cáceres"
     },
     "gustar": {
       "file": "data/a1-gustar.json",
@@ -1856,7 +1920,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Mérida"
     },
     "encantar-interesar": {
       "file": "data/a1-encantar-interesar.json",
@@ -1892,7 +1957,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Plasencia"
     },
     "ir-a-infinitive": {
       "file": "data/a1-ir-a-infinitive.json",
@@ -1928,7 +1994,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Alcalá de Henares"
     },
     "tener-que": {
       "file": "data/a1-tener-que.json",
@@ -1964,7 +2031,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Getafe"
     },
     "querer-infinitive": {
       "file": "data/a1-querer-infinitive.json",
@@ -2000,7 +2068,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Aranjuez"
     },
     "poder-infinitive": {
       "file": "data/a1-poder-infinitive.json",
@@ -2036,7 +2105,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Alcázar de San Juan"
     },
     "family": {
       "file": "data/a1-family.json",
@@ -2072,7 +2142,8 @@
           "en": "Name the people and say how they are related.",
           "es": "Nombra a las personas y di qué relación tienen."
         }
-      }
+      },
+      "city": "Requena"
     },
     "home": {
       "file": "data/a1-home.json",
@@ -2108,7 +2179,8 @@
           "en": "Describe where people and objects are.",
           "es": "Describe dónde están las personas y los objetos."
         }
-      }
+      },
+      "city": "Xàtiva"
     },
     "food-drinks": {
       "file": "data/a1-food-drinks.json",
@@ -2144,7 +2216,8 @@
           "en": "Connect the word with a situation: choose, ask for, buy and thank.",
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
-      }
+      },
+      "city": "Gandia"
     },
     "shopping": {
       "file": "data/a1-shopping.json",
@@ -2180,7 +2253,8 @@
           "en": "Connect the word with a situation: choose, ask for, buy and thank.",
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
-      }
+      },
+      "city": "Dénia"
     },
     "city-places": {
       "file": "data/a1-city-places.json",
@@ -2216,7 +2290,9 @@
           "en": "Use a city situation: place, direction, transport and a plan.",
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
-      }
+      },
+      "city": "Elche",
+      "cityImage": "a2/assets/a2-27-elche.webp"
     },
     "transport": {
       "file": "data/a1-transport.json",
@@ -2252,7 +2328,8 @@
           "en": "Use a city situation: place, direction, transport and a plan.",
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
-      }
+      },
+      "city": "Cartagena"
     },
     "daily-routine-vocab": {
       "file": "data/a1-daily-routine-vocab.json",
@@ -2288,7 +2365,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Lorca"
     },
     "jobs": {
       "file": "data/a1-jobs.json",
@@ -2324,7 +2402,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Vera"
     },
     "weather-seasons": {
       "file": "data/a1-weather-seasons.json",
@@ -2360,7 +2439,8 @@
           "en": "Use a city situation: place, direction, transport and a plan.",
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
-      }
+      },
+      "city": "Motril"
     },
     "free-time": {
       "file": "data/a1-free-time.json",
@@ -2396,7 +2476,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Ronda"
     },
     "introduce-yourself": {
       "file": "data/a1-introduce-yourself.json",
@@ -2432,7 +2513,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Jerez"
     },
     "ask-personal-info": {
       "file": "data/a1-ask-personal-info.json",
@@ -2468,7 +2550,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Sanlúcar de Barrameda"
     },
     "order-food": {
       "file": "data/a1-order-food.json",
@@ -2504,7 +2587,8 @@
           "en": "Connect the word with a situation: choose, ask for, buy and thank.",
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
-      }
+      },
+      "city": "Écija"
     },
     "shopping-dialogue": {
       "file": "data/a1-shopping-dialogue.json",
@@ -2540,7 +2624,8 @@
           "en": "Connect the word with a situation: choose, ask for, buy and thank.",
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
-      }
+      },
+      "city": "Antequera"
     },
     "ask-directions": {
       "file": "data/a1-ask-directions.json",
@@ -2576,7 +2661,8 @@
           "en": "Use a city situation: place, direction, transport and a plan.",
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
-      }
+      },
+      "city": "Úbeda"
     },
     "talk-routine": {
       "file": "data/a1-talk-routine.json",
@@ -2612,7 +2698,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Baeza"
     },
     "make-simple-plans": {
       "file": "data/a1-make-simple-plans.json",
@@ -2648,7 +2735,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Linares"
     },
     "reading": {
       "file": "data/a1-reading.json",
@@ -2684,7 +2772,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Adra"
     },
     "listening": {
       "file": "data/a1-listening.json",
@@ -2720,7 +2809,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Águilas"
     },
     "writing": {
       "file": "data/a1-writing.json",
@@ -2756,7 +2846,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Torrevieja"
     },
     "speaking": {
       "file": "data/a1-speaking.json",
@@ -2792,7 +2883,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Benidorm"
     },
     "mixed-review": {
       "file": "data/a1-mixed-review.json",
@@ -2828,7 +2920,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Altea"
     },
     "grammar-check": {
       "file": "data/a1-grammar-check.json",
@@ -2864,7 +2957,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Sagunto"
     },
     "vocabulary-check": {
       "file": "data/a1-vocabulary-check.json",
@@ -2900,7 +2994,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Peñíscola"
     },
     "skills-check": {
       "file": "data/a1-skills-check.json",
@@ -2936,7 +3031,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Tortosa"
     },
     "final-test": {
       "file": "data/a1-final-test.json",
@@ -2972,7 +3068,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Reus"
     },
     "weak-spots": {
       "file": "data/a1-weak-spots.json",
@@ -3008,7 +3105,8 @@
           "en": "Connect the form with a person, origin and profession.",
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
-      }
+      },
+      "city": "Sitges"
     },
     "tambien-tampoco-nunca": {
       "file": "data/a1-tambien-tampoco-nunca.json",
@@ -3044,7 +3142,8 @@
           "en": "Picture the action in a real sequence of the day.",
           "es": "Imagina la acción en una secuencia real del día."
         }
-      }
+      },
+      "city": "Alcoy"
     }
   }
 }
