@@ -1211,6 +1211,7 @@
       if (lastOpen !== token) return;
       if (!x || (x.level && x.level !== level)) throw new Error(`Lesson not found: ${level}/${id}`);
       lesson = { ...x, level };
+      if (typeof CustomEvent === "function") document.dispatchEvent(new CustomEvent("esprofe:lessonOpened", { detail: { level, id } }));
       explanationPageIndex = 0;
       listeningState = null;
       // Every vocabulary lesson uses the same sequence: preview with translation,

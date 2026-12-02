@@ -67,7 +67,14 @@ function showA2(nextMode){
 function showA1(nextMode){showWorkspace();setMode(nextMode);hideContent();const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";window.openA1Curriculum?.({mode:nextMode});}
 function showLesson(id){showWorkspace();setMode("free");hideContent();window.EsProfeA1Curriculum?.cancel();const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";return window.openA1Lesson(id);}
 function showCourseLesson(id){if(!window.EsProfeStudentAccount?.user){window.EsProfeStudentAccount?.open();return;}showWorkspace();setMode("course");hideContent();setPersonalVisibility(false);window.EsProfeA1Curriculum?.cancel();const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";return window.openA1Lesson?.(id);}
-window.EsProfePlatform={openLesson:showLesson,openCourseLesson:showCourseLesson};
+function showSharedLesson(level,id){
+  if(level === "A1") return showLesson(id);
+  if(level !== "A2") return;
+  showWorkspace();setMode("free");hideContent();window.EsProfeA1Curriculum?.cancel();
+  const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";
+  return window.openCourseLesson?.(level,id);
+}
+window.EsProfePlatform={openLesson:showLesson,openCourseLesson:showCourseLesson,openSharedLesson:showSharedLesson,openHome:showHome};
 function showCourse(){if(!window.EsProfeStudentAccount?.user){window.EsProfeStudentAccount?.open();return;}showA1("course");if(typeof window.renderStudentProfile==="function")window.renderStudentProfile();if(typeof window.renderProgress==="function")window.renderProgress();}
 function showAccount(){window.EsProfeStudentAccount?.open();}
 function showFree(){showA1("free");}
