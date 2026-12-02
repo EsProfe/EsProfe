@@ -12,7 +12,7 @@
   "lessons": {
     "a2-01": {
       "file": "data/a2/lessons/a2-01.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Рассказываем о том, что уже произошло",
@@ -33,7 +33,7 @@
     },
     "a2-02": {
       "file": "data/a2/lessons/a2-02.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Pretérito perfecto · Часть 2: неправильные причастия",
@@ -54,7 +54,7 @@
     },
     "a2-03": {
       "file": "data/a2/lessons/a2-03.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Уже, ещё не и жизненный опыт",
@@ -75,7 +75,7 @@
     },
     "a2-04": {
       "file": "data/a2/lessons/a2-04.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Эта неделя, этот месяц: говорим о времени",
@@ -96,7 +96,7 @@
     },
     "a2-05": {
       "file": "data/a2/lessons/a2-05.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Pretérito indefinido: завершённое прошлое",
@@ -117,7 +117,7 @@
     },
     "a2-06": {
       "file": "data/a2/lessons/a2-06.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Pretérito indefinido · Неправильные глаголы",
@@ -138,7 +138,7 @@
     },
     "a2-07": {
       "file": "data/a2/lessons/a2-07.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Pretérito imperfecto: привычки в прошлом",
@@ -159,7 +159,7 @@
     },
     "a2-08": {
       "file": "data/a2/lessons/a2-08.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Indefinido и imperfecto: рассказываем о прошлом",
@@ -180,7 +180,7 @@
     },
     "a2-09": {
       "file": "data/a2/lessons/a2-09.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Планы на будущее: ir a + infinitivo",
@@ -201,7 +201,7 @@
     },
     "a2-10": {
       "file": "data/a2/lessons/a2-10.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Futuro simple: будущее время",
@@ -222,7 +222,7 @@
     },
     "a2-11": {
       "file": "data/a2/lessons/a2-11.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Просьбы и советы: Imperativo afirmativo",
@@ -243,7 +243,7 @@
     },
     "a2-12": {
       "file": "data/a2/lessons/a2-12.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Местоимения дополнения: lo, la, le",
@@ -264,7 +264,7 @@
     },
     "a2-13": {
       "file": "data/a2/lessons/a2-13.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Два местоимения вместе: se lo",
@@ -285,7 +285,7 @@
     },
     "a2-14": {
       "file": "data/a2/lessons/a2-14.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Императив с местоимениями",
@@ -306,7 +306,7 @@
     },
     "a2-15": {
       "file": "data/a2/lessons/a2-15.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Сравнения: más, menos, tan",
@@ -327,7 +327,7 @@
     },
     "a2-16": {
       "file": "data/a2/lessons/a2-16.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Обязанность и возможность",
@@ -348,7 +348,7 @@
     },
     "a2-17": {
       "file": "data/a2/lessons/a2-17.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Ser, estar и hay: описание",
@@ -369,7 +369,7 @@
     },
     "a2-18": {
       "file": "data/a2/lessons/a2-18.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Изменения: ponerse и volverse",
@@ -390,7 +390,7 @@
     },
     "a2-19": {
       "file": "data/a2/lessons/a2-19.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Причина и цель: porque и para",
@@ -411,7 +411,7 @@
     },
     "a2-20": {
       "file": "data/a2/lessons/a2-20.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Реальное условие: si + presente",
@@ -432,7 +432,7 @@
     },
     "a2-21": {
       "file": "data/a2/lessons/a2-21.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Subjuntivo: предварительное знакомство",
@@ -453,7 +453,7 @@
     },
     "a2-22": {
       "file": "data/a2/lessons/a2-22.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Subjuntivo: неправильные формы",
@@ -474,7 +474,7 @@
     },
     "a2-23": {
       "file": "data/a2/lessons/a2-23.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Отрицательный императив",
@@ -495,7 +495,7 @@
     },
     "a2-24": {
       "file": "data/a2/lessons/a2-24.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Притяжательные формы: mío, tuyo, suyo",
@@ -516,7 +516,7 @@
     },
     "a2-25": {
       "file": "data/a2/lessons/a2-25.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Повторение A2: грамматика в контексте",
@@ -537,7 +537,7 @@
     },
     "a2-26": {
       "file": "data/a2/lessons/a2-26.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Повторение A2: смешанная практика",
@@ -558,7 +558,7 @@
     },
     "a2-27": {
       "file": "data/a2/lessons/a2-27.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Действие в процессе: estar + gerundio",
@@ -579,7 +579,7 @@
     },
     "a2-28": {
       "file": "data/a2/lessons/a2-28.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "В магазине: размер, примерка и обмен",
@@ -600,7 +600,7 @@
     },
     "a2-29": {
       "file": "data/a2/lessons/a2-29.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "В кафе: заказ и уточнения",
@@ -621,7 +621,7 @@
     },
     "a2-30": {
       "file": "data/a2/lessons/a2-30.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Встреча: приглашение и договорённость",
@@ -642,7 +642,7 @@
     },
     "a2-31": {
       "file": "data/a2/lessons/a2-31.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "В дороге: билеты и пересадки",
@@ -663,7 +663,7 @@
     },
     "a2-32": {
       "file": "data/a2/lessons/a2-32.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Жильё: аренда и проблемы дома",
@@ -684,7 +684,7 @@
     },
     "a2-33": {
       "file": "data/a2/lessons/a2-33.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Самочувствие: записаться к врачу",
@@ -705,7 +705,7 @@
     },
     "a2-34": {
       "file": "data/a2/lessons/a2-34.json",
-      "status": "planned",
+      "status": "ready",
       "icon": "📘",
       "ru": [
         "Читаем сообщения: время и планы",

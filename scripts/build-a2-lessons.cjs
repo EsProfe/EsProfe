@@ -1,6 +1,6 @@
 'use strict';
 // Converts the verified source snapshot to the common catalog contract.
-// Output remains planned until all question and explanation types are supported.
+// Publish lessons supported by the shared course engine.
 const fs = require('node:fs');
 const path = require('node:path');
 const input = process.argv[2], output = process.argv[3], explanationFile = process.argv[4];
@@ -73,7 +73,7 @@ for (const item of source.lessons) {
  if (!listening || listening.words.length !== 3 || ['ru','uk','en'].some(lang => listening.notes?.[lang]?.length !== 3)) throw new Error(`${id}: missing listening data`);
  const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening,illustration,explanationPages:pages};
  fs.writeFileSync(path.join(output,'lessons',id+'.json'),JSON.stringify({[id]:entry},null,2)+'\n');
- catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'planned',icon:'📘',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
+ catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'ready',icon:'📘',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
 }
 fs.writeFileSync(path.join(output,'catalog.json'),JSON.stringify(catalog,null,2)+'\n');
 console.log(`Built ${Object.keys(catalog.lessons).length} A2 lesson files`);
