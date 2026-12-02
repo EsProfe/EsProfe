@@ -114,7 +114,7 @@ test('the alphabet listening drill schedules wrong spellings for correction', as
 test('a personal weak-spot request keeps the targeted retry open', async () => {
   const lessons = await source('js/a1-lessons-v2.js');
   assert.match(lessons, /event\.stopImmediatePropagation\?\.\(\);/);
-  assert.match(lessons, /open\(lessonId, \{ reviewTag: tag \}\)/);
+  assert.match(lessons, /open\(lessonId, \{ reviewTag: tag, level \}\)/);
 });
 
 test('a targeted retry scrolls its exercise into view', async () => {

@@ -1,0 +1,577 @@
+{
+  "a2-18": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-19",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Изменения: ponerse и volverse",
+        "goal": "Описывать изменения состояния и характера.",
+        "intro": "Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.",
+        "rules": [
+          [
+            "Ponerse + состояние",
+            "Изменение эмоции или состояния: часто временное и вызванное конкретной ситуацией. Перед экзаменом: Ana se puso nerviosa — Ана разволновалась. При хорошей новости: se puso contenta — она обрадовалась."
+          ],
+          [
+            "Volverse + качество",
+            "Изменение характера или качества, воспринимаемое как более устойчивое. Con los años se volvió más paciente — с годами он стал терпеливее. Se volvió desconfiada — она стала недоверчивой."
+          ],
+          [
+            "Сравни смысл",
+            "Se puso triste — ему стало грустно в конкретный момент. Se volvió más triste — он стал более грустным человеком. Первый пример описывает состояние, второй — изменение характера."
+          ],
+          [
+            "Как выбрать?",
+            "Спроси себя: речь о состоянии в ситуации или об изменении качества? Это подсказка, а не строгое правило: длительность сама по себе не определяет выбор. Прилагательное согласуется с человеком: nervioso / nerviosa; pacientes."
+          ],
+          [
+            "Изменения: ponerse и volverse",
+            "Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Зміни: ponerse і volverse",
+        "goal": "Описувати зміни стану та характеру.",
+        "intro": "Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.",
+        "rules": [
+          [
+            "Ponerse + стан",
+            "Зміна емоції чи стану: часто тимчасова й викликана конкретною ситуацією. Ana se puso nerviosa — Ана схвилювалася. Se puso contenta — вона зраділа."
+          ],
+          [
+            "Volverse + риса",
+            "Зміна характеру або якості, яку сприймають як більш стійку. Con los años se volvió más paciente — з роками він став терплячішим. Se volvió desconfiada — вона стала недовірливою."
+          ],
+          [
+            "Порівняй зміст",
+            "Se puso triste — йому стало сумно в певний момент. Se volvió más triste — він став сумнішою людиною. Перший приклад описує стан, другий — зміну характеру."
+          ],
+          [
+            "Як обрати?",
+            "Запитай себе: ідеться про стан у ситуації чи про зміну якості? Це підказка, а не суворе правило: сама тривалість не визначає вибір. Прикметник узгоджується з особою: nervioso / nerviosa; pacientes."
+          ],
+          [
+            "Зміни: ponerse і volverse",
+            "Ponerse і volverse допомагають говорити про зміни в різних ситуаціях."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Changes: ponerse and volverse",
+        "goal": "Describe changes in states and character.",
+        "intro": "Ponerse and volverse express changes in different contexts.",
+        "rules": [
+          [
+            "Ponerse + state",
+            "A change of emotion or state, often temporary and caused by a specific situation. Ana se puso nerviosa — Ana became nervous. Se puso contenta — she became happy."
+          ],
+          [
+            "Volverse + quality",
+            "A change in character or quality viewed as more lasting. Con los años se volvió más paciente — over the years he became more patient. Se volvió desconfiada — she became distrustful."
+          ],
+          [
+            "Compare the meaning",
+            "Se puso triste — he became sad at a particular moment. Se volvió más triste — he became a sadder person. The first describes a state; the second, a change in character."
+          ],
+          [
+            "How to choose",
+            "Ask whether you are describing a state in a situation or a change in a quality. This is a guide, not an absolute rule: duration alone does not decide. The adjective agrees with the person: nervioso / nerviosa; pacientes."
+          ],
+          [
+            "Changes: ponerse and volverse",
+            "Ponerse and volverse express changes in different contexts."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Cambios: ponerse y volverse",
+        "goal": "Describir cambios de estado y carácter.",
+        "intro": "Ponerse y volverse expresan cambios en contextos diferentes.",
+        "rules": [
+          [
+            "Ponerse + estado",
+            "Expresa un cambio de emoción o estado, a menudo temporal y provocado por una situación concreta. Antes del examen, Ana se puso nerviosa. Al recibir una buena noticia, se puso contenta."
+          ],
+          [
+            "Volverse + cualidad",
+            "Expresa un cambio de carácter o cualidad que se percibe como más duradero. Con los años se volvió más paciente. Después de varias decepciones, se volvió desconfiada."
+          ],
+          [
+            "Compara el sentido",
+            "Se puso triste: sintió tristeza en un momento concreto. Se volvió más triste: llegó a ser una persona más triste. El primer ejemplo describe un estado; el segundo, un cambio de carácter."
+          ],
+          [
+            "¿Cómo elegir?",
+            "Piensa si describes un estado en una situación o un cambio de cualidad. Es una orientación, no una regla absoluta: la duración por sí sola no determina la elección. El adjetivo concuerda con la persona: nervioso / nerviosa; pacientes."
+          ],
+          [
+            "Cambios: ponerse y volverse",
+            "Ponerse y volverse expresan cambios en contextos diferentes."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Ana se puso nerviosa.",
+        "translations": {
+          "ru": "Ана разволновалась.",
+          "uk": "Ана схвилювалася.",
+          "en": "Ana became nervous.",
+          "es": "Cambio de emoción."
+        }
+      },
+      {
+        "word": "Yo me puse triste.",
+        "translations": {
+          "ru": "Я загрустил(а).",
+          "uk": "Я засмутився / засмутилася.",
+          "en": "I became sad.",
+          "es": "Cambio de estado."
+        }
+      },
+      {
+        "word": "Con los años se volvió más paciente.",
+        "translations": {
+          "ru": "С годами он стал терпеливее.",
+          "uk": "З роками він став терплячішим.",
+          "en": "Over the years he became more patient.",
+          "es": "Cambio de carácter."
+        }
+      },
+      {
+        "word": "Nos pusimos contentos.",
+        "translations": {
+          "ru": "Мы обрадовались.",
+          "uk": "Ми зраділи.",
+          "en": "We became happy.",
+          "es": "Cambio de estado."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Ana ___ nerviosa. (ponerse, indefinido) — Ана разволновалась.",
+          "uk": "Ana ___ nerviosa. (ponerse, indefinido) — Ана схвилювалася.",
+          "en": "Ana ___ nerviosa. (ponerse, indefinido) — Ana became nervous.",
+          "es": "Ana ___ nerviosa. (ponerse, indefinido)"
+        },
+        "answer": "se puso",
+        "options": [
+          "se puso",
+          "se pone",
+          "se pusieron"
+        ],
+        "id": "a2-18-a2ec6f984fc7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ triste. (ponerse, indefinido) — Я загрустил(а).",
+          "uk": "Yo ___ triste. (ponerse, indefinido) — Я засмутився / засмутилася.",
+          "en": "Yo ___ triste. (ponerse, indefinido) — I became sad.",
+          "es": "Yo ___ triste. (ponerse, indefinido)"
+        },
+        "answer": "me puse",
+        "options": [
+          "me puse",
+          "te pusiste",
+          "se puso"
+        ],
+        "id": "a2-18-453ed06413a4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ contento. (ponerse, indefinido) — Ты обрадовался / обрадовалась.",
+          "uk": "Tú ___ contento. (ponerse, indefinido) — Ти зрадів / зраділа.",
+          "en": "Tú ___ contento. (ponerse, indefinido) — You became happy.",
+          "es": "Tú ___ contento. (ponerse, indefinido)"
+        },
+        "answer": "te pusiste",
+        "options": [
+          "te pusiste",
+          "me puse",
+          "se puso"
+        ],
+        "id": "a2-18-d0dea9b99733",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nosotros ___ nerviosos. (ponerse, indefinido) — Мы разволновались.",
+          "uk": "Nosotros ___ nerviosos. (ponerse, indefinido) — Ми схвилювалися.",
+          "en": "Nosotros ___ nerviosos. (ponerse, indefinido) — We became nervous.",
+          "es": "Nosotros ___ nerviosos. (ponerse, indefinido)"
+        },
+        "answer": "nos pusimos",
+        "options": [
+          "nos pusimos",
+          "os pusisteis",
+          "se pusieron"
+        ],
+        "id": "a2-18-34ad5ade208a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros ___ contentos. (ponerse, indefinido) — Вы обрадовались.",
+          "uk": "Vosotros ___ contentos. (ponerse, indefinido) — Ви зраділи.",
+          "en": "Vosotros ___ contentos. (ponerse, indefinido) — You all became happy.",
+          "es": "Vosotros ___ contentos. (ponerse, indefinido)"
+        },
+        "answer": "os pusisteis",
+        "options": [
+          "os pusisteis",
+          "nos pusimos",
+          "se pusieron"
+        ],
+        "id": "a2-18-0f33a72fd90e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ellos ___ tristes. (ponerse, indefinido) — Они загрустили.",
+          "uk": "Ellos ___ tristes. (ponerse, indefinido) — Вони засмутилися.",
+          "en": "Ellos ___ tristes. (ponerse, indefinido) — They became sad.",
+          "es": "Ellos ___ tristes. (ponerse, indefinido)"
+        },
+        "answer": "se pusieron",
+        "options": [
+          "se pusieron",
+          "se puso",
+          "nos pusimos"
+        ],
+        "id": "a2-18-f1f2c1a14c0e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Con los años Ana ___ más paciente. (volverse, indefinido) — С годами Ана стала терпеливее.",
+          "uk": "Con los años Ana ___ más paciente. (volverse, indefinido) — З роками Ана стала терплячішою.",
+          "en": "Con los años Ana ___ más paciente. (volverse, indefinido) — Over the years Ana became more patient.",
+          "es": "Con los años Ana ___ más paciente. (volverse, indefinido)"
+        },
+        "answer": "se volvió",
+        "options": [
+          "se volvió",
+          "se vuelve",
+          "se volvieron"
+        ],
+        "id": "a2-18-aecc594f3e52",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ más paciente. (volverse, indefinido) — Я стал(а) терпеливее.",
+          "uk": "Yo ___ más paciente. (volverse, indefinido) — Я став / стала терплячішим / терплячішою.",
+          "en": "Yo ___ más paciente. (volverse, indefinido) — I became more patient.",
+          "es": "Yo ___ más paciente. (volverse, indefinido)"
+        },
+        "answer": "me volví",
+        "options": [
+          "me volví",
+          "te volviste",
+          "se volvió"
+        ],
+        "id": "a2-18-396d5c4da056",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ más paciente. (volverse, indefinido) — Ты стал(а) терпеливее.",
+          "uk": "Tú ___ más paciente. (volverse, indefinido) — Ти став / стала терплячішим / терплячішою.",
+          "en": "Tú ___ más paciente. (volverse, indefinido) — You became more patient.",
+          "es": "Tú ___ más paciente. (volverse, indefinido)"
+        },
+        "answer": "te volviste",
+        "options": [
+          "te volviste",
+          "me volví",
+          "se volvió"
+        ],
+        "id": "a2-18-7cc167b1c3a7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nosotros ___ más pacientes. (volverse, indefinido) — Мы стали терпеливее.",
+          "uk": "Nosotros ___ más pacientes. (volverse, indefinido) — Ми стали терплячішими.",
+          "en": "Nosotros ___ más pacientes. (volverse, indefinido) — We became more patient.",
+          "es": "Nosotros ___ más pacientes. (volverse, indefinido)"
+        },
+        "answer": "nos volvimos",
+        "options": [
+          "nos volvimos",
+          "os volvisteis",
+          "se volvieron"
+        ],
+        "id": "a2-18-27991913f2a0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros ___ más pacientes. (volverse, indefinido) — Вы стали терпеливее.",
+          "uk": "Vosotros ___ más pacientes. (volverse, indefinido) — Ви стали терплячішими.",
+          "en": "Vosotros ___ más pacientes. (volverse, indefinido) — You all became more patient.",
+          "es": "Vosotros ___ más pacientes. (volverse, indefinido)"
+        },
+        "answer": "os volvisteis",
+        "options": [
+          "os volvisteis",
+          "nos volvimos",
+          "se volvieron"
+        ],
+        "id": "a2-18-9f58c5b4cda6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ellos ___ más pacientes. (volverse, indefinido) — Они стали терпеливее.",
+          "uk": "Ellos ___ más pacientes. (volverse, indefinido) — Вони стали терплячішими.",
+          "en": "Ellos ___ más pacientes. (volverse, indefinido) — They became more patient.",
+          "es": "Ellos ___ más pacientes. (volverse, indefinido)"
+        },
+        "answer": "se volvieron",
+        "options": [
+          "se volvieron",
+          "se volvió",
+          "nos volvimos"
+        ],
+        "id": "a2-18-96333e6b063e",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Yo se puso nervioso. — Я разволновался.",
+          "uk": "Виправ помилку: Yo se puso nervioso. — Я схвилювався.",
+          "en": "Correct the mistake: Yo se puso nervioso. — I became nervous.",
+          "es": "Corrige el error: Yo se puso nervioso."
+        },
+        "type": "correction",
+        "options": [
+          "Yo me puse nervioso.",
+          "Yo se puso nervioso.",
+          "Yo te puse nervioso."
+        ],
+        "id": "a2-src-18-extension-001",
+        "prompt": {
+          "ru": "Исправь ошибку: Yo se puso nervioso. — Я разволновался.",
+          "uk": "Виправ помилку: Yo se puso nervioso. — Я схвилювався.",
+          "en": "Correct the mistake: Yo se puso nervioso. — I became nervous.",
+          "es": "Corrige el error: Yo se puso nervioso."
+        },
+        "tag": "topic",
+        "answer": "Yo me puse nervioso."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Ana se volví paciente. — Ана стала терпеливой.",
+          "uk": "Виправ помилку: Ana se volví paciente. — Ана стала терплячою.",
+          "en": "Correct the mistake: Ana se volví paciente. — Ana became patient.",
+          "es": "Corrige el error: Ana se volví paciente."
+        },
+        "type": "correction",
+        "options": [
+          "Ana se volvió paciente.",
+          "Ana se volví paciente.",
+          "Ana me volvió paciente."
+        ],
+        "id": "a2-src-18-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: Ana se volví paciente. — Ана стала терпеливой.",
+          "uk": "Виправ помилку: Ana se volví paciente. — Ана стала терплячою.",
+          "en": "Correct the mistake: Ana se volví paciente. — Ana became patient.",
+          "es": "Corrige el error: Ana se volví paciente."
+        },
+        "tag": "topic",
+        "answer": "Ana se volvió paciente."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Ана разволновалась.",
+          "uk": "Переклади: Ана схвилювалася.",
+          "en": "Translate: Ana became nervous.",
+          "es": "Cambio de emoción: Ana / ponerse nerviosa."
+        },
+        "type": "translation",
+        "options": [
+          "Ana se puso nerviosa.",
+          "Ana se volvió nerviosa.",
+          "Ana se pusieron nerviosa."
+        ],
+        "id": "a2-src-18-extension-003",
+        "prompt": {
+          "ru": "Переведи: Ана разволновалась.",
+          "uk": "Переклади: Ана схвилювалася.",
+          "en": "Translate: Ana became nervous.",
+          "es": "Cambio de emoción: Ana / ponerse nerviosa."
+        },
+        "tag": "topic",
+        "answer": "Ana se puso nerviosa."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Мы обрадовались.",
+          "uk": "Переклади: Ми зраділи.",
+          "en": "Translate: We became happy.",
+          "es": "Cambio de estado: nosotros / ponerse contentos."
+        },
+        "type": "translation",
+        "options": [
+          "Nos pusimos contentos.",
+          "Me puse contentos.",
+          "Se puso contentos."
+        ],
+        "id": "a2-src-18-extension-004",
+        "prompt": {
+          "ru": "Переведи: Мы обрадовались.",
+          "uk": "Переклади: Ми зраділи.",
+          "en": "Translate: We became happy.",
+          "es": "Cambio de estado: nosotros / ponerse contentos."
+        },
+        "tag": "topic",
+        "answer": "Nos pusimos contentos."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я загрустил.",
+          "uk": "Склади: Я засмутився.",
+          "en": "Build: I became sad.",
+          "es": "Ordena: yo / ponerse / triste."
+        },
+        "type": "ordering",
+        "options": [
+          "Me",
+          "puse",
+          "triste."
+        ],
+        "answer": "Me puse triste.",
+        "id": "a2-src-18-extension-005",
+        "prompt": {
+          "ru": "Собери: Я загрустил.",
+          "uk": "Склади: Я засмутився.",
+          "en": "Build: I became sad.",
+          "es": "Ordena: yo / ponerse / triste."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Ана стала терпеливее с годами.",
+          "uk": "Склади: Ана стала терплячішою з роками.",
+          "en": "Build: Ana became more patient over the years.",
+          "es": "Ordena la frase sobre Ana."
+        },
+        "type": "ordering",
+        "options": [
+          "Ana",
+          "se",
+          "volvió",
+          "más",
+          "paciente."
+        ],
+        "answer": "Ana se volvió más paciente.",
+        "id": "a2-src-18-extension-006",
+        "prompt": {
+          "ru": "Собери: Ана стала терпеливее с годами.",
+          "uk": "Склади: Ана стала терплячішою з роками.",
+          "en": "Build: Ana became more patient over the years.",
+          "es": "Ordena la frase sobre Ana."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Ana se puso nerviosa.",
+        "Yo me puse triste.",
+        "Con los años se volvió más paciente."
+      ],
+      "notes": {
+        "ru": [
+          "Ана разволновалась.",
+          "Я загрустил(а).",
+          "С годами он стал терпеливее."
+        ],
+        "uk": [
+          "Ана схвилювалася.",
+          "Я засмутився / засмутилася.",
+          "З роками він став терплячішим."
+        ],
+        "en": [
+          "Ana became nervous.",
+          "I became sad.",
+          "Over the years he became more patient."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-17-santander.webp",
+      "alt": {
+        "ru": "Palacio de la Magdalena, Santander",
+        "uk": "Palacio de la Magdalena, Santander",
+        "en": "Palacio de la Magdalena, Santander",
+        "es": "Palacio de la Magdalena, Santander"
+      },
+      "caption": {
+        "ru": "SANTANDER",
+        "uk": "SANTANDER",
+        "en": "SANTANDER",
+        "es": "SANTANDER"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><div class=\"rule\"><b>Ponerse + состояние</b><p>Изменение эмоции или состояния: часто временное и вызванное конкретной ситуацией. Перед экзаменом: Ana se puso nerviosa — Ана разволновалась. При хорошей новости: se puso contenta — она обрадовалась.</p></div><div class=\"rule\"><b>Volverse + качество</b><p>Изменение характера или качества, воспринимаемое как более устойчивое. Con los años se volvió más paciente — с годами он стал терпеливее. Se volvió desconfiada — она стала недоверчивой.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><div class=\"rule\"><b>Сравни смысл</b><p>Se puso triste — ему стало грустно в конкретный момент. Se volvió más triste — он стал более грустным человеком. Первый пример описывает состояние, второй — изменение характера.</p></div><div class=\"rule\"><b>Как выбрать?</b><p>Спроси себя: речь о состоянии в ситуации или об изменении качества? Это подсказка, а не строгое правило: длительность сама по себе не определяет выбор. Прилагательное согласуется с человеком: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/3</h2><p>Ponerse и volverse помогают говорить об изменениях, но употребляются в разных ситуациях.</p><h3>Формы в Pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><div class=\"rule\"><b>Ponerse + стан</b><p>Зміна емоції чи стану: часто тимчасова й викликана конкретною ситуацією. Ana se puso nerviosa — Ана схвилювалася. Se puso contenta — вона зраділа.</p></div><div class=\"rule\"><b>Volverse + риса</b><p>Зміна характеру або якості, яку сприймають як більш стійку. Con los años se volvió más paciente — з роками він став терплячішим. Se volvió desconfiada — вона стала недовірливою.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><div class=\"rule\"><b>Порівняй зміст</b><p>Se puso triste — йому стало сумно в певний момент. Se volvió más triste — він став сумнішою людиною. Перший приклад описує стан, другий — зміну характеру.</p></div><div class=\"rule\"><b>Як обрати?</b><p>Запитай себе: ідеться про стан у ситуації чи про зміну якості? Це підказка, а не суворе правило: сама тривалість не визначає вибір. Прикметник узгоджується з особою: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/3</h2><p>Ponerse і volverse допомагають говорити про зміни в різних ситуаціях.</p><h3>Форми Pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/3</h2><p>Ponerse and volverse express changes in different contexts.</p><div class=\"rule\"><b>Ponerse + state</b><p>A change of emotion or state, often temporary and caused by a specific situation. Ana se puso nerviosa — Ana became nervous. Se puso contenta — she became happy.</p></div><div class=\"rule\"><b>Volverse + quality</b><p>A change in character or quality viewed as more lasting. Con los años se volvió más paciente — over the years he became more patient. Se volvió desconfiada — she became distrustful.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/3</h2><p>Ponerse and volverse express changes in different contexts.</p><div class=\"rule\"><b>Compare the meaning</b><p>Se puso triste — he became sad at a particular moment. Se volvió más triste — he became a sadder person. The first describes a state; the second, a change in character.</p></div><div class=\"rule\"><b>How to choose</b><p>Ask whether you are describing a state in a situation or a change in a quality. This is a guide, not an absolute rule: duration alone does not decide. The adjective agrees with the person: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/3</h2><p>Ponerse and volverse express changes in different contexts.</p><h3>Pretérito indefinido forms</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><div class=\"rule\"><b>Ponerse + estado</b><p>Expresa un cambio de emoción o estado, a menudo temporal y provocado por una situación concreta. Antes del examen, Ana se puso nerviosa. Al recibir una buena noticia, se puso contenta.</p></div><div class=\"rule\"><b>Volverse + cualidad</b><p>Expresa un cambio de carácter o cualidad que se percibe como más duradero. Con los años se volvió más paciente. Después de varias decepciones, se volvió desconfiada.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><div class=\"rule\"><b>Compara el sentido</b><p>Se puso triste: sintió tristeza en un momento concreto. Se volvió más triste: llegó a ser una persona más triste. El primer ejemplo describe un estado; el segundo, un cambio de carácter.</p></div><div class=\"rule\"><b>¿Cómo elegir?</b><p>Piensa si describes un estado en una situación o un cambio de cualidad. Es una orientación, no una regla absoluta: la duración por sí sola no determina la elección. El adjetivo concuerda con la persona: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><h3>Formas del pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

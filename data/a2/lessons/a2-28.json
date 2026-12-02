@@ -1,0 +1,522 @@
+{
+  "a2-28": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-29",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "В магазине: размер, примерка и обмен",
+        "goal": "Попросить другой размер или цвет и уточнить возможность обмена.",
+        "intro": "В магазине Эльче учимся выбирать одежду и вежливо обращаться к продавцу.",
+        "rules": [
+          [
+            "Размер и цвет",
+            "¿Tiene esta camisa en otra talla? — У вас есть эта рубашка другого размера? ¿La tiene en azul? — Она есть в синем цвете?"
+          ],
+          [
+            "Примерка",
+            "¿Puedo probarme esta chaqueta? — Можно примерить эту куртку? ¿Dónde están los probadores? — Где примерочные?"
+          ],
+          [
+            "Посадка",
+            "Me queda pequeña / grande — она мне мала / велика. Me queda bien — она мне подходит. Для нескольких вещей: Me quedan bien."
+          ],
+          [
+            "Обмен",
+            "¿Puedo cambiarla por otra talla? — Можно обменять её на другой размер? Aquí tiene el recibo — вот чек. Условия обмена зависят от магазина."
+          ],
+          [
+            "В магазине: размер, примерка и обмен",
+            "В магазине Эльче учимся выбирать одежду и вежливо обращаться к продавцу."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "У магазині: розмір, примірка й обмін",
+        "goal": "Попросити інший розмір або колір і дізнатися про обмін.",
+        "intro": "У магазині Ельче вчимося обирати одяг і ввічливо звертатися до продавця.",
+        "rules": [
+          [
+            "Розмір і колір",
+            "¿Tiene esta camisa en otra talla? — У вас є ця сорочка іншого розміру? ¿La tiene en azul? — Вона є в синьому кольорі?"
+          ],
+          [
+            "Примірка",
+            "¿Puedo probarme esta chaqueta? — Можна приміряти цю куртку? ¿Dónde están los probadores? — Де примірочні?"
+          ],
+          [
+            "Як сидить річ",
+            "Me queda pequeña / grande — вона мені замала / завелика. Me queda bien — вона мені пасує. Для кількох речей: Me quedan bien."
+          ],
+          [
+            "Обмін",
+            "¿Puedo cambiarla por otra talla? — Можна обміняти її на інший розмір? Aquí tiene el recibo — ось чек. Умови обміну залежать від магазину."
+          ],
+          [
+            "У магазині: розмір, примірка й обмін",
+            "У магазині Ельче вчимося обирати одяг і ввічливо звертатися до продавця."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "At the shop: size, fitting and exchange",
+        "goal": "Ask for a different size or colour and enquire about an exchange.",
+        "intro": "In an Elche shop, practise choosing clothes and speaking politely to an assistant.",
+        "rules": [
+          [
+            "Size and colour",
+            "¿Tiene esta camisa en otra talla? — Do you have this shirt in another size? ¿La tiene en azul? — Do you have it in blue?"
+          ],
+          [
+            "Trying on",
+            "¿Puedo probarme esta chaqueta? — May I try on this jacket? ¿Dónde están los probadores? — Where are the fitting rooms?"
+          ],
+          [
+            "Fit",
+            "Me queda pequeña / grande — it is too small / large for me. Me queda bien — it fits me well. For several items: Me quedan bien."
+          ],
+          [
+            "Exchanging",
+            "¿Puedo cambiarla por otra talla? — Can I exchange it for another size? Aquí tiene el recibo — here is the receipt. Exchange conditions depend on the shop."
+          ],
+          [
+            "At the shop: size, fitting and exchange",
+            "In an Elche shop, practise choosing clothes and speaking politely to an assistant."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "En la tienda: talla, prueba y cambio",
+        "goal": "Pedir otra talla o color y preguntar si es posible cambiar una prenda.",
+        "intro": "En una tienda de Elche, aprendemos a elegir ropa y a dirigirnos al dependiente con cortesía.",
+        "rules": [
+          [
+            "Talla y color",
+            "¿Tiene esta camisa en otra talla? ¿La tiene en azul?"
+          ],
+          [
+            "Probarse una prenda",
+            "¿Puedo probarme esta chaqueta? ¿Dónde están los probadores?"
+          ],
+          [
+            "Cómo queda",
+            "Me queda pequeña / grande. Me queda bien. Con varias prendas: Me quedan bien."
+          ],
+          [
+            "Cambio",
+            "¿Puedo cambiarla por otra talla? Aquí tiene el recibo. Las condiciones de cambio dependen de la tienda."
+          ],
+          [
+            "En la tienda: talla, prueba y cambio",
+            "En una tienda de Elche, aprendemos a elegir ropa y a dirigirnos al dependiente con cortesía."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "¿Tiene esta camisa en otra talla?",
+        "translations": {
+          "ru": "У вас есть эта рубашка другого размера?",
+          "uk": "У вас є ця сорочка іншого розміру?",
+          "en": "Do you have this shirt in another size?",
+          "es": "Pregunta por la talla."
+        }
+      },
+      {
+        "word": "¿Puedo probarme esta chaqueta?",
+        "translations": {
+          "ru": "Можно примерить эту куртку?",
+          "uk": "Можна приміряти цю куртку?",
+          "en": "May I try on this jacket?",
+          "es": "Petición para probar una prenda."
+        }
+      },
+      {
+        "word": "Me queda pequeña.",
+        "translations": {
+          "ru": "Она мне мала.",
+          "uk": "Вона мені замала.",
+          "en": "It is too small for me.",
+          "es": "La talla es demasiado pequeña."
+        }
+      },
+      {
+        "word": "¿Puedo cambiarla por otra talla?",
+        "translations": {
+          "ru": "Можно обменять её на другой размер?",
+          "uk": "Можна обміняти її на інший розмір?",
+          "en": "Can I exchange it for another size?",
+          "es": "Pregunta sobre un cambio."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "¿Tiene esta camisa en otra ___? — У вас есть эта рубашка другого размера?",
+          "uk": "¿Tiene esta camisa en otra ___? — У вас є ця сорочка іншого розміру?",
+          "en": "¿Tiene esta camisa en otra ___? — Do you have this shirt in another size?",
+          "es": "¿Tiene esta camisa en otra ___?"
+        },
+        "answer": "talla",
+        "options": [
+          "talla",
+          "calle",
+          "mesa"
+        ],
+        "id": "a2-27-70e155745d37",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Dónde están los ___? — Где примерочные?",
+          "uk": "¿Dónde están los ___? — Де примірочні?",
+          "en": "¿Dónde están los ___? — Where are the fitting rooms?",
+          "es": "¿Dónde están los ___?"
+        },
+        "answer": "probadores",
+        "options": [
+          "probadores",
+          "tenedores",
+          "aviones"
+        ],
+        "id": "a2-27-3e0e108aa6a5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puedo ___ esta chaqueta? — Можно примерить эту куртку?",
+          "uk": "¿Puedo ___ esta chaqueta? — Можна приміряти цю куртку?",
+          "en": "¿Puedo ___ esta chaqueta? — May I try on this jacket?",
+          "es": "¿Puedo ___ esta chaqueta?"
+        },
+        "answer": "probarme",
+        "options": [
+          "probarme",
+          "dormirme",
+          "llover"
+        ],
+        "id": "a2-27-ae59ec14bd05",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta camisa me ___ pequeña. — Эта рубашка мне мала.",
+          "uk": "Esta camisa me ___ pequeña. — Ця сорочка мені замала.",
+          "en": "Esta camisa me ___ pequeña. — This shirt is too small for me.",
+          "es": "Esta camisa me ___ pequeña."
+        },
+        "answer": "queda",
+        "options": [
+          "queda",
+          "quedan",
+          "quedo"
+        ],
+        "id": "a2-27-eb0ceffe2186",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Estos zapatos me ___ bien. — Эти туфли мне подходят.",
+          "uk": "Estos zapatos me ___ bien. — Ці туфлі мені пасують.",
+          "en": "Estos zapatos me ___ bien. — These shoes fit me well.",
+          "es": "Estos zapatos me ___ bien."
+        },
+        "answer": "quedan",
+        "options": [
+          "quedan",
+          "queda",
+          "quedamos"
+        ],
+        "id": "a2-27-b432e4a41927",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿La tiene ___ azul? — Она есть в синем цвете?",
+          "uk": "¿La tiene ___ azul? — Вона є в синьому кольорі?",
+          "en": "¿La tiene ___ azul? — Do you have it in blue?",
+          "es": "¿La tiene ___ azul?"
+        },
+        "answer": "en",
+        "options": [
+          "en",
+          "de",
+          "con"
+        ],
+        "id": "a2-27-ee7c7441c529",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puedo cambiarla ___ otra talla? — Можно обменять её на другой размер?",
+          "uk": "¿Puedo cambiarla ___ otra talla? — Можна обміняти її на інший розмір?",
+          "en": "¿Puedo cambiarla ___ otra talla? — Can I exchange it for another size?",
+          "es": "¿Puedo cambiarla ___ otra talla?"
+        },
+        "answer": "por",
+        "options": [
+          "por",
+          "en",
+          "con"
+        ],
+        "id": "a2-27-b7d7b1b5cfdb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Aquí tiene el ___. — Вот чек.",
+          "uk": "Aquí tiene el ___. — Ось чек.",
+          "en": "Aquí tiene el ___. — Here is the receipt.",
+          "es": "Aquí tiene el ___."
+        },
+        "answer": "recibo",
+        "options": [
+          "recibo",
+          "probador",
+          "color"
+        ],
+        "id": "a2-27-bf938bd69d8c",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-27-practice-001",
+        "prompt": {
+          "ru": "¿Puedo pagar ___ tarjeta?",
+          "uk": "¿Puedo pagar ___ tarjeta?",
+          "en": "¿Puedo pagar ___ tarjeta?",
+          "es": "¿Puedo pagar ___ tarjeta?"
+        },
+        "answer": "con",
+        "options": [
+          "con",
+          "en",
+          "de"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-27-practice-002",
+        "prompt": {
+          "ru": "La falda me queda grande. ¿Tiene una talla más ___?",
+          "uk": "La falda me queda grande. ¿Tiene una talla más ___?",
+          "en": "La falda me queda grande. ¿Tiene una talla más ___?",
+          "es": "La falda me queda grande. ¿Tiene una talla más ___?"
+        },
+        "answer": "pequeña",
+        "options": [
+          "pequeña",
+          "grande",
+          "cara"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-27-practice-003",
+        "prompt": {
+          "ru": "Quiero devolver esta camiseta. Aquí tiene el ___.",
+          "uk": "Quiero devolver esta camiseta. Aquí tiene el ___.",
+          "en": "Quiero devolver esta camiseta. Aquí tiene el ___.",
+          "es": "Quiero devolver esta camiseta. Aquí tiene el ___."
+        },
+        "answer": "tique",
+        "options": [
+          "tique",
+          "andén",
+          "tenedor"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-27-practice-004",
+        "prompt": {
+          "ru": "Necesito unos zapatos. ¿Dónde está la sección de ___?",
+          "uk": "Necesito unos zapatos. ¿Dónde está la sección de ___?",
+          "en": "Necesito unos zapatos. ¿Dónde está la sección de ___?",
+          "es": "Necesito unos zapatos. ¿Dónde está la sección de ___?"
+        },
+        "answer": "calzado",
+        "options": [
+          "calzado",
+          "pescado",
+          "fruta"
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Где примерочные?",
+          "uk": "Переклади: Де примірочні?",
+          "en": "Translate: Where are the fitting rooms?",
+          "es": "Pregunta dónde probarse una prenda."
+        },
+        "type": "translation",
+        "options": [
+          "¿Dónde están los probadores?",
+          "¿Dónde está la talla?",
+          "¿Dónde están las camisas?"
+        ],
+        "id": "a2-src-27-extension-001",
+        "prompt": {
+          "ru": "Переведи: Где примерочные?",
+          "uk": "Переклади: Де примірочні?",
+          "en": "Translate: Where are the fitting rooms?",
+          "es": "Pregunta dónde probarse una prenda."
+        },
+        "tag": "topic",
+        "answer": "¿Dónde están los probadores?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Эта куртка мне велика.",
+          "uk": "Переклади: Ця куртка мені завелика.",
+          "en": "Translate: This jacket is too big for me.",
+          "es": "Indica que la chaqueta es demasiado grande."
+        },
+        "type": "translation",
+        "options": [
+          "Esta chaqueta me queda grande.",
+          "Esta chaqueta me quedan grande.",
+          "Esta chaqueta me queda pequeña."
+        ],
+        "id": "a2-src-27-extension-002",
+        "prompt": {
+          "ru": "Переведи: Эта куртка мне велика.",
+          "uk": "Переклади: Ця куртка мені завелика.",
+          "en": "Translate: This jacket is too big for me.",
+          "es": "Indica que la chaqueta es demasiado grande."
+        },
+        "tag": "topic",
+        "answer": "Esta chaqueta me queda grande."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Estos zapatos me queda bien. — Эти туфли мне подходят.",
+          "uk": "Виправ: Estos zapatos me queda bien. — Ці туфлі мені пасують.",
+          "en": "Correct: Estos zapatos me queda bien. — These shoes fit me.",
+          "es": "Corrige: Estos zapatos me queda bien."
+        },
+        "type": "correction",
+        "options": [
+          "Estos zapatos me quedan bien.",
+          "Estos zapatos me queda bien.",
+          "Estos zapatos me quedo bien."
+        ],
+        "id": "a2-src-27-extension-003",
+        "prompt": {
+          "ru": "Исправь: Estos zapatos me queda bien. — Эти туфли мне подходят.",
+          "uk": "Виправ: Estos zapatos me queda bien. — Ці туфлі мені пасують.",
+          "en": "Correct: Estos zapatos me queda bien. — These shoes fit me.",
+          "es": "Corrige: Estos zapatos me queda bien."
+        },
+        "tag": "topic",
+        "answer": "Estos zapatos me quedan bien."
+      },
+      {
+        "q": {
+          "ru": "Собери: Можно примерить эту куртку?",
+          "uk": "Склади: Можна приміряти цю куртку?",
+          "en": "Build: May I try on this jacket?",
+          "es": "Ordena una pregunta para probarse la chaqueta."
+        },
+        "type": "ordering",
+        "options": [
+          "¿Puedo",
+          "probarme",
+          "esta",
+          "chaqueta?"
+        ],
+        "answer": "¿Puedo probarme esta chaqueta?",
+        "id": "a2-src-27-extension-004",
+        "prompt": {
+          "ru": "Собери: Можно примерить эту куртку?",
+          "uk": "Склади: Можна приміряти цю куртку?",
+          "en": "Build: May I try on this jacket?",
+          "es": "Ordena una pregunta para probarse la chaqueta."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "¿Tiene esta camisa en otra talla?",
+        "¿Puedo probarme esta chaqueta?",
+        "Me queda pequeña."
+      ],
+      "notes": {
+        "ru": [
+          "У вас есть эта рубашка другого размера?",
+          "Можно примерить эту куртку?",
+          "Она мне мала."
+        ],
+        "uk": [
+          "У вас є ця сорочка іншого розміру?",
+          "Можна приміряти цю куртку?",
+          "Вона мені замала."
+        ],
+        "en": [
+          "Do you have this shirt in another size?",
+          "May I try on this jacket?",
+          "It is too small for me."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-27-elche.webp",
+      "alt": {
+        "ru": "Elche y Basílica de Santa María",
+        "uk": "Elche y Basílica de Santa María",
+        "en": "Elche y Basílica de Santa María",
+        "es": "Elche y Basílica de Santa María"
+      },
+      "caption": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>В магазине Эльче учимся выбирать одежду и вежливо обращаться к продавцу.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Размер и цвет</b><p>¿Tiene esta camisa en otra talla? — У вас есть эта рубашка другого размера? ¿La tiene en azul? — Она есть в синем цвете?</p></div><div class=\"rule\"><b>Примерка</b><p>¿Puedo probarme esta chaqueta? — Можно примерить эту куртку? ¿Dónde están los probadores? — Где примерочные?</p></div><div class=\"rule\"><b>Посадка</b><p>Me queda pequeña / grande — она мне мала / велика. Me queda bien — она мне подходит. Для нескольких вещей: Me quedan bien.</p></div><div class=\"rule\"><b>Обмен</b><p>¿Puedo cambiarla por otra talla? — Можно обменять её на другой размер? Aquí tiene el recibo — вот чек. Условия обмена зависят от магазина.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>У магазині Ельче вчимося обирати одяг і ввічливо звертатися до продавця.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Розмір і колір</b><p>¿Tiene esta camisa en otra talla? — У вас є ця сорочка іншого розміру? ¿La tiene en azul? — Вона є в синьому кольорі?</p></div><div class=\"rule\"><b>Примірка</b><p>¿Puedo probarme esta chaqueta? — Можна приміряти цю куртку? ¿Dónde están los probadores? — Де примірочні?</p></div><div class=\"rule\"><b>Як сидить річ</b><p>Me queda pequeña / grande — вона мені замала / завелика. Me queda bien — вона мені пасує. Для кількох речей: Me quedan bien.</p></div><div class=\"rule\"><b>Обмін</b><p>¿Puedo cambiarla por otra talla? — Можна обміняти її на інший розмір? Aquí tiene el recibo — ось чек. Умови обміну залежать від магазину.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>In an Elche shop, practise choosing clothes and speaking politely to an assistant.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Size and colour</b><p>¿Tiene esta camisa en otra talla? — Do you have this shirt in another size? ¿La tiene en azul? — Do you have it in blue?</p></div><div class=\"rule\"><b>Trying on</b><p>¿Puedo probarme esta chaqueta? — May I try on this jacket? ¿Dónde están los probadores? — Where are the fitting rooms?</p></div><div class=\"rule\"><b>Fit</b><p>Me queda pequeña / grande — it is too small / large for me. Me queda bien — it fits me well. For several items: Me quedan bien.</p></div><div class=\"rule\"><b>Exchanging</b><p>¿Puedo cambiarla por otra talla? — Can I exchange it for another size? Aquí tiene el recibo — here is the receipt. Exchange conditions depend on the shop.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>En una tienda de Elche, aprendemos a elegir ropa y a dirigirnos al dependiente con cortesía.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Talla y color</b><p>¿Tiene esta camisa en otra talla? ¿La tiene en azul?</p></div><div class=\"rule\"><b>Probarse una prenda</b><p>¿Puedo probarme esta chaqueta? ¿Dónde están los probadores?</p></div><div class=\"rule\"><b>Cómo queda</b><p>Me queda pequeña / grande. Me queda bien. Con varias prendas: Me quedan bien.</p></div><div class=\"rule\"><b>Cambio</b><p>¿Puedo cambiarla por otra talla? Aquí tiene el recibo. Las condiciones de cambio dependen de la tienda.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

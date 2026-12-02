@@ -1,0 +1,514 @@
+{
+  "a2-29": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-30",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "В кафе: заказ и уточнения",
+        "goal": "Заказать блюдо и уточнить его состав.",
+        "intro": "Заказать блюдо и уточнить его состав.",
+        "rules": [
+          [
+            "Заказ",
+            "Póngame una sopa, por favor. — Мне суп, пожалуйста. ¿Me puede traer la carta? — Можно меню?"
+          ],
+          [
+            "Уточнение",
+            "¿Qué lleva la ensalada? — Что входит в салат? ¿Lleva queso? — В ней есть сыр?"
+          ],
+          [
+            "Изменение заказа",
+            "Para mí, sin cebolla, por favor. — Мне без лука, пожалуйста. ¿Puede ser sin leche? — Можно без молока?"
+          ],
+          [
+            "Оплата",
+            "La cuenta, por favor. — Счёт, пожалуйста. ¿Puedo pagar con tarjeta? — Можно оплатить картой?"
+          ],
+          [
+            "В кафе: заказ и уточнения",
+            "Заказать блюдо и уточнить его состав."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "У кафе: замовлення й уточнення",
+        "goal": "Замовити страву й уточнити її склад.",
+        "intro": "Замовити страву й уточнити її склад.",
+        "rules": [
+          [
+            "Замовлення",
+            "Póngame una sopa, por favor. — Мені суп, будь ласка. ¿Me puede traer la carta? — Можна меню?"
+          ],
+          [
+            "Уточнення",
+            "¿Qué lleva la ensalada? — Що входить до салату? ¿Lleva queso? — У ньому є сир?"
+          ],
+          [
+            "Зміна замовлення",
+            "Para mí, sin cebolla, por favor. — Мені без цибулі, будь ласка. ¿Puede ser sin leche? — Можна без молока?"
+          ],
+          [
+            "Оплата",
+            "La cuenta, por favor. — Рахунок, будь ласка. ¿Puedo pagar con tarjeta? — Можна оплатити карткою?"
+          ],
+          [
+            "У кафе: замовлення й уточнення",
+            "Замовити страву й уточнити її склад."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "At a café: ordering and clarifying",
+        "goal": "Order a dish and ask about its ingredients.",
+        "intro": "Order a dish and ask about its ingredients.",
+        "rules": [
+          [
+            "Ordering",
+            "Póngame una sopa, por favor. — A soup for me, please. ¿Me puede traer la carta? — May I have the menu?"
+          ],
+          [
+            "Asking about ingredients",
+            "¿Qué lleva la ensalada? — What is in the salad? ¿Lleva queso? — Does it contain cheese?"
+          ],
+          [
+            "Changing an order",
+            "Para mí, sin cebolla, por favor. — No onion for me, please. ¿Puede ser sin leche? — Can it be without milk?"
+          ],
+          [
+            "Paying",
+            "La cuenta, por favor. — The bill, please. ¿Puedo pagar con tarjeta? — Can I pay by card?"
+          ],
+          [
+            "At a café: ordering and clarifying",
+            "Order a dish and ask about its ingredients."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "En la cafetería: pedir y aclarar",
+        "goal": "Pedir un plato y preguntar por sus ingredientes.",
+        "intro": "Pedir un plato y preguntar por sus ingredientes.",
+        "rules": [
+          [
+            "Pedir",
+            "Póngame una sopa, por favor. ¿Me puede traer la carta?"
+          ],
+          [
+            "Ingredientes",
+            "¿Qué lleva la ensalada? ¿Lleva queso?"
+          ],
+          [
+            "Cambiar el pedido",
+            "Para mí, sin cebolla, por favor. ¿Puede ser sin leche?"
+          ],
+          [
+            "Pagar",
+            "La cuenta, por favor. ¿Puedo pagar con tarjeta?"
+          ],
+          [
+            "En la cafetería: pedir y aclarar",
+            "Pedir un plato y preguntar por sus ingredientes."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "¿Qué lleva la ensalada?",
+        "translations": {
+          "ru": "Что входит в салат?",
+          "uk": "Що входить до салату?",
+          "en": "What is in the salad?",
+          "es": "Pregunta por los ingredientes."
+        }
+      },
+      {
+        "word": "Para mí, sin cebolla, por favor.",
+        "translations": {
+          "ru": "Мне без лука, пожалуйста.",
+          "uk": "Мені без цибулі, будь ласка.",
+          "en": "No onion for me, please.",
+          "es": "Pide un cambio."
+        }
+      },
+      {
+        "word": "¿Puedo pagar con tarjeta?",
+        "translations": {
+          "ru": "Можно оплатить картой?",
+          "uk": "Можна оплатити карткою?",
+          "en": "Can I pay by card?",
+          "es": "Pregunta por el pago."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "¿Qué ___ la ensalada? — Что входит в салат?",
+          "uk": "¿Qué ___ la ensalada? — Що входить до салату?",
+          "en": "¿Qué ___ la ensalada? — What is in the salad?",
+          "es": "¿Qué ___ la ensalada?"
+        },
+        "answer": "lleva",
+        "options": [
+          "lleva",
+          "llevan",
+          "llevo"
+        ],
+        "id": "a2-28-4059047af241",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Para mí, ___ cebolla, por favor. — Мне без лука, пожалуйста.",
+          "uk": "Para mí, ___ cebolla, por favor. — Мені без цибулі, будь ласка.",
+          "en": "Para mí, ___ cebolla, por favor. — No onion for me, please.",
+          "es": "Para mí, ___ cebolla, por favor."
+        },
+        "answer": "sin",
+        "options": [
+          "sin",
+          "con",
+          "desde"
+        ],
+        "id": "a2-28-6bdf7ec903bc",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La ___, por favor. (pagar) — Счёт, пожалуйста.",
+          "uk": "La ___, por favor. (pagar) — Рахунок, будь ласка.",
+          "en": "La ___, por favor. (pagar) — The bill, please.",
+          "es": "La ___, por favor. (pagar)"
+        },
+        "answer": "cuenta",
+        "options": [
+          "cuenta",
+          "carta",
+          "talla"
+        ],
+        "id": "a2-28-f5bae78ab385",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puedo pagar ___ tarjeta? — Можно оплатить картой?",
+          "uk": "¿Puedo pagar ___ tarjeta? — Можна оплатити карткою?",
+          "en": "¿Puedo pagar ___ tarjeta? — Can I pay by card?",
+          "es": "¿Puedo pagar ___ tarjeta?"
+        },
+        "answer": "con",
+        "options": [
+          "con",
+          "en",
+          "de"
+        ],
+        "id": "a2-28-5fc7ef409778",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Me puede traer la ___? (menú) — Можно меню?",
+          "uk": "¿Me puede traer la ___? (menú) — Можна меню?",
+          "en": "¿Me puede traer la ___? (menú) — May I have the menu?",
+          "es": "¿Me puede traer la ___? (menú)"
+        },
+        "answer": "carta",
+        "options": [
+          "carta",
+          "cuenta",
+          "maleta"
+        ],
+        "id": "a2-28-03476198113d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Un ___, por favor. — Воду без газа, пожалуйста.",
+          "uk": "Un ___, por favor. — Воду без газу, будь ласка.",
+          "en": "Un ___, por favor. — Still water, please.",
+          "es": "Pide agua sin burbujas: Un ___, por favor."
+        },
+        "answer": "agua sin gas",
+        "options": [
+          "agua sin gas",
+          "agua con gas",
+          "vino tinto"
+        ],
+        "id": "a2-28-a4df65931c3a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tráigame una copa de vino ___, por favor. — Принесите мне бокал белого вина, пожалуйста.",
+          "uk": "Tráigame una copa de vino ___, por favor. — Принесіть мені келих білого вина, будь ласка.",
+          "en": "Tráigame una copa de vino ___, por favor. — Please bring me a glass of white wine.",
+          "es": "Pide una copa de vino blanco: Tráigame una copa de vino ___, por favor."
+        },
+        "answer": "blanco",
+        "options": [
+          "blanco",
+          "tinto",
+          "negro"
+        ],
+        "id": "a2-28-bfa371e24b1e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Qué tienen de ___? — Что у вас есть на десерт?",
+          "uk": "¿Qué tienen de ___? — Що у вас є на десерт?",
+          "en": "¿Qué tienen de ___? — What do you have for dessert?",
+          "es": "Pregunta por los dulces: ¿Qué tienen de ___?"
+        },
+        "answer": "postre",
+        "options": [
+          "postre",
+          "bebida",
+          "primero"
+        ],
+        "id": "a2-28-b61ac3c01975",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Podemos sentarnos en la ___? — Можно нам сесть на террасе?",
+          "uk": "¿Podemos sentarnos en la ___? — Чи можемо ми сісти на терасі?",
+          "en": "¿Podemos sentarnos en la ___? — Can we sit on the terrace?",
+          "es": "Pregunta si podéis sentaros fuera: ¿Podemos sentarnos en la ___?"
+        },
+        "answer": "terraza",
+        "options": [
+          "terraza",
+          "cocina",
+          "cuenta"
+        ],
+        "id": "a2-28-70f58e8ab4f3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Me trae la ___, por favor? — Принесите мне счёт, пожалуйста.",
+          "uk": "¿Me trae la ___, por favor? — Принесіть мені рахунок, будь ласка.",
+          "en": "¿Me trae la ___, por favor? — Could you bring me the bill, please?",
+          "es": "Pide el documento para pagar: ¿Me trae la ___, por favor?"
+        },
+        "answer": "cuenta",
+        "options": [
+          "cuenta",
+          "carta",
+          "sopa"
+        ],
+        "id": "a2-28-139705e46886",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-28-practice-001",
+        "prompt": {
+          "ru": "Soy alérgica a los frutos secos. ¿El pastel ___ nueces?",
+          "uk": "Soy alérgica a los frutos secos. ¿El pastel ___ nueces?",
+          "en": "Soy alérgica a los frutos secos. ¿El pastel ___ nueces?",
+          "es": "Soy alérgica a los frutos secos. ¿El pastel ___ nueces?"
+        },
+        "answer": "lleva",
+        "options": [
+          "lleva",
+          "cuesta",
+          "cierra"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-28-practice-002",
+        "prompt": {
+          "ru": "Para beber, un vaso de agua ___ gas, por favor.",
+          "uk": "Para beber, un vaso de agua ___ gas, por favor.",
+          "en": "Para beber, un vaso de agua ___ gas, por favor.",
+          "es": "Para beber, un vaso de agua ___ gas, por favor."
+        },
+        "answer": "sin",
+        "options": [
+          "sin",
+          "por",
+          "desde"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-28-practice-003",
+        "prompt": {
+          "ru": "¿Nos puede traer la ___? Queremos pagar.",
+          "uk": "¿Nos puede traer la ___? Queremos pagar.",
+          "en": "¿Nos puede traer la ___? Queremos pagar.",
+          "es": "¿Nos puede traer la ___? Queremos pagar."
+        },
+        "answer": "cuenta",
+        "options": [
+          "cuenta",
+          "talla",
+          "maleta"
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Можно оплатить картой?",
+          "uk": "Склади: Можна оплатити карткою?",
+          "en": "Build: Can I pay by card?",
+          "es": "Ordena las palabras."
+        },
+        "type": "ordering",
+        "options": [
+          "¿Puedo",
+          "pagar",
+          "con",
+          "tarjeta?"
+        ],
+        "answer": "¿Puedo pagar con tarjeta?",
+        "id": "a2-src-28-extension-001",
+        "prompt": {
+          "ru": "Собери: Можно оплатить картой?",
+          "uk": "Склади: Можна оплатити карткою?",
+          "en": "Build: Can I pay by card?",
+          "es": "Ordena las palabras."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: La cuento, por favor.",
+          "uk": "Виправ помилку: La cuento, por favor.",
+          "en": "Correct the mistake: La cuento, por favor.",
+          "es": "Corrige el error: La cuento, por favor."
+        },
+        "type": "correction",
+        "options": [
+          "La cuenta, por favor.",
+          "La cuento, por favor.",
+          "La cuentas, por favor."
+        ],
+        "id": "a2-src-28-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: La cuento, por favor.",
+          "uk": "Виправ помилку: La cuento, por favor.",
+          "en": "Correct the mistake: La cuento, por favor.",
+          "es": "Corrige el error: La cuento, por favor."
+        },
+        "tag": "topic",
+        "answer": "La cuenta, por favor."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Можно оплатить картой?",
+          "uk": "Переклади: Можна оплатити карткою?",
+          "en": "Translate: Can I pay by card?",
+          "es": "Elige la frase correcta."
+        },
+        "type": "translation",
+        "options": [
+          "¿Puedo pagar con tarjeta?",
+          "¿Dónde está la estación?",
+          "¿Puedo pagar mañana?"
+        ],
+        "id": "a2-src-28-extension-003",
+        "prompt": {
+          "ru": "Переведи: Можно оплатить картой?",
+          "uk": "Переклади: Можна оплатити карткою?",
+          "en": "Translate: Can I pay by card?",
+          "es": "Elige la frase correcta."
+        },
+        "tag": "topic",
+        "answer": "¿Puedo pagar con tarjeta?"
+      }
+    ],
+    "listening": {
+      "words": [
+        "¿Qué lleva la ensalada?",
+        "Para mí, sin cebolla, por favor.",
+        "¿Puedo pagar con tarjeta?"
+      ],
+      "notes": {
+        "ru": [
+          "Что входит в салат?",
+          "Мне без лука, пожалуйста.",
+          "Можно оплатить картой?"
+        ],
+        "uk": [
+          "Що входить до салату?",
+          "Мені без цибулі, будь ласка.",
+          "Можна оплатити карткою?"
+        ],
+        "en": [
+          "What is in the salad?",
+          "No onion for me, please.",
+          "Can I pay by card?"
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-16-salamanca.webp",
+      "alt": {
+        "ru": "Plaza Mayor de Salamanca",
+        "uk": "Plaza Mayor de Salamanca",
+        "en": "Plaza Mayor de Salamanca",
+        "es": "Plaza Mayor de Salamanca"
+      },
+      "caption": {
+        "ru": "SALAMANCA",
+        "uk": "SALAMANCA",
+        "en": "SALAMANCA",
+        "es": "SALAMANCA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Полезные фразы в кафе · 1/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Заказ</b><p>Póngame una sopa, por favor. — Мне суп, пожалуйста. ¿Me puede traer la carta? — Можно меню?</p></div><div class=\"rule\"><b>Уточнение</b><p>¿Qué lleva la ensalada? — Что входит в салат? ¿Lleva queso? — В ней есть сыр?</p></div></div><div role=\"img\" aria-label=\"Посетитель читает меню\" class=\"cafe-scene cafe-menu\"></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Полезные фразы в кафе · 2/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Изменение заказа</b><p>Para mí, sin cebolla, por favor. — Мне без лука, пожалуйста. ¿Puede ser sin leche? — Можно без молока?</p></div><div class=\"rule\"><b>Оплата</b><p>La cuenta, por favor. — Счёт, пожалуйста. ¿Puedo pagar con tarjeta? — Можно оплатить картой?</p></div></div><div role=\"img\" aria-label=\"Оплата банковской картой в кафе\" class=\"cafe-scene cafe-payment\"></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Полезные фразы в кафе · 3/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><p><b>Un agua sin gas, por favor.</b> — Воду без газа, пожалуйста.</p><p><b>Tráigame una copa de vino blanco, por favor.</b> — Принесите мне бокал белого вина, пожалуйста.</p><p><b>¿Qué tienen de postre?</b> — Что у вас есть на десерт?</p><p><b>¿Podemos sentarnos en la terraza?</b> — Можно нам сесть на террасе?</p><p><b>¿Me trae la cuenta, por favor?</b> — Принесите мне счёт, пожалуйста.</p></div><img src=\"assets/cafe-salamanca.webp\" alt=\"Полезные фразы в кафе\" class=\"cafe-illustration\"></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Корисні фрази в кафе · 1/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Замовлення</b><p>Póngame una sopa, por favor. — Мені суп, будь ласка. ¿Me puede traer la carta? — Можна меню?</p></div><div class=\"rule\"><b>Уточнення</b><p>¿Qué lleva la ensalada? — Що входить до салату? ¿Lleva queso? — У ньому є сир?</p></div></div><div role=\"img\" aria-label=\"Відвідувач читає меню\" class=\"cafe-scene cafe-menu\"></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Корисні фрази в кафе · 2/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Зміна замовлення</b><p>Para mí, sin cebolla, por favor. — Мені без цибулі, будь ласка. ¿Puede ser sin leche? — Можна без молока?</p></div><div class=\"rule\"><b>Оплата</b><p>La cuenta, por favor. — Рахунок, будь ласка. ¿Puedo pagar con tarjeta? — Можна оплатити карткою?</p></div></div><div role=\"img\" aria-label=\"Оплата банківською карткою в кафе\" class=\"cafe-scene cafe-payment\"></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Корисні фрази в кафе · 3/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><p><b>Un agua sin gas, por favor.</b> — Воду без газу, будь ласка.</p><p><b>Tráigame una copa de vino blanco, por favor.</b> — Принесіть мені келих білого вина, будь ласка.</p><p><b>¿Qué tienen de postre?</b> — Що у вас є на десерт?</p><p><b>¿Podemos sentarnos en la terraza?</b> — Чи можемо ми сісти на терасі?</p><p><b>¿Me trae la cuenta, por favor?</b> — Принесіть мені рахунок, будь ласка.</p></div><img src=\"assets/cafe-salamanca.webp\" alt=\"Корисні фрази в кафе\" class=\"cafe-illustration\"></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>Useful café phrases · 1/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Ordering</b><p>Póngame una sopa, por favor. — A soup for me, please. ¿Me puede traer la carta? — May I have the menu?</p></div><div class=\"rule\"><b>Asking about ingredients</b><p>¿Qué lleva la ensalada? — What is in the salad? ¿Lleva queso? — Does it contain cheese?</p></div></div><div role=\"img\" aria-label=\"A customer reads the menu\" class=\"cafe-scene cafe-menu\"></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>Useful café phrases · 2/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Changing an order</b><p>Para mí, sin cebolla, por favor. — No onion for me, please. ¿Puede ser sin leche? — Can it be without milk?</p></div><div class=\"rule\"><b>Paying</b><p>La cuenta, por favor. — The bill, please. ¿Puedo pagar con tarjeta? — Can I pay by card?</p></div></div><div role=\"img\" aria-label=\"Paying by card at a café\" class=\"cafe-scene cafe-payment\"></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>Useful café phrases · 3/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><p><b>Un agua sin gas, por favor.</b> — Still water, please.</p><p><b>Tráigame una copa de vino blanco, por favor.</b> — Please bring me a glass of white wine.</p><p><b>¿Qué tienen de postre?</b> — What do you have for dessert?</p><p><b>¿Podemos sentarnos en la terraza?</b> — Can we sit on the terrace?</p><p><b>¿Me trae la cuenta, por favor?</b> — Could you bring me the bill, please?</p></div><img src=\"assets/cafe-salamanca.webp\" alt=\"Useful café phrases\" class=\"cafe-illustration\"></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Frases útiles en la cafetería · 1/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Pedir</b><p>Póngame una sopa, por favor. ¿Me puede traer la carta?</p></div><div class=\"rule\"><b>Ingredientes</b><p>¿Qué lleva la ensalada? ¿Lleva queso?</p></div></div><div role=\"img\" aria-label=\"Una persona lee la carta\" class=\"cafe-scene cafe-menu\"></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Frases útiles en la cafetería · 2/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Cambiar el pedido</b><p>Para mí, sin cebolla, por favor. ¿Puede ser sin leche?</p></div><div class=\"rule\"><b>Pagar</b><p>La cuenta, por favor. ¿Puedo pagar con tarjeta?</p></div></div><div role=\"img\" aria-label=\"Pago con tarjeta en una cafetería\" class=\"cafe-scene cafe-payment\"></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Frases útiles en la cafetería · 3/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><p><b>Un agua sin gas, por favor.</b></p><p><b>Tráigame una copa de vino blanco, por favor.</b></p><p><b>¿Qué tienen de postre?</b></p><p><b>¿Podemos sentarnos en la terraza?</b></p><p><b>¿Me trae la cuenta, por favor?</b></p></div><img src=\"assets/cafe-salamanca.webp\" alt=\"Frases útiles en la cafetería\" class=\"cafe-illustration\"></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

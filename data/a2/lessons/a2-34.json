@@ -1,0 +1,866 @@
+{
+  "a2-34": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Читаем сообщения: время и планы",
+        "goal": "Понимать короткие сообщения и находить важные детали.",
+        "intro": "Прочитай сообщение целиком, затем обрати внимание на время, место и изменения планов.",
+        "rules": [
+          [
+            "Время",
+            "«Quedamos a las seis» — встречаемся в шесть. «Llegaré diez minutos tarde» — я опоздаю на десять минут."
+          ],
+          [
+            "Место",
+            "«Te espero delante de la estación» — я жду тебя перед станцией. «Nos vemos en la plaza» — увидимся на площади."
+          ],
+          [
+            "Изменение планов",
+            "«No puedo ir porque trabajo» — я не могу пойти, потому что работаю. «¿Podemos quedar mañana?» — можем встретиться завтра?"
+          ],
+          [
+            "При чтении",
+            "Ищи в тексте кто, где, когда и почему. В ответе используй информацию из сообщения."
+          ],
+          [
+            "Читаем сообщения: время и планы",
+            "Прочитай сообщение целиком, затем обрати внимание на время, место и изменения планов."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Читаємо повідомлення: час і плани",
+        "goal": "Розуміти короткі повідомлення та знаходити важливі деталі.",
+        "intro": "Прочитай повідомлення повністю, потім зверни увагу на час, місце та зміни планів.",
+        "rules": [
+          [
+            "Час",
+            "«Quedamos a las seis» — зустрічаємося о шостій. «Llegaré diez minutos tarde» — я запізнюся на десять хвилин."
+          ],
+          [
+            "Місце",
+            "«Te espero delante de la estación» — я чекаю на тебе перед станцією. «Nos vemos en la plaza» — побачимося на площі."
+          ],
+          [
+            "Зміна планів",
+            "«No puedo ir porque trabajo» — я не можу піти, бо працюю. «¿Podemos quedar mañana?» — можемо зустрітися завтра?"
+          ],
+          [
+            "Під час читання",
+            "Шукай у тексті хто, де, коли і чому. Відповідай за інформацією з повідомлення."
+          ],
+          [
+            "Читаємо повідомлення: час і плани",
+            "Прочитай повідомлення повністю, потім зверни увагу на час, місце та зміни планів."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Reading messages: time and plans",
+        "goal": "Understand short messages and find important details.",
+        "intro": "Read the whole message, then notice the time, place and any changes to the plans.",
+        "rules": [
+          [
+            "Time",
+            "«Quedamos a las seis» — we are meeting at six. «Llegaré diez minutos tarde» — I will be ten minutes late."
+          ],
+          [
+            "Place",
+            "«Te espero delante de la estación» — I am waiting for you in front of the station. «Nos vemos en la plaza» — see you in the square."
+          ],
+          [
+            "Changes",
+            "«No puedo ir porque trabajo» — I cannot go because I am working. «¿Podemos quedar mañana?» — can we meet tomorrow?"
+          ],
+          [
+            "While reading",
+            "Look for who, where, when and why. Base your answer on the message."
+          ],
+          [
+            "Reading messages: time and plans",
+            "Read the whole message, then notice the time, place and any changes to the plans."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Leemos mensajes: hora y planes",
+        "goal": "Comprender mensajes breves e identificar datos importantes.",
+        "intro": "Lee el mensaje completo y presta atención a la hora, el lugar y los cambios de planes.",
+        "rules": [
+          [
+            "La hora",
+            "«Quedamos a las seis». «Llegaré diez minutos tarde»."
+          ],
+          [
+            "El lugar",
+            "«Te espero delante de la estación». «Nos vemos en la plaza»."
+          ],
+          [
+            "Cambio de planes",
+            "«No puedo ir porque trabajo». «¿Podemos quedar mañana?»."
+          ],
+          [
+            "Al leer",
+            "Busca quién, dónde, cuándo y por qué. Responde con la información del mensaje."
+          ],
+          [
+            "Leemos mensajes: hora y planes",
+            "Lee el mensaje completo y presta atención a la hora, el lugar y los cambios de planes."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Quedamos a las seis en la plaza.",
+        "translations": {
+          "ru": "Встречаемся в шесть на площади.",
+          "uk": "Зустрічаємося о шостій на площі.",
+          "en": "We are meeting at six in the square.",
+          "es": "Hora y lugar."
+        }
+      },
+      {
+        "word": "Llegaré diez minutos tarde.",
+        "translations": {
+          "ru": "Я опоздаю на десять минут.",
+          "uk": "Я запізнюся на десять хвилин.",
+          "en": "I will be ten minutes late.",
+          "es": "Un retraso."
+        }
+      },
+      {
+        "word": "No puedo ir porque trabajo.",
+        "translations": {
+          "ru": "Я не могу пойти, потому что работаю.",
+          "uk": "Я не можу піти, бо працюю.",
+          "en": "I cannot go because I am working.",
+          "es": "Motivo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "«Quedamos a las seis de la tarde en la plaza». ¿A qué hora quedan? — Во сколько встречаются?",
+          "uk": "«Quedamos a las seis de la tarde en la plaza». ¿A qué hora quedan? — О котрій зустрічаються?",
+          "en": "«Quedamos a las seis de la tarde en la plaza». ¿A qué hora quedan? — What time are they meeting?",
+          "es": "«Quedamos a las seis de la tarde en la plaza». ¿A qué hora quedan?"
+        },
+        "answer": "18:00",
+        "options": [
+          "18:00",
+          "17:00",
+          "19:45"
+        ],
+        "id": "a2-33-9008fed0a8aa",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "«Quedamos a las seis de la tarde en la plaza». ¿Dónde quedan? — Где встречаются?",
+          "uk": "«Quedamos a las seis de la tarde en la plaza». ¿Dónde quedan? — Де зустрічаються?",
+          "en": "«Quedamos a las seis de la tarde en la plaza». ¿Dónde quedan? — Where are they meeting?",
+          "es": "«Quedamos a las seis de la tarde en la plaza». ¿Dónde quedan?"
+        },
+        "answer": "En la plaza",
+        "options": [
+          "En la plaza",
+          "En la estación",
+          "En el museo"
+        ],
+        "translations": {
+          "ru": [
+            "На площади",
+            "На вокзале",
+            "В музее"
+          ],
+          "uk": [
+            "На площі",
+            "На вокзалі",
+            "У музеї"
+          ],
+          "en": [
+            "In the square",
+            "At the station",
+            "At the museum"
+          ],
+          "es": [
+            "En el espacio público de la ciudad",
+            "En la estación",
+            "En el museo"
+          ]
+        },
+        "id": "a2-33-e674b6927d22",
+        "tag": "topic",
+        "optionsByLang": {
+          "ru": [
+            "На площади",
+            "На вокзале",
+            "В музее"
+          ],
+          "uk": [
+            "На площі",
+            "На вокзалі",
+            "У музеї"
+          ],
+          "en": [
+            "In the square",
+            "At the station",
+            "At the museum"
+          ],
+          "es": [
+            "En el espacio público de la ciudad",
+            "En la estación",
+            "En el museo"
+          ]
+        },
+        "answers": {
+          "ru": "На площади",
+          "uk": "На площі",
+          "en": "In the square",
+          "es": "En el espacio público de la ciudad"
+        }
+      },
+      {
+        "prompt": {
+          "ru": "«Llegaré diez minutos tarde». ¿Qué pasa? — Что происходит?",
+          "uk": "«Llegaré diez minutos tarde». ¿Qué pasa? — Що відбувається?",
+          "en": "«Llegaré diez minutos tarde». ¿Qué pasa? — What is happening?",
+          "es": "«Llegaré diez minutos tarde». ¿Qué pasa?"
+        },
+        "answer": "Llega diez minutos tarde",
+        "options": [
+          "Llega diez minutos tarde",
+          "Llega diez minutos antes",
+          "No llega"
+        ],
+        "translations": {
+          "ru": [
+            "Опоздает на десять минут",
+            "Придёт на десять минут раньше",
+            "Не придёт"
+          ],
+          "uk": [
+            "Запізниться на десять хвилин",
+            "Прийде на десять хвилин раніше",
+            "Не прийде"
+          ],
+          "en": [
+            "Will arrive ten minutes late",
+            "Will arrive ten minutes early",
+            "Will not arrive"
+          ],
+          "es": [
+            "Llegará con diez minutos de retraso",
+            "Llegará diez minutos antes",
+            "No llegará"
+          ]
+        },
+        "id": "a2-33-3ac2bcaf438f",
+        "tag": "topic",
+        "optionsByLang": {
+          "ru": [
+            "Опоздает на десять минут",
+            "Придёт на десять минут раньше",
+            "Не придёт"
+          ],
+          "uk": [
+            "Запізниться на десять хвилин",
+            "Прийде на десять хвилин раніше",
+            "Не прийде"
+          ],
+          "en": [
+            "Will arrive ten minutes late",
+            "Will arrive ten minutes early",
+            "Will not arrive"
+          ],
+          "es": [
+            "Llegará con diez minutos de retraso",
+            "Llegará diez minutos antes",
+            "No llegará"
+          ]
+        },
+        "answers": {
+          "ru": "Опоздает на десять минут",
+          "uk": "Запізниться на десять хвилин",
+          "en": "Will arrive ten minutes late",
+          "es": "Llegará con diez minutos de retraso"
+        }
+      },
+      {
+        "prompt": {
+          "ru": "«No puedo ir porque trabajo». ¿Por qué no puede ir? — Почему не может пойти?",
+          "uk": "«No puedo ir porque trabajo». ¿Por qué no puede ir? — Чому не може піти?",
+          "en": "«No puedo ir porque trabajo». ¿Por qué no puede ir? — Why can the person not go?",
+          "es": "«No puedo ir porque trabajo». ¿Por qué no puede ir?"
+        },
+        "answer": "Porque trabaja",
+        "options": [
+          "Porque trabaja",
+          "Porque está de vacaciones",
+          "Porque no tiene tren"
+        ],
+        "translations": {
+          "ru": [
+            "Потому что работает",
+            "Потому что в отпуске",
+            "Потому что нет поезда"
+          ],
+          "uk": [
+            "Тому що працює",
+            "Тому що у відпустці",
+            "Тому що немає поїзда"
+          ],
+          "en": [
+            "Because they are working",
+            "Because they are on holiday",
+            "Because there is no train"
+          ],
+          "es": [
+            "Porque tiene que trabajar",
+            "Porque está de vacaciones",
+            "Porque no tiene tren"
+          ]
+        },
+        "id": "a2-33-0c8558ae8687",
+        "tag": "topic",
+        "optionsByLang": {
+          "ru": [
+            "Потому что работает",
+            "Потому что в отпуске",
+            "Потому что нет поезда"
+          ],
+          "uk": [
+            "Тому що працює",
+            "Тому що у відпустці",
+            "Тому що немає поїзда"
+          ],
+          "en": [
+            "Because they are working",
+            "Because they are on holiday",
+            "Because there is no train"
+          ],
+          "es": [
+            "Porque tiene que trabajar",
+            "Porque está de vacaciones",
+            "Porque no tiene tren"
+          ]
+        },
+        "answers": {
+          "ru": "Потому что работает",
+          "uk": "Тому що працює",
+          "en": "Because they are working",
+          "es": "Porque tiene que trabajar"
+        }
+      },
+      {
+        "prompt": {
+          "ru": "«Te espero delante de la estación». ¿Dónde espera? — Где ждёт?",
+          "uk": "«Te espero delante de la estación». ¿Dónde espera? — Де чекає?",
+          "en": "«Te espero delante de la estación». ¿Dónde espera? — Where is the person waiting?",
+          "es": "«Te espero delante de la estación». ¿Dónde espera?"
+        },
+        "answer": "Delante de la estación",
+        "options": [
+          "Delante de la estación",
+          "Detrás de la estación",
+          "En la plaza"
+        ],
+        "translations": {
+          "ru": [
+            "Перед вокзалом",
+            "За вокзалом",
+            "На площади"
+          ],
+          "uk": [
+            "Перед вокзалом",
+            "За вокзалом",
+            "На площі"
+          ],
+          "en": [
+            "In front of the station",
+            "Behind the station",
+            "In the square"
+          ],
+          "es": [
+            "Frente a la estación",
+            "Detrás de la estación",
+            "En la plaza"
+          ]
+        },
+        "id": "a2-33-d0e78627a4f2",
+        "tag": "topic",
+        "optionsByLang": {
+          "ru": [
+            "Перед вокзалом",
+            "За вокзалом",
+            "На площади"
+          ],
+          "uk": [
+            "Перед вокзалом",
+            "За вокзалом",
+            "На площі"
+          ],
+          "en": [
+            "In front of the station",
+            "Behind the station",
+            "In the square"
+          ],
+          "es": [
+            "Frente a la estación",
+            "Detrás de la estación",
+            "En la plaza"
+          ]
+        },
+        "answers": {
+          "ru": "Перед вокзалом",
+          "uk": "Перед вокзалом",
+          "en": "In front of the station",
+          "es": "Frente a la estación"
+        }
+      },
+      {
+        "prompt": {
+          "ru": "«Hoy no puedo. ¿Quedamos mañana?». ¿Qué propone? — Что предлагают?",
+          "uk": "«Hoy no puedo. ¿Quedamos mañana?». ¿Qué propone? — Що пропонують?",
+          "en": "«Hoy no puedo. ¿Quedamos mañana?». ¿Qué propone? — What is proposed?",
+          "es": "«Hoy no puedo. ¿Quedamos mañana?». ¿Qué propone?"
+        },
+        "answer": "Quedar mañana",
+        "options": [
+          "Quedar mañana",
+          "Quedar hoy",
+          "Cancelar sin otra propuesta"
+        ],
+        "translations": {
+          "ru": [
+            "Встретиться завтра",
+            "Встретиться сегодня",
+            "Отменить без другого предложения"
+          ],
+          "uk": [
+            "Зустрітися завтра",
+            "Зустрітися сьогодні",
+            "Скасувати без іншої пропозиції"
+          ],
+          "en": [
+            "Meet tomorrow",
+            "Meet today",
+            "Cancel without another suggestion"
+          ],
+          "es": [
+            "Verse al día siguiente",
+            "Verse hoy",
+            "Cancelar sin proponer otra fecha"
+          ]
+        },
+        "id": "a2-33-61ef3bca0ac6",
+        "tag": "topic",
+        "optionsByLang": {
+          "ru": [
+            "Встретиться завтра",
+            "Встретиться сегодня",
+            "Отменить без другого предложения"
+          ],
+          "uk": [
+            "Зустрітися завтра",
+            "Зустрітися сьогодні",
+            "Скасувати без іншої пропозиції"
+          ],
+          "en": [
+            "Meet tomorrow",
+            "Meet today",
+            "Cancel without another suggestion"
+          ],
+          "es": [
+            "Verse al día siguiente",
+            "Verse hoy",
+            "Cancelar sin proponer otra fecha"
+          ]
+        },
+        "answers": {
+          "ru": "Встретиться завтра",
+          "uk": "Зустрітися завтра",
+          "en": "Meet tomorrow",
+          "es": "Verse al día siguiente"
+        }
+      },
+      {
+        "id": "a2-src-33-practice-001",
+        "prompt": {
+          "ru": "«La reunión empieza a las nueve y media». ¿A qué hora empieza?",
+          "uk": "«La reunión empieza a las nueve y media». ¿A qué hora empieza?",
+          "en": "«La reunión empieza a las nueve y media». ¿A qué hora empieza?",
+          "es": "«La reunión empieza a las nueve y media». ¿A qué hora empieza?"
+        },
+        "answer": "A las 9:30.",
+        "options": [
+          "A las 9:30.",
+          "A las 9:00.",
+          "A las 10:30."
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-33-practice-002",
+        "prompt": {
+          "ru": "«La farmacia está cerrada hoy. Abre mañana». ¿Cuándo abre?",
+          "uk": "«La farmacia está cerrada hoy. Abre mañana». ¿Cuándo abre?",
+          "en": "«La farmacia está cerrada hoy. Abre mañana». ¿Cuándo abre?",
+          "es": "«La farmacia está cerrada hoy. Abre mañana». ¿Cuándo abre?"
+        },
+        "answer": "Mañana.",
+        "options": [
+          "Mañana.",
+          "Hoy.",
+          "Ayer."
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-33-practice-003",
+        "prompt": {
+          "ru": "«El autobús sale a las diez; llega a las once». ¿Cuánto dura el viaje?",
+          "uk": "«El autobús sale a las diez; llega a las once». ¿Cuánto dura el viaje?",
+          "en": "«El autobús sale a las diez; llega a las once». ¿Cuánto dura el viaje?",
+          "es": "«El autobús sale a las diez; llega a las once». ¿Cuánto dura el viaje?"
+        },
+        "answer": "Una hora.",
+        "options": [
+          "Una hora.",
+          "Dos horas.",
+          "Diez horas."
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-33-practice-004",
+        "prompt": {
+          "ru": "«No traigas comida: yo preparo la cena». ¿Qué pide la persona?",
+          "uk": "«No traigas comida: yo preparo la cena». ¿Qué pide la persona?",
+          "en": "«No traigas comida: yo preparo la cena». ¿Qué pide la persona?",
+          "es": "«No traigas comida: yo preparo la cena». ¿Qué pide la persona?"
+        },
+        "answer": "Que no lleves comida.",
+        "options": [
+          "Que no lleves comida.",
+          "Que prepares la cena.",
+          "Que compres comida."
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-33-practice-005",
+        "prompt": {
+          "ru": "«El sábado trabajo. Podemos vernos el domingo». ¿Qué día propone?",
+          "uk": "«El sábado trabajo. Podemos vernos el domingo». ¿Qué día propone?",
+          "en": "«El sábado trabajo. Podemos vernos el domingo». ¿Qué día propone?",
+          "es": "«El sábado trabajo. Podemos vernos el domingo». ¿Qué día propone?"
+        },
+        "answer": "El domingo.",
+        "options": [
+          "El domingo.",
+          "El sábado.",
+          "El viernes."
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-33-practice-006",
+        "prompt": {
+          "ru": "«Estoy en la biblioteca, junto al parque». ¿Dónde está?",
+          "uk": "«Estoy en la biblioteca, junto al parque». ¿Dónde está?",
+          "en": "«Estoy en la biblioteca, junto al parque». ¿Dónde está?",
+          "es": "«Estoy en la biblioteca, junto al parque». ¿Dónde está?"
+        },
+        "answer": "En la biblioteca.",
+        "options": [
+          "En la biblioteca.",
+          "En el parque.",
+          "En casa."
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Выбери перевод: «Llegaré diez minutos tarde».",
+          "uk": "Обери переклад: «Llegaré diez minutos tarde».",
+          "en": "Choose the translation: “Llegaré diez minutos tarde”.",
+          "es": "Elige la frase que significa lo mismo: «Llegaré diez minutos tarde»."
+        },
+        "type": "translation",
+        "options": [
+          "Llegaré diez minutos tarde.",
+          "Llegaré diez minutos antes.",
+          "Quedamos a las diez."
+        ],
+        "translations": {
+          "ru": [
+            "Я опоздаю на десять минут.",
+            "Я приду на десять минут раньше.",
+            "Я приду завтра."
+          ],
+          "uk": [
+            "Я запізнюся на десять хвилин.",
+            "Я прийду на десять хвилин раніше.",
+            "Я прийду завтра."
+          ],
+          "en": [
+            "I will be ten minutes late.",
+            "I will arrive ten minutes early.",
+            "I will arrive tomorrow."
+          ],
+          "es": [
+            "Llegaré con diez minutos de retraso.",
+            "Llegaré diez minutos antes.",
+            "Llegaré mañana."
+          ]
+        },
+        "id": "a2-src-33-extension-001",
+        "prompt": {
+          "ru": "Выбери перевод: «Llegaré diez minutos tarde».",
+          "uk": "Обери переклад: «Llegaré diez minutos tarde».",
+          "en": "Choose the translation: “Llegaré diez minutos tarde”.",
+          "es": "Elige la frase que significa lo mismo: «Llegaré diez minutos tarde»."
+        },
+        "tag": "topic",
+        "answer": "Llegaré diez minutos tarde.",
+        "optionsByLang": {
+          "ru": [
+            "Я опоздаю на десять минут.",
+            "Я приду на десять минут раньше.",
+            "Я приду завтра."
+          ],
+          "uk": [
+            "Я запізнюся на десять хвилин.",
+            "Я прийду на десять хвилин раніше.",
+            "Я прийду завтра."
+          ],
+          "en": [
+            "I will be ten minutes late.",
+            "I will arrive ten minutes early.",
+            "I will arrive tomorrow."
+          ],
+          "es": [
+            "Llegaré con diez minutos de retraso.",
+            "Llegaré diez minutos antes.",
+            "Llegaré mañana."
+          ]
+        },
+        "answers": {
+          "ru": "Я опоздаю на десять минут.",
+          "uk": "Я запізнюся на десять хвилин.",
+          "en": "I will be ten minutes late.",
+          "es": "Llegaré con diez minutos de retraso."
+        }
+      },
+      {
+        "q": {
+          "ru": "Собери: Встречаемся в шесть на площади.",
+          "uk": "Склади: Зустрічаємося о шостій на площі.",
+          "en": "Build: We are meeting at six in the square.",
+          "es": "Ordena la frase para indicar hora y lugar."
+        },
+        "type": "ordering",
+        "options": [
+          "Quedamos",
+          "a",
+          "las",
+          "seis",
+          "en",
+          "la",
+          "plaza."
+        ],
+        "answer": "Quedamos a las seis en la plaza.",
+        "id": "a2-src-33-extension-002",
+        "prompt": {
+          "ru": "Собери: Встречаемся в шесть на площади.",
+          "uk": "Склади: Зустрічаємося о шостій на площі.",
+          "en": "Build: We are meeting at six in the square.",
+          "es": "Ordena la frase para indicar hora y lugar."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Выбери перевод: «Te espero delante de la estación».",
+          "uk": "Обери переклад: «Te espero delante de la estación».",
+          "en": "Choose the translation: “Te espero delante de la estación”.",
+          "es": "Elige una frase con el mismo significado: «Te espero delante de la estación»."
+        },
+        "type": "translation",
+        "options": [
+          "Te espero frente a la estación.",
+          "Te espero detrás de la estación.",
+          "Te espero en el museo."
+        ],
+        "translations": {
+          "ru": [
+            "Я жду тебя перед вокзалом.",
+            "Я жду тебя за вокзалом.",
+            "Я жду тебя в музее."
+          ],
+          "uk": [
+            "Я чекаю на тебе перед вокзалом.",
+            "Я чекаю на тебе за вокзалом.",
+            "Я чекаю на тебе в музеї."
+          ],
+          "en": [
+            "I am waiting for you in front of the station.",
+            "I am waiting for you behind the station.",
+            "I am waiting for you at the museum."
+          ],
+          "es": [
+            "Te espero frente a la estación.",
+            "Te espero detrás de la estación.",
+            "Te espero en el museo."
+          ]
+        },
+        "id": "a2-src-33-extension-003",
+        "prompt": {
+          "ru": "Выбери перевод: «Te espero delante de la estación».",
+          "uk": "Обери переклад: «Te espero delante de la estación».",
+          "en": "Choose the translation: “Te espero delante de la estación”.",
+          "es": "Elige una frase con el mismo significado: «Te espero delante de la estación»."
+        },
+        "tag": "topic",
+        "answer": "Te espero frente a la estación.",
+        "optionsByLang": {
+          "ru": [
+            "Я жду тебя перед вокзалом.",
+            "Я жду тебя за вокзалом.",
+            "Я жду тебя в музее."
+          ],
+          "uk": [
+            "Я чекаю на тебе перед вокзалом.",
+            "Я чекаю на тебе за вокзалом.",
+            "Я чекаю на тебе в музеї."
+          ],
+          "en": [
+            "I am waiting for you in front of the station.",
+            "I am waiting for you behind the station.",
+            "I am waiting for you at the museum."
+          ],
+          "es": [
+            "Te espero frente a la estación.",
+            "Te espero detrás de la estación.",
+            "Te espero en el museo."
+          ]
+        },
+        "answers": {
+          "ru": "Я жду тебя перед вокзалом.",
+          "uk": "Я чекаю на тебе перед вокзалом.",
+          "en": "I am waiting for you in front of the station.",
+          "es": "Te espero frente a la estación."
+        }
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: «Llegaré diez minutos temprano» — я опоздаю на десять минут.",
+          "uk": "Виправ помилку: «Llegaré diez minutos temprano» — я запізнюся на десять хвилин.",
+          "en": "Correct the mistake: “Llegaré diez minutos temprano” — I will be ten minutes late.",
+          "es": "Corrige la frase: la persona llegará con diez minutos de retraso: «Llegaré diez minutos temprano»."
+        },
+        "type": "correction",
+        "options": [
+          "Llegaré diez minutos tarde.",
+          "Llegaré diez minutos temprano.",
+          "Llegaré mañana."
+        ],
+        "id": "a2-src-33-extension-004",
+        "prompt": {
+          "ru": "Исправь ошибку: «Llegaré diez minutos temprano» — я опоздаю на десять минут.",
+          "uk": "Виправ помилку: «Llegaré diez minutos temprano» — я запізнюся на десять хвилин.",
+          "en": "Correct the mistake: “Llegaré diez minutos temprano” — I will be ten minutes late.",
+          "es": "Corrige la frase: la persona llegará con diez minutos de retraso: «Llegaré diez minutos temprano»."
+        },
+        "tag": "topic",
+        "answer": "Llegaré diez minutos tarde."
+      }
+    ],
+    "listening": {
+      "words": [
+        "Quedamos a las seis en la plaza.",
+        "Llegaré diez minutos tarde.",
+        "No puedo ir porque trabajo."
+      ],
+      "notes": {
+        "ru": [
+          "Встречаемся в шесть на площади.",
+          "Я опоздаю на десять минут.",
+          "Я не могу пойти, потому что работаю."
+        ],
+        "uk": [
+          "Зустрічаємося о шостій на площі.",
+          "Я запізнюся на десять хвилин.",
+          "Я не можу піти, бо працюю."
+        ],
+        "en": [
+          "We are meeting at six in the square.",
+          "I will be ten minutes late.",
+          "I cannot go because I am working."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-22-leon.webp",
+      "alt": {
+        "ru": "Catedral de León",
+        "uk": "Catedral de León",
+        "en": "Catedral de León",
+        "es": "Catedral de León"
+      },
+      "caption": {
+        "ru": "LEÓN",
+        "uk": "LEÓN",
+        "en": "LEÓN",
+        "es": "LEÓN"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Прочитай сообщение целиком, затем обрати внимание на время, место и изменения планов.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Время</b><p>«Quedamos a las seis» — встречаемся в шесть. «Llegaré diez minutos tarde» — я опоздаю на десять минут.</p></div><div class=\"rule\"><b>Место</b><p>«Te espero delante de la estación» — я жду тебя перед станцией. «Nos vemos en la plaza» — увидимся на площади.</p></div><div class=\"rule\"><b>Изменение планов</b><p>«No puedo ir porque trabajo» — я не могу пойти, потому что работаю. «¿Podemos quedar mañana?» — можем встретиться завтра?</p></div><div class=\"rule\"><b>При чтении</b><p>Ищи в тексте кто, где, когда и почему. В ответе используй информацию из сообщения.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Прочитай повідомлення повністю, потім зверни увагу на час, місце та зміни планів.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Час</b><p>«Quedamos a las seis» — зустрічаємося о шостій. «Llegaré diez minutos tarde» — я запізнюся на десять хвилин.</p></div><div class=\"rule\"><b>Місце</b><p>«Te espero delante de la estación» — я чекаю на тебе перед станцією. «Nos vemos en la plaza» — побачимося на площі.</p></div><div class=\"rule\"><b>Зміна планів</b><p>«No puedo ir porque trabajo» — я не можу піти, бо працюю. «¿Podemos quedar mañana?» — можемо зустрітися завтра?</p></div><div class=\"rule\"><b>Під час читання</b><p>Шукай у тексті хто, де, коли і чому. Відповідай за інформацією з повідомлення.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Read the whole message, then notice the time, place and any changes to the plans.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Time</b><p>«Quedamos a las seis» — we are meeting at six. «Llegaré diez minutos tarde» — I will be ten minutes late.</p></div><div class=\"rule\"><b>Place</b><p>«Te espero delante de la estación» — I am waiting for you in front of the station. «Nos vemos en la plaza» — see you in the square.</p></div><div class=\"rule\"><b>Changes</b><p>«No puedo ir porque trabajo» — I cannot go because I am working. «¿Podemos quedar mañana?» — can we meet tomorrow?</p></div><div class=\"rule\"><b>While reading</b><p>Look for who, where, when and why. Base your answer on the message.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Lee el mensaje completo y presta atención a la hora, el lugar y los cambios de planes.</p><div class=\"compact-rules\"><div class=\"rule\"><b>La hora</b><p>«Quedamos a las seis». «Llegaré diez minutos tarde».</p></div><div class=\"rule\"><b>El lugar</b><p>«Te espero delante de la estación». «Nos vemos en la plaza».</p></div><div class=\"rule\"><b>Cambio de planes</b><p>«No puedo ir porque trabajo». «¿Podemos quedar mañana?».</p></div><div class=\"rule\"><b>Al leer</b><p>Busca quién, dónde, cuándo y por qué. Responde con la información del mensaje.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

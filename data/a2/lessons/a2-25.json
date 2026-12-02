@@ -1,0 +1,605 @@
+{
+  "a2-25": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-26",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Повторение A2: грамматика в контексте",
+        "goal": "Повторить ключевые формы пройденного курса.",
+        "intro": "Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях.",
+        "rules": [
+          [
+            "Прошедшее",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Будущее и просьбы",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Местоимения и сравнения",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Обязанность и условия",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Повторение A2: грамматика в контексте",
+            "Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Повторення A2: граматика в контексті",
+        "goal": "Повторити ключові форми пройденого курсу.",
+        "intro": "Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях.",
+        "rules": [
+          [
+            "Минулий час",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Майбутнє і прохання",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Займенники й порівняння",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Обов’язок і умови",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Повторення A2: граматика в контексті",
+            "Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "A2 review: grammar in context",
+        "goal": "Review the key forms covered in the course.",
+        "intro": "Review the constructions, then check yourself with mixed exercises.",
+        "rules": [
+          [
+            "Past tenses",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Future and requests",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Pronouns and comparisons",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Obligation and conditions",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "A2 review: grammar in context",
+            "Review the constructions, then check yourself with mixed exercises."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Repaso A2: gramática en contexto",
+        "goal": "Repasar las formas principales estudiadas en el curso.",
+        "intro": "Repasa las construcciones y comprueba lo aprendido con ejercicios variados.",
+        "rules": [
+          [
+            "Pasados",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Futuro y peticiones",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Pronombres y comparaciones",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Obligación y condiciones",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Repaso A2: gramática en contexto",
+            "Repasa las construcciones y comprueba lo aprendido con ejercicios variados."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Esta semana he estudiado.",
+        "translations": {
+          "ru": "На этой неделе я учился / училась.",
+          "uk": "Цього тижня я навчався / навчалася.",
+          "en": "I have studied this week.",
+          "es": "Pretérito perfecto."
+        }
+      },
+      {
+        "word": "Ayer estudié en casa.",
+        "translations": {
+          "ru": "Вчера я занимался / занималась дома.",
+          "uk": "Учора я навчався / навчалася вдома.",
+          "en": "I studied at home yesterday.",
+          "es": "Pretérito indefinido."
+        }
+      },
+      {
+        "word": "Si tengo tiempo, te llamo.",
+        "translations": {
+          "ru": "Если будет время, я тебе позвоню.",
+          "uk": "Якщо буде час, я тобі зателефоную.",
+          "en": "If I have time, I will call you.",
+          "es": "Condición real."
+        }
+      },
+      {
+        "word": "Le doy el mapa. → Se lo doy.",
+        "translations": {
+          "ru": "Я даю ему / ей карту.",
+          "uk": "Я даю йому / їй мапу.",
+          "en": "I give him / her the map.",
+          "es": "Dos pronombres."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "uk": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "en": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "es": "Esta semana yo ___ español. (estudiar, perfecto)"
+        },
+        "answer": "he estudiado",
+        "options": [
+          "he estudiado",
+          "estudié ayer",
+          "estudiaba ayer"
+        ],
+        "id": "a2-24-4ce6006962a4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ español. (estudiar, indefinido)",
+          "uk": "Ayer yo ___ español. (estudiar, indefinido)",
+          "en": "Ayer yo ___ español. (estudiar, indefinido)",
+          "es": "Ayer yo ___ español. (estudiar, indefinido)"
+        },
+        "answer": "estudié",
+        "options": [
+          "estudié",
+          "he estudiado hoy",
+          "estudiaré mañana"
+        ],
+        "id": "a2-24-868646db7b0a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
+          "uk": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
+          "en": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
+          "es": "De pequeño yo ___ en el parque. (jugar, imperfecto)"
+        },
+        "answer": "jugaba",
+        "options": [
+          "jugaba",
+          "jugaré",
+          "jugué mañana"
+        ],
+        "id": "a2-24-c41d8a57b30f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ estudiar. (ir a)",
+          "uk": "Mañana yo ___ estudiar. (ir a)",
+          "en": "Mañana yo ___ estudiar. (ir a)",
+          "es": "Mañana yo ___ estudiar. (ir a)"
+        },
+        "answer": "voy a",
+        "options": [
+          "voy a",
+          "voy",
+          "vas"
+        ],
+        "id": "a2-24-7ed3245c7719",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que tú ___ despacio. (hablar)",
+          "uk": "Quiero que tú ___ despacio. (hablar)",
+          "en": "Quiero que tú ___ despacio. (hablar)",
+          "es": "Quiero que tú ___ despacio. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "hablar"
+        ],
+        "id": "a2-24-541b8ede7a4e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Veo el museo. → ___ veo.",
+          "uk": "Veo el museo. → ___ veo.",
+          "en": "Veo el museo. → ___ veo.",
+          "es": "Veo el museo. → ___ veo."
+        },
+        "answer": "Lo",
+        "options": [
+          "Lo",
+          "Les",
+          "Nos"
+        ],
+        "id": "a2-24-c8a43132dc53",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy el mapa a Ana. → ___ doy.",
+          "uk": "Doy el mapa a Ana. → ___ doy.",
+          "en": "Doy el mapa a Ana. → ___ doy.",
+          "es": "Doy el mapa a Ana. → ___ doy."
+        },
+        "answer": "Se lo",
+        "options": [
+          "Se lo",
+          "Le lo",
+          "Lo se"
+        ],
+        "id": "a2-24-37ef59043fae",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: mira el mapa. → ___",
+          "uk": "Tú: mira el mapa. → ___",
+          "en": "Tú: mira el mapa. → ___",
+          "es": "Tú: mira el mapa. → ___"
+        },
+        "answer": "míralo",
+        "options": [
+          "míralo",
+          "miralo",
+          "mira lo"
+        ],
+        "id": "a2-24-ad322c3d3db6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta calle es más larga ___ esa.",
+          "uk": "Esta calle es más larga ___ esa.",
+          "en": "Esta calle es más larga ___ esa.",
+          "es": "Esta calle es más larga ___ esa."
+        },
+        "answer": "que",
+        "options": [
+          "que",
+          "como",
+          "de"
+        ],
+        "id": "a2-24-2a846996797d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ trabajar. (tener que)",
+          "uk": "Yo ___ trabajar. (tener que)",
+          "en": "Yo ___ trabajar. (tener que)",
+          "es": "Yo ___ trabajar. (tener que)"
+        },
+        "answer": "tengo que",
+        "options": [
+          "tengo que",
+          "tenemos que",
+          "tiene que"
+        ],
+        "id": "a2-24-6f1e22e918eb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "En la plaza ___ un museo.",
+          "uk": "En la plaza ___ un museo.",
+          "en": "En la plaza ___ un museo.",
+          "es": "En la plaza ___ un museo."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "es",
+          "somos"
+        ],
+        "id": "a2-24-ea2c2c37971a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ aquí. (comer)",
+          "uk": "Tú: no ___ aquí. (comer)",
+          "en": "Tú: no ___ aquí. (comer)",
+          "es": "Tú: no ___ aquí. (comer)"
+        },
+        "answer": "comas",
+        "options": [
+          "comas",
+          "comes",
+          "comáis"
+        ],
+        "id": "a2-24-1e44a703469e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Este libro es ___. (yo) — Эта книга моя.",
+          "uk": "Este libro es ___. (yo) — Ця книга моя.",
+          "en": "Este libro es ___. (yo) — This book is mine.",
+          "es": "Este libro es ___. (yo)"
+        },
+        "answer": "mío",
+        "options": [
+          "mío",
+          "mía",
+          "tuyo"
+        ],
+        "possessiveReview": true,
+        "id": "a2-24-044b01d9dbb3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mi casa es blanca; la ___ es azul. (tú) — Мой дом белый, а твой — синий.",
+          "uk": "Mi casa es blanca; la ___ es azul. (tú) — Мій дім білий, а твій — синій.",
+          "en": "Mi casa es blanca; la ___ es azul. (tú) — My house is white; yours is blue.",
+          "es": "Mi casa es blanca; la ___ es azul. (tú)"
+        },
+        "answer": "tuya",
+        "options": [
+          "tuya",
+          "tuyo",
+          "tuyas"
+        ],
+        "possessiveReview": true,
+        "id": "a2-24-a1bebb92f2f8",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Мне нужно работать.",
+          "uk": "Переклади: Мені потрібно працювати.",
+          "en": "Translate: I have to work.",
+          "es": "Obligación personal: yo / trabajar."
+        },
+        "type": "translation",
+        "options": [
+          "Tengo que trabajar.",
+          "Tenemos que trabajar.",
+          "Tengo trabajar."
+        ],
+        "id": "a2-src-24-extension-001",
+        "prompt": {
+          "ru": "Переведи: Мне нужно работать.",
+          "uk": "Переклади: Мені потрібно працювати.",
+          "en": "Translate: I have to work.",
+          "es": "Obligación personal: yo / trabajar."
+        },
+        "tag": "topic",
+        "answer": "Tengo que trabajar."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я вижу его. (el museo)",
+          "uk": "Переклади: Я бачу його. (el museo)",
+          "en": "Translate: I see it. (el museo)",
+          "es": "Sustituye: Veo el museo."
+        },
+        "type": "translation",
+        "options": [
+          "Lo veo.",
+          "La veo.",
+          "Les veo."
+        ],
+        "id": "a2-src-24-extension-002",
+        "prompt": {
+          "ru": "Переведи: Я вижу его. (el museo)",
+          "uk": "Переклади: Я бачу його. (el museo)",
+          "en": "Translate: I see it. (el museo)",
+          "es": "Sustituye: Veo el museo."
+        },
+        "tag": "topic",
+        "answer": "Lo veo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Si tendré tiempo, te llamaré.",
+          "uk": "Виправ: Si tendré tiempo, te llamaré.",
+          "en": "Correct: Si tendré tiempo, te llamaré.",
+          "es": "Corrige: Si tendré tiempo, te llamaré."
+        },
+        "type": "correction",
+        "options": [
+          "Si tengo tiempo, te llamaré.",
+          "Si tendré tiempo, te llamaré.",
+          "Si tenido tiempo, te llamaré."
+        ],
+        "id": "a2-src-24-extension-003",
+        "prompt": {
+          "ru": "Исправь: Si tendré tiempo, te llamaré.",
+          "uk": "Виправ: Si tendré tiempo, te llamaré.",
+          "en": "Correct: Si tendré tiempo, te llamaré.",
+          "es": "Corrige: Si tendré tiempo, te llamaré."
+        },
+        "tag": "topic",
+        "answer": "Si tengo tiempo, te llamaré."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Le lo doy.",
+          "uk": "Виправ: Le lo doy.",
+          "en": "Correct: Le lo doy.",
+          "es": "Corrige: Le lo doy."
+        },
+        "type": "correction",
+        "options": [
+          "Se lo doy.",
+          "Le lo doy.",
+          "Lo se doy."
+        ],
+        "id": "a2-src-24-extension-004",
+        "prompt": {
+          "ru": "Исправь: Le lo doy.",
+          "uk": "Виправ: Le lo doy.",
+          "en": "Correct: Le lo doy.",
+          "es": "Corrige: Le lo doy."
+        },
+        "tag": "topic",
+        "answer": "Se lo doy."
+      },
+      {
+        "q": {
+          "ru": "Собери: На этой неделе я учился.",
+          "uk": "Склади: Цього тижня я навчався.",
+          "en": "Build: I have studied this week.",
+          "es": "Ordena: estudio esta semana."
+        },
+        "type": "ordering",
+        "options": [
+          "Esta",
+          "semana",
+          "he",
+          "estudiado."
+        ],
+        "answer": "Esta semana he estudiado.",
+        "id": "a2-src-24-extension-005",
+        "prompt": {
+          "ru": "Собери: На этой неделе я учился.",
+          "uk": "Склади: Цього тижня я навчався.",
+          "en": "Build: I have studied this week.",
+          "es": "Ordena: estudio esta semana."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Если идёт дождь, я остаюсь дома.",
+          "uk": "Склади: Якщо йде дощ, я залишаюся вдома.",
+          "en": "Build: If it rains, I stay at home.",
+          "es": "Ordena: condición real."
+        },
+        "type": "ordering",
+        "options": [
+          "Si",
+          "llueve,",
+          "me",
+          "quedo",
+          "en",
+          "casa."
+        ],
+        "answer": "Si llueve, me quedo en casa.",
+        "id": "a2-src-24-extension-006",
+        "prompt": {
+          "ru": "Собери: Если идёт дождь, я остаюсь дома.",
+          "uk": "Склади: Якщо йде дощ, я залишаюся вдома.",
+          "en": "Build: If it rains, I stay at home.",
+          "es": "Ordena: condición real."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Esta semana he estudiado.",
+        "Ayer estudié en casa.",
+        "Si tengo tiempo, te llamo."
+      ],
+      "notes": {
+        "ru": [
+          "На этой неделе я учился / училась.",
+          "Вчера я занимался / занималась дома.",
+          "Если будет время, я тебе позвоню."
+        ],
+        "uk": [
+          "Цього тижня я навчався / навчалася.",
+          "Учора я навчався / навчалася вдома.",
+          "Якщо буде час, я тобі зателефоную."
+        ],
+        "en": [
+          "I have studied this week.",
+          "I studied at home yesterday.",
+          "If I have time, I will call you."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-22-leon.webp",
+      "alt": {
+        "ru": "Catedral de León",
+        "uk": "Catedral de León",
+        "en": "Catedral de León",
+        "es": "Catedral de León"
+      },
+      "caption": {
+        "ru": "LEÓN",
+        "uk": "LEÓN",
+        "en": "LEÓN",
+        "es": "LEÓN"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Прошедшее</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Будущее и просьбы</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Местоимения и сравнения</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Обязанность и условия</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Минулий час</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Майбутнє і прохання</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Займенники й порівняння</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Обов’язок і умови</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Review the constructions, then check yourself with mixed exercises.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Past tenses</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Future and requests</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronouns and comparisons</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligation and conditions</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Repasa las construcciones y comprueba lo aprendido con ejercicios variados.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Pasados</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Futuro y peticiones</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronombres y comparaciones</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligación y condiciones</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

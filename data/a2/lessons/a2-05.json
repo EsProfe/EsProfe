@@ -1,0 +1,696 @@
+{
+  "a2-05": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-06",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Pretérito indefinido: завершённое прошлое",
+        "goal": "Говорить о завершённых событиях в законченном периоде.",
+        "intro": "Pretérito indefinido — прошедшее время для завершённых событий. Например, ayer — вчера; la semana pasada — на прошлой неделе; el mes pasado — в прошлом месяце; el año pasado — в прошлом году.",
+        "rules": [
+          [
+            "Когда?",
+            "Ayer visité Sevilla. — Вчера я посетил(а) Севилью. Вчерашний день уже закончился."
+          ],
+          [
+            "Глаголы на -ar",
+            "hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron."
+          ],
+          [
+            "Глаголы на -er и -ir",
+            "comer: comí, comiste, comió, comimos, comisteis, comieron. vivir: viví, viviste, vivió, vivimos, vivisteis, vivieron."
+          ],
+          [
+            "Обратите внимание",
+            "Ударения важны: habló — он/она говорил(а), hablo — я говорю. Маркеры помогают, но выбор времени зависит от контекста."
+          ],
+          [
+            "Pretérito indefinido: завершённое прошлое",
+            "Pretérito indefinido — прошедшее время для завершённых событий. Например, ayer — вчера; la semana pasada — на прошлой неделе; el mes pasado — в прошлом месяце; el año pasado — в прошлом году."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Pretérito indefinido: завершене минуле",
+        "goal": "Говорити про завершені події в завершеному періоді.",
+        "intro": "Pretérito indefinido — минулий час для завершених подій. Наприклад, ayer — вчора; la semana pasada — минулого тижня; el mes pasado — минулого місяця; el año pasado — минулого року.",
+        "rules": [
+          [
+            "Коли?",
+            "Ayer visité Sevilla. — Вчора я відвідав(ла) Севілью. Учорашній день уже закінчився."
+          ],
+          [
+            "Дієслова на -ar",
+            "hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron."
+          ],
+          [
+            "Дієслова на -er та -ir",
+            "comer: comí, comiste, comió, comimos, comisteis, comieron. vivir: viví, viviste, vivió, vivimos, vivisteis, vivieron."
+          ],
+          [
+            "Зверніть увагу",
+            "Наголоси важливі: habló — він/вона говорив(ла), hablo — я говорю. Маркери допомагають, але вибір часу залежить від контексту."
+          ],
+          [
+            "Pretérito indefinido: завершене минуле",
+            "Pretérito indefinido — минулий час для завершених подій. Наприклад, ayer — вчора; la semana pasada — минулого тижня; el mes pasado — минулого місяця; el año pasado — минулого року."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Pretérito indefinido: completed past",
+        "goal": "Talk about completed events in a finished period.",
+        "intro": "Pretérito indefinido describes completed past events. For example, ayer — yesterday; la semana pasada — last week; el mes pasado — last month; el año pasado — last year.",
+        "rules": [
+          [
+            "When?",
+            "Ayer visité Sevilla. — I visited Sevilla yesterday. Yesterday is over."
+          ],
+          [
+            "-ar verbs",
+            "hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron."
+          ],
+          [
+            "-er and -ir verbs",
+            "comer: comí, comiste, comió, comimos, comisteis, comieron. vivir: viví, viviste, vivió, vivimos, vivisteis, vivieron."
+          ],
+          [
+            "Pay attention",
+            "Accents matter: habló means he/she spoke; hablo means I speak. Time markers are clues; tense choice depends on context."
+          ],
+          [
+            "Pretérito indefinido: completed past",
+            "Pretérito indefinido describes completed past events. For example, ayer — yesterday; la semana pasada — last week; el mes pasado — last month; el año pasado — last year."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Pretérito indefinido: hechos terminados",
+        "goal": "Hablar de hechos terminados en un período pasado.",
+        "intro": "El pretérito indefinido expresa hechos terminados en el pasado. Por ejemplo: ayer, la semana pasada, el mes pasado, el año pasado.",
+        "rules": [
+          [
+            "¿Cuándo?",
+            "Ayer visité Sevilla. El día de ayer ya ha terminado."
+          ],
+          [
+            "Verbos en -ar",
+            "hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron."
+          ],
+          [
+            "Verbos en -er y -ir",
+            "comer: comí, comiste, comió, comimos, comisteis, comieron. vivir: viví, viviste, vivió, vivimos, vivisteis, vivieron."
+          ],
+          [
+            "Atención",
+            "La tilde importa: habló (pasado) y hablo (presente). Los marcadores orientan; el tiempo depende del contexto."
+          ],
+          [
+            "Pretérito indefinido: hechos terminados",
+            "El pretérito indefinido expresa hechos terminados en el pasado. Por ejemplo: ayer, la semana pasada, el mes pasado, el año pasado."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Ayer hablé con Ana.",
+        "translations": {
+          "ru": "Вчера я поговорил(а) с Аной.",
+          "uk": "Учора я поговорив(ла) з Аною.",
+          "en": "I spoke to Ana yesterday.",
+          "es": "Hablé con Ana el día anterior."
+        }
+      },
+      {
+        "word": "Anoche comimos en casa.",
+        "translations": {
+          "ru": "Вчера вечером мы поели дома.",
+          "uk": "Учора ввечері ми поїли вдома.",
+          "en": "We ate at home last night.",
+          "es": "Comimos en casa la noche anterior."
+        }
+      },
+      {
+        "word": "El año pasado viví en Sevilla.",
+        "translations": {
+          "ru": "В прошлом году я жил(а) в Севилье.",
+          "uk": "Минулого року я жив(ла) в Севільї.",
+          "en": "I lived in Sevilla last year.",
+          "es": "Viví en Sevilla el año anterior."
+        }
+      },
+      {
+        "word": "Ayer no trabajé.",
+        "translations": {
+          "ru": "Вчера я не работал(а).",
+          "uk": "Учора я не працював(ла).",
+          "en": "I did not work yesterday.",
+          "es": "No trabajé el día anterior."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ con Ana. (hablar)",
+          "uk": "Ayer yo ___ con Ana. (hablar)",
+          "en": "Ayer yo ___ con Ana. (hablar)",
+          "es": "Ayer yo ___ con Ana. (hablar)"
+        },
+        "answer": "hablé",
+        "options": [
+          "hablé",
+          "habló",
+          "hablaron"
+        ],
+        "id": "a2-05-e700861f57e6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ café. (tomar)",
+          "uk": "Ayer tú ___ café. (tomar)",
+          "en": "Ayer tú ___ café. (tomar)",
+          "es": "Ayer tú ___ café. (tomar)"
+        },
+        "answer": "tomaste",
+        "options": [
+          "tomaste",
+          "tomó",
+          "tomamos"
+        ],
+        "id": "a2-05-519b87e5abd0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ella ___ en casa. (trabajar)",
+          "uk": "Ayer ella ___ en casa. (trabajar)",
+          "en": "Ayer ella ___ en casa. (trabajar)",
+          "es": "Ayer ella ___ en casa. (trabajar)"
+        },
+        "answer": "trabajó",
+        "options": [
+          "trabajó",
+          "trabajaron",
+          "trabajé"
+        ],
+        "id": "a2-05-fb3e64b0cc02",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer nosotros ___ Sevilla. (visitar)",
+          "uk": "Ayer nosotros ___ Sevilla. (visitar)",
+          "en": "Ayer nosotros ___ Sevilla. (visitar)",
+          "es": "Ayer nosotros ___ Sevilla. (visitar)"
+        },
+        "answer": "visitamos",
+        "options": [
+          "visitamos",
+          "visitaron",
+          "visitó"
+        ],
+        "id": "a2-05-f5039d48b1d7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer vosotros ___ la película. (mirar)",
+          "uk": "Ayer vosotros ___ la película. (mirar)",
+          "en": "Ayer vosotros ___ la película. (mirar)",
+          "es": "Ayer vosotros ___ la película. (mirar)"
+        },
+        "answer": "mirasteis",
+        "options": [
+          "mirasteis",
+          "miraron",
+          "miró"
+        ],
+        "id": "a2-05-7f0a0f4fb1d6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ellos ___ la cena. (preparar)",
+          "uk": "Ayer ellos ___ la cena. (preparar)",
+          "en": "Ayer ellos ___ la cena. (preparar)",
+          "es": "Ayer ellos ___ la cena. (preparar)"
+        },
+        "answer": "prepararon",
+        "options": [
+          "prepararon",
+          "preparó",
+          "preparé"
+        ],
+        "id": "a2-05-015091234ff4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ paella. (comer)",
+          "uk": "Ayer yo ___ paella. (comer)",
+          "en": "Ayer yo ___ paella. (comer)",
+          "es": "Ayer yo ___ paella. (comer)"
+        },
+        "answer": "comí",
+        "options": [
+          "comí",
+          "comió",
+          "comieron"
+        ],
+        "id": "a2-05-ddacdc2c0f8c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ agua. (beber)",
+          "uk": "Ayer tú ___ agua. (beber)",
+          "en": "Ayer tú ___ agua. (beber)",
+          "es": "Ayer tú ___ agua. (beber)"
+        },
+        "answer": "bebiste",
+        "options": [
+          "bebiste",
+          "bebió",
+          "bebieron"
+        ],
+        "id": "a2-05-3cfa4c541722",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ella ___ una carta. (recibir)",
+          "uk": "Ayer ella ___ una carta. (recibir)",
+          "en": "Ayer ella ___ una carta. (recibir)",
+          "es": "Ayer ella ___ una carta. (recibir)"
+        },
+        "answer": "recibió",
+        "options": [
+          "recibió",
+          "recibí",
+          "recibieron"
+        ],
+        "id": "a2-05-1348d0c250dc",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El año pasado nosotros ___ en Sevilla. (vivir)",
+          "uk": "El año pasado nosotros ___ en Sevilla. (vivir)",
+          "en": "El año pasado nosotros ___ en Sevilla. (vivir)",
+          "es": "El año pasado nosotros ___ en Sevilla. (vivir)"
+        },
+        "answer": "vivimos",
+        "options": [
+          "vivimos",
+          "vivieron",
+          "vivió"
+        ],
+        "id": "a2-05-7f60c4d64111",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer vosotros ___ la puerta. (abrir)",
+          "uk": "Ayer vosotros ___ la puerta. (abrir)",
+          "en": "Ayer vosotros ___ la puerta. (abrir)",
+          "es": "Ayer vosotros ___ la puerta. (abrir)"
+        },
+        "answer": "abristeis",
+        "options": [
+          "abristeis",
+          "abrieron",
+          "abrió"
+        ],
+        "id": "a2-05-a3bd1fba4cf3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ellos ___ el tren. (perder)",
+          "uk": "Ayer ellos ___ el tren. (perder)",
+          "en": "Ayer ellos ___ el tren. (perder)",
+          "es": "Ayer ellos ___ el tren. (perder)"
+        },
+        "answer": "perdieron",
+        "options": [
+          "perdieron",
+          "perdió",
+          "perdí"
+        ],
+        "id": "a2-05-ab53f0f6c096",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-001",
+        "prompt": {
+          "ru": "Anoche yo ___ la cena. (preparar) — Вчера вечером я приготовил(а) ужин.",
+          "uk": "Anoche yo ___ la cena. (preparar) — Учора ввечері я приготував(ла) вечерю.",
+          "en": "Anoche yo ___ la cena. (preparar) — Last night I prepared dinner.",
+          "es": "Anoche yo ___ la cena. (preparar)"
+        },
+        "answer": "preparé",
+        "options": [
+          "preparé",
+          "preparó",
+          "preparaste"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-002",
+        "prompt": {
+          "ru": "El lunes tú ___ la ventana. (cerrar) — В понедельник ты закрыл(а) окно.",
+          "uk": "El lunes tú ___ la ventana. (cerrar) — У понеділок ти зачинив(ла) вікно.",
+          "en": "El lunes tú ___ la ventana. (cerrar) — On Monday you closed the window.",
+          "es": "El lunes tú ___ la ventana. (cerrar)"
+        },
+        "answer": "cerraste",
+        "options": [
+          "cerraste",
+          "cerró",
+          "cerramos"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-003",
+        "prompt": {
+          "ru": "Ayer Marta ___ un libro. (comprar) — Вчера Марта купила книгу.",
+          "uk": "Ayer Marta ___ un libro. (comprar) — Учора Марта купила книжку.",
+          "en": "Ayer Marta ___ un libro. (comprar) — Yesterday Marta bought a book.",
+          "es": "Ayer Marta ___ un libro. (comprar)"
+        },
+        "answer": "compró",
+        "options": [
+          "compró",
+          "compré",
+          "compraron"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-004",
+        "prompt": {
+          "ru": "La semana pasada nosotros ___ en un restaurante. (cenar) — На прошлой неделе мы поужинали в ресторане.",
+          "uk": "La semana pasada nosotros ___ en un restaurante. (cenar) — Минулого тижня ми повечеряли в ресторані.",
+          "en": "La semana pasada nosotros ___ en un restaurante. (cenar) — Last week we had dinner at a restaurant.",
+          "es": "La semana pasada nosotros ___ en un restaurante. (cenar)"
+        },
+        "answer": "cenamos",
+        "options": [
+          "cenamos",
+          "cenaron",
+          "cenasteis"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-005",
+        "prompt": {
+          "ru": "Ayer vosotros ___ mucho. (caminar) — Вчера вы много гуляли пешком.",
+          "uk": "Ayer vosotros ___ mucho. (caminar) — Учора ви багато ходили пішки.",
+          "en": "Ayer vosotros ___ mucho. (caminar) — Yesterday you all walked a lot.",
+          "es": "Ayer vosotros ___ mucho. (caminar)"
+        },
+        "answer": "caminasteis",
+        "options": [
+          "caminasteis",
+          "caminaron",
+          "caminamos"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-006",
+        "prompt": {
+          "ru": "El sábado mis amigos ___ en el parque. (pasear) — В субботу мои друзья гуляли в парке.",
+          "uk": "El sábado mis amigos ___ en el parque. (pasear) — У суботу мої друзі гуляли в парку.",
+          "en": "El sábado mis amigos ___ en el parque. (pasear) — On Saturday my friends walked in the park.",
+          "es": "El sábado mis amigos ___ en el parque. (pasear)"
+        },
+        "answer": "pasearon",
+        "options": [
+          "pasearon",
+          "paseó",
+          "paseamos"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-007",
+        "prompt": {
+          "ru": "Ayer tú ___ un correo. (escribir) — Вчера ты написал(а) письмо.",
+          "uk": "Ayer tú ___ un correo. (escribir) — Учора ти написав(ла) листа.",
+          "en": "Ayer tú ___ un correo. (escribir) — Yesterday you wrote an email.",
+          "es": "Ayer tú ___ un correo. (escribir)"
+        },
+        "answer": "escribiste",
+        "options": [
+          "escribiste",
+          "escribió",
+          "escribieron"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-05-extra-008",
+        "prompt": {
+          "ru": "El mes pasado Ana y Luis ___ en Alicante. (vivir) — В прошлом месяце Ана и Луис жили в Аликанте.",
+          "uk": "El mes pasado Ana y Luis ___ en Alicante. (vivir) — Минулого місяця Ана і Луїс жили в Аліканте.",
+          "en": "El mes pasado Ana y Luis ___ en Alicante. (vivir) — Last month Ana and Luis lived in Alicante.",
+          "es": "El mes pasado Ana y Luis ___ en Alicante. (vivir)"
+        },
+        "answer": "vivieron",
+        "options": [
+          "vivieron",
+          "vivió",
+          "vivimos"
+        ],
+        "tag": "topic"
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Вчера я работал(а).",
+          "uk": "Переклади: Вчора я працював(ла).",
+          "en": "Translate: I worked yesterday.",
+          "es": "Elige: trabajé el día anterior."
+        },
+        "options": [
+          "Ayer trabajé.",
+          "Ayer trabajo.",
+          "Ayer trabajaron."
+        ],
+        "id": "a2-src-05-extension-001",
+        "prompt": {
+          "ru": "Переведи: Вчера я работал(а).",
+          "uk": "Переклади: Вчора я працював(ла).",
+          "en": "Translate: I worked yesterday.",
+          "es": "Elige: trabajé el día anterior."
+        },
+        "tag": "topic",
+        "answer": "Ayer trabajé."
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Вчера мы поели дома.",
+          "uk": "Переклади: Вчора ми поїли вдома.",
+          "en": "Translate: We ate at home yesterday.",
+          "es": "Elige: comimos en casa el día anterior."
+        },
+        "options": [
+          "Ayer comimos en casa.",
+          "Ayer comió en casa.",
+          "Ayer comer en casa."
+        ],
+        "id": "a2-src-05-extension-002",
+        "prompt": {
+          "ru": "Переведи: Вчера мы поели дома.",
+          "uk": "Переклади: Вчора ми поїли вдома.",
+          "en": "Translate: We ate at home yesterday.",
+          "es": "Elige: comimos en casa el día anterior."
+        },
+        "tag": "topic",
+        "answer": "Ayer comimos en casa."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Ayer yo hablar con Ana.",
+          "uk": "Виправ помилку: Ayer yo hablar con Ana.",
+          "en": "Correct: Ayer yo hablar con Ana.",
+          "es": "Corrige: Ayer yo hablar con Ana."
+        },
+        "options": [
+          "Ayer yo hablé con Ana.",
+          "Ayer yo hablar con Ana.",
+          "Ayer yo hablaste con Ana."
+        ],
+        "id": "a2-src-05-extension-003",
+        "prompt": {
+          "ru": "Исправь ошибку: Ayer yo hablar con Ana.",
+          "uk": "Виправ помилку: Ayer yo hablar con Ana.",
+          "en": "Correct: Ayer yo hablar con Ana.",
+          "es": "Corrige: Ayer yo hablar con Ana."
+        },
+        "tag": "topic",
+        "answer": "Ayer yo hablé con Ana."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Ayer ellos comió en casa.",
+          "uk": "Виправ помилку: Ayer ellos comió en casa.",
+          "en": "Correct: Ayer ellos comió en casa.",
+          "es": "Corrige: Ayer ellos comió en casa."
+        },
+        "options": [
+          "Ayer ellos comieron en casa.",
+          "Ayer ellos comió en casa.",
+          "Ayer ellos comiste en casa."
+        ],
+        "id": "a2-src-05-extension-004",
+        "prompt": {
+          "ru": "Исправь ошибку: Ayer ellos comió en casa.",
+          "uk": "Виправ помилку: Ayer ellos comió en casa.",
+          "en": "Correct: Ayer ellos comió en casa.",
+          "es": "Corrige: Ayer ellos comió en casa."
+        },
+        "tag": "topic",
+        "answer": "Ayer ellos comieron en casa."
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Вчера я не работал(а).",
+          "uk": "Склади: Вчора я не працював(ла).",
+          "en": "Build: I did not work yesterday.",
+          "es": "Ordena: no trabajé el día anterior."
+        },
+        "options": [
+          "Ayer",
+          "no",
+          "trabajé."
+        ],
+        "answer": "Ayer no trabajé.",
+        "id": "a2-src-05-extension-005",
+        "prompt": {
+          "ru": "Собери: Вчера я не работал(а).",
+          "uk": "Склади: Вчора я не працював(ла).",
+          "en": "Build: I did not work yesterday.",
+          "es": "Ordena: no trabajé el día anterior."
+        },
+        "tag": "topic"
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Вчера мы поели дома.",
+          "uk": "Склади: Вчора ми поїли вдома.",
+          "en": "Build: We ate at home yesterday.",
+          "es": "Ordena: comimos en casa el día anterior."
+        },
+        "options": [
+          "Ayer",
+          "comimos",
+          "en",
+          "casa."
+        ],
+        "answer": "Ayer comimos en casa.",
+        "id": "a2-src-05-extension-006",
+        "prompt": {
+          "ru": "Собери: Вчера мы поели дома.",
+          "uk": "Склади: Вчора ми поїли вдома.",
+          "en": "Build: We ate at home yesterday.",
+          "es": "Ordena: comimos en casa el día anterior."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Ayer hablé con Ana.",
+        "Anoche comimos en casa.",
+        "El año pasado viví en Sevilla."
+      ],
+      "notes": {
+        "ru": [
+          "Вчера я поговорил(а) с Аной.",
+          "Вчера вечером мы поели дома.",
+          "В прошлом году я жил(а) в Севилье."
+        ],
+        "uk": [
+          "Учора я поговорив(ла) з Аною.",
+          "Учора ввечері ми поїли вдома.",
+          "Минулого року я жив(ла) в Севільї."
+        ],
+        "en": [
+          "I spoke to Ana yesterday.",
+          "We ate at home last night.",
+          "I lived in Sevilla last year."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-05-sevilla.webp",
+      "alt": {
+        "ru": "Plaza de España, Sevilla",
+        "uk": "Plaza de España, Sevilla",
+        "en": "Plaza de España, Sevilla",
+        "es": "Plaza de España, Sevilla"
+      },
+      "caption": {
+        "ru": "SEVILLA",
+        "uk": "SEVILLA",
+        "en": "SEVILLA",
+        "es": "SEVILLA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content indefinido-explanation\"><h2>Правильные глаголы: три типа</h2><p>Pretérito indefinido — прошедшее время для завершённых событий. Например, ayer — вчера; la semana pasada — на прошлой неделе; el mes pasado — в прошлом месяце; el año pasado — в прошлом году.</p><p class=\"time-comparison\">В наших примерах pretérito perfecto описывает событие в периоде, который ещё продолжается. Pretérito indefinido — событие в периоде, который уже закончился.</p><div class=\"time-line\" aria-label=\"Сейчас\"><div class=\"time-period past\"><strong>la semana pasada</strong><span>Прошлая неделя закончилась</span><b>trabajé</b><small>Pretérito indefinido</small></div><div class=\"time-period present\"><strong>esta semana</strong><span>Эта неделя продолжается</span><b>he trabajado</b><small>Pretérito perfecto</small><em>● Сейчас</em></div></div><p class=\"meta timeline-note\">Время зависит также от контекста и региона.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><span>habl<b>é</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>habl<b>aste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>habl<b>ó</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>habl<b>amos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>habl<b>asteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>habl<b>aron</b></span></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><span>com<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>com<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>com<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>com<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>com<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>com<b>ieron</b></span></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><span>viv<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>viv<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>viv<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>viv<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>viv<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>viv<b>ieron</b></span></div></section></div><p class=\"meta\">У глаголов на -er и -ir одинаковые окончания. Ударения важны: habló ≠ hablo.</p><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content indefinido-explanation\"><h2>Правильні дієслова: три типи</h2><p>Pretérito indefinido — минулий час для завершених подій. Наприклад, ayer — вчора; la semana pasada — минулого тижня; el mes pasado — минулого місяця; el año pasado — минулого року.</p><p class=\"time-comparison\">У наших прикладах pretérito perfecto описує подію в періоді, що ще триває. Pretérito indefinido — подію в періоді, що вже закінчився.</p><div class=\"time-line\" aria-label=\"Зараз\"><div class=\"time-period past\"><strong>la semana pasada</strong><span>Минулий тиждень закінчився</span><b>trabajé</b><small>Pretérito indefinido</small></div><div class=\"time-period present\"><strong>esta semana</strong><span>Цей тиждень триває</span><b>he trabajado</b><small>Pretérito perfecto</small><em>● Зараз</em></div></div><p class=\"meta timeline-note\">Час також залежить від контексту й регіону.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><span>habl<b>é</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>habl<b>aste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>habl<b>ó</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>habl<b>amos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>habl<b>asteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>habl<b>aron</b></span></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><span>com<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>com<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>com<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>com<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>com<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>com<b>ieron</b></span></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><span>viv<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>viv<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>viv<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>viv<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>viv<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>viv<b>ieron</b></span></div></section></div><p class=\"meta\">Дієслова на -er та -ir мають однакові закінчення. Наголоси важливі: habló ≠ hablo.</p><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content indefinido-explanation\"><h2>Regular verbs: three types</h2><p>Pretérito indefinido describes completed past events. For example, ayer — yesterday; la semana pasada — last week; el mes pasado — last month; el año pasado — last year.</p><p class=\"time-comparison\">In these examples, pretérito perfecto describes an event in a period still in progress. Pretérito indefinido describes an event in a period that has already ended.</p><div class=\"time-line\" aria-label=\"Now\"><div class=\"time-period past\"><strong>la semana pasada</strong><span>Last week is over</span><b>trabajé</b><small>Pretérito indefinido</small></div><div class=\"time-period present\"><strong>esta semana</strong><span>This week is ongoing</span><b>he trabajado</b><small>Pretérito perfecto</small><em>● Now</em></div></div><p class=\"meta timeline-note\">Tense choice also depends on context and region.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><span>habl<b>é</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>habl<b>aste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>habl<b>ó</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>habl<b>amos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>habl<b>asteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>habl<b>aron</b></span></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><span>com<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>com<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>com<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>com<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>com<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>com<b>ieron</b></span></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><span>viv<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>viv<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>viv<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>viv<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>viv<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>viv<b>ieron</b></span></div></section></div><p class=\"meta\">The endings of -er and -ir verbs are the same. Accents matter: habló ≠ hablo.</p><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content indefinido-explanation\"><h2>Verbos regulares: tres tipos</h2><p>El pretérito indefinido expresa hechos terminados en el pasado. Por ejemplo: ayer, la semana pasada, el mes pasado, el año pasado.</p><p class=\"time-comparison\">En estos ejemplos, el pretérito perfecto expresa un hecho en un período que continúa. El pretérito indefinido expresa un hecho en un período que ya ha terminado.</p><div class=\"time-line\" aria-label=\"Ahora\"><div class=\"time-period past\"><strong>la semana pasada</strong><span>La semana pasada terminó</span><b>trabajé</b><small>Pretérito indefinido</small></div><div class=\"time-period present\"><strong>esta semana</strong><span>Esta semana continúa</span><b>he trabajado</b><small>Pretérito perfecto</small><em>● Ahora</em></div></div><p class=\"meta timeline-note\">El tiempo también depende del contexto y de la región.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><span>habl<b>é</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>habl<b>aste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>habl<b>ó</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>habl<b>amos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>habl<b>asteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>habl<b>aron</b></span></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><span>com<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>com<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>com<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>com<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>com<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>com<b>ieron</b></span></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><span>viv<b>í</b></span></div><div class=\"conjugation-row\"><span>tú</span><span>viv<b>iste</b></span></div><div class=\"conjugation-row\"><span>él / ella / usted</span><span>viv<b>ió</b></span></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><span>viv<b>imos</b></span></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><span>viv<b>isteis</b></span></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><span>viv<b>ieron</b></span></div></section></div><p class=\"meta\">Los verbos en -er e -ir tienen las mismas terminaciones. La tilde importa: habló ≠ hablo.</p><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

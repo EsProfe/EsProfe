@@ -1,0 +1,610 @@
+{
+  "a2-21": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-22",
+    "ruleTags": {
+      "topic": 6
+    },
+    "i18n": {
+      "ru": {
+        "title": "Subjuntivo: предварительное знакомство",
+        "goal": "Выражать желание, обращённое к другому человеку.",
+        "intro": "Subjuntivo — сослагательное наклонение. Оно помогает выразить отношение говорящего к действию; presente de subjuntivo — одна из его временных форм. Это предварительное знакомство; подробнее изучим subjuntivo на уровне B1.",
+        "rules": [
+          [
+            "Когда употребляется",
+            "Среди случаев употребления — желание и волеизъявление, просьба, эмоция, сомнение, оценка и необходимость. Его выбор зависит от конструкции, а не только от смысла."
+          ],
+          [
+            "Примеры",
+            "Quiero que vengas — я хочу, чтобы ты пришёл. Dudo que venga — сомневаюсь, что он придёт. Me alegra que vengas — я рад(а), что ты придёшь."
+          ],
+          [
+            "Желание: хочу, чтобы…",
+            "Quiero / no quiero + que + subjuntivo: говорящий выражает своё желание или нежелание относительно действия. Quiero que hables despacio — я хочу, чтобы ты говорил медленно. No quiero que vivas lejos — я не хочу, чтобы ты жил далеко."
+          ],
+          [
+            "Кто выполняет действие?",
+            "После querer: если тот, кто хочет, сам выполняет действие, употребляем инфинитив: Quiero descansar — я хочу отдохнуть. Если желание относится к действию другого лица или группы, употребляем que + subjuntivo: Quiero que descanses — я хочу, чтобы ты отдохнул(а). Группа может включать говорящего: Quiero que comamos juntos — я хочу, чтобы мы поели вместе."
+          ],
+          [
+            "Как образуется форма",
+            "В правильных глаголах меняются окончания: hablar → hable; comer → coma; vivir → viva. Все личные формы приведены на следующем экране. Обычно основу берут из формы yo в presente de indicativo: убирают окончание -o и добавляют окончания subjuntivo. Изменения основы формы yo часто сохраняются: tengo → tenga, vengo → venga, introduzco → introduzca. Есть исключения: например, ser → sea, ir → vaya; у некоторых глаголов основы различаются по лицам."
+          ],
+          [
+            "Связь с императивом",
+            "Формы usted, ustedes и nosotros утвердительного императива и все отрицательные формы совпадают с subjuntivo. Другие случаи употребления изучим подробнее далее."
+          ],
+          [
+            "Subjuntivo: предварительное знакомство",
+            "Subjuntivo — сослагательное наклонение. Оно помогает выразить отношение говорящего к действию; presente de subjuntivo — одна из его временных форм. Это предварительное знакомство; подробнее изучим subjuntivo на уровне B1."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Subjuntivo: попереднє знайомство",
+        "goal": "Висловлювати бажання щодо дії іншої людини.",
+        "intro": "Subjuntivo — це умовний спосіб дієслова. Він допомагає висловити ставлення мовця до дії; presente de subjuntivo — одна з його часових форм. Це попереднє знайомство; докладніше вивчимо subjuntivo на рівні B1.",
+        "rules": [
+          [
+            "Коли вживається",
+            "Зокрема для вираження бажання, волевиявлення, прохання, емоції, сумніву, оцінки та необхідності. Вибір залежить від конструкції, а не лише від змісту."
+          ],
+          [
+            "Приклади",
+            "Quiero que vengas — я хочу, щоб ти прийшов / прийшла. Dudo que venga — сумніваюся, що він прийде. Me alegra que vengas — я радий / рада, що ти прийдеш."
+          ],
+          [
+            "Бажання: хочу, щоб…",
+            "Quiero / no quiero + que + subjuntivo: мовець висловлює бажання або небажання щодо дії. Quiero que hables despacio — я хочу, щоб ти говорив повільно. No quiero que vivas lejos — я не хочу, щоб ти жив далеко."
+          ],
+          [
+            "Хто виконує дію?",
+            "Після querer: якщо той, хто хоче, сам виконує дію, вживаємо інфінітив: Quiero descansar — я хочу відпочити. Якщо бажання стосується дії іншої особи або групи, вживаємо que + subjuntivo: Quiero que descanses — я хочу, щоб ти відпочив / відпочила. Група може включати мовця: Quiero que comamos juntos — я хочу, щоб ми поїли разом."
+          ],
+          [
+            "Як утворюється форма",
+            "У правильних дієсловах змінюються закінчення: hablar → hable; comer → coma; vivir → viva. Усі особові форми наведено на наступному екрані. Зазвичай основу беруть із форми yo в presente de indicativo: відкидають закінчення -o і додають закінчення subjuntivo. Зміни основи форми yo часто зберігаються: tengo → tenga, vengo → venga, introduzco → introduzca. Є винятки: наприклад, ser → sea, ir → vaya; у деяких дієслів основа змінюється залежно від особи."
+          ],
+          [
+            "Зв’язок з імперативом",
+            "Форми usted, ustedes і nosotros стверджувального імператива та всі заперечні форми збігаються із subjuntivo. Інші випадки вживання розглянемо далі."
+          ],
+          [
+            "Subjuntivo: попереднє знайомство",
+            "Subjuntivo — це умовний спосіб дієслова. Він допомагає висловити ставлення мовця до дії; presente de subjuntivo — одна з його часових форм. Це попереднє знайомство; докладніше вивчимо subjuntivo на рівні B1."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Subjunctive: a first introduction",
+        "goal": "Express a wish about another person’s action.",
+        "intro": "The subjunctive is a grammatical mood that helps express the speaker’s attitude to an action; the present subjunctive is one of its tenses. This is a first introduction; we will study the subjunctive in more detail at B1.",
+        "rules": [
+          [
+            "When is it used?",
+            "It appears in constructions expressing wishes, requests, emotions, doubt, evaluation and necessity, among others. The construction matters; meaning alone does not determine its use."
+          ],
+          [
+            "Examples",
+            "Quiero que vengas — I want you to come. Dudo que venga — I doubt that he will come. Me alegra que vengas — I am glad you are coming."
+          ],
+          [
+            "Wishes: I want someone to…",
+            "Quiero / no quiero + que + subjunctive expresses a wish or unwillingness about an action. Quiero que hables despacio — I want you to speak slowly. No quiero que vivas lejos — I do not want you to live far away."
+          ],
+          [
+            "Who performs the action?",
+            "After querer, use an infinitive when the person who wants also performs the action: Quiero descansar — I want to rest. When the wish concerns an action by a different person or group, use que + subjunctive: Quiero que descanses — I want you to rest. The group may include the speaker: Quiero que comamos juntos — I want us to eat together."
+          ],
+          [
+            "Forming it",
+            "Regular verbs change their endings: hablar → hable; comer → coma; vivir → viva. The next screen shows all personal forms. Usually, the stem comes from the yo form of the present indicative: remove -o and add the subjunctive endings. Changes in the yo stem often remain: tengo → tenga, vengo → venga, introduzco → introduzca. There are exceptions, such as ser → sea and ir → vaya; some verbs have different stems in certain persons."
+          ],
+          [
+            "Link to commands",
+            "Affirmative usted, ustedes and nosotros commands and all negative commands use subjunctive forms. We will explore other uses later."
+          ],
+          [
+            "Subjunctive: a first introduction",
+            "The subjunctive is a grammatical mood that helps express the speaker’s attitude to an action; the present subjunctive is one of its tenses. This is a first introduction; we will study the subjunctive in more detail at B1."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Subjuntivo: primer acercamiento",
+        "goal": "Expresar un deseo sobre la acción de otra persona.",
+        "intro": "El subjuntivo es un modo verbal que ayuda a expresar la actitud del hablante ante una acción; el presente de subjuntivo es uno de sus tiempos. Este es un primer acercamiento; estudiaremos el subjuntivo con más detalle en el nivel B1.",
+        "rules": [
+          [
+            "¿Cuándo se usa?",
+            "Aparece, entre otros casos, en construcciones de deseo, voluntad, petición, emoción, duda, valoración y necesidad. Su elección depende de la construcción, no solo del significado."
+          ],
+          [
+            "Ejemplos",
+            "Quiero que vengas: expreso mi deseo. Dudo que venga: expreso una duda. Me alegra que vengas: expreso una emoción."
+          ],
+          [
+            "Deseo: quiero que…",
+            "Quiero / no quiero + que + subjuntivo expresa deseo o rechazo respecto a una acción. Quiero que hables despacio. No quiero que vivas lejos."
+          ],
+          [
+            "¿Quién realiza la acción?",
+            "Después de querer, si quien desea también realiza la acción, usamos infinitivo: Quiero descansar. Si el deseo se refiere a la acción de otra persona o de un grupo, usamos que + subjuntivo: Quiero que descanses. El grupo puede incluir al hablante: Quiero que comamos juntos."
+          ],
+          [
+            "Cómo se forma",
+            "En los verbos regulares cambian las terminaciones: hablar → hable; comer → coma; vivir → viva. Todas las formas personales aparecen en la pantalla siguiente. Normalmente se parte de la forma yo del presente de indicativo: se elimina la terminación -o y se añaden las terminaciones del subjuntivo. Los cambios de la raíz de yo suelen conservarse: tengo → tenga, vengo → venga, introduzco → introduzca. Hay excepciones, como ser → sea e ir → vaya; algunos verbos presentan cambios de raíz según la persona."
+          ],
+          [
+            "Relación con el imperativo",
+            "Las formas afirmativas de usted, ustedes y nosotros y todas las formas negativas del imperativo coinciden con el subjuntivo. Estudiaremos otros usos más adelante."
+          ],
+          [
+            "Subjuntivo: primer acercamiento",
+            "El subjuntivo es un modo verbal que ayuda a expresar la actitud del hablante ante una acción; el presente de subjuntivo es uno de sus tiempos. Este es un primer acercamiento; estudiaremos el subjuntivo con más detalle en el nivel B1."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Quiero que hables despacio.",
+        "translations": {
+          "ru": "Я хочу, чтобы ты говорил медленно.",
+          "uk": "Я хочу, щоб ти говорив повільно.",
+          "en": "I want you to speak slowly.",
+          "es": "Dos sujetos: yo y tú."
+        }
+      },
+      {
+        "word": "Quiero que comamos juntos.",
+        "translations": {
+          "ru": "Я хочу, чтобы мы поели вместе.",
+          "uk": "Я хочу, щоб ми поїли разом.",
+          "en": "I want us to eat together.",
+          "es": "Dos sujetos: yo y nosotros."
+        }
+      },
+      {
+        "word": "No quiero que vivas lejos.",
+        "translations": {
+          "ru": "Я не хочу, чтобы ты жил далеко.",
+          "uk": "Я не хочу, щоб ти жив далеко.",
+          "en": "I do not want you to live far away.",
+          "es": "Deseo negativo."
+        }
+      },
+      {
+        "word": "Quiero descansar.",
+        "translations": {
+          "ru": "Я хочу отдохнуть сам.",
+          "uk": "Я хочу відпочити сам.",
+          "en": "I want to rest.",
+          "es": "Mismo sujeto: infinitivo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Quiero que tú ___ despacio. (hablar)",
+          "uk": "Quiero que tú ___ despacio. (hablar)",
+          "en": "Quiero que tú ___ despacio. (hablar)",
+          "es": "Quiero que tú ___ despacio. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "hablar"
+        ],
+        "id": "a2-21-541b8ede7a4e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que él ___ despacio. (hablar)",
+          "uk": "Quiero que él ___ despacio. (hablar)",
+          "en": "Quiero que él ___ despacio. (hablar)",
+          "es": "Quiero que él ___ despacio. (hablar)"
+        },
+        "answer": "hable",
+        "options": [
+          "hable",
+          "habla",
+          "hablar"
+        ],
+        "id": "a2-21-1bb83ed8eeb4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que nosotros ___ despacio. (hablar)",
+          "uk": "Quiero que nosotros ___ despacio. (hablar)",
+          "en": "Quiero que nosotros ___ despacio. (hablar)",
+          "es": "Quiero que nosotros ___ despacio. (hablar)"
+        },
+        "answer": "hablemos",
+        "options": [
+          "hablemos",
+          "hablamos",
+          "hablar"
+        ],
+        "id": "a2-21-0c6e8c4d99e4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que vosotros ___ despacio. (hablar)",
+          "uk": "Quiero que vosotros ___ despacio. (hablar)",
+          "en": "Quiero que vosotros ___ despacio. (hablar)",
+          "es": "Quiero que vosotros ___ despacio. (hablar)"
+        },
+        "answer": "habléis",
+        "options": [
+          "habléis",
+          "habláis",
+          "hablar"
+        ],
+        "id": "a2-21-6aceec3137fb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que ellos ___ despacio. (hablar)",
+          "uk": "Quiero que ellos ___ despacio. (hablar)",
+          "en": "Quiero que ellos ___ despacio. (hablar)",
+          "es": "Quiero que ellos ___ despacio. (hablar)"
+        },
+        "answer": "hablen",
+        "options": [
+          "hablen",
+          "hablan",
+          "hablar"
+        ],
+        "id": "a2-21-8ed05a4eb1b9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que tú ___ aquí. (comer)",
+          "uk": "Quiero que tú ___ aquí. (comer)",
+          "en": "Quiero que tú ___ aquí. (comer)",
+          "es": "Quiero que tú ___ aquí. (comer)"
+        },
+        "answer": "comas",
+        "options": [
+          "comas",
+          "comes",
+          "comer"
+        ],
+        "id": "a2-21-db5db3e8c9e5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que ella ___ aquí. (comer)",
+          "uk": "Quiero que ella ___ aquí. (comer)",
+          "en": "Quiero que ella ___ aquí. (comer)",
+          "es": "Quiero que ella ___ aquí. (comer)"
+        },
+        "answer": "coma",
+        "options": [
+          "coma",
+          "come",
+          "comer"
+        ],
+        "id": "a2-21-615f1dbad765",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que nosotros ___ aquí. (comer)",
+          "uk": "Quiero que nosotros ___ aquí. (comer)",
+          "en": "Quiero que nosotros ___ aquí. (comer)",
+          "es": "Quiero que nosotros ___ aquí. (comer)"
+        },
+        "answer": "comamos",
+        "options": [
+          "comamos",
+          "comemos",
+          "comer"
+        ],
+        "id": "a2-21-3a34ee766023",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que vosotros ___ aquí. (comer)",
+          "uk": "Quiero que vosotros ___ aquí. (comer)",
+          "en": "Quiero que vosotros ___ aquí. (comer)",
+          "es": "Quiero que vosotros ___ aquí. (comer)"
+        },
+        "answer": "comáis",
+        "options": [
+          "comáis",
+          "coméis",
+          "comer"
+        ],
+        "id": "a2-21-3e79c793fb15",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que ellos ___ aquí. (comer)",
+          "uk": "Quiero que ellos ___ aquí. (comer)",
+          "en": "Quiero que ellos ___ aquí. (comer)",
+          "es": "Quiero que ellos ___ aquí. (comer)"
+        },
+        "answer": "coman",
+        "options": [
+          "coman",
+          "comen",
+          "comer"
+        ],
+        "id": "a2-21-e4a4cc683bfd",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que tú ___ aquí. (vivir)",
+          "uk": "Quiero que tú ___ aquí. (vivir)",
+          "en": "Quiero que tú ___ aquí. (vivir)",
+          "es": "Quiero que tú ___ aquí. (vivir)"
+        },
+        "answer": "vivas",
+        "options": [
+          "vivas",
+          "vives",
+          "vivir"
+        ],
+        "id": "a2-21-3cbd217b8363",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero ___ aquí. (yo / vivir)",
+          "uk": "Quiero ___ aquí. (yo / vivir)",
+          "en": "Quiero ___ aquí. (yo / vivir)",
+          "es": "Quiero ___ aquí. (yo / vivir)"
+        },
+        "answer": "vivir",
+        "options": [
+          "vivir",
+          "vivas",
+          "viva"
+        ],
+        "id": "a2-21-74cb423c4858",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я хочу, чтобы ты говорил медленно.",
+          "uk": "Переклади: Я хочу, щоб ти говорив повільно.",
+          "en": "Translate: I want you to speak slowly.",
+          "es": "Deseo: yo / querer que / tú / hablar despacio."
+        },
+        "type": "translation",
+        "options": [
+          "Quiero que hables despacio.",
+          "Quiero que hablas despacio.",
+          "Quiero hablar despacio."
+        ],
+        "id": "a2-src-21-extension-001",
+        "prompt": {
+          "ru": "Переведи: Я хочу, чтобы ты говорил медленно.",
+          "uk": "Переклади: Я хочу, щоб ти говорив повільно.",
+          "en": "Translate: I want you to speak slowly.",
+          "es": "Deseo: yo / querer que / tú / hablar despacio."
+        },
+        "tag": "topic",
+        "answer": "Quiero que hables despacio."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я хочу отдохнуть. (я сам)",
+          "uk": "Переклади: Я хочу відпочити. (я сам)",
+          "en": "Translate: I want to rest. (I rest)",
+          "es": "Mismo sujeto: yo / querer / descansar."
+        },
+        "type": "translation",
+        "options": [
+          "Quiero descansar.",
+          "Quiero que descanses.",
+          "Quiero que descanso."
+        ],
+        "id": "a2-src-21-extension-002",
+        "prompt": {
+          "ru": "Переведи: Я хочу отдохнуть. (я сам)",
+          "uk": "Переклади: Я хочу відпочити. (я сам)",
+          "en": "Translate: I want to rest. (I rest)",
+          "es": "Mismo sujeto: yo / querer / descansar."
+        },
+        "tag": "topic",
+        "answer": "Quiero descansar."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Quiero que tú hablas.",
+          "uk": "Виправ: Quiero que tú hablas.",
+          "en": "Correct: Quiero que tú hablas.",
+          "es": "Corrige: Quiero que tú hablas."
+        },
+        "type": "correction",
+        "options": [
+          "Quiero que tú hables.",
+          "Quiero que tú hablas.",
+          "Quiero que tú hablar."
+        ],
+        "id": "a2-src-21-extension-003",
+        "prompt": {
+          "ru": "Исправь: Quiero que tú hablas.",
+          "uk": "Виправ: Quiero que tú hablas.",
+          "en": "Correct: Quiero que tú hablas.",
+          "es": "Corrige: Quiero que tú hablas."
+        },
+        "tag": "topic",
+        "answer": "Quiero que tú hables."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Quiero que ellos comen.",
+          "uk": "Виправ: Quiero que ellos comen.",
+          "en": "Correct: Quiero que ellos comen.",
+          "es": "Corrige: Quiero que ellos comen."
+        },
+        "type": "correction",
+        "options": [
+          "Quiero que ellos coman.",
+          "Quiero que ellos comen.",
+          "Quiero que ellos comer."
+        ],
+        "id": "a2-src-21-extension-004",
+        "prompt": {
+          "ru": "Исправь: Quiero que ellos comen.",
+          "uk": "Виправ: Quiero que ellos comen.",
+          "en": "Correct: Quiero que ellos comen.",
+          "es": "Corrige: Quiero que ellos comen."
+        },
+        "tag": "topic",
+        "answer": "Quiero que ellos coman."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я хочу, чтобы ты отдохнул.",
+          "uk": "Склади: Я хочу, щоб ти відпочив.",
+          "en": "Build: I want you to rest.",
+          "es": "Ordena: deseo de que tú descanses."
+        },
+        "type": "ordering",
+        "options": [
+          "Quiero",
+          "que",
+          "descanses."
+        ],
+        "answer": "Quiero que descanses.",
+        "id": "a2-src-21-extension-005",
+        "prompt": {
+          "ru": "Собери: Я хочу, чтобы ты отдохнул.",
+          "uk": "Склади: Я хочу, щоб ти відпочив.",
+          "en": "Build: I want you to rest.",
+          "es": "Ordena: deseo de que tú descanses."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Я хочу отдохнуть.",
+          "uk": "Склади: Я хочу відпочити.",
+          "en": "Build: I want to rest.",
+          "es": "Ordena: yo quiero descansar."
+        },
+        "type": "ordering",
+        "options": [
+          "Quiero",
+          "descansar."
+        ],
+        "answer": "Quiero descansar.",
+        "id": "a2-src-21-extension-006",
+        "prompt": {
+          "ru": "Собери: Я хочу отдохнуть.",
+          "uk": "Склади: Я хочу відпочити.",
+          "en": "Build: I want to rest.",
+          "es": "Ordena: yo quiero descansar."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Quiero que hables despacio.",
+        "Quiero que comamos juntos.",
+        "No quiero que vivas lejos."
+      ],
+      "notes": {
+        "ru": [
+          "Я хочу, чтобы ты говорил медленно.",
+          "Я хочу, чтобы мы поели вместе.",
+          "Я не хочу, чтобы ты жил далеко."
+        ],
+        "uk": [
+          "Я хочу, щоб ти говорив повільно.",
+          "Я хочу, щоб ми поїли разом.",
+          "Я не хочу, щоб ти жив далеко."
+        ],
+        "en": [
+          "I want you to speak slowly.",
+          "I want us to eat together.",
+          "I do not want you to live far away."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-21-segovia.webp",
+      "alt": {
+        "ru": "Acueducto de Segovia",
+        "uk": "Acueducto de Segovia",
+        "en": "Acueducto de Segovia",
+        "es": "Acueducto de Segovia"
+      },
+      "caption": {
+        "ru": "SEGOVIA",
+        "uk": "SEGOVIA",
+        "en": "SEGOVIA",
+        "es": "SEGOVIA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/4</h2><p>Subjuntivo — сослагательное наклонение. Оно помогает выразить отношение говорящего к действию; presente de subjuntivo — одна из его временных форм. Это предварительное знакомство; подробнее изучим subjuntivo на уровне B1.</p><div class=\"rule\"><b>Когда употребляется</b><p>Среди случаев употребления — желание и волеизъявление, просьба, эмоция, сомнение, оценка и необходимость. Его выбор зависит от конструкции, а не только от смысла.</p></div><div class=\"rule\"><b>Примеры</b><p>Quiero que vengas — я хочу, чтобы ты пришёл. Dudo que venga — сомневаюсь, что он придёт. Me alegra que vengas — я рад(а), что ты придёшь.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/4</h2><p class=\"wish-rule\">Если человек хочет сам выполнить действие: querer + инфинитив. Если он хочет, чтобы действовал другой человек: querer que + subjuntivo. Группа может включать говорящего: Quiero que comamos juntos — я хочу, чтобы мы поели вместе.</p><div class=\"wish-comparison\" role=\"group\" aria-label=\"Quiero comer sopa / Quiero que comas sopa\"><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-0\" role=\"img\" aria-label=\"Мальчик хочет есть сам\"><div class=\"wish-bubble wish-bubble-0\">Quiero <b>comer</b> sopa</div></div><figcaption>Я хочу есть суп.</figcaption></figure><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-1\" role=\"img\" aria-label=\"Мама хочет, чтобы ел мальчик\"><div class=\"wish-bubble wish-bubble-1\">Quiero que <b>comas</b> sopa</div></div><figcaption>Я хочу, чтобы ты поел суп.</figcaption></figure></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/4</h2><div class=\"rule\"><b>Как образуется форма</b><p>В правильных глаголах меняются окончания: hablar → hable; comer → coma; vivir → viva. Все личные формы приведены на следующем экране. Обычно основу берут из формы yo в presente de indicativo: убирают окончание -o и добавляют окончания subjuntivo. Изменения основы формы yo часто сохраняются: tengo → tenga, vengo → venga, introduzco → introduzca. Есть исключения: например, ser → sea, ir → vaya; у некоторых глаголов основы различаются по лицам.</p></div><div class=\"rule\"><b>Связь с императивом</b><p>Формы usted, ustedes и nosotros утвердительного императива и все отрицательные формы совпадают с subjuntivo. Другие случаи употребления изучим подробнее далее.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 4/4</h2><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>yo</span><b>hable</b></div><div class=\"conjugation-row\"><span>tú</span><b>hables</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>hable</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>hablemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>habléis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>hablen</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>yo</span><b>coma</b></div><div class=\"conjugation-row\"><span>tú</span><b>comas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>coma</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>comamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>comáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>coman</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>yo</span><b>viva</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>viva</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>vivamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>viváis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>vivan</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/4</h2><p>Subjuntivo — це умовний спосіб дієслова. Він допомагає висловити ставлення мовця до дії; presente de subjuntivo — одна з його часових форм. Це попереднє знайомство; докладніше вивчимо subjuntivo на рівні B1.</p><div class=\"rule\"><b>Коли вживається</b><p>Зокрема для вираження бажання, волевиявлення, прохання, емоції, сумніву, оцінки та необхідності. Вибір залежить від конструкції, а не лише від змісту.</p></div><div class=\"rule\"><b>Приклади</b><p>Quiero que vengas — я хочу, щоб ти прийшов / прийшла. Dudo que venga — сумніваюся, що він прийде. Me alegra que vengas — я радий / рада, що ти прийдеш.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/4</h2><p class=\"wish-rule\">Якщо людина хоче сама виконати дію: querer + інфінітив. Якщо вона хоче, щоб діяв інший: querer que + subjuntivo. До групи може входити мовець: Quiero que comamos juntos — я хочу, щоб ми поїли разом.</p><div class=\"wish-comparison\" role=\"group\" aria-label=\"Quiero comer sopa / Quiero que comas sopa\"><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-0\" role=\"img\" aria-label=\"Хлопчик хоче їсти сам\"><div class=\"wish-bubble wish-bubble-0\">Quiero <b>comer</b> sopa</div></div><figcaption>Я хочу їсти суп.</figcaption></figure><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-1\" role=\"img\" aria-label=\"Мама хоче, щоб хлопчик поїв\"><div class=\"wish-bubble wish-bubble-1\">Quiero que <b>comas</b> sopa</div></div><figcaption>Я хочу, щоб ти поїв суп.</figcaption></figure></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/4</h2><div class=\"rule\"><b>Як утворюється форма</b><p>У правильних дієсловах змінюються закінчення: hablar → hable; comer → coma; vivir → viva. Усі особові форми наведено на наступному екрані. Зазвичай основу беруть із форми yo в presente de indicativo: відкидають закінчення -o і додають закінчення subjuntivo. Зміни основи форми yo часто зберігаються: tengo → tenga, vengo → venga, introduzco → introduzca. Є винятки: наприклад, ser → sea, ir → vaya; у деяких дієслів основа змінюється залежно від особи.</p></div><div class=\"rule\"><b>Зв’язок з імперативом</b><p>Форми usted, ustedes і nosotros стверджувального імператива та всі заперечні форми збігаються із subjuntivo. Інші випадки вживання розглянемо далі.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 4/4</h2><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>yo</span><b>hable</b></div><div class=\"conjugation-row\"><span>tú</span><b>hables</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>hable</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>hablemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>habléis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>hablen</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>yo</span><b>coma</b></div><div class=\"conjugation-row\"><span>tú</span><b>comas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>coma</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>comamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>comáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>coman</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>yo</span><b>viva</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>viva</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>vivamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>viváis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>vivan</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/4</h2><p>The subjunctive is a grammatical mood that helps express the speaker’s attitude to an action; the present subjunctive is one of its tenses. This is a first introduction; we will study the subjunctive in more detail at B1.</p><div class=\"rule\"><b>When is it used?</b><p>It appears in constructions expressing wishes, requests, emotions, doubt, evaluation and necessity, among others. The construction matters; meaning alone does not determine its use.</p></div><div class=\"rule\"><b>Examples</b><p>Quiero que vengas — I want you to come. Dudo que venga — I doubt that he will come. Me alegra que vengas — I am glad you are coming.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/4</h2><p class=\"wish-rule\">When the person wants to act: querer + infinitive. When they want another person to act: querer que + subjunctive. The group may include the speaker: Quiero que comamos juntos — I want us to eat together.</p><div class=\"wish-comparison\" role=\"group\" aria-label=\"Quiero comer sopa / Quiero que comas sopa\"><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-0\" role=\"img\" aria-label=\"The boy wants to eat\"><div class=\"wish-bubble wish-bubble-0\">Quiero <b>comer</b> sopa</div></div><figcaption>I want to eat soup.</figcaption></figure><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-1\" role=\"img\" aria-label=\"The mother wants the boy to eat\"><div class=\"wish-bubble wish-bubble-1\">Quiero que <b>comas</b> sopa</div></div><figcaption>I want you to eat soup.</figcaption></figure></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/4</h2><div class=\"rule\"><b>Forming it</b><p>Regular verbs change their endings: hablar → hable; comer → coma; vivir → viva. The next screen shows all personal forms. Usually, the stem comes from the yo form of the present indicative: remove -o and add the subjunctive endings. Changes in the yo stem often remain: tengo → tenga, vengo → venga, introduzco → introduzca. There are exceptions, such as ser → sea and ir → vaya; some verbs have different stems in certain persons.</p></div><div class=\"rule\"><b>Link to commands</b><p>Affirmative usted, ustedes and nosotros commands and all negative commands use subjunctive forms. We will explore other uses later.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 4/4</h2><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>yo</span><b>hable</b></div><div class=\"conjugation-row\"><span>tú</span><b>hables</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>hable</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>hablemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>habléis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>hablen</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>yo</span><b>coma</b></div><div class=\"conjugation-row\"><span>tú</span><b>comas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>coma</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>comamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>comáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>coman</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>yo</span><b>viva</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>viva</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>vivamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>viváis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>vivan</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/4</h2><p>El subjuntivo es un modo verbal que ayuda a expresar la actitud del hablante ante una acción; el presente de subjuntivo es uno de sus tiempos. Este es un primer acercamiento; estudiaremos el subjuntivo con más detalle en el nivel B1.</p><div class=\"rule\"><b>¿Cuándo se usa?</b><p>Aparece, entre otros casos, en construcciones de deseo, voluntad, petición, emoción, duda, valoración y necesidad. Su elección depende de la construcción, no solo del significado.</p></div><div class=\"rule\"><b>Ejemplos</b><p>Quiero que vengas: expreso mi deseo. Dudo que venga: expreso una duda. Me alegra que vengas: expreso una emoción.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/4</h2><p class=\"wish-rule\">Si quien desea realiza la acción: querer + infinitivo. Si desea que actúe otra persona: querer que + subjuntivo. El grupo puede incluir al hablante: Quiero que comamos juntos.</p><div class=\"wish-comparison\" role=\"group\" aria-label=\"Quiero comer sopa / Quiero que comas sopa\"><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-0\" role=\"img\" aria-label=\"El niño quiere comer\"><div class=\"wish-bubble wish-bubble-0\">Quiero <b>comer</b> sopa</div></div><figcaption>Yo quiero comer sopa.</figcaption></figure><figure class=\"wish-card\"><div class=\"wish-scene wish-scene-1\" role=\"img\" aria-label=\"La madre quiere que el niño coma\"><div class=\"wish-bubble wish-bubble-1\">Quiero que <b>comas</b> sopa</div></div><figcaption>Yo quiero que tú comas sopa.</figcaption></figure></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/4</h2><div class=\"rule\"><b>Cómo se forma</b><p>En los verbos regulares cambian las terminaciones: hablar → hable; comer → coma; vivir → viva. Todas las formas personales aparecen en la pantalla siguiente. Normalmente se parte de la forma yo del presente de indicativo: se elimina la terminación -o y se añaden las terminaciones del subjuntivo. Los cambios de la raíz de yo suelen conservarse: tengo → tenga, vengo → venga, introduzco → introduzca. Hay excepciones, como ser → sea e ir → vaya; algunos verbos presentan cambios de raíz según la persona.</p></div><div class=\"rule\"><b>Relación con el imperativo</b><p>Las formas afirmativas de usted, ustedes y nosotros y todas las formas negativas del imperativo coinciden con el subjuntivo. Estudiaremos otros usos más adelante.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 4/4</h2><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>yo</span><b>hable</b></div><div class=\"conjugation-row\"><span>tú</span><b>hables</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>hable</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>hablemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>habléis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>hablen</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>yo</span><b>coma</b></div><div class=\"conjugation-row\"><span>tú</span><b>comas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>coma</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>comamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>comáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>coman</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>yo</span><b>viva</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>viva</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>vivamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>viváis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>vivan</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

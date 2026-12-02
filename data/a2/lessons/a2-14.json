@@ -1,0 +1,567 @@
+{
+  "a2-14": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-15",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Императив с местоимениями",
+        "goal": "Давать просьбы с местоимениями в утвердительном императиве.",
+        "intro": "В утвердительной форме местоимения присоединяются к концу глагола и пишутся с ним вместе.",
+        "rules": [
+          [
+            "Одно местоимение",
+            "Mira el puente → Míralo. Compra la entrada → Cómprala. Обращение к нескольким: mirad → miradlo."
+          ],
+          [
+            "Два местоимения",
+            "Сначала кому, затем что: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se."
+          ],
+          [
+            "Ударение",
+            "При добавлении местоимений иногда нужен знак ударения: mira → míralo; da → dámelo."
+          ],
+          [
+            "Пример",
+            "Da el mapa a Ana → Dáselo (ей его). Отрицательные формы изучим позже."
+          ],
+          [
+            "Императив с местоимениями",
+            "В утвердительной форме местоимения присоединяются к концу глагола и пишутся с ним вместе."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Імператив із займенниками",
+        "goal": "Висловлювати прохання із займенниками у стверджувальному імперативі.",
+        "intro": "У стверджувальній формі займенники приєднуються в кінці дієслова і пишуться разом із ним.",
+        "rules": [
+          [
+            "Один займенник",
+            "Mira el puente → Míralo. Compra la entrada → Cómprala. Звернення до кількох: mirad → miradlo."
+          ],
+          [
+            "Два займенники",
+            "Спочатку кому, потім що: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se."
+          ],
+          [
+            "Наголос",
+            "Після додавання займенників іноді потрібен знак наголосу: mira → míralo; da → dámelo."
+          ],
+          [
+            "Приклад",
+            "Da el mapa a Ana → Dáselo (їй його). Заперечні форми вивчимо пізніше."
+          ],
+          [
+            "Імператив із займенниками",
+            "У стверджувальній формі займенники приєднуються в кінці дієслова і пишуться разом із ним."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Imperatives with pronouns",
+        "goal": "Make affirmative requests with object pronouns.",
+        "intro": "In affirmative commands, pronouns attach to the end of the verb as one word.",
+        "rules": [
+          [
+            "One pronoun",
+            "Mira el puente → Míralo. Compra la entrada → Cómprala. Addressing a group: mirad → miradlo."
+          ],
+          [
+            "Two pronouns",
+            "Recipient first, then object: da + me + lo → dámelo. Before lo, la, los, las, le / les changes to se."
+          ],
+          [
+            "Accent marks",
+            "Adding pronouns can require an accent mark: mira → míralo; da → dámelo."
+          ],
+          [
+            "Example",
+            "Da el mapa a Ana → Dáselo (give it to her). Negative commands come later."
+          ],
+          [
+            "Imperatives with pronouns",
+            "In affirmative commands, pronouns attach to the end of the verb as one word."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Imperativo con pronombres",
+        "goal": "Hacer peticiones afirmativas con pronombres.",
+        "intro": "En el imperativo afirmativo, los pronombres se añaden al final del verbo y se escriben unidos a él.",
+        "rules": [
+          [
+            "Un pronombre",
+            "Mira el puente → Míralo. Compra la entrada → Cómprala. Para un grupo: mirad → miradlo."
+          ],
+          [
+            "Dos pronombres",
+            "Primero el destinatario, después el objeto: da + me + lo → dámelo. Ante lo, la, los, las, le / les cambia a se."
+          ],
+          [
+            "La tilde",
+            "Al añadir pronombres puede ser necesaria una tilde: mira → míralo; da → dámelo."
+          ],
+          [
+            "Ejemplo",
+            "Da el mapa a Ana → Dáselo. Estudiaremos el imperativo negativo más adelante."
+          ],
+          [
+            "Imperativo con pronombres",
+            "En el imperativo afirmativo, los pronombres se añaden al final del verbo y se escriben unidos a él."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Mira el puente de Zaragoza. → Míralo.",
+        "translations": {
+          "ru": "Посмотри на мост Сарагосы. → Посмотри на него.",
+          "uk": "Подивися на міст Сарагоси. → Подивися на нього.",
+          "en": "Look at the bridge in Zaragoza. → Look at it.",
+          "es": "El puente → lo."
+        }
+      },
+      {
+        "word": "Compra la entrada. → Cómprala.",
+        "translations": {
+          "ru": "Купи билет. → Купи его.",
+          "uk": "Купи квиток. → Купи його.",
+          "en": "Buy the ticket. → Buy it.",
+          "es": "La entrada → la."
+        }
+      },
+      {
+        "word": "Mirad el puente. → Miradlo.",
+        "translations": {
+          "ru": "Посмотрите на мост. → Посмотрите на него.",
+          "uk": "Подивіться на міст. → Подивіться на нього.",
+          "en": "Look at the bridge (you plural). → Look at it.",
+          "es": "Vosotros: mirad + lo."
+        }
+      },
+      {
+        "word": "Da el mapa a Ana. → Dáselo.",
+        "translations": {
+          "ru": "Дай карту Ане. → Дай ей её.",
+          "uk": "Дай мапу Ані. → Дай їй її.",
+          "en": "Give Ana the map. → Give it to her.",
+          "es": "A Ana → se; el mapa → lo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Tú: mira el puente → ___",
+          "uk": "Tú: mira el puente → ___",
+          "en": "Tú: mira el puente → ___",
+          "es": "Tú: mira el puente → ___"
+        },
+        "answer": "míralo",
+        "options": [
+          "míralo",
+          "mira lo",
+          "miralo"
+        ],
+        "id": "a2-14-78840140c42b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: mira la foto → ___",
+          "uk": "Tú: mira la foto → ___",
+          "en": "Tú: mira la foto → ___",
+          "es": "Tú: mira la foto → ___"
+        },
+        "answer": "mírala",
+        "options": [
+          "mírala",
+          "mira la",
+          "mirala"
+        ],
+        "id": "a2-14-804a44e13984",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: compra el mapa → ___",
+          "uk": "Tú: compra el mapa → ___",
+          "en": "Tú: compra el mapa → ___",
+          "es": "Tú: compra el mapa → ___"
+        },
+        "answer": "cómpralo",
+        "options": [
+          "cómpralo",
+          "compra lo",
+          "compralo"
+        ],
+        "id": "a2-14-fcaf0f0bb30f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: compra la entrada → ___",
+          "uk": "Tú: compra la entrada → ___",
+          "en": "Tú: compra la entrada → ___",
+          "es": "Tú: compra la entrada → ___"
+        },
+        "answer": "cómprala",
+        "options": [
+          "cómprala",
+          "compra la",
+          "comprala"
+        ],
+        "id": "a2-14-fa008808cac6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: abre la puerta → ___",
+          "uk": "Tú: abre la puerta → ___",
+          "en": "Tú: abre la puerta → ___",
+          "es": "Tú: abre la puerta → ___"
+        },
+        "answer": "ábrela",
+        "options": [
+          "ábrela",
+          "abre la",
+          "abrela"
+        ],
+        "id": "a2-14-7e46f90a81b6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: escribe la carta → ___",
+          "uk": "Tú: escribe la carta → ___",
+          "en": "Tú: escribe la carta → ___",
+          "es": "Tú: escribe la carta → ___"
+        },
+        "answer": "escríbela",
+        "options": [
+          "escríbela",
+          "escribe la",
+          "escribela"
+        ],
+        "id": "a2-14-cd332ee92a90",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: mira los puentes → ___",
+          "uk": "Tú: mira los puentes → ___",
+          "en": "Tú: mira los puentes → ___",
+          "es": "Tú: mira los puentes → ___"
+        },
+        "answer": "míralos",
+        "options": [
+          "míralos",
+          "mira los",
+          "miralos"
+        ],
+        "id": "a2-14-040ca2bd4cec",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: compra las entradas → ___",
+          "uk": "Tú: compra las entradas → ___",
+          "en": "Tú: compra las entradas → ___",
+          "es": "Tú: compra las entradas → ___"
+        },
+        "answer": "cómpralas",
+        "options": [
+          "cómpralas",
+          "compra las",
+          "compralas"
+        ],
+        "id": "a2-14-edbf25d2f046",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: mirad el puente → ___",
+          "uk": "Vosotros: mirad el puente → ___",
+          "en": "Vosotros: mirad el puente → ___",
+          "es": "Vosotros: mirad el puente → ___"
+        },
+        "answer": "miradlo",
+        "options": [
+          "miradlo",
+          "mirad lo",
+          "mirádlo"
+        ],
+        "id": "a2-14-d3fedddbd98d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: comprad la entrada → ___",
+          "uk": "Vosotros: comprad la entrada → ___",
+          "en": "Vosotros: comprad la entrada → ___",
+          "es": "Vosotros: comprad la entrada → ___"
+        },
+        "answer": "compradla",
+        "options": [
+          "compradla",
+          "comprad la",
+          "comprádla"
+        ],
+        "id": "a2-14-3ee77df2c6bd",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: da el mapa a Ana → ___",
+          "uk": "Tú: da el mapa a Ana → ___",
+          "en": "Tú: da el mapa a Ana → ___",
+          "es": "Tú: da el mapa a Ana → ___"
+        },
+        "answer": "dáselo",
+        "options": [
+          "dáselo",
+          "dálelo",
+          "daselo"
+        ],
+        "id": "a2-14-539b255dc9fd",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: da el mapa a mí → ___",
+          "uk": "Tú: da el mapa a mí → ___",
+          "en": "Tú: da el mapa a mí → ___",
+          "es": "Tú: da el mapa a mí → ___"
+        },
+        "answer": "dámelo",
+        "options": [
+          "dámelo",
+          "damelo",
+          "dálome"
+        ],
+        "id": "a2-14-df51b33aaa3e",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Посмотри на него. (el puente, tú)",
+          "uk": "Переклади: Подивися на нього. (el puente, tú)",
+          "en": "Translate: Look at it. (el puente, tú)",
+          "es": "Sustituye: Mira el puente. (tú)"
+        },
+        "type": "translation",
+        "options": [
+          "Míralo.",
+          "Mírala.",
+          "Miradlo."
+        ],
+        "id": "a2-src-14-extension-001",
+        "prompt": {
+          "ru": "Переведи: Посмотри на него. (el puente, tú)",
+          "uk": "Переклади: Подивися на нього. (el puente, tú)",
+          "en": "Translate: Look at it. (el puente, tú)",
+          "es": "Sustituye: Mira el puente. (tú)"
+        },
+        "tag": "topic",
+        "answer": "Míralo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Дай его мне. (el mapa, tú)",
+          "uk": "Переклади: Дай його мені. (el mapa, tú)",
+          "en": "Translate: Give it to me. (el mapa, tú)",
+          "es": "Sustituye: Da el mapa a mí. (tú)"
+        },
+        "type": "translation",
+        "options": [
+          "Dámelo.",
+          "Dáselo.",
+          "Dálome."
+        ],
+        "id": "a2-src-14-extension-002",
+        "prompt": {
+          "ru": "Переведи: Дай его мне. (el mapa, tú)",
+          "uk": "Переклади: Дай його мені. (el mapa, tú)",
+          "en": "Translate: Give it to me. (el mapa, tú)",
+          "es": "Sustituye: Da el mapa a mí. (tú)"
+        },
+        "tag": "topic",
+        "answer": "Dámelo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Mira lo. (tú, el puente)",
+          "uk": "Виправ: Mira lo. (tú, el puente)",
+          "en": "Correct: Mira lo. (tú, el puente)",
+          "es": "Corrige: Mira lo. (tú, el puente)"
+        },
+        "type": "correction",
+        "options": [
+          "Míralo.",
+          "Mira lo.",
+          "Miralo."
+        ],
+        "id": "a2-src-14-extension-003",
+        "prompt": {
+          "ru": "Исправь: Mira lo. (tú, el puente)",
+          "uk": "Виправ: Mira lo. (tú, el puente)",
+          "en": "Correct: Mira lo. (tú, el puente)",
+          "es": "Corrige: Mira lo. (tú, el puente)"
+        },
+        "tag": "topic",
+        "answer": "Míralo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Dálelo. (a Ana, el mapa)",
+          "uk": "Виправ: Dálelo. (a Ana, el mapa)",
+          "en": "Correct: Dálelo. (a Ana, el mapa)",
+          "es": "Corrige: Dálelo. (a Ana, el mapa)"
+        },
+        "type": "correction",
+        "options": [
+          "Dáselo.",
+          "Dálelo.",
+          "Daselo."
+        ],
+        "id": "a2-src-14-extension-004",
+        "prompt": {
+          "ru": "Исправь: Dálelo. (a Ana, el mapa)",
+          "uk": "Виправ: Dálelo. (a Ana, el mapa)",
+          "en": "Correct: Dálelo. (a Ana, el mapa)",
+          "es": "Corrige: Dálelo. (a Ana, el mapa)"
+        },
+        "tag": "topic",
+        "answer": "Dáselo."
+      },
+      {
+        "q": {
+          "ru": "Собери: Посмотри на него, пожалуйста. (el puente, tú)",
+          "uk": "Склади: Подивися на нього, будь ласка. (el puente, tú)",
+          "en": "Build: Look at it, please. (el puente, tú)",
+          "es": "Ordena: Mira el puente, por favor. Usa el pronombre."
+        },
+        "type": "ordering",
+        "options": [
+          "Míralo,",
+          "por",
+          "favor."
+        ],
+        "answer": "Míralo, por favor.",
+        "id": "a2-src-14-extension-005",
+        "prompt": {
+          "ru": "Собери: Посмотри на него, пожалуйста. (el puente, tú)",
+          "uk": "Склади: Подивися на нього, будь ласка. (el puente, tú)",
+          "en": "Build: Look at it, please. (el puente, tú)",
+          "es": "Ordena: Mira el puente, por favor. Usa el pronombre."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Дай его мне, пожалуйста. (el mapa, tú)",
+          "uk": "Склади: Дай його мені, будь ласка. (el mapa, tú)",
+          "en": "Build: Give it to me, please. (el mapa, tú)",
+          "es": "Ordena: Da el mapa a mí, por favor. Usa pronombres."
+        },
+        "type": "ordering",
+        "options": [
+          "Dámelo,",
+          "por",
+          "favor."
+        ],
+        "answer": "Dámelo, por favor.",
+        "id": "a2-src-14-extension-006",
+        "prompt": {
+          "ru": "Собери: Дай его мне, пожалуйста. (el mapa, tú)",
+          "uk": "Склади: Дай його мені, будь ласка. (el mapa, tú)",
+          "en": "Build: Give it to me, please. (el mapa, tú)",
+          "es": "Ordena: Da el mapa a mí, por favor. Usa pronombres."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Mira el puente de Zaragoza. Míralo.",
+        "Compra la entrada. Cómprala.",
+        "Mirad el puente. Miradlo."
+      ],
+      "notes": {
+        "ru": [
+          "Посмотри на мост Сарагосы. Посмотри на него.",
+          "Купи билет. Купи его.",
+          "Посмотрите на мост. Посмотрите на него."
+        ],
+        "uk": [
+          "Подивися на міст Сарагоси. Подивися на нього.",
+          "Купи квиток. Купи його.",
+          "Подивіться на міст. Подивіться на нього."
+        ],
+        "en": [
+          "Look at the bridge in Zaragoza. Look at it.",
+          "Buy the ticket. Buy it.",
+          "Look at the bridge (you plural). Look at it."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-11-zaragoza.webp",
+      "alt": {
+        "ru": "Basílica del Pilar, Zaragoza",
+        "uk": "Basílica del Pilar, Zaragoza",
+        "en": "Basílica del Pilar, Zaragoza",
+        "es": "Basílica del Pilar, Zaragoza"
+      },
+      "caption": {
+        "ru": "ZARAGOZA",
+        "uk": "ZARAGOZA",
+        "en": "ZARAGOZA",
+        "es": "ZARAGOZA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>В утвердительной форме местоимения присоединяются к концу глагола и пишутся с ним вместе.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Одно местоимение</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Обращение к нескольким: mirad → miradlo.</p></div><div class=\"rule\"><b>Два местоимения</b><p>Сначала кому, затем что: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se.</p></div><div class=\"rule\"><b>Ударение</b><p>При добавлении местоимений иногда нужен знак ударения: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Пример</b><p>Da el mapa a Ana → Dáselo (ей его). Отрицательные формы изучим позже.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>У стверджувальній формі займенники приєднуються в кінці дієслова і пишуться разом із ним.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Один займенник</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Звернення до кількох: mirad → miradlo.</p></div><div class=\"rule\"><b>Два займенники</b><p>Спочатку кому, потім що: da + me + lo → dámelo. Перед lo, la, los, las: le / les → se.</p></div><div class=\"rule\"><b>Наголос</b><p>Після додавання займенників іноді потрібен знак наголосу: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Приклад</b><p>Da el mapa a Ana → Dáselo (їй його). Заперечні форми вивчимо пізніше.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>In affirmative commands, pronouns attach to the end of the verb as one word.</p><div class=\"compact-rules\"><div class=\"rule\"><b>One pronoun</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Addressing a group: mirad → miradlo.</p></div><div class=\"rule\"><b>Two pronouns</b><p>Recipient first, then object: da + me + lo → dámelo. Before lo, la, los, las, le / les changes to se.</p></div><div class=\"rule\"><b>Accent marks</b><p>Adding pronouns can require an accent mark: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Example</b><p>Da el mapa a Ana → Dáselo (give it to her). Negative commands come later.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>En el imperativo afirmativo, los pronombres se añaden al final del verbo y se escriben unidos a él.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Un pronombre</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Para un grupo: mirad → miradlo.</p></div><div class=\"rule\"><b>Dos pronombres</b><p>Primero el destinatario, después el objeto: da + me + lo → dámelo. Ante lo, la, los, las, le / les cambia a se.</p></div><div class=\"rule\"><b>La tilde</b><p>Al añadir pronombres puede ser necesaria una tilde: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Ejemplo</b><p>Da el mapa a Ana → Dáselo. Estudiaremos el imperativo negativo más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

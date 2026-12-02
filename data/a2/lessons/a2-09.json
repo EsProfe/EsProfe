@@ -1,0 +1,574 @@
+{
+  "a2-09": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-10",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Планы на будущее: ir a + infinitivo",
+        "goal": "Говорить о планах и намерениях.",
+        "intro": "Конструкция ir в настоящем времени + a + инфинитив помогает говорить о будущих планах и намерениях. Перевод зависит от контекста: Voy a estudiar mañana — «Я собираюсь учиться завтра» или «Я буду учиться завтра»; Voy a hacerlo — «Я сделаю это». Слово «собираюсь» не обязательно переводить буквально: намерение может подразумеваться. Конструкция также употребляется для прогнозов, например: Va a llover — сейчас пойдёт дождь.",
+        "rules": [
+          [
+            "Как строится",
+            "Ir в настоящем времени + a + инфинитив: voy a viajar — я собираюсь путешествовать / я буду путешествовать."
+          ],
+          [
+            "Формы ir в настоящем времени",
+            "yo voy · tú vas · él/ella/usted va · nosotros vamos · vosotros vais · ellos/ellas/ustedes van"
+          ],
+          [
+            "Отрицание",
+            "No ставится перед формой ir в настоящем времени: No voy a trabajar mañana. — Завтра я не собираюсь работать."
+          ],
+          [
+            "Вопрос",
+            "¿Vas a visitar Málaga? — Ты собираешься посетить Малагу? Vas — форма ir в настоящем времени; инфинитив не изменяется."
+          ],
+          [
+            "Планы на будущее: ir a + infinitivo",
+            "Конструкция ir в настоящем времени + a + инфинитив помогает говорить о будущих планах и намерениях. Перевод зависит от контекста: Voy a estudiar mañana — «Я собираюсь учиться завтра» или «Я буду учиться завтра»; Voy a hacerlo — «Я сделаю это». Слово «собираюсь» не обязательно переводить буквально: намерение может подразумеваться. Конструкция также употребляется для прогнозов, например: Va a llover — сейчас пойдёт дождь."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Плани на майбутнє: ir a + infinitivo",
+        "goal": "Говорити про плани й наміри.",
+        "intro": "Конструкція ir у теперішньому часі + a + інфінітив допомагає говорити про майбутні плани й наміри. Voy a estudiar mañana — «Я збираюся навчатися завтра» або «Я навчатимуся завтра»; Voy a hacerlo — «Я це зроблю». Намір може передаватися без слова «збираюся». Конструкцію також вживають для прогнозів: Va a llover — зараз піде дощ.",
+        "rules": [
+          [
+            "Як утворити",
+            "Ir у теперішньому часі + a + інфінітив: voy a viajar — я збираюся подорожувати / я подорожуватиму."
+          ],
+          [
+            "Форми ir у теперішньому часі",
+            "yo voy · tú vas · él/ella/usted va · nosotros vamos · vosotros vais · ellos/ellas/ustedes van"
+          ],
+          [
+            "Заперечення",
+            "No стоїть перед формою ir у теперішньому часі: No voy a trabajar mañana. — Завтра я не збираюся працювати."
+          ],
+          [
+            "Питання",
+            "¿Vas a visitar Málaga? — Ти збираєшся відвідати Малагу? Vas — форма ir у теперішньому часі; інфінітив не змінюється."
+          ],
+          [
+            "Плани на майбутнє: ir a + infinitivo",
+            "Конструкція ir у теперішньому часі + a + інфінітив допомагає говорити про майбутні плани й наміри. Voy a estudiar mañana — «Я збираюся навчатися завтра» або «Я навчатимуся завтра»; Voy a hacerlo — «Я це зроблю». Намір може передаватися без слова «збираюся». Конструкцію також вживають для прогнозів: Va a llover — зараз піде дощ."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Future plans: ir a + infinitive",
+        "goal": "Talk about plans and intentions.",
+        "intro": "Present-tense ir + a + infinitive often expresses future plans and intentions. Voy a estudiar mañana can mean “I am going to study tomorrow” or “I will study tomorrow”; Voy a hacerlo can mean “I will do it”. The translation need not literally say “going to”. The construction also expresses predictions: Va a llover — it is going to rain.",
+        "rules": [
+          [
+            "Structure",
+            "Present-tense ir + a + infinitive: voy a viajar — I am going to travel / I will travel."
+          ],
+          [
+            "Present-tense forms of ir",
+            "yo voy · tú vas · él/ella/usted va · nosotros vamos · vosotros vais · ellos/ellas/ustedes van"
+          ],
+          [
+            "Negation",
+            "No comes before present-tense ir: No voy a trabajar mañana. — I am not going to work tomorrow."
+          ],
+          [
+            "Question",
+            "¿Vas a visitar Málaga? — Are you going to visit Málaga? Vas is the present tense of ir; the infinitive stays unchanged."
+          ],
+          [
+            "Future plans: ir a + infinitive",
+            "Present-tense ir + a + infinitive often expresses future plans and intentions. Voy a estudiar mañana can mean “I am going to study tomorrow” or “I will study tomorrow”; Voy a hacerlo can mean “I will do it”. The translation need not literally say “going to”. The construction also expresses predictions: Va a llover — it is going to rain."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Planes de futuro: ir a + infinitivo",
+        "goal": "Hablar de planes e intenciones.",
+        "intro": "Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover.",
+        "rules": [
+          [
+            "Estructura",
+            "Ir en presente + a + infinitivo: voy a viajar."
+          ],
+          [
+            "Formas de ir en presente",
+            "yo voy · tú vas · él/ella/usted va · nosotros vamos · vosotros vais · ellos/ellas/ustedes van"
+          ],
+          [
+            "Negación",
+            "No va delante de la forma de ir en presente: No voy a trabajar mañana."
+          ],
+          [
+            "Pregunta",
+            "¿Vas a visitar Málaga? Vas es una forma de ir en presente; el infinitivo no cambia."
+          ],
+          [
+            "Planes de futuro: ir a + infinitivo",
+            "Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Mañana voy a estudiar.",
+        "translations": {
+          "ru": "Я завтра буду учиться.",
+          "uk": "Завтра я буду навчатися.",
+          "en": "I am going to study tomorrow.",
+          "es": "Un plan para mañana."
+        }
+      },
+      {
+        "word": "Vamos a visitar Málaga.",
+        "translations": {
+          "ru": "Мы посетим Малагу.",
+          "uk": "Ми відвідаємо Малагу.",
+          "en": "We are going to visit Málaga.",
+          "es": "Una intención para el futuro."
+        }
+      },
+      {
+        "word": "Ella no va a trabajar.",
+        "translations": {
+          "ru": "Она не будет работать.",
+          "uk": "Вона не буде працювати.",
+          "en": "She is not going to work.",
+          "es": "Un plan en negativo."
+        }
+      },
+      {
+        "word": "¿Vas a viajar?",
+        "translations": {
+          "ru": "Ты собираешься путешествовать?",
+          "uk": "Ти збираєшся подорожувати?",
+          "en": "Are you going to travel?",
+          "es": "Una pregunta sobre un plan."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ a estudiar español.",
+          "uk": "Mañana yo ___ a estudiar español.",
+          "en": "Mañana yo ___ a estudiar español.",
+          "es": "Mañana yo ___ a estudiar español."
+        },
+        "answer": "voy",
+        "options": [
+          "voy",
+          "vas",
+          "van"
+        ],
+        "id": "a2-09-03303715066c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana tú ___ a visitar Málaga.",
+          "uk": "Mañana tú ___ a visitar Málaga.",
+          "en": "Mañana tú ___ a visitar Málaga.",
+          "es": "Mañana tú ___ a visitar Málaga."
+        },
+        "answer": "vas",
+        "options": [
+          "vas",
+          "voy",
+          "vamos"
+        ],
+        "id": "a2-09-966b8e9a4194",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta tarde ella ___ a cocinar.",
+          "uk": "Esta tarde ella ___ a cocinar.",
+          "en": "Esta tarde ella ___ a cocinar.",
+          "es": "Esta tarde ella ___ a cocinar."
+        },
+        "answer": "va",
+        "options": [
+          "va",
+          "vamos",
+          "vais"
+        ],
+        "id": "a2-09-76f1fc141a3c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana nosotros ___ a viajar.",
+          "uk": "Mañana nosotros ___ a viajar.",
+          "en": "Mañana nosotros ___ a viajar.",
+          "es": "Mañana nosotros ___ a viajar."
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "van",
+          "vas"
+        ],
+        "id": "a2-09-3466998c3539",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta tarde vosotros ___ a descansar.",
+          "uk": "Esta tarde vosotros ___ a descansar.",
+          "en": "Esta tarde vosotros ___ a descansar.",
+          "es": "Esta tarde vosotros ___ a descansar."
+        },
+        "answer": "vais",
+        "options": [
+          "vais",
+          "va",
+          "voy"
+        ],
+        "id": "a2-09-63882b0ac2c0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana ellos ___ a trabajar.",
+          "uk": "Mañana ellos ___ a trabajar.",
+          "en": "Mañana ellos ___ a trabajar.",
+          "es": "Mañana ellos ___ a trabajar."
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "vas",
+          "vamos"
+        ],
+        "id": "a2-09-4763305e62b1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo no voy ___ trabajar mañana.",
+          "uk": "Yo no voy ___ trabajar mañana.",
+          "en": "Yo no voy ___ trabajar mañana.",
+          "es": "Yo no voy ___ trabajar mañana."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "de",
+          "en"
+        ],
+        "id": "a2-09-4b69c687c4e8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana Ana va a ___. (comer)",
+          "uk": "Mañana Ana va a ___. (comer)",
+          "en": "Mañana Ana va a ___. (comer)",
+          "es": "Mañana Ana va a ___. (comer)"
+        },
+        "answer": "comer",
+        "options": [
+          "comer",
+          "come",
+          "comido"
+        ],
+        "id": "a2-09-e7f9689f31b6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El sábado tú vas a ___ el museo. (visitar)",
+          "uk": "El sábado tú vas a ___ el museo. (visitar)",
+          "en": "El sábado tú vas a ___ el museo. (visitar)",
+          "es": "El sábado tú vas a ___ el museo. (visitar)"
+        },
+        "answer": "visitar",
+        "options": [
+          "visitar",
+          "visitas",
+          "visitado"
+        ],
+        "id": "a2-09-7992db128f33",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana nosotras no ___ a cocinar.",
+          "uk": "Mañana nosotras no ___ a cocinar.",
+          "en": "Mañana nosotras no ___ a cocinar.",
+          "es": "Mañana nosotras no ___ a cocinar."
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "vais",
+          "van"
+        ],
+        "id": "a2-09-b8f3316846d9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Vosotros ___ a salir esta noche?",
+          "uk": "¿Vosotros ___ a salir esta noche?",
+          "en": "¿Vosotros ___ a salir esta noche?",
+          "es": "¿Vosotros ___ a salir esta noche?"
+        },
+        "answer": "vais",
+        "options": [
+          "vais",
+          "van",
+          "voy"
+        ],
+        "id": "a2-09-88b99a3b4c22",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Ellas van a ___ mañana? (viajar)",
+          "uk": "¿Ellas van a ___ mañana? (viajar)",
+          "en": "¿Ellas van a ___ mañana? (viajar)",
+          "es": "¿Ellas van a ___ mañana? (viajar)"
+        },
+        "answer": "viajar",
+        "options": [
+          "viajar",
+          "viajan",
+          "viajado"
+        ],
+        "id": "a2-09-f9e66f59c362",
+        "tag": "topic"
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Завтра я собираюсь учиться.",
+          "uk": "Переклади: Завтра я збираюся навчатися.",
+          "en": "Translate: I am going to study tomorrow.",
+          "es": "Elige: mi plan de mañana es estudiar."
+        },
+        "options": [
+          "Mañana voy a estudiar.",
+          "Mañana vas a estudiar.",
+          "Mañana voy estudiar."
+        ],
+        "id": "a2-src-09-extension-001",
+        "prompt": {
+          "ru": "Переведи: Завтра я собираюсь учиться.",
+          "uk": "Переклади: Завтра я збираюся навчатися.",
+          "en": "Translate: I am going to study tomorrow.",
+          "es": "Elige: mi plan de mañana es estudiar."
+        },
+        "tag": "topic",
+        "answer": "Mañana voy a estudiar."
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Мы собираемся посетить Малагу.",
+          "uk": "Переклади: Ми збираємося відвідати Малагу.",
+          "en": "Translate: We are going to visit Málaga.",
+          "es": "Elige: nuestro plan es visitar Málaga."
+        },
+        "options": [
+          "Vamos a visitar Málaga.",
+          "Van a visitar Málaga.",
+          "Vamos visitar Málaga."
+        ],
+        "id": "a2-src-09-extension-002",
+        "prompt": {
+          "ru": "Переведи: Мы собираемся посетить Малагу.",
+          "uk": "Переклади: Ми збираємося відвідати Малагу.",
+          "en": "Translate: We are going to visit Málaga.",
+          "es": "Elige: nuestro plan es visitar Málaga."
+        },
+        "tag": "topic",
+        "answer": "Vamos a visitar Málaga."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Mañana yo voy estudiar.",
+          "uk": "Виправ помилку: Mañana yo voy estudiar.",
+          "en": "Correct: Mañana yo voy estudiar.",
+          "es": "Corrige: Mañana yo voy estudiar."
+        },
+        "options": [
+          "Mañana yo voy a estudiar.",
+          "Mañana yo voy estudiar.",
+          "Mañana yo vas a estudiar."
+        ],
+        "id": "a2-src-09-extension-003",
+        "prompt": {
+          "ru": "Исправь ошибку: Mañana yo voy estudiar.",
+          "uk": "Виправ помилку: Mañana yo voy estudiar.",
+          "en": "Correct: Mañana yo voy estudiar.",
+          "es": "Corrige: Mañana yo voy estudiar."
+        },
+        "tag": "topic",
+        "answer": "Mañana yo voy a estudiar."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Nosotros van a viajar.",
+          "uk": "Виправ помилку: Nosotros van a viajar.",
+          "en": "Correct: Nosotros van a viajar.",
+          "es": "Corrige: Nosotros van a viajar."
+        },
+        "options": [
+          "Nosotros vamos a viajar.",
+          "Nosotros van a viajar.",
+          "Nosotros vas a viajar."
+        ],
+        "id": "a2-src-09-extension-004",
+        "prompt": {
+          "ru": "Исправь ошибку: Nosotros van a viajar.",
+          "uk": "Виправ помилку: Nosotros van a viajar.",
+          "en": "Correct: Nosotros van a viajar.",
+          "es": "Corrige: Nosotros van a viajar."
+        },
+        "tag": "topic",
+        "answer": "Nosotros vamos a viajar."
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Завтра я не собираюсь работать.",
+          "uk": "Склади: Завтра я не збираюся працювати.",
+          "en": "Build: I am not going to work tomorrow.",
+          "es": "Ordena: no voy a trabajar mañana."
+        },
+        "options": [
+          "Mañana",
+          "no",
+          "voy",
+          "a",
+          "trabajar."
+        ],
+        "answer": "Mañana no voy a trabajar.",
+        "id": "a2-src-09-extension-005",
+        "prompt": {
+          "ru": "Собери: Завтра я не собираюсь работать.",
+          "uk": "Склади: Завтра я не збираюся працювати.",
+          "en": "Build: I am not going to work tomorrow.",
+          "es": "Ordena: no voy a trabajar mañana."
+        },
+        "tag": "topic"
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Мы собираемся посетить Малагу.",
+          "uk": "Склади: Ми збираємося відвідати Малагу.",
+          "en": "Build: We are going to visit Málaga.",
+          "es": "Ordena: vamos a visitar Málaga."
+        },
+        "options": [
+          "Vamos",
+          "a",
+          "visitar",
+          "Málaga."
+        ],
+        "answer": "Vamos a visitar Málaga.",
+        "id": "a2-src-09-extension-006",
+        "prompt": {
+          "ru": "Собери: Мы собираемся посетить Малагу.",
+          "uk": "Склади: Ми збираємося відвідати Малагу.",
+          "en": "Build: We are going to visit Málaga.",
+          "es": "Ordena: vamos a visitar Málaga."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Mañana voy a estudiar.",
+        "Vamos a visitar Málaga.",
+        "Ella no va a trabajar."
+      ],
+      "notes": {
+        "ru": [
+          "Я завтра буду учиться.",
+          "Мы посетим Малагу.",
+          "Она не будет работать."
+        ],
+        "uk": [
+          "Завтра я буду навчатися.",
+          "Ми відвідаємо Малагу.",
+          "Вона не буде працювати."
+        ],
+        "en": [
+          "I am going to study tomorrow.",
+          "We are going to visit Málaga.",
+          "She is not going to work."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-09-malaga.webp",
+      "alt": {
+        "ru": "Alcazaba, Málaga",
+        "uk": "Alcazaba, Málaga",
+        "en": "Alcazaba, Málaga",
+        "es": "Alcazaba, Málaga"
+      },
+      "caption": {
+        "ru": "MÁLAGA",
+        "uk": "MÁLAGA",
+        "en": "MÁLAGA",
+        "es": "MÁLAGA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Конструкция ir в настоящем времени + a + инфинитив помогает говорить о будущих планах и намерениях. Перевод зависит от контекста: Voy a estudiar mañana — «Я собираюсь учиться завтра» или «Я буду учиться завтра»; Voy a hacerlo — «Я сделаю это». Слово «собираюсь» не обязательно переводить буквально: намерение может подразумеваться. Конструкция также употребляется для прогнозов, например: Va a llover — сейчас пойдёт дождь.</p><div class=\"rule\"><b>Как строится</b><p>Ir в настоящем времени + a + инфинитив: voy a viajar — я собираюсь путешествовать / я буду путешествовать.</p></div><div class=\"rule\"><b>Формы ir в настоящем времени</b><div class=\"ir-forms\"><div><span>yo</span><b>voy</b></div><div><span>tú</span><b>vas</b></div><div><span>él/ella/usted</span><b>va</b></div><div><span>nosotros</span><b>vamos</b></div><div><span>vosotros</span><b>vais</b></div><div><span>ellos/ellas/ustedes</span><b>van</b></div></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Конструкция ir в настоящем времени + a + инфинитив помогает говорить о будущих планах и намерениях. Перевод зависит от контекста: Voy a estudiar mañana — «Я собираюсь учиться завтра» или «Я буду учиться завтра»; Voy a hacerlo — «Я сделаю это». Слово «собираюсь» не обязательно переводить буквально: намерение может подразумеваться. Конструкция также употребляется для прогнозов, например: Va a llover — сейчас пойдёт дождь.</p><div class=\"rule\"><b>Отрицание</b><p>No ставится перед формой ir в настоящем времени: No voy a trabajar mañana. — Завтра я не собираюсь работать.</p></div><div class=\"rule\"><b>Вопрос</b><p>¿Vas a visitar Málaga? — Ты собираешься посетить Малагу? Vas — форма ir в настоящем времени; инфинитив не изменяется.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Конструкція ir у теперішньому часі + a + інфінітив допомагає говорити про майбутні плани й наміри. Voy a estudiar mañana — «Я збираюся навчатися завтра» або «Я навчатимуся завтра»; Voy a hacerlo — «Я це зроблю». Намір може передаватися без слова «збираюся». Конструкцію також вживають для прогнозів: Va a llover — зараз піде дощ.</p><div class=\"rule\"><b>Як утворити</b><p>Ir у теперішньому часі + a + інфінітив: voy a viajar — я збираюся подорожувати / я подорожуватиму.</p></div><div class=\"rule\"><b>Форми ir у теперішньому часі</b><div class=\"ir-forms\"><div><span>yo</span><b>voy</b></div><div><span>tú</span><b>vas</b></div><div><span>él/ella/usted</span><b>va</b></div><div><span>nosotros</span><b>vamos</b></div><div><span>vosotros</span><b>vais</b></div><div><span>ellos/ellas/ustedes</span><b>van</b></div></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Конструкція ir у теперішньому часі + a + інфінітив допомагає говорити про майбутні плани й наміри. Voy a estudiar mañana — «Я збираюся навчатися завтра» або «Я навчатимуся завтра»; Voy a hacerlo — «Я це зроблю». Намір може передаватися без слова «збираюся». Конструкцію також вживають для прогнозів: Va a llover — зараз піде дощ.</p><div class=\"rule\"><b>Заперечення</b><p>No стоїть перед формою ir у теперішньому часі: No voy a trabajar mañana. — Завтра я не збираюся працювати.</p></div><div class=\"rule\"><b>Питання</b><p>¿Vas a visitar Málaga? — Ти збираєшся відвідати Малагу? Vas — форма ir у теперішньому часі; інфінітив не змінюється.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>Present-tense ir + a + infinitive often expresses future plans and intentions. Voy a estudiar mañana can mean “I am going to study tomorrow” or “I will study tomorrow”; Voy a hacerlo can mean “I will do it”. The translation need not literally say “going to”. The construction also expresses predictions: Va a llover — it is going to rain.</p><div class=\"rule\"><b>Structure</b><p>Present-tense ir + a + infinitive: voy a viajar — I am going to travel / I will travel.</p></div><div class=\"rule\"><b>Present-tense forms of ir</b><div class=\"ir-forms\"><div><span>yo</span><b>voy</b></div><div><span>tú</span><b>vas</b></div><div><span>él/ella/usted</span><b>va</b></div><div><span>nosotros</span><b>vamos</b></div><div><span>vosotros</span><b>vais</b></div><div><span>ellos/ellas/ustedes</span><b>van</b></div></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>Present-tense ir + a + infinitive often expresses future plans and intentions. Voy a estudiar mañana can mean “I am going to study tomorrow” or “I will study tomorrow”; Voy a hacerlo can mean “I will do it”. The translation need not literally say “going to”. The construction also expresses predictions: Va a llover — it is going to rain.</p><div class=\"rule\"><b>Negation</b><p>No comes before present-tense ir: No voy a trabajar mañana. — I am not going to work tomorrow.</p></div><div class=\"rule\"><b>Question</b><p>¿Vas a visitar Málaga? — Are you going to visit Málaga? Vas is the present tense of ir; the infinitive stays unchanged.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover.</p><div class=\"rule\"><b>Estructura</b><p>Ir en presente + a + infinitivo: voy a viajar.</p></div><div class=\"rule\"><b>Formas de ir en presente</b><div class=\"ir-forms\"><div><span>yo</span><b>voy</b></div><div><span>tú</span><b>vas</b></div><div><span>él/ella/usted</span><b>va</b></div><div><span>nosotros</span><b>vamos</b></div><div><span>vosotros</span><b>vais</b></div><div><span>ellos/ellas/ustedes</span><b>van</b></div></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover.</p><div class=\"rule\"><b>Negación</b><p>No va delante de la forma de ir en presente: No voy a trabajar mañana.</p></div><div class=\"rule\"><b>Pregunta</b><p>¿Vas a visitar Málaga? Vas es una forma de ir en presente; el infinitivo no cambia.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

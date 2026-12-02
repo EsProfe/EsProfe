@@ -1,0 +1,810 @@
+{
+  "a2-32": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-33",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Жильё: аренда и проблемы дома",
+        "goal": "Уточнить условия аренды и сообщить о неполадке.",
+        "intro": "Уточнить условия аренды и сообщить о неполадке.",
+        "rules": [
+          [
+            "Аренда",
+            "¿Cuánto cuesta el alquiler al mes? — Сколько стоит аренда в месяц?"
+          ],
+          [
+            "Вопрос",
+            "¿Los gastos están incluidos? — Коммунальные расходы включены?"
+          ],
+          [
+            "Неполадка",
+            "No funciona el agua caliente. — Не работает горячая вода."
+          ],
+          [
+            "Просьба",
+            "¿Puede venir a revisarlo? — Вы можете прийти и проверить это?"
+          ],
+          [
+            "Жильё: аренда и проблемы дома",
+            "Уточнить условия аренды и сообщить о неполадке."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Житло: оренда та проблеми вдома",
+        "goal": "Уточнити умови оренди та повідомити про несправність.",
+        "intro": "Уточнити умови оренди та повідомити про несправність.",
+        "rules": [
+          [
+            "Оренда",
+            "¿Cuánto cuesta el alquiler al mes? — Скільки коштує оренда на місяць?"
+          ],
+          [
+            "Запитання",
+            "¿Los gastos están incluidos? — Комунальні витрати включені?"
+          ],
+          [
+            "Несправність",
+            "No funciona el agua caliente. — Не працює гаряча вода."
+          ],
+          [
+            "Прохання",
+            "¿Puede venir a revisarlo? — Ви можете прийти та перевірити це?"
+          ],
+          [
+            "Житло: оренда та проблеми вдома",
+            "Уточнити умови оренди та повідомити про несправність."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Housing: renting and problems at home",
+        "goal": "Ask about a rental and report a problem.",
+        "intro": "Ask about a rental and report a problem.",
+        "rules": [
+          [
+            "Rent",
+            "¿Cuánto cuesta el alquiler al mes? — How much is the monthly rent?"
+          ],
+          [
+            "Question",
+            "¿Los gastos están incluidos? — Are utilities included?"
+          ],
+          [
+            "Problem",
+            "No funciona el agua caliente. — The hot water is not working."
+          ],
+          [
+            "Request",
+            "¿Puede venir a revisarlo? — Can you come and check it?"
+          ],
+          [
+            "Housing: renting and problems at home",
+            "Ask about a rental and report a problem."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Vivienda: alquiler y problemas en casa",
+        "goal": "Preguntar por un alquiler y comunicar una avería.",
+        "intro": "Preguntar por un alquiler y comunicar una avería.",
+        "rules": [
+          [
+            "Alquiler",
+            "¿Cuánto cuesta el alquiler al mes?"
+          ],
+          [
+            "Consulta",
+            "¿Los gastos están incluidos?"
+          ],
+          [
+            "Avería",
+            "No funciona el agua caliente."
+          ],
+          [
+            "Petición",
+            "¿Puede venir a revisarlo?"
+          ],
+          [
+            "Vivienda: alquiler y problemas en casa",
+            "Preguntar por un alquiler y comunicar una avería."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "¿Cuánto cuesta el alquiler al mes?",
+        "translations": {
+          "ru": "Сколько стоит аренда в месяц?",
+          "uk": "Скільки коштує оренда на місяць?",
+          "en": "How much is the monthly rent?",
+          "es": "¿Cuánto cuesta el alquiler al mes?"
+        }
+      },
+      {
+        "word": "¿Los gastos están incluidos?",
+        "translations": {
+          "ru": "Коммунальные расходы включены?",
+          "uk": "Комунальні витрати включені?",
+          "en": "Are utilities included?",
+          "es": "¿Los gastos están incluidos?"
+        }
+      },
+      {
+        "word": "No funciona el agua caliente.",
+        "translations": {
+          "ru": "Не работает горячая вода.",
+          "uk": "Не працює гаряча вода.",
+          "en": "The hot water is not working.",
+          "es": "No funciona el agua caliente."
+        }
+      },
+      {
+        "word": "¿Puede venir a revisarlo?",
+        "translations": {
+          "ru": "Вы можете прийти и проверить это?",
+          "uk": "Ви можете прийти та перевірити це?",
+          "en": "Can you come and check it?",
+          "es": "¿Puede venir a revisarlo?"
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "¿Cuánto cuesta el ___ al mes? — Сколько стоит аренда в месяц?",
+          "uk": "¿Cuánto cuesta el ___ al mes? — Скільки коштує оренда на місяць?",
+          "en": "¿Cuánto cuesta el ___ al mes? — How much is the monthly rent?",
+          "es": "¿Cuánto cuesta el ___ al mes?"
+        },
+        "answer": "alquiler",
+        "options": [
+          "alquiler",
+          "andén",
+          "plato"
+        ],
+        "id": "a2-31-3715438ad264",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Los gastos están ___? — Коммунальные расходы включены?",
+          "uk": "¿Los gastos están ___? — Комунальні витрати включені?",
+          "en": "¿Los gastos están ___? — Are utilities included?",
+          "es": "¿Los gastos están ___?"
+        },
+        "answer": "incluidos",
+        "options": [
+          "incluidos",
+          "incluido",
+          "incluida"
+        ],
+        "id": "a2-31-86cce1f66848",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "No funciona el agua ___. — Не работает горячая вода.",
+          "uk": "No funciona el agua ___. — Не працює гаряча вода.",
+          "en": "No funciona el agua ___. — The hot water is not working.",
+          "es": "No funciona el agua ___."
+        },
+        "answer": "caliente",
+        "options": [
+          "caliente",
+          "calientes",
+          "grandes"
+        ],
+        "id": "a2-31-5844573a2de8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puede venir a ___? — Вы можете прийти и проверить это?",
+          "uk": "¿Puede venir a ___? — Ви можете прийти та перевірити це?",
+          "en": "¿Puede venir a ___? — Can you come and check it?",
+          "es": "¿Puede venir a ___?"
+        },
+        "answer": "revisarlo",
+        "options": [
+          "revisarlo",
+          "revisan",
+          "revisamos"
+        ],
+        "id": "a2-31-cad45954057e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿El piso tiene dos ___?",
+          "uk": "¿El piso tiene dos ___?",
+          "en": "¿El piso tiene dos ___?",
+          "es": "¿El piso tiene dos ___?"
+        },
+        "answer": "habitaciones",
+        "options": [
+          "habitaciones",
+          "estaciones",
+          "recetas"
+        ],
+        "id": "a2-src-31-extra-001",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Cuánto cuesta el alquiler al ___?",
+          "uk": "¿Cuánto cuesta el alquiler al ___?",
+          "en": "¿Cuánto cuesta el alquiler al ___?",
+          "es": "¿Cuánto cuesta el alquiler al ___?"
+        },
+        "answer": "mes",
+        "options": [
+          "mes",
+          "tren",
+          "plato"
+        ],
+        "id": "a2-src-31-extra-002",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El piso es pequeño, pero tiene mucha ___.",
+          "uk": "El piso es pequeño, pero tiene mucha ___.",
+          "en": "El piso es pequeño, pero tiene mucha ___.",
+          "es": "El piso es pequeño, pero tiene mucha ___."
+        },
+        "answer": "luz",
+        "options": [
+          "luz",
+          "fiebre",
+          "lluvia"
+        ],
+        "id": "a2-src-31-extra-003",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La cocina está al lado del ___.",
+          "uk": "La cocina está al lado del ___.",
+          "en": "La cocina está al lado del ___.",
+          "es": "La cocina está al lado del ___."
+        },
+        "answer": "salón",
+        "options": [
+          "salón",
+          "andén",
+          "billete"
+        ],
+        "id": "a2-src-31-extra-004",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿El precio incluye agua y ___?",
+          "uk": "¿El precio incluye agua y ___?",
+          "en": "¿El precio incluye agua y ___?",
+          "es": "¿El precio incluye agua y ___?"
+        },
+        "answer": "electricidad",
+        "options": [
+          "electricidad",
+          "maletas",
+          "pasaportes"
+        ],
+        "id": "a2-src-31-extra-005",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El agua caliente no ___.",
+          "uk": "El agua caliente no ___.",
+          "en": "El agua caliente no ___.",
+          "es": "El agua caliente no ___."
+        },
+        "answer": "funciona",
+        "options": [
+          "funciona",
+          "funcionan",
+          "funcionas"
+        ],
+        "id": "a2-src-31-extra-006",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La ventana está ___.",
+          "uk": "La ventana está ___.",
+          "en": "La ventana está ___.",
+          "es": "La ventana está ___."
+        },
+        "answer": "rota",
+        "options": [
+          "rota",
+          "rotos",
+          "roto"
+        ],
+        "id": "a2-src-31-extra-007",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El ascensor no funciona. Vivo en un tercer ___.",
+          "uk": "El ascensor no funciona. Vivo en un tercer ___.",
+          "en": "El ascensor no funciona. Vivo en un tercer ___.",
+          "es": "El ascensor no funciona. Vivo en un tercer ___."
+        },
+        "answer": "piso",
+        "options": [
+          "piso",
+          "sal",
+          "tren"
+        ],
+        "id": "a2-src-31-extra-008",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puedo visitar el piso esta ___?",
+          "uk": "¿Puedo visitar el piso esta ___?",
+          "en": "¿Puedo visitar el piso esta ___?",
+          "es": "¿Puedo visitar el piso esta ___?"
+        },
+        "answer": "tarde",
+        "options": [
+          "tarde",
+          "talla",
+          "garganta"
+        ],
+        "id": "a2-src-31-extra-009",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El contrato empieza el uno de ___.",
+          "uk": "El contrato empieza el uno de ___.",
+          "en": "El contrato empieza el uno de ___.",
+          "es": "El contrato empieza el uno de ___."
+        },
+        "answer": "enero",
+        "options": [
+          "enero",
+          "puerta",
+          "ventana"
+        ],
+        "id": "a2-src-31-extra-010",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Se admiten ___ en el piso?",
+          "uk": "¿Se admiten ___ en el piso?",
+          "en": "¿Se admiten ___ en el piso?",
+          "es": "¿Se admiten ___ en el piso?"
+        },
+        "answer": "mascotas",
+        "options": [
+          "mascotas",
+          "maletas",
+          "andén"
+        ],
+        "id": "a2-src-31-extra-011",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Necesito una habitación con ___.",
+          "uk": "Necesito una habitación con ___.",
+          "en": "Necesito una habitación con ___.",
+          "es": "Necesito una habitación con ___."
+        },
+        "answer": "cama",
+        "options": [
+          "cama",
+          "fiebre",
+          "transbordo"
+        ],
+        "id": "a2-src-31-extra-012",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La nevera está en la ___.",
+          "uk": "La nevera está en la ___.",
+          "en": "La nevera está en la ___.",
+          "es": "La nevera está en la ___."
+        },
+        "answer": "cocina",
+        "options": [
+          "cocina",
+          "estación",
+          "farmacia"
+        ],
+        "id": "a2-src-31-extra-013",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿La vivienda está amueblada o ___ muebles?",
+          "uk": "¿La vivienda está amueblada o ___ muebles?",
+          "en": "¿La vivienda está amueblada o ___ muebles?",
+          "es": "¿La vivienda está amueblada o ___ muebles?"
+        },
+        "answer": "sin",
+        "options": [
+          "sin",
+          "desde",
+          "entre"
+        ],
+        "id": "a2-src-31-extra-014",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Hay un problema ___ la calefacción.",
+          "uk": "Hay un problema ___ la calefacción.",
+          "en": "Hay un problema ___ la calefacción.",
+          "es": "Hay un problema ___ la calefacción."
+        },
+        "answer": "con",
+        "options": [
+          "con",
+          "desde",
+          "hasta"
+        ],
+        "id": "a2-src-31-extra-015",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puede venir mañana a ___ la puerta?",
+          "uk": "¿Puede venir mañana a ___ la puerta?",
+          "en": "¿Puede venir mañana a ___ la puerta?",
+          "es": "¿Puede venir mañana a ___ la puerta?"
+        },
+        "answer": "reparar",
+        "options": [
+          "reparar",
+          "repara",
+          "reparan"
+        ],
+        "id": "a2-src-31-extra-016",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El piso está cerca ___ la estación.",
+          "uk": "El piso está cerca ___ la estación.",
+          "en": "El piso está cerca ___ la estación.",
+          "es": "El piso está cerca ___ la estación."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "a",
+          "con"
+        ],
+        "id": "a2-src-31-extra-017",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Busco un piso para ___ meses.",
+          "uk": "Busco un piso para ___ meses.",
+          "en": "Busco un piso para ___ meses.",
+          "es": "Busco un piso para ___ meses."
+        },
+        "answer": "seis",
+        "options": [
+          "seis",
+          "seis veces",
+          "seis euros"
+        ],
+        "id": "a2-src-31-extra-018",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Hay internet incluido en el ___?",
+          "uk": "¿Hay internet incluido en el ___?",
+          "en": "¿Hay internet incluido en el ___?",
+          "es": "¿Hay internet incluido en el ___?"
+        },
+        "answer": "alquiler",
+        "options": [
+          "alquiler",
+          "andén",
+          "viaje"
+        ],
+        "id": "a2-src-31-extra-019",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El baño está entre la cocina y el ___.",
+          "uk": "El baño está entre la cocina y el ___.",
+          "en": "El baño está entre la cocina y el ___.",
+          "es": "El baño está entre la cocina y el ___."
+        },
+        "answer": "dormitorio",
+        "options": [
+          "dormitorio",
+          "billete",
+          "médico"
+        ],
+        "id": "a2-src-31-extra-020",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quisiera hablar con el ___ del piso.",
+          "uk": "Quisiera hablar con el ___ del piso.",
+          "en": "Quisiera hablar con el ___ del piso.",
+          "es": "Quisiera hablar con el ___ del piso."
+        },
+        "answer": "propietario",
+        "options": [
+          "propietario",
+          "pasajero",
+          "camarero"
+        ],
+        "id": "a2-src-31-extra-021",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La lavadora no funciona. ¿Puede ___?",
+          "uk": "La lavadora no funciona. ¿Puede ___?",
+          "en": "La lavadora no funciona. ¿Puede ___?",
+          "es": "La lavadora no funciona. ¿Puede ___?"
+        },
+        "answer": "revisarla",
+        "options": [
+          "revisarla",
+          "revisan",
+          "revisamos"
+        ],
+        "id": "a2-src-31-extra-022",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Cuándo puedo ___ el contrato?",
+          "uk": "¿Cuándo puedo ___ el contrato?",
+          "en": "¿Cuándo puedo ___ el contrato?",
+          "es": "¿Cuándo puedo ___ el contrato?"
+        },
+        "answer": "firmar",
+        "options": [
+          "firmar",
+          "firmo",
+          "firmas"
+        ],
+        "id": "a2-src-31-extra-023",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Коммунальные расходы включены?",
+          "uk": "Склади: Комунальні витрати включені?",
+          "en": "Build: Are utilities included?",
+          "es": "Ordena la pregunta."
+        },
+        "type": "ordering",
+        "options": [
+          "¿Los",
+          "gastos",
+          "están",
+          "incluidos?"
+        ],
+        "answer": "¿Los gastos están incluidos?",
+        "id": "a2-src-31-extension-001",
+        "prompt": {
+          "ru": "Собери: Коммунальные расходы включены?",
+          "uk": "Склади: Комунальні витрати включені?",
+          "en": "Build: Are utilities included?",
+          "es": "Ordena la pregunta."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь: ¿Los gastos están incluida?",
+          "uk": "Виправ: ¿Los gastos están incluida?",
+          "en": "Correct: ¿Los gastos están incluida?",
+          "es": "Corrige: ¿Los gastos están incluida?"
+        },
+        "type": "correction",
+        "options": [
+          "¿Los gastos están incluidos?",
+          "¿Los gastos están incluida?",
+          "¿Los gastos está incluidos?"
+        ],
+        "id": "a2-src-31-extension-002",
+        "prompt": {
+          "ru": "Исправь: ¿Los gastos están incluida?",
+          "uk": "Виправ: ¿Los gastos están incluida?",
+          "en": "Correct: ¿Los gastos están incluida?",
+          "es": "Corrige: ¿Los gastos están incluida?"
+        },
+        "tag": "topic",
+        "answer": "¿Los gastos están incluidos?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Коммунальные расходы включены?",
+          "uk": "Переклади: Комунальні витрати включені?",
+          "en": "Translate: Are utilities included?",
+          "es": "Elige la frase: Consulta."
+        },
+        "type": "translation",
+        "options": [
+          "¿Los gastos están incluidos?",
+          "¿Cuánto cuesta el alquiler al mes?",
+          "No funciona el agua caliente."
+        ],
+        "id": "a2-src-31-extension-003",
+        "prompt": {
+          "ru": "Переведи: Коммунальные расходы включены?",
+          "uk": "Переклади: Комунальні витрати включені?",
+          "en": "Translate: Are utilities included?",
+          "es": "Elige la frase: Consulta."
+        },
+        "tag": "topic",
+        "answer": "¿Los gastos están incluidos?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Не работает горячая вода.",
+          "uk": "Переклади: Не працює гаряча вода.",
+          "en": "Translate: The hot water is not working.",
+          "es": "Elige la frase: Avería."
+        },
+        "type": "translation",
+        "options": [
+          "No funciona el agua caliente.",
+          "¿Cuánto cuesta el alquiler al mes?",
+          "¿Los gastos están incluidos?"
+        ],
+        "id": "a2-src-31-extension-004",
+        "prompt": {
+          "ru": "Переведи: Не работает горячая вода.",
+          "uk": "Переклади: Не працює гаряча вода.",
+          "en": "Translate: The hot water is not working.",
+          "es": "Elige la frase: Avería."
+        },
+        "tag": "topic",
+        "answer": "No funciona el agua caliente."
+      },
+      {
+        "q": {
+          "ru": "Исправь: La ventana está roto.",
+          "uk": "Виправ: La ventana está roto.",
+          "en": "Correct: La ventana está roto.",
+          "es": "Corrige: La ventana está roto."
+        },
+        "type": "correction",
+        "options": [
+          "La ventana está rota.",
+          "La ventana está roto.",
+          "La ventana están rota."
+        ],
+        "id": "a2-src-31-extension-append-001",
+        "prompt": {
+          "ru": "Исправь: La ventana está roto.",
+          "uk": "Виправ: La ventana está roto.",
+          "en": "Correct: La ventana está roto.",
+          "es": "Corrige: La ventana está roto."
+        },
+        "tag": "topic",
+        "answer": "La ventana está rota."
+      },
+      {
+        "q": {
+          "ru": "Собери: Горячая вода не работает.",
+          "uk": "Склади: Гаряча вода не працює.",
+          "en": "Build: The hot water is not working.",
+          "es": "Ordena la frase sobre la avería."
+        },
+        "type": "ordering",
+        "options": [
+          "No",
+          "funciona",
+          "el",
+          "agua",
+          "caliente."
+        ],
+        "answer": "No funciona el agua caliente.",
+        "id": "a2-src-31-extension-append-002",
+        "prompt": {
+          "ru": "Собери: Горячая вода не работает.",
+          "uk": "Склади: Гаряча вода не працює.",
+          "en": "Build: The hot water is not working.",
+          "es": "Ordena la frase sobre la avería."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "¿Cuánto cuesta el alquiler al mes?",
+        "¿Los gastos están incluidos?",
+        "No funciona el agua caliente."
+      ],
+      "notes": {
+        "ru": [
+          "Сколько стоит аренда в месяц?",
+          "Коммунальные расходы включены?",
+          "Не работает горячая вода."
+        ],
+        "uk": [
+          "Скільки коштує оренда на місяць?",
+          "Комунальні витрати включені?",
+          "Не працює гаряча вода."
+        ],
+        "en": [
+          "How much is the monthly rent?",
+          "Are utilities included?",
+          "The hot water is not working."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-05-sevilla.webp",
+      "alt": {
+        "ru": "Plaza de España, Sevilla",
+        "uk": "Plaza de España, Sevilla",
+        "en": "Plaza de España, Sevilla",
+        "es": "Plaza de España, Sevilla"
+      },
+      "caption": {
+        "ru": "SEVILLA",
+        "uk": "SEVILLA",
+        "en": "SEVILLA",
+        "es": "SEVILLA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Уточнить условия аренды и сообщить о неполадке.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Аренда</b><p>¿Cuánto cuesta el alquiler al mes? — Сколько стоит аренда в месяц?</p></div><div class=\"rule\"><b>Вопрос</b><p>¿Los gastos están incluidos? — Коммунальные расходы включены?</p></div><div class=\"rule\"><b>Неполадка</b><p>No funciona el agua caliente. — Не работает горячая вода.</p></div><div class=\"rule\"><b>Просьба</b><p>¿Puede venir a revisarlo? — Вы можете прийти и проверить это?</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Уточнити умови оренди та повідомити про несправність.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Оренда</b><p>¿Cuánto cuesta el alquiler al mes? — Скільки коштує оренда на місяць?</p></div><div class=\"rule\"><b>Запитання</b><p>¿Los gastos están incluidos? — Комунальні витрати включені?</p></div><div class=\"rule\"><b>Несправність</b><p>No funciona el agua caliente. — Не працює гаряча вода.</p></div><div class=\"rule\"><b>Прохання</b><p>¿Puede venir a revisarlo? — Ви можете прийти та перевірити це?</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Ask about a rental and report a problem.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Rent</b><p>¿Cuánto cuesta el alquiler al mes? — How much is the monthly rent?</p></div><div class=\"rule\"><b>Question</b><p>¿Los gastos están incluidos? — Are utilities included?</p></div><div class=\"rule\"><b>Problem</b><p>No funciona el agua caliente. — The hot water is not working.</p></div><div class=\"rule\"><b>Request</b><p>¿Puede venir a revisarlo? — Can you come and check it?</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Preguntar por un alquiler y comunicar una avería.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Alquiler</b><p>¿Cuánto cuesta el alquiler al mes?</p></div><div class=\"rule\"><b>Consulta</b><p>¿Los gastos están incluidos?</p></div><div class=\"rule\"><b>Avería</b><p>No funciona el agua caliente.</p></div><div class=\"rule\"><b>Petición</b><p>¿Puede venir a revisarlo?</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

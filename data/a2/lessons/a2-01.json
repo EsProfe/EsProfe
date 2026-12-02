@@ -1,0 +1,1112 @@
+{
+  "a2-01": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-02",
+    "ruleTags": {
+      "topic": 3
+    },
+    "i18n": {
+      "ru": {
+        "language": "Язык",
+        "notice": "Макет для проверки уроков A2; результаты не сохраняются.",
+        "sidebar": "Мой курс",
+        "sub": "Испанский шаг за шагом",
+        "eyebrow": "УРОВЕНЬ A2 · УРОК 1",
+        "title": "Рассказываем о том, что уже произошло",
+        "goal": "Цель: рассказать о событиях сегодняшнего дня и текущей недели.",
+        "steps": [
+          "Объяснение",
+          "Примеры",
+          "Практика",
+          "Тренажёр",
+          "Контроль",
+          "Результат",
+          "Повторение"
+        ],
+        "back": "← Назад",
+        "next": "Далее →",
+        "start": "Начать практику →",
+        "qtitle": "Выбери подходящую форму",
+        "of": "из",
+        "task": "Задание",
+        "review": "Повторяем ошибки",
+        "correct": "Правильно!",
+        "wrong": "Пока неверно.",
+        "result": "Результат",
+        "score": "Правильных ответов с первой попытки:",
+        "repeat": "Повторить ошибки →",
+        "restart": "Пройти ещё раз",
+        "again": "Есть ошибки: повтори их, чтобы закрепить материал.",
+        "done": "Все ошибки исправлены. ¡Muy bien!",
+        "demo": "Черновик: задания, повторение ошибок и пробное аудирование; записанная озвучка ещё готовится.",
+        "audio": "Далее — пробное аудирование с голосом браузера; записанная озвучка готовится.",
+        "intro": "Pretérito perfecto — прошедшее время. Оно помогает рассказать о действии в ещё продолжающемся периоде: Hoy he comido — сегодня я уже поел(а), а день ещё не закончился. Также говорим об опыте до настоящего момента: Nunca he estado en Cuba — я никогда не был(а) на Кубе.",
+        "formula": "Как строится форма",
+        "formation": "Что такое participio?",
+        "part": "Participio — причастие, особая форма глагола. Вместе с формой haber оно помогает рассказать о прошлом. Например: visitar — посещать → visitado — причастие → he visitado — я посетил(а). Для правильных глаголов убираем окончание инфинитива и добавляем:",
+        "ar": "-ar → -ado: hablar → hablado",
+        "er": "-er → -ido: comer → comido",
+        "ir": "-ir → -ido: vivir → vivido",
+        "irregular": "Некоторые формы нужно запомнить: hacer → hecho, ver → visto, escribir → escrito.",
+        "note": "После haber participio не изменяется по роду и числу: he comido, hemos comido.",
+        "regional": "Маркеры помогают ориентироваться, но выбор времени зависит от контекста и региона.",
+        "examples": "Примеры в контексте",
+        "ex": [
+          "На этой неделе я побывал(а) в Валенсии.",
+          "Сегодня мы поели паэлью.",
+          "Ты видел(а) море?"
+        ],
+        "tips": [
+          "Для yo используем he + participio: he visitado.",
+          "Для nosotros: hemos comido.",
+          "У ver особая форма: visto. Для tú — has visto.",
+          "Для ellos: han; participio от hacer — hecho."
+        ],
+        "rules": [
+          [
+            "Как строится форма",
+            "Pretérito perfecto — прошедшее время. Оно помогает рассказать о действии в ещё продолжающемся периоде: Hoy he comido — сегодня я уже поел(а), а день ещё не закончился. Также говорим об опыте до настоящего момента: Nunca he estado en Cuba — я никогда не был(а) на Кубе."
+          ],
+          [
+            "Что такое participio?",
+            "Participio — причастие, особая форма глагола. Вместе с формой haber оно помогает рассказать о прошлом. Например: visitar — посещать → visitado — причастие → he visitado — я посетил(а). Для правильных глаголов убираем окончание инфинитива и добавляем:"
+          ],
+          [
+            "После haber participio не изменяется по роду и числу: he comido, hemos comido.",
+            "Маркеры помогают ориентироваться, но выбор времени зависит от контекста и региона."
+          ],
+          [
+            "Рассказываем о том, что уже произошло",
+            "Pretérito perfecto — прошедшее время. Оно помогает рассказать о действии в ещё продолжающемся периоде: Hoy he comido — сегодня я уже поел(а), а день ещё не закончился. Также говорим об опыте до настоящего момента: Nunca he estado en Cuba — я никогда не был(а) на Кубе."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "language": "Мова",
+        "notice": "Макет для перевірки уроків A2; результати не зберігаються.",
+        "sidebar": "Мій курс",
+        "sub": "Іспанська крок за кроком",
+        "eyebrow": "РІВЕНЬ A2 · УРОК 1",
+        "title": "Розповідаємо про те, що вже сталося",
+        "goal": "Мета: розповісти про події сьогоднішнього дня та поточного тижня.",
+        "steps": [
+          "Пояснення",
+          "Приклади",
+          "Практика",
+          "Тренажер",
+          "Контроль",
+          "Результат",
+          "Повторення"
+        ],
+        "back": "← Назад",
+        "next": "Далі →",
+        "start": "Почати практику →",
+        "qtitle": "Обери відповідну форму",
+        "of": "з",
+        "task": "Завдання",
+        "review": "Повторюємо помилки",
+        "correct": "Правильно!",
+        "wrong": "Поки неправильно.",
+        "result": "Результат",
+        "score": "Правильних відповідей з першої спроби:",
+        "repeat": "Повторити помилки →",
+        "restart": "Пройти ще раз",
+        "again": "Є помилки: повтори їх, щоб закріпити матеріал.",
+        "done": "Усі помилки виправлено. ¡Muy bien!",
+        "demo": "Чернетка: завдання, повторення помилок і пробне аудіювання; записане озвучення ще готується.",
+        "audio": "Далі — пробне аудіювання з голосом браузера; записане озвучення готується.",
+        "intro": "Pretérito perfecto — минулий час. Він допомагає розповісти про дію в періоді, що ще триває: Hoy he comido — сьогодні я вже поїв(ла), а день ще не закінчився. Також говоримо про досвід до теперішнього моменту: Nunca he estado en Cuba — я ніколи не був(ла) на Кубі.",
+        "formula": "Як утворюється форма",
+        "formation": "Що таке participio?",
+        "part": "Participio — дієприкметник, особлива форма дієслова. Разом із формою haber він допомагає розповісти про минуле. Наприклад: visitar — відвідувати → visitado — дієприкметник → he visitado — я відвідав(ла). Для правильних дієслів прибираємо закінчення інфінітива й додаємо:",
+        "ar": "-ar → -ado: hablar → hablado",
+        "er": "-er → -ido: comer → comido",
+        "ir": "-ir → -ido: vivir → vivido",
+        "irregular": "Деякі форми треба запам’ятати: hacer → hecho, ver → visto, escribir → escrito.",
+        "note": "Після haber participio не змінюється за родом і числом: he comido, hemos comido.",
+        "regional": "Маркери допомагають зорієнтуватися, але вибір часу залежить від контексту й регіону.",
+        "examples": "Приклади в контексті",
+        "ex": [
+          "Цього тижня я побував(ла) у Валенсії.",
+          "Сьогодні ми їли паелью.",
+          "Ти бачив(ла) море?"
+        ],
+        "tips": [
+          "Для yo вживаємо he + participio: he visitado.",
+          "Для nosotros: hemos comido.",
+          "У ver особлива форма: visto. Для tú — has visto.",
+          "Для ellos: han; participio від hacer — hecho."
+        ],
+        "rules": [
+          [
+            "Як утворюється форма",
+            "Pretérito perfecto — минулий час. Він допомагає розповісти про дію в періоді, що ще триває: Hoy he comido — сьогодні я вже поїв(ла), а день ще не закінчився. Також говоримо про досвід до теперішнього моменту: Nunca he estado en Cuba — я ніколи не був(ла) на Кубі."
+          ],
+          [
+            "Що таке participio?",
+            "Participio — дієприкметник, особлива форма дієслова. Разом із формою haber він допомагає розповісти про минуле. Наприклад: visitar — відвідувати → visitado — дієприкметник → he visitado — я відвідав(ла). Для правильних дієслів прибираємо закінчення інфінітива й додаємо:"
+          ],
+          [
+            "Після haber participio не змінюється за родом і числом: he comido, hemos comido.",
+            "Маркери допомагають зорієнтуватися, але вибір часу залежить від контексту й регіону."
+          ],
+          [
+            "Розповідаємо про те, що вже сталося",
+            "Pretérito perfecto — минулий час. Він допомагає розповісти про дію в періоді, що ще триває: Hoy he comido — сьогодні я вже поїв(ла), а день ще не закінчився. Також говоримо про досвід до теперішнього моменту: Nunca he estado en Cuba — я ніколи не був(ла) на Кубі."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "language": "Language",
+        "notice": "A2 lesson preview; results are not saved.",
+        "sidebar": "My course",
+        "sub": "Spanish step by step",
+        "eyebrow": "LEVEL A2 · LESSON 1",
+        "title": "Talking about what has already happened",
+        "goal": "Goal: talk about events today and during the current week.",
+        "steps": [
+          "Explanation",
+          "Examples",
+          "Practice",
+          "Trainer",
+          "Assessment",
+          "Result",
+          "Review"
+        ],
+        "back": "← Back",
+        "next": "Next →",
+        "start": "Start practice →",
+        "qtitle": "Choose the correct form",
+        "of": "of",
+        "task": "Question",
+        "review": "Reviewing mistakes",
+        "correct": "Correct!",
+        "wrong": "Not quite.",
+        "result": "Result",
+        "score": "Correct on the first attempt:",
+        "repeat": "Review mistakes →",
+        "restart": "Start again",
+        "again": "Review the mistakes to reinforce what you learned.",
+        "done": "All mistakes corrected. ¡Muy bien!",
+        "demo": "Preview: exercises, mistake review and trial listening; recorded audio is still in preparation.",
+        "audio": "Next: trial listening with a browser voice; recorded audio is in preparation.",
+        "intro": "Pretérito perfecto is a past tense. It can describe an action in an ongoing period: Hoy he comido — I have eaten today, and the day is not over. It also expresses experience up to now: Nunca he estado en Cuba — I have never been to Cuba.",
+        "formula": "How to form it",
+        "formation": "What is a participio?",
+        "part": "A participio (past participle) is a special verb form. Combined with a form of haber, it helps us talk about the past. For example: visitar — to visit → visitado — the participle → he visitado — I have visited. For regular verbs, remove the infinitive ending and add:",
+        "ar": "-ar → -ado: hablar → hablado",
+        "er": "-er → -ido: comer → comido",
+        "ir": "-ir → -ido: vivir → vivido",
+        "irregular": "Some forms are irregular: hacer → hecho, ver → visto, escribir → escrito.",
+        "note": "After haber the participio does not change for gender or number: he comido, hemos comido.",
+        "regional": "Markers are clues, but tense choice depends on context and region.",
+        "examples": "Examples in context",
+        "ex": [
+          "I have visited Valencia this week.",
+          "We have eaten paella today.",
+          "Have you seen the sea?"
+        ],
+        "tips": [
+          "With yo use he + participio: he visitado.",
+          "For nosotros: hemos comido.",
+          "Ver has the irregular form visto. For tú: has visto.",
+          "For ellos: han; the participio of hacer is hecho."
+        ],
+        "rules": [
+          [
+            "How to form it",
+            "Pretérito perfecto is a past tense. It can describe an action in an ongoing period: Hoy he comido — I have eaten today, and the day is not over. It also expresses experience up to now: Nunca he estado en Cuba — I have never been to Cuba."
+          ],
+          [
+            "What is a participio?",
+            "A participio (past participle) is a special verb form. Combined with a form of haber, it helps us talk about the past. For example: visitar — to visit → visitado — the participle → he visitado — I have visited. For regular verbs, remove the infinitive ending and add:"
+          ],
+          [
+            "After haber the participio does not change for gender or number: he comido, hemos comido.",
+            "Markers are clues, but tense choice depends on context and region."
+          ],
+          [
+            "Talking about what has already happened",
+            "Pretérito perfecto is a past tense. It can describe an action in an ongoing period: Hoy he comido — I have eaten today, and the day is not over. It also expresses experience up to now: Nunca he estado en Cuba — I have never been to Cuba."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "language": "Idioma",
+        "notice": "Vista previa de lecciones A2; los resultados no se guardan.",
+        "sidebar": "Mi curso",
+        "sub": "Español paso a paso",
+        "eyebrow": "NIVEL A2 · LECCIÓN 1",
+        "title": "Contamos lo que ya ha sucedido",
+        "goal": "Objetivo: hablar de acontecimientos de hoy y de esta semana.",
+        "steps": [
+          "Explicación",
+          "Ejemplos",
+          "Práctica",
+          "Entrenador",
+          "Evaluación",
+          "Resultado",
+          "Repaso"
+        ],
+        "back": "← Atrás",
+        "next": "Siguiente →",
+        "start": "Empezar práctica →",
+        "qtitle": "Elige la forma adecuada",
+        "of": "de",
+        "task": "Pregunta",
+        "review": "Repasamos los errores",
+        "correct": "¡Correcto!",
+        "wrong": "Todavía no.",
+        "result": "Resultado",
+        "score": "Respuestas correctas al primer intento:",
+        "repeat": "Repasar errores →",
+        "restart": "Empezar de nuevo",
+        "again": "Repasa los errores para afianzar lo aprendido.",
+        "done": "Has corregido todos los errores. ¡Muy bien!",
+        "demo": "Vista previa: ejercicios, repaso de errores y audición de prueba; el audio grabado sigue en preparación.",
+        "audio": "A continuación: audición de prueba con voz del navegador; el audio grabado está en preparación.",
+        "intro": "El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba.",
+        "formula": "Cómo se forma",
+        "formation": "¿Qué es el participio?",
+        "part": "El participio es una forma especial del verbo. Se combina con una forma de haber para hablar del pasado. Por ejemplo: visitar → visitado (participio) → he visitado. En los verbos regulares quitamos la terminación del infinitivo y añadimos:",
+        "ar": "-ar → -ado: hablar → hablado",
+        "er": "-er → -ido: comer → comido",
+        "ir": "-ir → -ido: vivir → vivido",
+        "irregular": "Hay formas irregulares que hay que recordar: hacer → hecho, ver → visto, escribir → escrito.",
+        "note": "Después de haber, el participio no varía en género ni en número: he comido, hemos comido.",
+        "regional": "Los marcadores orientan, pero la elección del tiempo depende del contexto y de la región.",
+        "examples": "Ejemplos en contexto",
+        "ex": [
+          "Esta semana he visitado Valencia.",
+          "Hoy hemos comido paella.",
+          "¿Has visto el mar?"
+        ],
+        "tips": [
+          "Con yo usamos he + participio: he visitado.",
+          "Con nosotros: hemos comido.",
+          "El participio irregular de ver es visto. Con tú: has visto.",
+          "Con ellos: han; el participio de hacer es hecho."
+        ],
+        "rules": [
+          [
+            "Cómo se forma",
+            "El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba."
+          ],
+          [
+            "¿Qué es el participio?",
+            "El participio es una forma especial del verbo. Se combina con una forma de haber para hablar del pasado. Por ejemplo: visitar → visitado (participio) → he visitado. En los verbos regulares quitamos la terminación del infinitivo y añadimos:"
+          ],
+          [
+            "Después de haber, el participio no varía en género ni en número: he comido, hemos comido.",
+            "Los marcadores orientan, pero la elección del tiempo depende del contexto y de la región."
+          ],
+          [
+            "Contamos lo que ya ha sucedido",
+            "El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Esta semana he visitado Valencia.",
+        "translations": {
+          "ru": "На этой неделе я побывал(а) в Валенсии.",
+          "uk": "Цього тижня я побував(ла) у Валенсії.",
+          "en": "I have visited Valencia this week.",
+          "es": ""
+        }
+      },
+      {
+        "word": "Hoy hemos comido paella.",
+        "translations": {
+          "ru": "Сегодня мы поели паэлью.",
+          "uk": "Сьогодні ми їли паелью.",
+          "en": "We have eaten paella today.",
+          "es": ""
+        }
+      },
+      {
+        "word": "¿Has visto el mar?",
+        "translations": {
+          "ru": "Ты видел(а) море?",
+          "uk": "Ти бачив(ла) море?",
+          "en": "Have you seen the sea?",
+          "es": ""
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "q": {
+          "ru": "Hoy (yo) ___ (trabajar) desde casa.",
+          "uk": "Hoy (yo) ___ (trabajar) desde casa.",
+          "en": "Hoy (yo) ___ (trabajar) desde casa.",
+          "es": "Hoy (yo) ___ (trabajar) desde casa."
+        },
+        "type": "choice",
+        "options": [
+          "he trabajado",
+          "has trabajado",
+          "he trabajar"
+        ],
+        "id": "a2-src-01-base-001",
+        "prompt": {
+          "ru": "Hoy (yo) ___ (trabajar) desde casa.",
+          "uk": "Hoy (yo) ___ (trabajar) desde casa.",
+          "en": "Hoy (yo) ___ (trabajar) desde casa.",
+          "es": "Hoy (yo) ___ (trabajar) desde casa."
+        },
+        "tag": "topic",
+        "answer": "he trabajado"
+      },
+      {
+        "q": {
+          "ru": "Hoy (tú) ___ (estudiar) español.",
+          "uk": "Hoy (tú) ___ (estudiar) español.",
+          "en": "Hoy (tú) ___ (estudiar) español.",
+          "es": "Hoy (tú) ___ (estudiar) español."
+        },
+        "type": "choice",
+        "options": [
+          "has estudiado",
+          "ha estudiado",
+          "has estudió"
+        ],
+        "id": "a2-src-01-base-002",
+        "prompt": {
+          "ru": "Hoy (tú) ___ (estudiar) español.",
+          "uk": "Hoy (tú) ___ (estudiar) español.",
+          "en": "Hoy (tú) ___ (estudiar) español.",
+          "es": "Hoy (tú) ___ (estudiar) español."
+        },
+        "tag": "topic",
+        "answer": "has estudiado"
+      },
+      {
+        "q": {
+          "ru": "Esta semana Marta ___ (visitar) a su abuela.",
+          "uk": "Esta semana Marta ___ (visitar) a su abuela.",
+          "en": "Esta semana Marta ___ (visitar) a su abuela.",
+          "es": "Esta semana Marta ___ (visitar) a su abuela."
+        },
+        "type": "choice",
+        "options": [
+          "ha visitado",
+          "han visitado",
+          "ha visitar"
+        ],
+        "id": "a2-src-01-base-003",
+        "prompt": {
+          "ru": "Esta semana Marta ___ (visitar) a su abuela.",
+          "uk": "Esta semana Marta ___ (visitar) a su abuela.",
+          "en": "Esta semana Marta ___ (visitar) a su abuela.",
+          "es": "Esta semana Marta ___ (visitar) a su abuela."
+        },
+        "tag": "topic",
+        "answer": "ha visitado"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (nosotros) ___ (comer) en casa.",
+          "uk": "Esta semana (nosotros) ___ (comer) en casa.",
+          "en": "Esta semana (nosotros) ___ (comer) en casa.",
+          "es": "Esta semana (nosotros) ___ (comer) en casa."
+        },
+        "type": "choice",
+        "options": [
+          "hemos comido",
+          "han comido",
+          "hemos comer"
+        ],
+        "id": "a2-src-01-base-004",
+        "prompt": {
+          "ru": "Esta semana (nosotros) ___ (comer) en casa.",
+          "uk": "Esta semana (nosotros) ___ (comer) en casa.",
+          "en": "Esta semana (nosotros) ___ (comer) en casa.",
+          "es": "Esta semana (nosotros) ___ (comer) en casa."
+        },
+        "tag": "topic",
+        "answer": "hemos comido"
+      },
+      {
+        "q": {
+          "ru": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "uk": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "en": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "es": "Hoy (vosotros) ___ (cocinar) pasta."
+        },
+        "type": "choice",
+        "options": [
+          "habéis cocinado",
+          "hemos cocinado",
+          "habéis cocináis"
+        ],
+        "id": "a2-src-01-base-005",
+        "prompt": {
+          "ru": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "uk": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "en": "Hoy (vosotros) ___ (cocinar) pasta.",
+          "es": "Hoy (vosotros) ___ (cocinar) pasta."
+        },
+        "tag": "topic",
+        "answer": "habéis cocinado"
+      },
+      {
+        "q": {
+          "ru": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "uk": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "en": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "es": "Este mes Ana y Luis ___ (viajar) a Granada."
+        },
+        "type": "choice",
+        "options": [
+          "han viajado",
+          "ha viajado",
+          "han viajar"
+        ],
+        "id": "a2-src-01-base-006",
+        "prompt": {
+          "ru": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "uk": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "en": "Este mes Ana y Luis ___ (viajar) a Granada.",
+          "es": "Este mes Ana y Luis ___ (viajar) a Granada."
+        },
+        "tag": "topic",
+        "answer": "han viajado"
+      },
+      {
+        "q": {
+          "ru": "Hoy (yo) he ___ (caminar) por el centro.",
+          "uk": "Hoy (yo) he ___ (caminar) por el centro.",
+          "en": "Hoy (yo) he ___ (caminar) por el centro.",
+          "es": "Hoy (yo) he ___ (caminar) por el centro."
+        },
+        "type": "choice",
+        "options": [
+          "caminado",
+          "caminar",
+          "caminido"
+        ],
+        "id": "a2-src-01-base-007",
+        "prompt": {
+          "ru": "Hoy (yo) he ___ (caminar) por el centro.",
+          "uk": "Hoy (yo) he ___ (caminar) por el centro.",
+          "en": "Hoy (yo) he ___ (caminar) por el centro.",
+          "es": "Hoy (yo) he ___ (caminar) por el centro."
+        },
+        "tag": "topic",
+        "answer": "caminado"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (tú) has ___ (comprar) fruta.",
+          "uk": "Esta semana (tú) has ___ (comprar) fruta.",
+          "en": "Esta semana (tú) has ___ (comprar) fruta.",
+          "es": "Esta semana (tú) has ___ (comprar) fruta."
+        },
+        "type": "choice",
+        "options": [
+          "comprado",
+          "comprido",
+          "comprar"
+        ],
+        "id": "a2-src-01-base-008",
+        "prompt": {
+          "ru": "Esta semana (tú) has ___ (comprar) fruta.",
+          "uk": "Esta semana (tú) has ___ (comprar) fruta.",
+          "en": "Esta semana (tú) has ___ (comprar) fruta.",
+          "es": "Esta semana (tú) has ___ (comprar) fruta."
+        },
+        "tag": "topic",
+        "answer": "comprado"
+      },
+      {
+        "q": {
+          "ru": "Hoy (yo) he ___ (beber) agua.",
+          "uk": "Hoy (yo) he ___ (beber) agua.",
+          "en": "Hoy (yo) he ___ (beber) agua.",
+          "es": "Hoy (yo) he ___ (beber) agua."
+        },
+        "type": "choice",
+        "options": [
+          "bebido",
+          "bebado",
+          "beber"
+        ],
+        "id": "a2-src-01-base-009",
+        "prompt": {
+          "ru": "Hoy (yo) he ___ (beber) agua.",
+          "uk": "Hoy (yo) he ___ (beber) agua.",
+          "en": "Hoy (yo) he ___ (beber) agua.",
+          "es": "Hoy (yo) he ___ (beber) agua."
+        },
+        "tag": "topic",
+        "answer": "bebido"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "uk": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "en": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "es": "Esta semana (nosotros) hemos ___ (aprender) mucho."
+        },
+        "type": "choice",
+        "options": [
+          "aprendido",
+          "aprendado",
+          "aprender"
+        ],
+        "id": "a2-src-01-base-010",
+        "prompt": {
+          "ru": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "uk": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "en": "Esta semana (nosotros) hemos ___ (aprender) mucho.",
+          "es": "Esta semana (nosotros) hemos ___ (aprender) mucho."
+        },
+        "tag": "topic",
+        "answer": "aprendido"
+      },
+      {
+        "q": {
+          "ru": "Hoy (yo) he ___ (compartir) una foto.",
+          "uk": "Hoy (yo) he ___ (compartir) una foto.",
+          "en": "Hoy (yo) he ___ (compartir) una foto.",
+          "es": "Hoy (yo) he ___ (compartir) una foto."
+        },
+        "type": "choice",
+        "options": [
+          "compartido",
+          "compartado",
+          "compartir"
+        ],
+        "id": "a2-src-01-base-011",
+        "prompt": {
+          "ru": "Hoy (yo) he ___ (compartir) una foto.",
+          "uk": "Hoy (yo) he ___ (compartir) una foto.",
+          "en": "Hoy (yo) he ___ (compartir) una foto.",
+          "es": "Hoy (yo) he ___ (compartir) una foto."
+        },
+        "tag": "topic",
+        "answer": "compartido"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "uk": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "en": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "es": "Esta semana (ellas) han ___ (vivir) en casa de su tía."
+        },
+        "type": "choice",
+        "options": [
+          "vivido",
+          "vivado",
+          "vivir"
+        ],
+        "id": "a2-src-01-base-012",
+        "prompt": {
+          "ru": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "uk": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "en": "Esta semana (ellas) han ___ (vivir) en casa de su tía.",
+          "es": "Esta semana (ellas) han ___ (vivir) en casa de su tía."
+        },
+        "tag": "topic",
+        "answer": "vivido"
+      },
+      {
+        "q": {
+          "ru": "Hoy (usted) ___ (terminar) el informe.",
+          "uk": "Hoy (usted) ___ (terminar) el informe.",
+          "en": "Hoy (usted) ___ (terminar) el informe.",
+          "es": "Hoy (usted) ___ (terminar) el informe."
+        },
+        "type": "choice",
+        "options": [
+          "ha terminado",
+          "has terminado",
+          "han terminado"
+        ],
+        "id": "a2-src-01-base-013",
+        "prompt": {
+          "ru": "Hoy (usted) ___ (terminar) el informe.",
+          "uk": "Hoy (usted) ___ (terminar) el informe.",
+          "en": "Hoy (usted) ___ (terminar) el informe.",
+          "es": "Hoy (usted) ___ (terminar) el informe."
+        },
+        "tag": "topic",
+        "answer": "ha terminado"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (yo) ___ (llamar) a Clara.",
+          "uk": "Esta semana (yo) ___ (llamar) a Clara.",
+          "en": "Esta semana (yo) ___ (llamar) a Clara.",
+          "es": "Esta semana (yo) ___ (llamar) a Clara."
+        },
+        "type": "choice",
+        "options": [
+          "he llamado",
+          "ha llamado",
+          "he llamo"
+        ],
+        "id": "a2-src-01-base-014",
+        "prompt": {
+          "ru": "Esta semana (yo) ___ (llamar) a Clara.",
+          "uk": "Esta semana (yo) ___ (llamar) a Clara.",
+          "en": "Esta semana (yo) ___ (llamar) a Clara.",
+          "es": "Esta semana (yo) ___ (llamar) a Clara."
+        },
+        "tag": "topic",
+        "answer": "he llamado"
+      },
+      {
+        "q": {
+          "ru": "Hoy (ellos) ___ (vender) entradas.",
+          "uk": "Hoy (ellos) ___ (vender) entradas.",
+          "en": "Hoy (ellos) ___ (vender) entradas.",
+          "es": "Hoy (ellos) ___ (vender) entradas."
+        },
+        "type": "choice",
+        "options": [
+          "han vendido",
+          "hemos vendido",
+          "han vender"
+        ],
+        "id": "a2-src-01-base-015",
+        "prompt": {
+          "ru": "Hoy (ellos) ___ (vender) entradas.",
+          "uk": "Hoy (ellos) ___ (vender) entradas.",
+          "en": "Hoy (ellos) ___ (vender) entradas.",
+          "es": "Hoy (ellos) ___ (vender) entradas."
+        },
+        "tag": "topic",
+        "answer": "han vendido"
+      },
+      {
+        "q": {
+          "ru": "Este mes (vosotras) ___ (recibir) cartas.",
+          "uk": "Este mes (vosotras) ___ (recibir) cartas.",
+          "en": "Este mes (vosotras) ___ (recibir) cartas.",
+          "es": "Este mes (vosotras) ___ (recibir) cartas."
+        },
+        "type": "choice",
+        "options": [
+          "habéis recibido",
+          "habéis recibáis",
+          "han recibido"
+        ],
+        "id": "a2-src-01-base-016",
+        "prompt": {
+          "ru": "Este mes (vosotras) ___ (recibir) cartas.",
+          "uk": "Este mes (vosotras) ___ (recibir) cartas.",
+          "en": "Este mes (vosotras) ___ (recibir) cartas.",
+          "es": "Este mes (vosotras) ___ (recibir) cartas."
+        },
+        "tag": "topic",
+        "answer": "habéis recibido"
+      },
+      {
+        "q": {
+          "ru": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "uk": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "en": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "es": "Hoy (ella) ha ___ (preparar) el desayuno."
+        },
+        "type": "choice",
+        "options": [
+          "preparado",
+          "preparido",
+          "preparar"
+        ],
+        "id": "a2-src-01-base-017",
+        "prompt": {
+          "ru": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "uk": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "en": "Hoy (ella) ha ___ (preparar) el desayuno.",
+          "es": "Hoy (ella) ha ___ (preparar) el desayuno."
+        },
+        "tag": "topic",
+        "answer": "preparado"
+      },
+      {
+        "q": {
+          "ru": "Esta semana (tú) has ___ (vender) dos libros.",
+          "uk": "Esta semana (tú) has ___ (vender) dos libros.",
+          "en": "Esta semana (tú) has ___ (vender) dos libros.",
+          "es": "Esta semana (tú) has ___ (vender) dos libros."
+        },
+        "type": "choice",
+        "options": [
+          "vendido",
+          "vendado",
+          "vender"
+        ],
+        "id": "a2-src-01-base-018",
+        "prompt": {
+          "ru": "Esta semana (tú) has ___ (vender) dos libros.",
+          "uk": "Esta semana (tú) has ___ (vender) dos libros.",
+          "en": "Esta semana (tú) has ___ (vender) dos libros.",
+          "es": "Esta semana (tú) has ___ (vender) dos libros."
+        },
+        "tag": "topic",
+        "answer": "vendido"
+      },
+      {
+        "q": {
+          "ru": "Как сказать «Я никогда не был(а) на Кубе»?",
+          "uk": "Як сказати «Я ніколи не був(ла) на Кубі»?",
+          "en": "How do you say “I have never been to Cuba”?",
+          "es": "Elige la frase que expresa no haber visitado Cuba hasta ahora."
+        },
+        "type": "choice",
+        "options": [
+          "Nunca he estado en Cuba.",
+          "Nunca he visto en Cuba.",
+          "Nunca he está en Cuba."
+        ],
+        "id": "a2-src-01-base-019",
+        "prompt": {
+          "ru": "Как сказать «Я никогда не был(а) на Кубе»?",
+          "uk": "Як сказати «Я ніколи не був(ла) на Кубі»?",
+          "en": "How do you say “I have never been to Cuba”?",
+          "es": "Elige la frase que expresa no haber visitado Cuba hasta ahora."
+        },
+        "tag": "topic",
+        "answer": "Nunca he estado en Cuba."
+      },
+      {
+        "q": {
+          "ru": "Как спросить «Ты когда-нибудь был(а) в Мексике»?",
+          "uk": "Як запитати «Ти коли-небудь був(ла) в Мексиці»?",
+          "en": "How do you ask “Have you ever been to Mexico”?",
+          "es": "Elige la pregunta por una experiencia hasta ahora."
+        },
+        "type": "choice",
+        "options": [
+          "¿Has estado alguna vez en México?",
+          "¿Has estar alguna vez en México?",
+          "¿Ha estado alguna vez tú en México?"
+        ],
+        "id": "a2-src-01-base-020",
+        "prompt": {
+          "ru": "Как спросить «Ты когда-нибудь был(а) в Мексике»?",
+          "uk": "Як запитати «Ти коли-небудь був(ла) в Мексиці»?",
+          "en": "How do you ask “Have you ever been to Mexico”?",
+          "es": "Elige la pregunta por una experiencia hasta ahora."
+        },
+        "tag": "topic",
+        "answer": "¿Has estado alguna vez en México?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Сегодня я работал(а) дома.",
+          "uk": "Переклади: Сьогодні я працював(ла) вдома.",
+          "en": "Translate: Today I have worked at home.",
+          "es": "Traduce: Today I have worked at home."
+        },
+        "type": "translation",
+        "options": [
+          "Hoy he trabajado en casa.",
+          "Hoy he trabajido en casa.",
+          "Hoy has trabajado en casa."
+        ],
+        "id": "a2-src-01-base-021",
+        "prompt": {
+          "ru": "Переведи: Сегодня я работал(а) дома.",
+          "uk": "Переклади: Сьогодні я працював(ла) вдома.",
+          "en": "Translate: Today I have worked at home.",
+          "es": "Traduce: Today I have worked at home."
+        },
+        "tag": "topic",
+        "answer": "Hoy he trabajado en casa."
+      },
+      {
+        "q": {
+          "ru": "Переведи: На этой неделе мы ели дома.",
+          "uk": "Переклади: Цього тижня ми їли вдома.",
+          "en": "Translate: We have eaten at home this week.",
+          "es": "Traduce: We have eaten at home this week."
+        },
+        "type": "translation",
+        "options": [
+          "Esta semana hemos comido en casa.",
+          "Esta semana hemos comado en casa.",
+          "Esta semana he comido en casa."
+        ],
+        "id": "a2-src-01-base-022",
+        "prompt": {
+          "ru": "Переведи: На этой неделе мы ели дома.",
+          "uk": "Переклади: Цього тижня ми їли вдома.",
+          "en": "Translate: We have eaten at home this week.",
+          "es": "Traduce: We have eaten at home this week."
+        },
+        "tag": "topic",
+        "answer": "Esta semana hemos comido en casa."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Сегодня ты изучал(а) испанский.",
+          "uk": "Переклади: Сьогодні ти вивчав(ла) іспанську.",
+          "en": "Translate: You have studied Spanish today.",
+          "es": "Traduce: You have studied Spanish today. (tú)"
+        },
+        "type": "translation",
+        "options": [
+          "Hoy has estudiado español.",
+          "Hoy has estudido español.",
+          "Hoy hemos estudiado español."
+        ],
+        "id": "a2-src-01-base-023",
+        "prompt": {
+          "ru": "Переведи: Сегодня ты изучал(а) испанский.",
+          "uk": "Переклади: Сьогодні ти вивчав(ла) іспанську.",
+          "en": "Translate: You have studied Spanish today.",
+          "es": "Traduce: You have studied Spanish today. (tú)"
+        },
+        "tag": "topic",
+        "answer": "Hoy has estudiado español."
+      },
+      {
+        "q": {
+          "ru": "Переведи: В этом месяце они жили в Аликанте.",
+          "uk": "Переклади: Цього місяця вони жили в Аліканте.",
+          "en": "Translate: They have lived in Alicante this month.",
+          "es": "Traduce: They have lived in Alicante this month."
+        },
+        "type": "translation",
+        "options": [
+          "Este mes han vivido en Alicante.",
+          "Este mes han vivado en Alicante.",
+          "Este mes ha vivido en Alicante."
+        ],
+        "id": "a2-src-01-base-024",
+        "prompt": {
+          "ru": "Переведи: В этом месяце они жили в Аликанте.",
+          "uk": "Переклади: Цього місяця вони жили в Аліканте.",
+          "en": "Translate: They have lived in Alicante this month.",
+          "es": "Traduce: They have lived in Alicante this month."
+        },
+        "tag": "topic",
+        "answer": "Este mes han vivido en Alicante."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Yo has trabajado hoy.",
+          "uk": "Виправ помилку: Yo has trabajado hoy.",
+          "en": "Correct the mistake: Yo has trabajado hoy.",
+          "es": "Corrige el error: Yo has trabajado hoy."
+        },
+        "type": "correction",
+        "options": [
+          "Yo he trabajado hoy.",
+          "Yo has trabajado hoy.",
+          "Yo han trabajado hoy."
+        ],
+        "id": "a2-src-01-base-025",
+        "prompt": {
+          "ru": "Исправь ошибку: Yo has trabajado hoy.",
+          "uk": "Виправ помилку: Yo has trabajado hoy.",
+          "en": "Correct the mistake: Yo has trabajado hoy.",
+          "es": "Corrige el error: Yo has trabajado hoy."
+        },
+        "tag": "topic",
+        "answer": "Yo he trabajado hoy."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Hemos comado en casa.",
+          "uk": "Виправ помилку: Hemos comado en casa.",
+          "en": "Correct the mistake: Hemos comado en casa.",
+          "es": "Corrige el error: Hemos comado en casa."
+        },
+        "type": "correction",
+        "options": [
+          "Hemos comido en casa.",
+          "Hemos comado en casa.",
+          "Hemos comer en casa."
+        ],
+        "id": "a2-src-01-base-026",
+        "prompt": {
+          "ru": "Исправь ошибку: Hemos comado en casa.",
+          "uk": "Виправ помилку: Hemos comado en casa.",
+          "en": "Correct the mistake: Hemos comado en casa.",
+          "es": "Corrige el error: Hemos comado en casa."
+        },
+        "tag": "topic",
+        "answer": "Hemos comido en casa."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Ella ha visitido Madrid.",
+          "uk": "Виправ помилку: Ella ha visitido Madrid.",
+          "en": "Correct the mistake: Ella ha visitido Madrid.",
+          "es": "Corrige el error: Ella ha visitido Madrid."
+        },
+        "type": "correction",
+        "options": [
+          "Ella ha visitado Madrid.",
+          "Ella ha visitido Madrid.",
+          "Ella ha visitar Madrid."
+        ],
+        "id": "a2-src-01-base-027",
+        "prompt": {
+          "ru": "Исправь ошибку: Ella ha visitido Madrid.",
+          "uk": "Виправ помилку: Ella ha visitido Madrid.",
+          "en": "Correct the mistake: Ella ha visitido Madrid.",
+          "es": "Corrige el error: Ella ha visitido Madrid."
+        },
+        "tag": "topic",
+        "answer": "Ella ha visitado Madrid."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Ellos han vivado aquí.",
+          "uk": "Виправ помилку: Ellos han vivado aquí.",
+          "en": "Correct the mistake: Ellos han vivado aquí.",
+          "es": "Corrige el error: Ellos han vivado aquí."
+        },
+        "type": "correction",
+        "options": [
+          "Ellos han vivido aquí.",
+          "Ellos han vivado aquí.",
+          "Ellos han vivir aquí."
+        ],
+        "id": "a2-src-01-base-028",
+        "prompt": {
+          "ru": "Исправь ошибку: Ellos han vivado aquí.",
+          "uk": "Виправ помилку: Ellos han vivado aquí.",
+          "en": "Correct the mistake: Ellos han vivado aquí.",
+          "es": "Corrige el error: Ellos han vivado aquí."
+        },
+        "tag": "topic",
+        "answer": "Ellos han vivido aquí."
+      },
+      {
+        "q": {
+          "ru": "Собери фразу: Я сегодня не работал(а).",
+          "uk": "Склади фразу: Я сьогодні не працював(ла).",
+          "en": "Build: I have not worked today.",
+          "es": "Ordena: I have not worked today."
+        },
+        "type": "ordering",
+        "options": [
+          "Hoy",
+          "no",
+          "he",
+          "trabajado."
+        ],
+        "answer": "Hoy no he trabajado.",
+        "id": "a2-src-01-extra-001",
+        "prompt": {
+          "ru": "Собери фразу: Я сегодня не работал(а).",
+          "uk": "Склади фразу: Я сьогодні не працював(ла).",
+          "en": "Build: I have not worked today.",
+          "es": "Ordena: I have not worked today."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери фразу: Мы ещё не ели.",
+          "uk": "Склади фразу: Ми ще не їли.",
+          "en": "Build: We have not eaten yet.",
+          "es": "Ordena: We have not eaten yet."
+        },
+        "type": "ordering",
+        "options": [
+          "Todavía",
+          "no",
+          "hemos",
+          "comido."
+        ],
+        "answer": "Todavía no hemos comido.",
+        "id": "a2-src-01-extra-002",
+        "prompt": {
+          "ru": "Собери фразу: Мы ещё не ели.",
+          "uk": "Склади фразу: Ми ще не їли.",
+          "en": "Build: We have not eaten yet.",
+          "es": "Ordena: We have not eaten yet."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Esta semana he visitado Valencia.",
+        "Hoy hemos comido paella.",
+        "¿Has visto el mar?"
+      ],
+      "notes": {
+        "ru": [
+          "На этой неделе я побывал(а) в Валенсии.",
+          "Сегодня мы поели паэлью.",
+          "Ты видел(а) море?"
+        ],
+        "uk": [
+          "Цього тижня я побував(ла) у Валенсії.",
+          "Сьогодні ми їли паелью.",
+          "Ти бачив(ла) море?"
+        ],
+        "en": [
+          "I have visited Valencia this week.",
+          "We have eaten paella today.",
+          "Have you seen the sea?"
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-01-valencia.webp",
+      "alt": {
+        "ru": "Ciudad de las Artes y las Ciencias, Valencia",
+        "uk": "Ciudad de las Artes y las Ciencias, Valencia",
+        "en": "Ciudad de las Artes y las Ciencias, Valencia",
+        "es": "Ciudad de las Artes y las Ciencias, Valencia"
+      },
+      "caption": {
+        "ru": "VALENCIA",
+        "uk": "VALENCIA",
+        "en": "VALENCIA",
+        "es": "VALENCIA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Pretérito perfecto — прошедшее время. Оно помогает рассказать о действии в ещё продолжающемся периоде: Hoy he comido — сегодня я уже поел(а), а день ещё не закончился. Также говорим об опыте до настоящего момента: Nunca he estado en Cuba — я никогда не был(а) на Кубе.</p><div class=\"markers\"><strong>Временные маркеры</strong><span>hoy — сегодня · esta semana — на этой неделе · este mes — в этом месяце · este año — в этом году · esta mañana — сегодня утром</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Местоимение</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">Причастие trabajado не меняется независимо от лица и числа глагола haber.</p><p class=\"negation\">Отрицание: <b>no he trabajado</b> ✓, не <s>he no trabajado</s>. Haber и причастие — отдельные слова.</p></div></div><div class=\"explain-column\"><h2>Что такое participio?</h2><p>Participio — причастие, особая форма глагола. Вместе с формой haber оно помогает рассказать о прошлом. Например: visitar — посещать → visitado — причастие → he visitado — я посетил(а). Для правильных глаголов убираем окончание инфинитива и добавляем:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Некоторые формы нужно запомнить: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>После haber participio не изменяется по роду и числу: he comido, hemos comido.</p><p class=\"meta\">Маркеры помогают ориентироваться, но выбор времени зависит от контекста и региона.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Pretérito perfecto — минулий час. Він допомагає розповісти про дію в періоді, що ще триває: Hoy he comido — сьогодні я вже поїв(ла), а день ще не закінчився. Також говоримо про досвід до теперішнього моменту: Nunca he estado en Cuba — я ніколи не був(ла) на Кубі.</p><div class=\"markers\"><strong>Маркери часу</strong><span>hoy — сьогодні · esta semana — цього тижня · este mes — цього місяця · este año — цього року · esta mañana — сьогодні вранці</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Займенник</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">Дієприкметник trabajado не змінюється незалежно від особи й числа дієслова haber.</p><p class=\"negation\">Заперечення: <b>no he trabajado</b> ✓, не <s>he no trabajado</s>. Haber і дієприкметник — окремі слова.</p></div></div><div class=\"explain-column\"><h2>Що таке participio?</h2><p>Participio — дієприкметник, особлива форма дієслова. Разом із формою haber він допомагає розповісти про минуле. Наприклад: visitar — відвідувати → visitado — дієприкметник → he visitado — я відвідав(ла). Для правильних дієслів прибираємо закінчення інфінітива й додаємо:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Деякі форми треба запам’ятати: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>Після haber participio не змінюється за родом і числом: he comido, hemos comido.</p><p class=\"meta\">Маркери допомагають зорієнтуватися, але вибір часу залежить від контексту й регіону.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>Pretérito perfecto is a past tense. It can describe an action in an ongoing period: Hoy he comido — I have eaten today, and the day is not over. It also expresses experience up to now: Nunca he estado en Cuba — I have never been to Cuba.</p><div class=\"markers\"><strong>Time markers</strong><span>hoy — today · esta semana — this week · este mes — this month · este año — this year · esta mañana — this morning</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Pronoun</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">The participle trabajado stays the same with every personal form of haber.</p><p class=\"negation\">Negation: <b>no he trabajado</b> ✓, not <s>he no trabajado</s>. Haber and the participle are separate words.</p></div></div><div class=\"explain-column\"><h2>What is a participio?</h2><p>A participio (past participle) is a special verb form. Combined with a form of haber, it helps us talk about the past. For example: visitar — to visit → visitado — the participle → he visitado — I have visited. For regular verbs, remove the infinitive ending and add:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Some forms are irregular: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>After haber the participio does not change for gender or number: he comido, hemos comido.</p><p class=\"meta\">Markers are clues, but tense choice depends on context and region.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba.</p><div class=\"markers\"><strong>Marcadores temporales</strong><span>hoy · esta semana · este mes · este año · esta mañana</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Pronombre</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">El participio trabajado no cambia con ninguna forma personal de haber.</p><p class=\"negation\">Negación: <b>no he trabajado</b> ✓, no <s>he no trabajado</s>. Haber y participio son palabras separadas.</p></div></div><div class=\"explain-column\"><h2>¿Qué es el participio?</h2><p>El participio es una forma especial del verbo. Se combina con una forma de haber para hablar del pasado. Por ejemplo: visitar → visitado (participio) → he visitado. En los verbos regulares quitamos la terminación del infinitivo y añadimos:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Hay formas irregulares que hay que recordar: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>Después de haber, el participio no varía en género ni en número: he comido, hemos comido.</p><p class=\"meta\">Los marcadores orientan, pero la elección del tiempo depende del contexto y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

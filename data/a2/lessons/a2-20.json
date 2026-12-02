@@ -1,0 +1,572 @@
+{
+  "a2-20": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-21",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Реальное условие: si + presente",
+        "goal": "Говорить о возможном условии и результате.",
+        "intro": "Для реального условия используем si + presente; результат может быть в настоящем или будущем времени.",
+        "rules": [
+          [
+            "Условие и результат",
+            "Si tengo tiempo, visito Cádiz. — Если у меня есть время, я посещаю Кадис."
+          ],
+          [
+            "Будущий результат",
+            "Si mañana hace sol, iremos a la playa. — Если завтра будет солнечно, мы пойдём на пляж."
+          ],
+          [
+            "Порядок",
+            "Условие можно поставить первым или вторым: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo."
+          ],
+          [
+            "Важно",
+            "В этой модели после si используется presente: si tengo tiempo, iré; не si tendré tiempo."
+          ],
+          [
+            "Реальное условие: si + presente",
+            "Для реального условия используем si + presente; результат может быть в настоящем или будущем времени."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Реальна умова: si + presente",
+        "goal": "Говорити про можливу умову та результат.",
+        "intro": "Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі.",
+        "rules": [
+          [
+            "Умова і результат",
+            "Si tengo tiempo, visito Cádiz. — Якщо маю час, я відвідую Кадіс."
+          ],
+          [
+            "Майбутній результат",
+            "Si mañana hace sol, iremos a la playa. — Якщо завтра буде сонячно, ми підемо на пляж."
+          ],
+          [
+            "Порядок",
+            "Умову можна поставити першою чи другою: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo."
+          ],
+          [
+            "Важливо",
+            "У цій моделі після si вживаємо presente: si tengo tiempo, iré; не si tendré tiempo."
+          ],
+          [
+            "Реальна умова: si + presente",
+            "Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Real conditions: si + present",
+        "goal": "Talk about a possible condition and result.",
+        "intro": "For a real condition use si + present; the result may be in the present or future.",
+        "rules": [
+          [
+            "Condition and result",
+            "Si tengo tiempo, visito Cádiz. — If I have time, I visit Cádiz."
+          ],
+          [
+            "Future result",
+            "Si mañana hace sol, iremos a la playa. — If it is sunny tomorrow, we will go to the beach."
+          ],
+          [
+            "Order",
+            "The condition can come first or second: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo."
+          ],
+          [
+            "Remember",
+            "In this pattern use present after si: si tengo tiempo, iré, not si tendré tiempo."
+          ],
+          [
+            "Real conditions: si + present",
+            "For a real condition use si + present; the result may be in the present or future."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Condición real: si + presente",
+        "goal": "Hablar de una condición posible y su resultado.",
+        "intro": "Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.",
+        "rules": [
+          [
+            "Condición y resultado",
+            "Si tengo tiempo, visito Cádiz."
+          ],
+          [
+            "Resultado futuro",
+            "Si mañana hace sol, iremos a la playa."
+          ],
+          [
+            "Orden",
+            "La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo."
+          ],
+          [
+            "Recuerda",
+            "En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo."
+          ],
+          [
+            "Condición real: si + presente",
+            "Para una condición real usamos si + presente; el resultado puede ir en presente o futuro."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Si tengo tiempo, te llamo.",
+        "translations": {
+          "ru": "Если будет время, я тебе позвоню.",
+          "uk": "Якщо буде час, я тобі зателефоную.",
+          "en": "If I have time, I will call you.",
+          "es": "Condición y resultado."
+        }
+      },
+      {
+        "word": "Si hace sol, iremos a la playa.",
+        "translations": {
+          "ru": "Если будет солнечно, мы пойдём на пляж.",
+          "uk": "Якщо буде сонячно, ми підемо на пляж.",
+          "en": "If it is sunny, we will go to the beach.",
+          "es": "Condición y resultado futuro."
+        }
+      },
+      {
+        "word": "Te llamo si llego temprano.",
+        "translations": {
+          "ru": "Позвоню тебе, если приеду рано.",
+          "uk": "Зателефоную тобі, якщо приїду рано.",
+          "en": "I will call you if I arrive early.",
+          "es": "La condición va detrás."
+        }
+      },
+      {
+        "word": "Si llueve, nos quedaremos en casa.",
+        "translations": {
+          "ru": "Если пойдёт дождь, мы останемся дома.",
+          "uk": "Якщо піде дощ, ми залишимося вдома.",
+          "en": "If it rains, we will stay home.",
+          "es": "Posible resultado futuro."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Si ___ tiempo, te llamo. (tener, yo)",
+          "uk": "Si ___ tiempo, te llamo. (tener, yo)",
+          "en": "Si ___ tiempo, te llamo. (tener, yo)",
+          "es": "Si ___ tiempo, te llamo. (tener, yo)"
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tendré",
+          "tenía"
+        ],
+        "id": "a2-20-2f3b8fb57069",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si mañana ___ sol, iremos. (hacer)",
+          "uk": "Si mañana ___ sol, iremos. (hacer)",
+          "en": "Si mañana ___ sol, iremos. (hacer)",
+          "es": "Si mañana ___ sol, iremos. (hacer)"
+        },
+        "answer": "hace",
+        "options": [
+          "hace",
+          "hará",
+          "hacía"
+        ],
+        "id": "a2-20-f2dbb9169e13",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___, nos quedaremos en casa. (llover)",
+          "uk": "Si ___, nos quedaremos en casa. (llover)",
+          "en": "Si ___, nos quedaremos en casa. (llover)",
+          "es": "Si ___, nos quedaremos en casa. (llover)"
+        },
+        "answer": "llueve",
+        "options": [
+          "llueve",
+          "lloverá",
+          "llovía"
+        ],
+        "id": "a2-20-0e59407a5319",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___ temprano, te llamaré. (llegar, yo)",
+          "uk": "Si ___ temprano, te llamaré. (llegar, yo)",
+          "en": "Si ___ temprano, te llamaré. (llegar, yo)",
+          "es": "Si ___ temprano, te llamaré. (llegar, yo)"
+        },
+        "answer": "llego",
+        "options": [
+          "llego",
+          "llegaré",
+          "llegaba"
+        ],
+        "id": "a2-20-73aa4271b36e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___ tiempo, iremos al museo. (tener, nosotros)",
+          "uk": "Si ___ tiempo, iremos al museo. (tener, nosotros)",
+          "en": "Si ___ tiempo, iremos al museo. (tener, nosotros)",
+          "es": "Si ___ tiempo, iremos al museo. (tener, nosotros)"
+        },
+        "answer": "tenemos",
+        "options": [
+          "tenemos",
+          "tendremos",
+          "teníamos"
+        ],
+        "id": "a2-20-3e037456b5b7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___, te ayudaré. (poder, yo)",
+          "uk": "Si ___, te ayudaré. (poder, yo)",
+          "en": "Si ___, te ayudaré. (poder, yo)",
+          "es": "Si ___, te ayudaré. (poder, yo)"
+        },
+        "answer": "puedo",
+        "options": [
+          "puedo",
+          "podré",
+          "podía"
+        ],
+        "id": "a2-20-06511275a322",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___, iré contigo. (querer, tú)",
+          "uk": "Si ___, iré contigo. (querer, tú)",
+          "en": "Si ___, iré contigo. (querer, tú)",
+          "es": "Si ___, iré contigo. (querer, tú)"
+        },
+        "answer": "quieres",
+        "options": [
+          "quieres",
+          "querrás",
+          "querías"
+        ],
+        "id": "a2-20-127b6c0e6c08",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___ a Cádiz, iremos a la playa. (ir, nosotros)",
+          "uk": "Si ___ a Cádiz, iremos a la playa. (ir, nosotros)",
+          "en": "Si ___ a Cádiz, iremos a la playa. (ir, nosotros)",
+          "es": "Si ___ a Cádiz, iremos a la playa. (ir, nosotros)"
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "iremos",
+          "íbamos"
+        ],
+        "id": "a2-20-f21831bbe90e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si hace frío, ___ un abrigo. (poner, yo, futuro)",
+          "uk": "Si hace frío, ___ un abrigo. (poner, yo, futuro)",
+          "en": "Si hace frío, ___ un abrigo. (poner, yo, futuro)",
+          "es": "Si hace frío, ___ un abrigo. (poner, yo, futuro)"
+        },
+        "answer": "pondré",
+        "options": [
+          "pondré",
+          "pongo que",
+          "pondrá"
+        ],
+        "id": "a2-20-e4f699782e39",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si tengo tiempo, ___ el museo. (visitar, yo, futuro)",
+          "uk": "Si tengo tiempo, ___ el museo. (visitar, yo, futuro)",
+          "en": "Si tengo tiempo, ___ el museo. (visitar, yo, futuro)",
+          "es": "Si tengo tiempo, ___ el museo. (visitar, yo, futuro)"
+        },
+        "answer": "visitaré",
+        "options": [
+          "visitaré",
+          "visitarás",
+          "visitaron"
+        ],
+        "id": "a2-20-351a4bfa80c1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si llueve, nos ___ en casa. (quedar, nosotros, futuro)",
+          "uk": "Si llueve, nos ___ en casa. (quedar, nosotros, futuro)",
+          "en": "Si llueve, nos ___ en casa. (quedar, nosotros, futuro)",
+          "es": "Si llueve, nos ___ en casa. (quedar, nosotros, futuro)"
+        },
+        "answer": "quedaremos",
+        "options": [
+          "quedaremos",
+          "quedaréis",
+          "quedaron"
+        ],
+        "id": "a2-20-d0500d1bb840",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si ___ mañana, te llamaré. (venir, tú)",
+          "uk": "Si ___ mañana, te llamaré. (venir, tú)",
+          "en": "Si ___ mañana, te llamaré. (venir, tú)",
+          "es": "Si ___ mañana, te llamaré. (venir, tú)"
+        },
+        "answer": "vienes",
+        "options": [
+          "vienes",
+          "vendrás",
+          "venías"
+        ],
+        "id": "a2-20-3ef0a148b48d",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Si tendré tiempo, te llamaré.",
+          "uk": "Виправ помилку: Si tendré tiempo, te llamaré.",
+          "en": "Correct the mistake: Si tendré tiempo, te llamaré.",
+          "es": "Corrige el error: Si tendré tiempo, te llamaré."
+        },
+        "type": "correction",
+        "options": [
+          "Si tengo tiempo, te llamaré.",
+          "Si tendré tiempo, te llamaré.",
+          "Si tenido tiempo, te llamaré."
+        ],
+        "id": "a2-src-20-extension-001",
+        "prompt": {
+          "ru": "Исправь ошибку: Si tendré tiempo, te llamaré.",
+          "uk": "Виправ помилку: Si tendré tiempo, te llamaré.",
+          "en": "Correct the mistake: Si tendré tiempo, te llamaré.",
+          "es": "Corrige el error: Si tendré tiempo, te llamaré."
+        },
+        "tag": "topic",
+        "answer": "Si tengo tiempo, te llamaré."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Si hará sol, iremos.",
+          "uk": "Виправ помилку: Si hará sol, iremos.",
+          "en": "Correct the mistake: Si hará sol, iremos.",
+          "es": "Corrige el error: Si hará sol, iremos."
+        },
+        "type": "correction",
+        "options": [
+          "Si hace sol, iremos.",
+          "Si hará sol, iremos.",
+          "Si haciendo sol, iremos."
+        ],
+        "id": "a2-src-20-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: Si hará sol, iremos.",
+          "uk": "Виправ помилку: Si hará sol, iremos.",
+          "en": "Correct the mistake: Si hará sol, iremos.",
+          "es": "Corrige el error: Si hará sol, iremos."
+        },
+        "tag": "topic",
+        "answer": "Si hace sol, iremos."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Если будет солнечно, мы пойдём на пляж.",
+          "uk": "Переклади: Якщо буде сонячно, ми підемо на пляж.",
+          "en": "Translate: If it is sunny, we will go to the beach.",
+          "es": "Condición real: hacer sol / ir a la playa."
+        },
+        "type": "translation",
+        "options": [
+          "Si hace sol, iremos a la playa.",
+          "Si hará sol, iremos a la playa.",
+          "Si hace sol, fueron a la playa."
+        ],
+        "id": "a2-src-20-extension-003",
+        "prompt": {
+          "ru": "Переведи: Если будет солнечно, мы пойдём на пляж.",
+          "uk": "Переклади: Якщо буде сонячно, ми підемо на пляж.",
+          "en": "Translate: If it is sunny, we will go to the beach.",
+          "es": "Condición real: hacer sol / ir a la playa."
+        },
+        "tag": "topic",
+        "answer": "Si hace sol, iremos a la playa."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Если у меня будет время, я позвоню тебе.",
+          "uk": "Переклади: Якщо матиму час, я тобі зателефоную.",
+          "en": "Translate: If I have time, I will call you.",
+          "es": "Condición real: tener tiempo / llamar."
+        },
+        "type": "translation",
+        "options": [
+          "Si tengo tiempo, te llamaré.",
+          "Si tendré tiempo, te llamaré.",
+          "Si tengo tiempo, te llamaron."
+        ],
+        "id": "a2-src-20-extension-004",
+        "prompt": {
+          "ru": "Переведи: Если у меня будет время, я позвоню тебе.",
+          "uk": "Переклади: Якщо матиму час, я тобі зателефоную.",
+          "en": "Translate: If I have time, I will call you.",
+          "es": "Condición real: tener tiempo / llamar."
+        },
+        "tag": "topic",
+        "answer": "Si tengo tiempo, te llamaré."
+      },
+      {
+        "q": {
+          "ru": "Собери: Если будет дождь, мы останемся дома.",
+          "uk": "Склади: Якщо піде дощ, ми залишимося вдома.",
+          "en": "Build: If it rains, we will stay at home.",
+          "es": "Ordena: condición y resultado futuro."
+        },
+        "type": "ordering",
+        "options": [
+          "Si",
+          "llueve,",
+          "nos",
+          "quedaremos",
+          "en",
+          "casa."
+        ],
+        "answer": "Si llueve, nos quedaremos en casa.",
+        "id": "a2-src-20-extension-005",
+        "prompt": {
+          "ru": "Собери: Если будет дождь, мы останемся дома.",
+          "uk": "Склади: Якщо піде дощ, ми залишимося вдома.",
+          "en": "Build: If it rains, we will stay at home.",
+          "es": "Ordena: condición y resultado futuro."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Если у меня есть время, я звоню тебе.",
+          "uk": "Склади: Якщо маю час, я тобі телефоную.",
+          "en": "Build: If I have time, I call you.",
+          "es": "Ordena: condición y resultado en presente."
+        },
+        "type": "ordering",
+        "options": [
+          "Si",
+          "tengo",
+          "tiempo,",
+          "te",
+          "llamo."
+        ],
+        "answer": "Si tengo tiempo, te llamo.",
+        "id": "a2-src-20-extension-006",
+        "prompt": {
+          "ru": "Собери: Если у меня есть время, я звоню тебе.",
+          "uk": "Склади: Якщо маю час, я тобі телефоную.",
+          "en": "Build: If I have time, I call you.",
+          "es": "Ordena: condición y resultado en presente."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Si tengo tiempo, te llamo.",
+        "Si hace sol, iremos a la playa.",
+        "Te llamo si llego temprano."
+      ],
+      "notes": {
+        "ru": [
+          "Если будет время, я тебе позвоню.",
+          "Если будет солнечно, мы пойдём на пляж.",
+          "Позвоню тебе, если приеду рано."
+        ],
+        "uk": [
+          "Якщо буде час, я тобі зателефоную.",
+          "Якщо буде сонячно, ми підемо на пляж.",
+          "Зателефоную тобі, якщо приїду рано."
+        ],
+        "en": [
+          "If I have time, I will call you.",
+          "If it is sunny, we will go to the beach.",
+          "I will call you if I arrive early."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-19-cadiz.webp",
+      "alt": {
+        "ru": "Catedral de Cádiz",
+        "uk": "Catedral de Cádiz",
+        "en": "Catedral de Cádiz",
+        "es": "Catedral de Cádiz"
+      },
+      "caption": {
+        "ru": "CADIZ",
+        "uk": "CADIZ",
+        "en": "CADIZ",
+        "es": "CADIZ"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Для реального условия используем si + presente; результат может быть в настоящем или будущем времени.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, visito Cádiz. — Если у меня есть время, я посещаю Кадис.</p></div><div class=\"rule\"><b>Будущий результат</b><p>Si mañana hace sol, iremos a la playa. — Если завтра будет солнечно, мы пойдём на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Условие можно поставить первым или вторым: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важно</b><p>В этой модели после si используется presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, visito Cádiz. — Якщо маю час, я відвідую Кадіс.</p></div><div class=\"rule\"><b>Майбутній результат</b><p>Si mañana hace sol, iremos a la playa. — Якщо завтра буде сонячно, ми підемо на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Умову можна поставити першою чи другою: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важливо</b><p>У цій моделі після si вживаємо presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>For a real condition use si + present; the result may be in the present or future.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, visito Cádiz. — If I have time, I visit Cádiz.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana hace sol, iremos a la playa. — If it is sunny tomorrow, we will go to the beach.</p></div><div class=\"rule\"><b>Order</b><p>The condition can come first or second: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Remember</b><p>In this pattern use present after si: si tengo tiempo, iré, not si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, visito Cádiz.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana hace sol, iremos a la playa.</p></div><div class=\"rule\"><b>Orden</b><p>La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Recuerda</b><p>En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

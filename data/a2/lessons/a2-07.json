@@ -1,0 +1,686 @@
+{
+  "a2-07": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-08",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Pretérito imperfecto: привычки в прошлом",
+        "goal": "Рассказывать о привычных действиях и описывать прошлое.",
+        "intro": "Pretérito imperfecto — прошедшее несовершённое время: оно показывает действие в процессе или как повторяющееся, не указывая на его завершение. Imperfecto помогает говорить о том, что повторялось или продолжалось в прошлом.",
+        "rules": [
+          [
+            "Привычки",
+            "De pequeño, jugaba en el parque. — В детстве я играл(а) в парке."
+          ],
+          [
+            "Описания",
+            "Antes vivíamos en Granada. — Раньше мы жили в Гранаде."
+          ],
+          [
+            "Глаголы на -ar",
+            "hablar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban."
+          ],
+          [
+            "Глаголы на -er / -ir",
+            "comer: comía, comías, comía, comíamos, comíais, comían. vivir: vivía, vivías, vivía, vivíamos, vivíais, vivían."
+          ],
+          [
+            "Pretérito imperfecto: привычки в прошлом",
+            "Pretérito imperfecto — прошедшее несовершённое время: оно показывает действие в процессе или как повторяющееся, не указывая на его завершение. Imperfecto помогает говорить о том, что повторялось или продолжалось в прошлом."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Pretérito imperfecto: звички в минулому",
+        "goal": "Розповідати про звичні дії й описувати минуле.",
+        "intro": "Pretérito imperfecto — минулий недоконаний час: він показує дію в процесі або як повторювану, не вказуючи на її завершення. Imperfecto допомагає говорити про те, що повторювалося або тривало в минулому.",
+        "rules": [
+          [
+            "Звички",
+            "De pequeño, jugaba en el parque. — У дитинстві я грав(ла) в парку."
+          ],
+          [
+            "Описи",
+            "Antes vivíamos en Granada. — Раніше ми жили в Гранаді."
+          ],
+          [
+            "Дієслова на -ar",
+            "hablar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban."
+          ],
+          [
+            "Дієслова на -er / -ir",
+            "comer: comía, comías, comía, comíamos, comíais, comían. vivir: vivía, vivías, vivía, vivíamos, vivíais, vivían."
+          ],
+          [
+            "Pretérito imperfecto: звички в минулому",
+            "Pretérito imperfecto — минулий недоконаний час: він показує дію в процесі або як повторювану, не вказуючи на її завершення. Imperfecto допомагає говорити про те, що повторювалося або тривало в минулому."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Pretérito imperfecto: past habits",
+        "goal": "Describe past habits and situations.",
+        "intro": "Pretérito imperfecto is an imperfect past tense: it presents an action as ongoing or repeated, without specifying its completion. Imperfecto helps describe repeated or ongoing situations in the past.",
+        "rules": [
+          [
+            "Habits",
+            "De pequeño, jugaba en el parque. — As a child, I used to play in the park."
+          ],
+          [
+            "Descriptions",
+            "Antes vivíamos en Granada. — We used to live in Granada."
+          ],
+          [
+            "-ar verbs",
+            "hablar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban."
+          ],
+          [
+            "-er / -ir verbs",
+            "comer: comía, comías, comía, comíamos, comíais, comían. vivir: vivía, vivías, vivía, vivíamos, vivíais, vivían."
+          ],
+          [
+            "Pretérito imperfecto: past habits",
+            "Pretérito imperfecto is an imperfect past tense: it presents an action as ongoing or repeated, without specifying its completion. Imperfecto helps describe repeated or ongoing situations in the past."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Pretérito imperfecto: hábitos en el pasado",
+        "goal": "Hablar de hábitos y describir situaciones pasadas.",
+        "intro": "El pretérito imperfecto es un tiempo pasado de aspecto imperfectivo: presenta una acción en desarrollo o habitual sin indicar su final. El imperfecto ayuda a expresar acciones habituales o en desarrollo en el pasado.",
+        "rules": [
+          [
+            "Hábitos",
+            "De pequeño, jugaba en el parque."
+          ],
+          [
+            "Descripciones",
+            "Antes vivíamos en Granada."
+          ],
+          [
+            "Verbos en -ar",
+            "hablar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban."
+          ],
+          [
+            "Verbos en -er / -ir",
+            "comer: comía, comías, comía, comíamos, comíais, comían. vivir: vivía, vivías, vivía, vivíamos, vivíais, vivían."
+          ],
+          [
+            "Pretérito imperfecto: hábitos en el pasado",
+            "El pretérito imperfecto es un tiempo pasado de aspecto imperfectivo: presenta una acción en desarrollo o habitual sin indicar su final. El imperfecto ayuda a expresar acciones habituales o en desarrollo en el pasado."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "De pequeño, jugaba en el parque.",
+        "translations": {
+          "ru": "В детстве я играл(а) в парке.",
+          "uk": "У дитинстві я грав(ла) в парку.",
+          "en": "As a child, I played in the park.",
+          "es": "Una costumbre en la infancia."
+        }
+      },
+      {
+        "word": "Antes vivíamos en Granada.",
+        "translations": {
+          "ru": "Раньше мы жили в Гранаде.",
+          "uk": "Раніше ми жили в Гранаді.",
+          "en": "We used to live in Granada.",
+          "es": "Una situación pasada."
+        }
+      },
+      {
+        "word": "Ella leía todos los días.",
+        "translations": {
+          "ru": "Каждый день она читала.",
+          "uk": "Щодня вона читала.",
+          "en": "She read every day.",
+          "es": "Una acción habitual."
+        }
+      },
+      {
+        "word": "No trabajábamos los domingos.",
+        "translations": {
+          "ru": "Мы не работали по воскресеньям.",
+          "uk": "Ми не працювали щонеділі.",
+          "en": "We did not work on Sundays.",
+          "es": "Una costumbre en el pasado."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "uk": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "en": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "es": "De pequeño, yo ___ en el parque cada día. (jugar)"
+        },
+        "answer": "jugaba",
+        "options": [
+          "jugaba",
+          "jugaron",
+          "juegas"
+        ],
+        "id": "a2-07-56102a912881",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "uk": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "en": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "es": "Antes tú ___ en casa cada tarde. (estudiar)"
+        },
+        "answer": "estudiabas",
+        "options": [
+          "estudiabas",
+          "estudiaron",
+          "estudiáis"
+        ],
+        "id": "a2-07-d9f52ee183be",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes ella ___ en Granada. (vivir)",
+          "uk": "Antes ella ___ en Granada. (vivir)",
+          "en": "Antes ella ___ en Granada. (vivir)",
+          "es": "Antes ella ___ en Granada. (vivir)"
+        },
+        "answer": "vivía",
+        "options": [
+          "vivía",
+          "vivían",
+          "vives"
+        ],
+        "id": "a2-07-39a4efb98a98",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes nosotros ___ juntos cada día. (comer)",
+          "uk": "Antes nosotros ___ juntos cada día. (comer)",
+          "en": "Antes nosotros ___ juntos cada día. (comer)",
+          "es": "Antes nosotros ___ juntos cada día. (comer)"
+        },
+        "answer": "comíamos",
+        "options": [
+          "comíamos",
+          "comieron",
+          "coméis"
+        ],
+        "id": "a2-07-1e3b81f2d6b0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes vosotros ___ mucho. (trabajar)",
+          "uk": "Antes vosotros ___ mucho. (trabajar)",
+          "en": "Antes vosotros ___ mucho. (trabajar)",
+          "es": "Antes vosotros ___ mucho. (trabajar)"
+        },
+        "answer": "trabajabais",
+        "options": [
+          "trabajabais",
+          "trabajaban",
+          "trabajo"
+        ],
+        "id": "a2-07-01dc464da58e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes ellos ___ en el mercado. (comprar)",
+          "uk": "Antes ellos ___ en el mercado. (comprar)",
+          "en": "Antes ellos ___ en el mercado. (comprar)",
+          "es": "Antes ellos ___ en el mercado. (comprar)"
+        },
+        "answer": "compraban",
+        "options": [
+          "compraban",
+          "compraba",
+          "compráis"
+        ],
+        "id": "a2-07-709c6d68653c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes yo ___ café cada mañana. (beber)",
+          "uk": "Antes yo ___ café cada mañana. (beber)",
+          "en": "Antes yo ___ café cada mañana. (beber)",
+          "es": "Antes yo ___ café cada mañana. (beber)"
+        },
+        "answer": "bebía",
+        "options": [
+          "bebía",
+          "bebías",
+          "beben"
+        ],
+        "id": "a2-07-751cdea0563a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes tú ___ libros cada noche. (leer)",
+          "uk": "Antes tú ___ libros cada noche. (leer)",
+          "en": "Antes tú ___ libros cada noche. (leer)",
+          "es": "Antes tú ___ libros cada noche. (leer)"
+        },
+        "answer": "leías",
+        "options": [
+          "leías",
+          "leían",
+          "leemos"
+        ],
+        "id": "a2-07-1af428753231",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes nosotras ___ en Sevilla. (vivir)",
+          "uk": "Antes nosotras ___ en Sevilla. (vivir)",
+          "en": "Antes nosotras ___ en Sevilla. (vivir)",
+          "es": "Antes nosotras ___ en Sevilla. (vivir)"
+        },
+        "answer": "vivíamos",
+        "options": [
+          "vivíamos",
+          "vivíais",
+          "vivían"
+        ],
+        "id": "a2-07-5c8011d94dc8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes vosotros ___ cartas. (escribir)",
+          "uk": "Antes vosotros ___ cartas. (escribir)",
+          "en": "Antes vosotros ___ cartas. (escribir)",
+          "es": "Antes vosotros ___ cartas. (escribir)"
+        },
+        "answer": "escribíais",
+        "options": [
+          "escribíais",
+          "escribían",
+          "escribimos"
+        ],
+        "id": "a2-07-90bebc09962e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes ellas ___ mucho en clase. (hablar)",
+          "uk": "Antes ellas ___ mucho en clase. (hablar)",
+          "en": "Antes ellas ___ mucho en clase. (hablar)",
+          "es": "Antes ellas ___ mucho en clase. (hablar)"
+        },
+        "answer": "hablaban",
+        "options": [
+          "hablaban",
+          "hablabais",
+          "hablabas"
+        ],
+        "id": "a2-07-0dd035a2b57f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes nosotros ___ música cada tarde. (escuchar)",
+          "uk": "Antes nosotros ___ música cada tarde. (escuchar)",
+          "en": "Antes nosotros ___ música cada tarde. (escuchar)",
+          "es": "Antes nosotros ___ música cada tarde. (escuchar)"
+        },
+        "answer": "escuchábamos",
+        "options": [
+          "escuchábamos",
+          "escuchaba",
+          "escuchaban"
+        ],
+        "id": "a2-07-29da62c74a57",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "De pequeños, nosotros ___ muy curiosos. (ser)",
+          "uk": "De pequeños, nosotros ___ muy curiosos. (ser)",
+          "en": "De pequeños, nosotros ___ muy curiosos. (ser)",
+          "es": "De pequeños, nosotros ___ muy curiosos. (ser)"
+        },
+        "answer": "éramos",
+        "options": [
+          "éramos",
+          "erais",
+          "eran"
+        ],
+        "irregular": true,
+        "verb": "ser",
+        "id": "a2-07-1533570e6782",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Cuando era niño, yo ___ tímido. (ser)",
+          "uk": "Cuando era niño, yo ___ tímido. (ser)",
+          "en": "Cuando era niño, yo ___ tímido. (ser)",
+          "es": "Cuando era niño, yo ___ tímido. (ser)"
+        },
+        "answer": "era",
+        "options": [
+          "era",
+          "eras",
+          "eran"
+        ],
+        "irregular": true,
+        "verb": "ser",
+        "id": "a2-07-72dcea420a56",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes tú ___ a la escuela andando. (ir)",
+          "uk": "Antes tú ___ a la escuela andando. (ir)",
+          "en": "Antes tú ___ a la escuela andando. (ir)",
+          "es": "Antes tú ___ a la escuela andando. (ir)"
+        },
+        "answer": "ibas",
+        "options": [
+          "ibas",
+          "iba",
+          "iban"
+        ],
+        "irregular": true,
+        "verb": "ir",
+        "id": "a2-07-5da336edd232",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "De pequeños, ellos ___ al parque cada día. (ir)",
+          "uk": "De pequeños, ellos ___ al parque cada día. (ir)",
+          "en": "De pequeños, ellos ___ al parque cada día. (ir)",
+          "es": "De pequeños, ellos ___ al parque cada día. (ir)"
+        },
+        "answer": "iban",
+        "options": [
+          "iban",
+          "íbamos",
+          "ibais"
+        ],
+        "irregular": true,
+        "verb": "ir",
+        "id": "a2-07-1b00824156c8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes yo ___ a mis abuelos cada semana. (ver)",
+          "uk": "Antes yo ___ a mis abuelos cada semana. (ver)",
+          "en": "Antes yo ___ a mis abuelos cada semana. (ver)",
+          "es": "Antes yo ___ a mis abuelos cada semana. (ver)"
+        },
+        "answer": "veía",
+        "options": [
+          "veía",
+          "veíamos",
+          "veían"
+        ],
+        "irregular": true,
+        "verb": "ver",
+        "id": "a2-07-a2b9a404c965",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes vosotros ___ películas los domingos. (ver)",
+          "uk": "Antes vosotros ___ películas los domingos. (ver)",
+          "en": "Antes vosotros ___ películas los domingos. (ver)",
+          "es": "Antes vosotros ___ películas los domingos. (ver)"
+        },
+        "answer": "veíais",
+        "options": [
+          "veíais",
+          "veíamos",
+          "veía"
+        ],
+        "irregular": true,
+        "verb": "ver",
+        "id": "a2-07-302a199571ec",
+        "tag": "topic"
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Раньше мы жили в Гранаде.",
+          "uk": "Переклади: Раніше ми жили в Гранаді.",
+          "en": "Translate: We used to live in Granada.",
+          "es": "Elige: antes vivíamos en Granada."
+        },
+        "options": [
+          "Antes vivíamos en Granada.",
+          "Antes vivíais en Granada.",
+          "Antes vivimos en Granada."
+        ],
+        "id": "a2-src-07-extension-001",
+        "prompt": {
+          "ru": "Переведи: Раньше мы жили в Гранаде.",
+          "uk": "Переклади: Раніше ми жили в Гранаді.",
+          "en": "Translate: We used to live in Granada.",
+          "es": "Elige: antes vivíamos en Granada."
+        },
+        "tag": "topic",
+        "answer": "Antes vivíamos en Granada."
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Она читала каждый день.",
+          "uk": "Переклади: Вона читала щодня.",
+          "en": "Translate: She used to read every day.",
+          "es": "Elige: ella leía habitualmente."
+        },
+        "options": [
+          "Ella leía todos los días.",
+          "Ella leíais todos los días.",
+          "Ella leer todos los días."
+        ],
+        "id": "a2-src-07-extension-002",
+        "prompt": {
+          "ru": "Переведи: Она читала каждый день.",
+          "uk": "Переклади: Вона читала щодня.",
+          "en": "Translate: She used to read every day.",
+          "es": "Elige: ella leía habitualmente."
+        },
+        "tag": "topic",
+        "answer": "Ella leía todos los días."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Antes nosotros vivía en Granada.",
+          "uk": "Виправ помилку: Antes nosotros vivía en Granada.",
+          "en": "Correct: Antes nosotros vivía en Granada.",
+          "es": "Corrige: Antes nosotros vivía en Granada."
+        },
+        "options": [
+          "Antes nosotros vivíamos en Granada.",
+          "Antes nosotros vivía en Granada.",
+          "Antes nosotros vivíais en Granada."
+        ],
+        "id": "a2-src-07-extension-003",
+        "prompt": {
+          "ru": "Исправь ошибку: Antes nosotros vivía en Granada.",
+          "uk": "Виправ помилку: Antes nosotros vivía en Granada.",
+          "en": "Correct: Antes nosotros vivía en Granada.",
+          "es": "Corrige: Antes nosotros vivía en Granada."
+        },
+        "tag": "topic",
+        "answer": "Antes nosotros vivíamos en Granada."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: De pequeño yo jugaban cada día.",
+          "uk": "Виправ помилку: De pequeño yo jugaban cada día.",
+          "en": "Correct: De pequeño yo jugaban cada día.",
+          "es": "Corrige: De pequeño yo jugaban cada día."
+        },
+        "options": [
+          "De pequeño yo jugaba cada día.",
+          "De pequeño yo jugaban cada día.",
+          "De pequeño yo jugabais cada día."
+        ],
+        "id": "a2-src-07-extension-004",
+        "prompt": {
+          "ru": "Исправь ошибку: De pequeño yo jugaban cada día.",
+          "uk": "Виправ помилку: De pequeño yo jugaban cada día.",
+          "en": "Correct: De pequeño yo jugaban cada día.",
+          "es": "Corrige: De pequeño yo jugaban cada día."
+        },
+        "tag": "topic",
+        "answer": "De pequeño yo jugaba cada día."
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Раньше мы не работали по воскресеньям.",
+          "uk": "Склади: Раніше ми не працювали щонеділі.",
+          "en": "Build: We did not use to work on Sundays.",
+          "es": "Ordena: no trabajábamos los domingos."
+        },
+        "options": [
+          "Antes",
+          "no",
+          "trabajábamos",
+          "los",
+          "domingos."
+        ],
+        "answer": "Antes no trabajábamos los domingos.",
+        "id": "a2-src-07-extension-005",
+        "prompt": {
+          "ru": "Собери: Раньше мы не работали по воскресеньям.",
+          "uk": "Склади: Раніше ми не працювали щонеділі.",
+          "en": "Build: We did not use to work on Sundays.",
+          "es": "Ordena: no trabajábamos los domingos."
+        },
+        "tag": "topic"
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Раньше я жил(а) в Гранаде.",
+          "uk": "Склади: Раніше я жив(ла) в Гранаді.",
+          "en": "Build: I used to live in Granada.",
+          "es": "Ordena: antes vivía en Granada."
+        },
+        "options": [
+          "Antes",
+          "vivía",
+          "en",
+          "Granada."
+        ],
+        "answer": "Antes vivía en Granada.",
+        "id": "a2-src-07-extension-006",
+        "prompt": {
+          "ru": "Собери: Раньше я жил(а) в Гранаде.",
+          "uk": "Склади: Раніше я жив(ла) в Гранаді.",
+          "en": "Build: I used to live in Granada.",
+          "es": "Ordena: antes vivía en Granada."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "De pequeño, jugaba en el parque.",
+        "Antes vivíamos en Granada.",
+        "Ella leía todos los días."
+      ],
+      "notes": {
+        "ru": [
+          "В детстве я играл(а) в парке.",
+          "Раньше мы жили в Гранаде.",
+          "Каждый день она читала."
+        ],
+        "uk": [
+          "У дитинстві я грав(ла) в парку.",
+          "Раніше ми жили в Гранаді.",
+          "Щодня вона читала."
+        ],
+        "en": [
+          "As a child, I played in the park.",
+          "We used to live in Granada.",
+          "She read every day."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-07-granada.webp",
+      "alt": {
+        "ru": "Alhambra, Granada",
+        "uk": "Alhambra, Granada",
+        "en": "Alhambra, Granada",
+        "es": "Alhambra, Granada"
+      },
+      "caption": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/3</h2><p>Pretérito imperfecto — прошедшее несовершённое время: оно показывает действие в процессе или как повторяющееся, не указывая на его завершение. Imperfecto помогает говорить о том, что повторялось или продолжалось в прошлом.</p><div class=\"rule\"><b>Привычки</b><p>De pequeño, jugaba en el parque. — В детстве я играл(а) в парке.</p></div><div class=\"rule\"><b>Описания</b><p>Antes vivíamos en Granada. — Раньше мы жили в Гранаде.</p></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/3</h2><p>Pretérito imperfecto — прошедшее несовершённое время: оно показывает действие в процессе или как повторяющееся, не указывая на его завершение. Imperfecto помогает говорить о том, что повторялось или продолжалось в прошлом.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>tú</span><b>hablabas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>hablábamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>hablabais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>hablaban</b></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><b>comía</b></div><div class=\"conjugation-row\"><span>tú</span><b>comías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>comía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>comíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>comíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>comían</b></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><b>vivía</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vivía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vivíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>vivíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vivían</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 3/3</h2><p>В Imperfecto только три неправильных глагола: ser, ir и ver.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>era</b></div><div class=\"conjugation-row\"><span>tú</span><b>eras</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>era</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>éramos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>erais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>eran</b></div></section><section class=\"conjugation\"><h3>ir</h3><div class=\"conjugation-row\"><span>yo</span><b>iba</b></div><div class=\"conjugation-row\"><span>tú</span><b>ibas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>iba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>íbamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>ibais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>iban</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>veía</b></div><div class=\"conjugation-row\"><span>tú</span><b>veías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>veía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>veíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>veíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>veían</b></div></section></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/3</h2><p>Pretérito imperfecto — минулий недоконаний час: він показує дію в процесі або як повторювану, не вказуючи на її завершення. Imperfecto допомагає говорити про те, що повторювалося або тривало в минулому.</p><div class=\"rule\"><b>Звички</b><p>De pequeño, jugaba en el parque. — У дитинстві я грав(ла) в парку.</p></div><div class=\"rule\"><b>Описи</b><p>Antes vivíamos en Granada. — Раніше ми жили в Гранаді.</p></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/3</h2><p>Pretérito imperfecto — минулий недоконаний час: він показує дію в процесі або як повторювану, не вказуючи на її завершення. Imperfecto допомагає говорити про те, що повторювалося або тривало в минулому.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>tú</span><b>hablabas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>hablábamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>hablabais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>hablaban</b></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><b>comía</b></div><div class=\"conjugation-row\"><span>tú</span><b>comías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>comía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>comíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>comíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>comían</b></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><b>vivía</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vivía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vivíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>vivíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vivían</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 3/3</h2><p>В Imperfecto лише три неправильні дієслова: ser, ir та ver.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>era</b></div><div class=\"conjugation-row\"><span>tú</span><b>eras</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>era</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>éramos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>erais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>eran</b></div></section><section class=\"conjugation\"><h3>ir</h3><div class=\"conjugation-row\"><span>yo</span><b>iba</b></div><div class=\"conjugation-row\"><span>tú</span><b>ibas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>iba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>íbamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>ibais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>iban</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>veía</b></div><div class=\"conjugation-row\"><span>tú</span><b>veías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>veía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>veíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>veíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>veían</b></div></section></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/3</h2><p>Pretérito imperfecto is an imperfect past tense: it presents an action as ongoing or repeated, without specifying its completion. Imperfecto helps describe repeated or ongoing situations in the past.</p><div class=\"rule\"><b>Habits</b><p>De pequeño, jugaba en el parque. — As a child, I used to play in the park.</p></div><div class=\"rule\"><b>Descriptions</b><p>Antes vivíamos en Granada. — We used to live in Granada.</p></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/3</h2><p>Pretérito imperfecto is an imperfect past tense: it presents an action as ongoing or repeated, without specifying its completion. Imperfecto helps describe repeated or ongoing situations in the past.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>tú</span><b>hablabas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>hablábamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>hablabais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>hablaban</b></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><b>comía</b></div><div class=\"conjugation-row\"><span>tú</span><b>comías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>comía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>comíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>comíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>comían</b></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><b>vivía</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vivía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vivíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>vivíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vivían</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 3/3</h2><p>There are only three irregular verbs in the imperfect: ser, ir and ver.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>era</b></div><div class=\"conjugation-row\"><span>tú</span><b>eras</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>era</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>éramos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>erais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>eran</b></div></section><section class=\"conjugation\"><h3>ir</h3><div class=\"conjugation-row\"><span>yo</span><b>iba</b></div><div class=\"conjugation-row\"><span>tú</span><b>ibas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>iba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>íbamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>ibais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>iban</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>veía</b></div><div class=\"conjugation-row\"><span>tú</span><b>veías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>veía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>veíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>veíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>veían</b></div></section></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/3</h2><p>El pretérito imperfecto es un tiempo pasado de aspecto imperfectivo: presenta una acción en desarrollo o habitual sin indicar su final. El imperfecto ayuda a expresar acciones habituales o en desarrollo en el pasado.</p><div class=\"rule\"><b>Hábitos</b><p>De pequeño, jugaba en el parque.</p></div><div class=\"rule\"><b>Descripciones</b><p>Antes vivíamos en Granada.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>El pretérito imperfecto es un tiempo pasado de aspecto imperfectivo: presenta una acción en desarrollo o habitual sin indicar su final. El imperfecto ayuda a expresar acciones habituales o en desarrollo en el pasado.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>tú</span><b>hablabas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>hablábamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>hablabais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>hablaban</b></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><b>comía</b></div><div class=\"conjugation-row\"><span>tú</span><b>comías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>comía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>comíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>comíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>comían</b></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><b>vivía</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vivía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vivíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>vivíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vivían</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>En imperfecto solo hay tres verbos irregulares: ser, ir y ver.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>era</b></div><div class=\"conjugation-row\"><span>tú</span><b>eras</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>era</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>éramos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>erais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>eran</b></div></section><section class=\"conjugation\"><h3>ir</h3><div class=\"conjugation-row\"><span>yo</span><b>iba</b></div><div class=\"conjugation-row\"><span>tú</span><b>ibas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>iba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>íbamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>ibais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>iban</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>veía</b></div><div class=\"conjugation-row\"><span>tú</span><b>veías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>veía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>veíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>veíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>veían</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

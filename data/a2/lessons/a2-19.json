@@ -1,0 +1,568 @@
+{
+  "a2-19": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-20",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Причина и цель: porque и para",
+        "goal": "Объяснять причину действия и его цель.",
+        "intro": "Причина отвечает на вопрос «почему?», цель — «зачем?».",
+        "rules": [
+          [
+            "Причина: porque",
+            "Estudio porque quiero aprender — я учусь, потому что хочу научиться. Porque вводит предложение."
+          ],
+          [
+            "Цель: para + инфинитив",
+            "Estudio para aprender español — я учусь, чтобы выучить испанский. Если исполнитель тот же, используем инфинитив."
+          ],
+          [
+            "Вопросы",
+            "¿Por qué estudias? — Почему ты учишься? ¿Para qué estudias? — Зачем ты учишься?"
+          ],
+          [
+            "Разные акценты",
+            "Trabajo porque necesito dinero. Trabajo para ahorrar."
+          ],
+          [
+            "Причина и цель: porque и para",
+            "Причина отвечает на вопрос «почему?», цель — «зачем?»."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Причина і мета: porque та para",
+        "goal": "Пояснювати причину дії та її мету.",
+        "intro": "Причина відповідає на запитання «чому?», мета — «навіщо?».",
+        "rules": [
+          [
+            "Причина: porque",
+            "Estudio porque quiero aprender — я вчуся, бо хочу навчитися. Porque вводить речення."
+          ],
+          [
+            "Мета: para + інфінітив",
+            "Estudio para aprender español — я вчуся, щоб вивчити іспанську. Коли виконавець той самий, вживаємо інфінітив."
+          ],
+          [
+            "Запитання",
+            "¿Por qué estudias? — Чому ти вчишся? ¿Para qué estudias? — Навіщо ти вчишся?"
+          ],
+          [
+            "Різні акценти",
+            "Trabajo porque necesito dinero. Trabajo para ahorrar."
+          ],
+          [
+            "Причина і мета: porque та para",
+            "Причина відповідає на запитання «чому?», мета — «навіщо?»."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Reason and purpose: porque and para",
+        "goal": "Explain why you do something and what for.",
+        "intro": "A reason answers “why?”, and a purpose answers “what for?”.",
+        "rules": [
+          [
+            "Reason: porque",
+            "Estudio porque quiero aprender — I study because I want to learn. Porque introduces a clause."
+          ],
+          [
+            "Purpose: para + infinitive",
+            "Estudio para aprender español — I study to learn Spanish. Use the infinitive when the subject is the same."
+          ],
+          [
+            "Questions",
+            "¿Por qué estudias? — Why do you study? ¿Para qué estudias? — What do you study for?"
+          ],
+          [
+            "Different focus",
+            "Trabajo porque necesito dinero. Trabajo para ahorrar."
+          ],
+          [
+            "Reason and purpose: porque and para",
+            "A reason answers “why?”, and a purpose answers “what for?”."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Causa y finalidad: porque y para",
+        "goal": "Explicar la causa y la finalidad de una acción.",
+        "intro": "La causa responde a «¿por qué?» y la finalidad a «¿para qué?».",
+        "rules": [
+          [
+            "Causa: porque",
+            "Estudio porque quiero aprender. Porque introduce una oración."
+          ],
+          [
+            "Finalidad: para + infinitivo",
+            "Estudio para aprender español. Si el sujeto es el mismo, usamos el infinitivo."
+          ],
+          [
+            "Preguntas",
+            "¿Por qué estudias? ¿Para qué estudias?"
+          ],
+          [
+            "Dos enfoques",
+            "Trabajo porque necesito dinero. Trabajo para ahorrar."
+          ],
+          [
+            "Causa y finalidad: porque y para",
+            "La causa responde a «¿por qué?» y la finalidad a «¿para qué?»."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Estudio porque quiero aprender.",
+        "translations": {
+          "ru": "Я учусь, потому что хочу научиться.",
+          "uk": "Я вчуся, бо хочу навчитися.",
+          "en": "I study because I want to learn.",
+          "es": "Causa."
+        }
+      },
+      {
+        "word": "Estudio para aprender español.",
+        "translations": {
+          "ru": "Я учусь, чтобы выучить испанский.",
+          "uk": "Я вчуся, щоб вивчити іспанську.",
+          "en": "I study to learn Spanish.",
+          "es": "Finalidad."
+        }
+      },
+      {
+        "word": "¿Por qué trabajas?",
+        "translations": {
+          "ru": "Почему ты работаешь?",
+          "uk": "Чому ти працюєш?",
+          "en": "Why do you work?",
+          "es": "Pregunta por la causa."
+        }
+      },
+      {
+        "word": "Trabajo para ahorrar.",
+        "translations": {
+          "ru": "Я работаю, чтобы откладывать деньги.",
+          "uk": "Я працюю, щоб заощаджувати.",
+          "en": "I work to save money.",
+          "es": "Finalidad."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Estudio ___ quiero aprender.",
+          "uk": "Estudio ___ quiero aprender.",
+          "en": "Estudio ___ quiero aprender.",
+          "es": "Estudio ___ quiero aprender."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "por qué"
+        ],
+        "id": "a2-19-893fd7559f97",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Estudio ___ aprender español.",
+          "uk": "Estudio ___ aprender español.",
+          "en": "Estudio ___ aprender español.",
+          "es": "Estudio ___ aprender español."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-8d11bf3d7d5b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿___ estudias? — Porque me gusta.",
+          "uk": "¿___ estudias? — Porque me gusta.",
+          "en": "¿___ estudias? — Porque me gusta.",
+          "es": "¿___ estudias? — Porque me gusta."
+        },
+        "answer": "Por qué",
+        "options": [
+          "Por qué",
+          "Para qué",
+          "Porque"
+        ],
+        "id": "a2-19-c10caf6f0138",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿___ estudias? — Para aprender.",
+          "uk": "¿___ estudias? — Para aprender.",
+          "en": "¿___ estudias? — Para aprender.",
+          "es": "¿___ estudias? — Para aprender."
+        },
+        "answer": "Para qué",
+        "options": [
+          "Para qué",
+          "Por qué",
+          "Porque"
+        ],
+        "id": "a2-19-81d88fb5c0eb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Trabajo ___ necesito dinero.",
+          "uk": "Trabajo ___ necesito dinero.",
+          "en": "Trabajo ___ necesito dinero.",
+          "es": "Trabajo ___ necesito dinero."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "para qué"
+        ],
+        "id": "a2-19-04d9db911e90",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Trabajo ___ ahorrar.",
+          "uk": "Trabajo ___ ahorrar.",
+          "en": "Trabajo ___ ahorrar.",
+          "es": "Trabajo ___ ahorrar."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-c74fdac2d486",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Voy al mercado ___ comprar pan.",
+          "uk": "Voy al mercado ___ comprar pan.",
+          "en": "Voy al mercado ___ comprar pan.",
+          "es": "Voy al mercado ___ comprar pan."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-3ed63591b831",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "No salgo ___ llueve.",
+          "uk": "No salgo ___ llueve.",
+          "en": "No salgo ___ llueve.",
+          "es": "No salgo ___ llueve."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "para qué"
+        ],
+        "id": "a2-19-006721ff57f1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Descanso ___ estoy cansado.",
+          "uk": "Descanso ___ estoy cansado.",
+          "en": "Descanso ___ estoy cansado.",
+          "es": "Descanso ___ estoy cansado."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "para qué"
+        ],
+        "id": "a2-19-93b4e9a65094",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Abro la ventana ___ ventilar.",
+          "uk": "Abro la ventana ___ ventilar.",
+          "en": "Abro la ventana ___ ventilar.",
+          "es": "Abro la ventana ___ ventilar."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-bd7f6afd1fc3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Me quedo en casa ___ hace frío.",
+          "uk": "Me quedo en casa ___ hace frío.",
+          "en": "Me quedo en casa ___ hace frío.",
+          "es": "Me quedo en casa ___ hace frío."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "para qué"
+        ],
+        "id": "a2-19-5aedee151358",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Hablo con Ana ___ practicar.",
+          "uk": "Hablo con Ana ___ practicar.",
+          "en": "Hablo con Ana ___ practicar.",
+          "es": "Hablo con Ana ___ practicar."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-5f8ac6c2d6c7",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: Estudio porque aprender español.",
+          "uk": "Виправ помилку: Estudio porque aprender español.",
+          "en": "Correct the mistake: Estudio porque aprender español.",
+          "es": "Corrige el error: Estudio porque aprender español."
+        },
+        "type": "correction",
+        "options": [
+          "Estudio para aprender español.",
+          "Estudio porque aprender español.",
+          "Estudio por qué aprender español."
+        ],
+        "id": "a2-src-19-extension-001",
+        "prompt": {
+          "ru": "Исправь ошибку: Estudio porque aprender español.",
+          "uk": "Виправ помилку: Estudio porque aprender español.",
+          "en": "Correct the mistake: Estudio porque aprender español.",
+          "es": "Corrige el error: Estudio porque aprender español."
+        },
+        "tag": "topic",
+        "answer": "Estudio para aprender español."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: ¿Porque estudias? — Porque me gusta.",
+          "uk": "Виправ помилку: ¿Porque estudias? — Porque me gusta.",
+          "en": "Correct the mistake: ¿Porque estudias? — Porque me gusta.",
+          "es": "Corrige el error: ¿Porque estudias? — Porque me gusta."
+        },
+        "type": "correction",
+        "options": [
+          "¿Por qué estudias? — Porque me gusta.",
+          "¿Porque estudias? — Porque me gusta.",
+          "¿Para qué estudias? — Porque me gusta."
+        ],
+        "id": "a2-src-19-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: ¿Porque estudias? — Porque me gusta.",
+          "uk": "Виправ помилку: ¿Porque estudias? — Porque me gusta.",
+          "en": "Correct the mistake: ¿Porque estudias? — Porque me gusta.",
+          "es": "Corrige el error: ¿Porque estudias? — Porque me gusta."
+        },
+        "tag": "topic",
+        "answer": "¿Por qué estudias? — Porque me gusta."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я учусь, чтобы выучить испанский.",
+          "uk": "Переклади: Я вчуся, щоб вивчити іспанську.",
+          "en": "Translate: I study to learn Spanish.",
+          "es": "Expresa finalidad: estudiar / aprender español."
+        },
+        "type": "translation",
+        "options": [
+          "Estudio para aprender español.",
+          "Estudio porque aprender español.",
+          "Estudio para aprendo español."
+        ],
+        "id": "a2-src-19-extension-003",
+        "prompt": {
+          "ru": "Переведи: Я учусь, чтобы выучить испанский.",
+          "uk": "Переклади: Я вчуся, щоб вивчити іспанську.",
+          "en": "Translate: I study to learn Spanish.",
+          "es": "Expresa finalidad: estudiar / aprender español."
+        },
+        "tag": "topic",
+        "answer": "Estudio para aprender español."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я остаюсь дома, потому что идёт дождь.",
+          "uk": "Переклади: Я залишаюся вдома, бо йде дощ.",
+          "en": "Translate: I stay home because it is raining.",
+          "es": "Expresa causa: quedarse en casa / llueve."
+        },
+        "type": "translation",
+        "options": [
+          "Me quedo en casa porque llueve.",
+          "Me quedo en casa para llueve.",
+          "Me quedo en casa por qué llueve."
+        ],
+        "id": "a2-src-19-extension-004",
+        "prompt": {
+          "ru": "Переведи: Я остаюсь дома, потому что идёт дождь.",
+          "uk": "Переклади: Я залишаюся вдома, бо йде дощ.",
+          "en": "Translate: I stay home because it is raining.",
+          "es": "Expresa causa: quedarse en casa / llueve."
+        },
+        "tag": "topic",
+        "answer": "Me quedo en casa porque llueve."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я работаю, чтобы копить.",
+          "uk": "Склади: Я працюю, щоб заощаджувати.",
+          "en": "Build: I work to save.",
+          "es": "Ordena la finalidad."
+        },
+        "type": "ordering",
+        "options": [
+          "Trabajo",
+          "para",
+          "ahorrar."
+        ],
+        "answer": "Trabajo para ahorrar.",
+        "id": "a2-src-19-extension-005",
+        "prompt": {
+          "ru": "Собери: Я работаю, чтобы копить.",
+          "uk": "Склади: Я працюю, щоб заощаджувати.",
+          "en": "Build: I work to save.",
+          "es": "Ordena la finalidad."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Я учусь, потому что хочу научиться.",
+          "uk": "Склади: Я вчуся, бо хочу навчитися.",
+          "en": "Build: I study because I want to learn.",
+          "es": "Ordena la causa."
+        },
+        "type": "ordering",
+        "options": [
+          "Estudio",
+          "porque",
+          "quiero",
+          "aprender."
+        ],
+        "answer": "Estudio porque quiero aprender.",
+        "id": "a2-src-19-extension-006",
+        "prompt": {
+          "ru": "Собери: Я учусь, потому что хочу научиться.",
+          "uk": "Склади: Я вчуся, бо хочу навчитися.",
+          "en": "Build: I study because I want to learn.",
+          "es": "Ordena la causa."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Estudio porque quiero aprender.",
+        "Estudio para aprender español.",
+        "¿Por qué trabajas?"
+      ],
+      "notes": {
+        "ru": [
+          "Я учусь, потому что хочу научиться.",
+          "Я учусь, чтобы выучить испанский.",
+          "Почему ты работаешь?"
+        ],
+        "uk": [
+          "Я вчуся, бо хочу навчитися.",
+          "Я вчуся, щоб вивчити іспанську.",
+          "Чому ти працюєш?"
+        ],
+        "en": [
+          "I study because I want to learn.",
+          "I study to learn Spanish.",
+          "Why do you work?"
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-19-cadiz.webp",
+      "alt": {
+        "ru": "Catedral de Cádiz",
+        "uk": "Catedral de Cádiz",
+        "en": "Catedral de Cádiz",
+        "es": "Catedral de Cádiz"
+      },
+      "caption": {
+        "ru": "CADIZ",
+        "uk": "CADIZ",
+        "en": "CADIZ",
+        "es": "CADIZ"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Причина отвечает на вопрос «почему?», цель — «зачем?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Причина: porque</b><p>Estudio porque quiero aprender — я учусь, потому что хочу научиться. Porque вводит предложение.</p></div><div class=\"rule\"><b>Цель: para + инфинитив</b><p>Estudio para aprender español — я учусь, чтобы выучить испанский. Если исполнитель тот же, используем инфинитив.</p></div><div class=\"rule\"><b>Вопросы</b><p>¿Por qué estudias? — Почему ты учишься? ¿Para qué estudias? — Зачем ты учишься?</p></div><div class=\"rule\"><b>Разные акценты</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Причина відповідає на запитання «чому?», мета — «навіщо?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Причина: porque</b><p>Estudio porque quiero aprender — я вчуся, бо хочу навчитися. Porque вводить речення.</p></div><div class=\"rule\"><b>Мета: para + інфінітив</b><p>Estudio para aprender español — я вчуся, щоб вивчити іспанську. Коли виконавець той самий, вживаємо інфінітив.</p></div><div class=\"rule\"><b>Запитання</b><p>¿Por qué estudias? — Чому ти вчишся? ¿Para qué estudias? — Навіщо ти вчишся?</p></div><div class=\"rule\"><b>Різні акценти</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it</h2><p>A reason answers “why?”, and a purpose answers “what for?”.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Reason: porque</b><p>Estudio porque quiero aprender — I study because I want to learn. Porque introduces a clause.</p></div><div class=\"rule\"><b>Purpose: para + infinitive</b><p>Estudio para aprender español — I study to learn Spanish. Use the infinitive when the subject is the same.</p></div><div class=\"rule\"><b>Questions</b><p>¿Por qué estudias? — Why do you study? ¿Para qué estudias? — What do you study for?</p></div><div class=\"rule\"><b>Different focus</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>La causa responde a «¿por qué?» y la finalidad a «¿para qué?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Causa: porque</b><p>Estudio porque quiero aprender. Porque introduce una oración.</p></div><div class=\"rule\"><b>Finalidad: para + infinitivo</b><p>Estudio para aprender español. Si el sujeto es el mismo, usamos el infinitivo.</p></div><div class=\"rule\"><b>Preguntas</b><p>¿Por qué estudias? ¿Para qué estudias?</p></div><div class=\"rule\"><b>Dos enfoques</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}

@@ -1,0 +1,571 @@
+{
+  "a2-12": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-13",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Местоимения дополнения: lo, la, le",
+        "goal": "Заменять существительные местоимениями в простых предложениях.",
+        "intro": "Местоимение помогает не повторять слово: Veo el museo → Lo veo.",
+        "rules": [
+          [
+            "Кого? Что?",
+            "lo — его / это; la — её; los — их (м. р.); las — их (ж. р.). Согласуем с существительным: el museo → lo; la foto → la."
+          ],
+          [
+            "Где стоит?",
+            "Обычно перед спрягаемым глаголом: Veo el museo → Lo veo. С инфинитивом местоимение присоединяется к нему слитно: Quiero verlo. В сочетании спрягаемого глагола с инфинитивом возможны оба варианта: Lo quiero ver = Quiero verlo."
+          ],
+          [
+            "Кому?",
+            "le — ему / ей / Вам; les — им / Вам (нескольким). Doy el mapa a Ana → Le doy el mapa."
+          ],
+          [
+            "Сравнение",
+            "La veo — я вижу её. Le doy el mapa — я даю ей карту. Сочетания местоимений и императив изучим позже."
+          ],
+          [
+            "Местоимения дополнения: lo, la, le",
+            "Местоимение помогает не повторять слово: Veo el museo → Lo veo."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Займенники додатка: lo, la, le",
+        "goal": "Замінювати іменники займенниками у простих реченнях.",
+        "intro": "Займенник допомагає не повторювати слово: Veo el museo → Lo veo.",
+        "rules": [
+          [
+            "Кого? Що?",
+            "lo — його / це; la — її; los — їх (ч. р.); las — їх (ж. р.). Узгоджуємо з іменником: el museo → lo; la foto → la."
+          ],
+          [
+            "Де стоїть?",
+            "Зазвичай перед дієсловом у особовій формі: Veo el museo → Lo veo. До інфінітива займенник приєднується разом: Quiero verlo. У сполученні особової форми дієслова з інфінітивом можливі обидва варіанти: Lo quiero ver = Quiero verlo."
+          ],
+          [
+            "Кому?",
+            "le — йому / їй / Вам; les — їм / Вам (кільком). Doy el mapa a Ana → Le doy el mapa."
+          ],
+          [
+            "Порівняння",
+            "La veo — я бачу її. Le doy el mapa — я даю їй карту. Сполучення займенників та імператив вивчимо пізніше."
+          ],
+          [
+            "Займенники додатка: lo, la, le",
+            "Займенник допомагає не повторювати слово: Veo el museo → Lo veo."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Object pronouns: lo, la, le",
+        "goal": "Replace nouns with pronouns in simple sentences.",
+        "intro": "A pronoun avoids repeating a noun: Veo el museo → Lo veo.",
+        "rules": [
+          [
+            "Who? What?",
+            "lo = him / it; la = her / it; los and las = them. Match the noun: el museo → lo; la foto → la."
+          ],
+          [
+            "Where does it go?",
+            "Usually before the conjugated verb: Veo el museo → Lo veo. A pronoun can attach to the infinitive as one word: Quiero verlo. With a conjugated verb plus infinitive, both positions are possible: Lo quiero ver = Quiero verlo."
+          ],
+          [
+            "To whom?",
+            "le = to him / her / you (usted); les = to them / you (ustedes). Doy el mapa a Ana → Le doy el mapa."
+          ],
+          [
+            "Compare",
+            "La veo = I see her. Le doy el mapa = I give her the map. Pronoun combinations and commands come later."
+          ],
+          [
+            "Object pronouns: lo, la, le",
+            "A pronoun avoids repeating a noun: Veo el museo → Lo veo."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Pronombres de complemento: lo, la, le",
+        "goal": "Sustituir complementos con pronombres en frases sencillas.",
+        "intro": "Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.",
+        "rules": [
+          [
+            "Complemento directo",
+            "lo, la, los y las concuerdan con el sustantivo: el museo → lo; la foto → la."
+          ],
+          [
+            "¿Dónde se coloca?",
+            "Normalmente va antes del verbo conjugado: Veo el museo → Lo veo. Con un infinitivo, el pronombre puede ir unido a él: Quiero verlo. Con un verbo conjugado seguido de infinitivo son posibles ambas posiciones: Lo quiero ver = Quiero verlo."
+          ],
+          [
+            "¿A quién?",
+            "le = a él / ella / usted; les = a ellos / ellas / ustedes. Doy el mapa a Ana → Le doy el mapa."
+          ],
+          [
+            "Compara",
+            "La veo: complemento directo. Le doy el mapa: complemento indirecto. Las combinaciones y el imperativo se estudian más adelante."
+          ],
+          [
+            "Pronombres de complemento: lo, la, le",
+            "Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Veo el museo de Bilbao. → Lo veo.",
+        "translations": {
+          "ru": "Я вижу музей Бильбао. → Я вижу его.",
+          "uk": "Я бачу музей Більбао. → Я бачу його.",
+          "en": "I see the Bilbao museum. → I see it.",
+          "es": "El museo → lo."
+        }
+      },
+      {
+        "word": "Compramos las entradas. → Las compramos.",
+        "translations": {
+          "ru": "Мы покупаем билеты. → Мы покупаем их.",
+          "uk": "Ми купуємо квитки. → Ми купуємо їх.",
+          "en": "We buy the tickets. → We buy them.",
+          "es": "Las entradas → las."
+        }
+      },
+      {
+        "word": "Doy el mapa a Ana. → Le doy el mapa.",
+        "translations": {
+          "ru": "Я даю карту Ане. → Я даю ей карту.",
+          "uk": "Я даю мапу Ані. → Я даю їй мапу.",
+          "en": "I give the map to Ana. → I give her the map.",
+          "es": "A Ana → le."
+        }
+      },
+      {
+        "word": "Damos las entradas a Luis y Ana. → Les damos las entradas.",
+        "translations": {
+          "ru": "Мы даём билеты Луису и Ане. → Мы даём им билеты.",
+          "uk": "Ми даємо квитки Луїсу й Ані. → Ми даємо їм квитки.",
+          "en": "We give Luis and Ana the tickets. → We give them the tickets.",
+          "es": "A Luis y Ana → les."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Veo el museo. → ___ veo.",
+          "uk": "Veo el museo. → ___ veo.",
+          "en": "Veo el museo. → ___ veo.",
+          "es": "Veo el museo. → ___ veo."
+        },
+        "answer": "Lo",
+        "options": [
+          "Lo",
+          "La",
+          "Les"
+        ],
+        "id": "a2-12-4bbbc1ccd3e6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Veo la foto. → ___ veo.",
+          "uk": "Veo la foto. → ___ veo.",
+          "en": "Veo la foto. → ___ veo.",
+          "es": "Veo la foto. → ___ veo."
+        },
+        "answer": "La",
+        "options": [
+          "La",
+          "Lo",
+          "Les"
+        ],
+        "id": "a2-12-8c7dcf04c481",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Veo los puentes. → ___ veo.",
+          "uk": "Veo los puentes. → ___ veo.",
+          "en": "Veo los puentes. → ___ veo.",
+          "es": "Veo los puentes. → ___ veo."
+        },
+        "answer": "Los",
+        "options": [
+          "Los",
+          "Las",
+          "Le"
+        ],
+        "id": "a2-12-eaf5115039f2",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Veo las fotos. → ___ veo.",
+          "uk": "Veo las fotos. → ___ veo.",
+          "en": "Veo las fotos. → ___ veo.",
+          "es": "Veo las fotos. → ___ veo."
+        },
+        "answer": "Las",
+        "options": [
+          "Las",
+          "Los",
+          "Le"
+        ],
+        "id": "a2-12-4b7f675d88a5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Compramos el mapa. → ___ compramos.",
+          "uk": "Compramos el mapa. → ___ compramos.",
+          "en": "Compramos el mapa. → ___ compramos.",
+          "es": "Compramos el mapa. → ___ compramos."
+        },
+        "answer": "Lo",
+        "options": [
+          "Lo",
+          "La",
+          "Les"
+        ],
+        "id": "a2-12-c00b35c472db",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Compramos la entrada. → ___ compramos.",
+          "uk": "Compramos la entrada. → ___ compramos.",
+          "en": "Compramos la entrada. → ___ compramos.",
+          "es": "Compramos la entrada. → ___ compramos."
+        },
+        "answer": "La",
+        "options": [
+          "La",
+          "Lo",
+          "Les"
+        ],
+        "id": "a2-12-6b8309365d7b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Leo los libros. → ___ leo.",
+          "uk": "Leo los libros. → ___ leo.",
+          "en": "Leo los libros. → ___ leo.",
+          "es": "Leo los libros. → ___ leo."
+        },
+        "answer": "Los",
+        "options": [
+          "Los",
+          "Las",
+          "Le"
+        ],
+        "id": "a2-12-9bf1404a6fbb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Leo las cartas. → ___ leo.",
+          "uk": "Leo las cartas. → ___ leo.",
+          "en": "Leo las cartas. → ___ leo.",
+          "es": "Leo las cartas. → ___ leo."
+        },
+        "answer": "Las",
+        "options": [
+          "Las",
+          "Los",
+          "Le"
+        ],
+        "id": "a2-12-7f37bb6017b1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy el mapa a Ana. → ___ doy el mapa.",
+          "uk": "Doy el mapa a Ana. → ___ doy el mapa.",
+          "en": "Doy el mapa a Ana. → ___ doy el mapa.",
+          "es": "Doy el mapa a Ana. → ___ doy el mapa."
+        },
+        "answer": "Le",
+        "options": [
+          "Le",
+          "La",
+          "Les"
+        ],
+        "id": "a2-12-fcdd5fd92e67",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy el mapa a Luis. → ___ doy el mapa.",
+          "uk": "Doy el mapa a Luis. → ___ doy el mapa.",
+          "en": "Doy el mapa a Luis. → ___ doy el mapa.",
+          "es": "Doy el mapa a Luis. → ___ doy el mapa."
+        },
+        "answer": "Le",
+        "options": [
+          "Le",
+          "Lo",
+          "Les"
+        ],
+        "id": "a2-12-337244414f1d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Damos agua a Ana y Luis. → ___ damos agua.",
+          "uk": "Damos agua a Ana y Luis. → ___ damos agua.",
+          "en": "Damos agua a Ana y Luis. → ___ damos agua.",
+          "es": "Damos agua a Ana y Luis. → ___ damos agua."
+        },
+        "answer": "Les",
+        "options": [
+          "Les",
+          "Le",
+          "Las"
+        ],
+        "id": "a2-12-b9c6f75a6494",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy la carta a Marta y Elena. → ___ doy la carta.",
+          "uk": "Doy la carta a Marta y Elena. → ___ doy la carta.",
+          "en": "Doy la carta a Marta y Elena. → ___ doy la carta.",
+          "es": "Doy la carta a Marta y Elena. → ___ doy la carta."
+        },
+        "answer": "Les",
+        "options": [
+          "Les",
+          "Le",
+          "Los"
+        ],
+        "id": "a2-12-4570cf6ecbad",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я вижу её. (la foto)",
+          "uk": "Переклади: Я бачу її. (la foto)",
+          "en": "Translate: I see it. (la foto)",
+          "es": "Sustituye: Veo la foto."
+        },
+        "type": "translation",
+        "options": [
+          "La veo.",
+          "Lo veo.",
+          "Le veo."
+        ],
+        "id": "a2-src-12-extension-001",
+        "prompt": {
+          "ru": "Переведи: Я вижу её. (la foto)",
+          "uk": "Переклади: Я бачу її. (la foto)",
+          "en": "Translate: I see it. (la foto)",
+          "es": "Sustituye: Veo la foto."
+        },
+        "tag": "topic",
+        "answer": "La veo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я даю ему карту.",
+          "uk": "Переклади: Я даю йому мапу.",
+          "en": "Translate: I give him the map.",
+          "es": "Sustituye a Luis: Doy el mapa a Luis."
+        },
+        "type": "translation",
+        "options": [
+          "Le doy el mapa.",
+          "Lo doy el mapa.",
+          "Les doy el mapa."
+        ],
+        "id": "a2-src-12-extension-002",
+        "prompt": {
+          "ru": "Переведи: Я даю ему карту.",
+          "uk": "Переклади: Я даю йому мапу.",
+          "en": "Translate: I give him the map.",
+          "es": "Sustituye a Luis: Doy el mapa a Luis."
+        },
+        "tag": "topic",
+        "answer": "Le doy el mapa."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Los veo. (las fotos)",
+          "uk": "Виправ: Los veo. (las fotos)",
+          "en": "Correct: Los veo. (las fotos)",
+          "es": "Corrige: Los veo. (las fotos)"
+        },
+        "type": "correction",
+        "options": [
+          "Las veo.",
+          "Los veo.",
+          "Lo veo."
+        ],
+        "id": "a2-src-12-extension-003",
+        "prompt": {
+          "ru": "Исправь: Los veo. (las fotos)",
+          "uk": "Виправ: Los veo. (las fotos)",
+          "en": "Correct: Los veo. (las fotos)",
+          "es": "Corrige: Los veo. (las fotos)"
+        },
+        "tag": "topic",
+        "answer": "Las veo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Les doy el mapa. (a Ana)",
+          "uk": "Виправ: Les doy el mapa. (a Ana)",
+          "en": "Correct: Les doy el mapa. (a Ana)",
+          "es": "Corrige: Les doy el mapa. (a Ana)"
+        },
+        "type": "correction",
+        "options": [
+          "Le doy el mapa.",
+          "Les doy el mapa.",
+          "Lo doy el mapa."
+        ],
+        "id": "a2-src-12-extension-004",
+        "prompt": {
+          "ru": "Исправь: Les doy el mapa. (a Ana)",
+          "uk": "Виправ: Les doy el mapa. (a Ana)",
+          "en": "Correct: Les doy el mapa. (a Ana)",
+          "es": "Corrige: Les doy el mapa. (a Ana)"
+        },
+        "tag": "topic",
+        "answer": "Le doy el mapa."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я вижу его. (el museo)",
+          "uk": "Склади: Я бачу його. (el museo)",
+          "en": "Build: I see it. (el museo)",
+          "es": "Ordena: veo el museo. Usa el pronombre."
+        },
+        "type": "ordering",
+        "options": [
+          "Lo",
+          "veo."
+        ],
+        "answer": "Lo veo.",
+        "id": "a2-src-12-extension-005",
+        "prompt": {
+          "ru": "Собери: Я вижу его. (el museo)",
+          "uk": "Склади: Я бачу його. (el museo)",
+          "en": "Build: I see it. (el museo)",
+          "es": "Ordena: veo el museo. Usa el pronombre."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Мы даём им карту.",
+          "uk": "Склади: Ми даємо їм мапу.",
+          "en": "Build: We give them the map.",
+          "es": "Ordena: damos el mapa a Ana y Luis. Usa el pronombre."
+        },
+        "type": "ordering",
+        "options": [
+          "Les",
+          "damos",
+          "el",
+          "mapa."
+        ],
+        "answer": "Les damos el mapa.",
+        "id": "a2-src-12-extension-006",
+        "prompt": {
+          "ru": "Собери: Мы даём им карту.",
+          "uk": "Склади: Ми даємо їм мапу.",
+          "en": "Build: We give them the map.",
+          "es": "Ordena: damos el mapa a Ana y Luis. Usa el pronombre."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": {
+      "words": [
+        "Veo el museo de Bilbao. Lo veo.",
+        "Compramos las entradas. Las compramos.",
+        "Doy el mapa a Ana. Le doy el mapa."
+      ],
+      "notes": {
+        "ru": [
+          "Я вижу музей Бильбао. Я вижу его.",
+          "Мы покупаем билеты. Мы покупаем их.",
+          "Я даю карту Ане. Я даю ей карту."
+        ],
+        "uk": [
+          "Я бачу музей Більбао. Я бачу його.",
+          "Ми купуємо квитки. Ми купуємо їх.",
+          "Я даю мапу Ані. Я даю їй мапу."
+        ],
+        "en": [
+          "I see the Bilbao museum. I see it.",
+          "We buy the tickets. We buy them.",
+          "I give the map to Ana. I give her the map."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-12-bilbao.webp",
+      "alt": {
+        "ru": "Museo Guggenheim, Bilbao",
+        "uk": "Museo Guggenheim, Bilbao",
+        "en": "Museo Guggenheim, Bilbao",
+        "es": "Museo Guggenheim, Bilbao"
+      },
+      "caption": {
+        "ru": "BILBAO",
+        "uk": "BILBAO",
+        "en": "BILBAO",
+        "es": "BILBAO"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><h2>Как строится форма · 1/2</h2><p>Местоимение помогает не повторять слово: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Лицо</th><th scope=\"col\">Кому?</th><th scope=\"col\">Кого? Что?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Местоимения me, te, nos и os совпадают в обоих столбцах; в 3-м лице формы различаются.</p><div class=\"pronoun-examples\"><b>Сравни:</b><span>Le doy el mapa — я даю ему / ей карту.</span><span>Lo veo — я вижу его / это.</span></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>",
+        "<div class=\"content\"><h2>Как строится форма · 2/2</h2><p>Местоимение помогает не повторять слово: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Кого? Что?</b><p>lo — его / это; la — её; los — их (м. р.); las — их (ж. р.). Согласуем с существительным: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Где стоит?</b><p>Обычно перед спрягаемым глаголом: Veo el museo → Lo veo. С инфинитивом местоимение присоединяется к нему слитно: Quiero verlo. В сочетании спрягаемого глагола с инфинитивом возможны оба варианта: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>Кому?</b><p>le — ему / ей / Вам; les — им / Вам (нескольким). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Сравнение</b><p>La veo — я вижу её. Le doy el mapa — я даю ей карту. Сочетания местоимений и императив изучим позже.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><h2>Як утворюється форма · 1/2</h2><p>Займенник допомагає не повторювати слово: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Особа</th><th scope=\"col\">Кому?</th><th scope=\"col\">Кого? Що?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Займенники me, te, nos і os збігаються в обох стовпцях; у 3-й особі форми різняться.</p><div class=\"pronoun-examples\"><b>Порівняй:</b><span>Le doy el mapa — я даю йому / їй мапу.</span><span>Lo veo — я бачу його / це.</span></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>",
+        "<div class=\"content\"><h2>Як утворюється форма · 2/2</h2><p>Займенник допомагає не повторювати слово: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Кого? Що?</b><p>lo — його / це; la — її; los — їх (ч. р.); las — їх (ж. р.). Узгоджуємо з іменником: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Де стоїть?</b><p>Зазвичай перед дієсловом у особовій формі: Veo el museo → Lo veo. До інфінітива займенник приєднується разом: Quiero verlo. У сполученні особової форми дієслова з інфінітивом можливі обидва варіанти: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>Кому?</b><p>le — йому / їй / Вам; les — їм / Вам (кільком). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Порівняння</b><p>La veo — я бачу її. Le doy el mapa — я даю їй карту. Сполучення займенників та імператив вивчимо пізніше.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><h2>How to form it · 1/2</h2><p>A pronoun avoids repeating a noun: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Person</th><th scope=\"col\">To whom?</th><th scope=\"col\">Whom? What?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Me, te, nos and os are the same in both columns; third-person forms differ.</p><div class=\"pronoun-examples\"><b>Compare:</b><span>Le doy el mapa — I give him / her the map.</span><span>Lo veo — I see him / it.</span></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>",
+        "<div class=\"content\"><h2>How to form it · 2/2</h2><p>A pronoun avoids repeating a noun: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Who? What?</b><p>lo = him / it; la = her / it; los and las = them. Match the noun: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>Where does it go?</b><p>Usually before the conjugated verb: Veo el museo → Lo veo. A pronoun can attach to the infinitive as one word: Quiero verlo. With a conjugated verb plus infinitive, both positions are possible: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>To whom?</b><p>le = to him / her / you (usted); les = to them / you (ustedes). Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Compare</b><p>La veo = I see her. Le doy el mapa = I give her the map. Pronoun combinations and commands come later.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Persona</th><th scope=\"col\">¿A quién?</th><th scope=\"col\">¿A quién? ¿Qué?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Me, te, nos y os coinciden en ambas columnas; en tercera persona las formas son distintas.</p><div class=\"pronoun-examples\"><b>Compara:</b><span>Le doy el mapa — a él / ella.</span><span>Lo veo — veo el mapa.</span></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
+        "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Complemento directo</b><p>lo, la, los y las concuerdan con el sustantivo: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>¿Dónde se coloca?</b><p>Normalmente va antes del verbo conjugado: Veo el museo → Lo veo. Con un infinitivo, el pronombre puede ir unido a él: Quiero verlo. Con un verbo conjugado seguido de infinitivo son posibles ambas posiciones: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>¿A quién?</b><p>le = a él / ella / usted; les = a ellos / ellas / ustedes. Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Compara</b><p>La veo: complemento directo. Le doy el mapa: complemento indirecto. Las combinaciones y el imperativo se estudian más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+      ]
+    }
+  }
+}
