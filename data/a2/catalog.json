@@ -15,6 +15,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "VALENCIA",
+      "latitude": 39.4206,
+      "longitude": -0.3584,
       "image": "a2/assets/a2-01-valencia.webp",
       "ru": [
         "Рассказываем о том, что уже произошло",
@@ -38,6 +40,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "VALENCIA",
+      "latitude": 39.4206,
+      "longitude": -0.3584,
       "image": "a2/assets/a2-02-valencia.webp",
       "ru": [
         "Pretérito perfecto · Часть 2: неправильные причастия",
@@ -61,6 +65,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "MADRID",
+      "latitude": 40.4654,
+      "longitude": -3.6965,
       "image": "a2/assets/a2-03-madrid.webp",
       "ru": [
         "Уже, ещё не и жизненный опыт",
@@ -84,6 +90,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "MADRID",
+      "latitude": 40.4654,
+      "longitude": -3.6965,
       "image": "a2/assets/a2-04-madrid.webp",
       "ru": [
         "Эта неделя, этот месяц: говорим о времени",
@@ -107,6 +115,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SEVILLA",
+      "latitude": 37.3922,
+      "longitude": -5.9565,
       "image": "a2/assets/a2-05-sevilla.webp",
       "ru": [
         "Pretérito indefinido: завершённое прошлое",
@@ -130,6 +140,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SEVILLA",
+      "latitude": 37.3922,
+      "longitude": -5.9565,
       "image": "a2/assets/a2-06-sevilla.webp",
       "ru": [
         "Pretérito indefinido · Неправильные глаголы",
@@ -153,6 +165,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "GRANADA",
+      "latitude": 37.1856,
+      "longitude": -3.5914,
       "image": "a2/assets/a2-07-granada.webp",
       "ru": [
         "Pretérito imperfecto: привычки в прошлом",
@@ -176,6 +190,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "CÓRDOBA",
+      "latitude": 37.8493,
+      "longitude": -4.7018,
       "image": "a2/assets/a2-08-cordoba.webp",
       "ru": [
         "Indefinido и imperfecto: рассказываем о прошлом",
@@ -199,6 +215,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "MÁLAGA",
+      "latitude": 36.7676,
+      "longitude": -4.4239,
       "image": "a2/assets/a2-09-malaga.webp",
       "ru": [
         "Планы на будущее: ir a + infinitivo",
@@ -222,6 +240,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "MÁLAGA",
+      "latitude": 36.7676,
+      "longitude": -4.4239,
       "image": "a2/assets/a2-10-malaga.webp",
       "ru": [
         "Futuro simple: будущее время",
@@ -245,6 +265,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "ZARAGOZA",
+      "latitude": 41.6808,
+      "longitude": -0.9276,
       "image": "a2/assets/a2-11-zaragoza.webp",
       "ru": [
         "Просьбы и советы: Imperativo afirmativo",
@@ -268,6 +290,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "BILBAO",
+      "latitude": 43.2541,
+      "longitude": -2.9374,
       "image": "a2/assets/a2-12-bilbao.webp",
       "ru": [
         "Местоимения дополнения: lo, la, le",
@@ -291,6 +315,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "BILBAO",
+      "latitude": 43.2541,
+      "longitude": -2.9374,
       "image": "a2/assets/a2-12-bilbao.webp",
       "ru": [
         "Два местоимения вместе: se lo",
@@ -314,6 +340,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "ZARAGOZA",
+      "latitude": 41.6808,
+      "longitude": -0.9276,
       "image": "a2/assets/a2-11-zaragoza.webp",
       "ru": [
         "Императив с местоимениями",
@@ -337,6 +365,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "TOLEDO",
+      "latitude": 39.87,
+      "longitude": -4.0152,
       "image": "a2/assets/a2-15-toledo.webp",
       "ru": [
         "Сравнения: más, menos, tan",
@@ -360,6 +390,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SALAMANCA",
+      "latitude": 40.9617,
+      "longitude": -5.6797,
       "image": "a2/assets/a2-16-salamanca.webp",
       "ru": [
         "Обязанность и возможность",
@@ -383,6 +415,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SANTANDER",
+      "latitude": 43.464,
+      "longitude": -3.8328,
       "image": "a2/assets/a2-17-santander.webp",
       "ru": [
         "Ser, estar и hay: описание",
@@ -406,6 +440,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SANTANDER",
+      "latitude": 43.464,
+      "longitude": -3.8328,
       "image": "a2/assets/a2-17-santander.webp",
       "ru": [
         "Изменения: ponerse и volverse",
@@ -429,6 +465,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "CADIZ",
+      "latitude": 36.4946,
+      "longitude": -6.2664,
       "image": "a2/assets/a2-19-cadiz.webp",
       "ru": [
         "Причина и цель: porque и para",
@@ -452,6 +490,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "CADIZ",
+      "latitude": 36.4946,
+      "longitude": -6.2664,
       "image": "a2/assets/a2-19-cadiz.webp",
       "ru": [
         "Реальное условие: si + presente",
@@ -475,6 +515,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SEGOVIA",
+      "latitude": 40.9024,
+      "longitude": -4.1688,
       "image": "a2/assets/a2-21-segovia.webp",
       "ru": [
         "Subjuntivo: предварительное знакомство",
@@ -498,6 +540,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SEGOVIA",
+      "latitude": 40.9024,
+      "longitude": -4.1688,
       "image": "a2/assets/a2-21-segovia.webp",
       "ru": [
         "Subjuntivo: неправильные формы",
@@ -521,6 +565,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "ZARAGOZA",
+      "latitude": 41.6808,
+      "longitude": -0.9276,
       "image": "a2/assets/a2-11-zaragoza.webp",
       "ru": [
         "Отрицательный императив",
@@ -544,6 +590,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "CUENCA",
+      "latitude": 40.2054,
+      "longitude": -1.9939,
       "image": "a2/assets/a2-34-cuenca.webp",
       "ru": [
         "Притяжательные формы: mío, tuyo, suyo",
@@ -567,6 +615,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "LEÓN",
+      "latitude": 42.5886,
+      "longitude": -5.5763,
       "image": "a2/assets/a2-22-leon.webp",
       "ru": [
         "Повторение A2: грамматика в контексте",
@@ -590,6 +640,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "LEÓN",
+      "latitude": 42.5886,
+      "longitude": -5.5763,
       "image": "a2/assets/a2-22-leon.webp",
       "ru": [
         "Повторение A2: смешанная практика",
@@ -613,6 +665,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "ALICANTE",
+      "latitude": 38.3822,
+      "longitude": -0.5376,
       "image": "a2/assets/a2-26-alicante.webp",
       "ru": [
         "Действие в процессе: estar + gerundio",
@@ -636,6 +690,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "ELCHE",
+      "latitude": 38.2472,
+      "longitude": -0.6648,
       "image": "a2/assets/a2-27-elche.webp",
       "ru": [
         "В магазине: размер, примерка и обмен",
@@ -659,6 +715,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SALAMANCA",
+      "latitude": 40.9617,
+      "longitude": -5.6797,
       "image": "a2/assets/a2-16-salamanca.webp",
       "ru": [
         "В кафе: заказ и уточнения",
@@ -682,6 +740,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "CÁDIZ",
+      "latitude": 36.4946,
+      "longitude": -6.2664,
       "image": "a2/assets/a2-19-cadiz.webp",
       "ru": [
         "Встреча: приглашение и договорённость",
@@ -705,6 +765,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "TOLEDO",
+      "latitude": 39.87,
+      "longitude": -4.0152,
       "image": "a2/assets/a2-15-toledo.webp",
       "ru": [
         "В дороге: билеты и пересадки",
@@ -728,6 +790,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "SEVILLA",
+      "latitude": 37.3922,
+      "longitude": -5.9565,
       "image": "a2/assets/a2-05-sevilla.webp",
       "ru": [
         "Жильё: аренда и проблемы дома",
@@ -751,6 +815,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "GRANADA",
+      "latitude": 37.1856,
+      "longitude": -3.5914,
       "image": "a2/assets/a2-07-granada.webp",
       "ru": [
         "Самочувствие: записаться к врачу",
@@ -774,6 +840,8 @@
       "status": "ready",
       "icon": "📘",
       "city": "LEÓN",
+      "latitude": 42.5886,
+      "longitude": -5.5763,
       "image": "a2/assets/a2-22-leon.webp",
       "ru": [
         "Читаем сообщения: время и планы",

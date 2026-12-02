@@ -8,6 +8,7 @@ if (!input || !output || !explanationFile) throw new Error('Usage: node build-a2
 const explanationPages = JSON.parse(fs.readFileSync(explanationFile, 'utf8'));
 const source = JSON.parse(fs.readFileSync(input, 'utf8'));
 const languages = ['ru','uk','en','es'];
+const cityCoordinates = JSON.parse(fs.readFileSync('data/city-coordinates.json','utf8')).cities;
 const stages = {
  ru:['Примеры','Практика','Тренажёр','Контроль','Результат','Повторение'],
  uk:['Приклади','Практика','Тренажер','Контроль','Результат','Повторення'],
@@ -73,7 +74,7 @@ for (const item of source.lessons) {
  if (!listening || listening.words.length !== 3 || ['ru','uk','en'].some(lang => listening.notes?.[lang]?.length !== 3)) throw new Error(`${id}: missing listening data`);
  const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening,illustration,explanationPages:pages};
  fs.writeFileSync(path.join(output,'lessons',id+'.json'),JSON.stringify({[id]:entry},null,2)+'\n');
- catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'ready',icon:'📘',city:item.illustration?.city || '',image:illustration?.src || '',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
+ catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'ready',icon:'📘',city:item.illustration?.city || '',latitude:cityCoordinates[item.illustration?.city]?.[0],longitude:cityCoordinates[item.illustration?.city]?.[1],image:illustration?.src || '',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
 }
 fs.writeFileSync(path.join(output,'catalog.json'),JSON.stringify(catalog,null,2)+'\n');
 console.log(`Built ${Object.keys(catalog.lessons).length} A2 lesson files`);

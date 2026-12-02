@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const passed=new Set(['a']),window={isLessonCleared:(_level,id)=>passed.has(id)};
+vm.runInNewContext(fs.readFileSync('js/course-journey-map.js','utf8'),{window});
+const entries=[['a',{city:'Valencia',latitude:39.47,longitude:-0.38}],['b',{city:'Valencia',latitude:39.47,longitude:-0.38}],['c',{city:'Madrid',latitude:40.42,longitude:-3.7}]];
+let html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'course',lang:'ru',progress:{}});
+assert.match(html,/Следующий город: <strong>Valencia/);assert.match(html,/Valencia: 1\/2/);assert.match(html,/is-current/);assert.doesNotMatch(html,/1\/2 пройдено/);
+passed.add('b');html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'course',lang:'ru',progress:{}});assert.match(html,/1\/2 пройдено/);assert.match(html,/Следующий город: <strong>Madrid/);assert.match(html,/is-done/);
+html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'free',lang:'en'});assert.match(html,/Course city map/);assert.doesNotMatch(html,/Next city:/);
+console.log('Map uses saved progress and groups lessons sharing a city');

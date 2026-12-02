@@ -129,7 +129,9 @@
           "es": "Observa, escucha y relaciona la escritura con el sonido."
         }
       },
-      "city": "A Coruña"
+      "city": "A Coruña",
+      "latitude": 43.3461,
+      "longitude": -8.4222
     },
     "greetings-farewells": {
       "file": "data/a1-lessons-foundations.json",
@@ -166,7 +168,9 @@
           "es": "Primero escucha la situación y después elige un saludo o una despedida natural."
         }
       },
-      "city": "Santiago"
+      "city": "Santiago",
+      "latitude": 42.9106,
+      "longitude": -8.5172
     },
     "introductions-personal-data": {
       "file": "data/a1-lessons-foundations.json",
@@ -203,7 +207,9 @@
           "es": "Prepara una presentación breve: nombre, país, edad y profesión."
         }
       },
-      "city": "Vigo"
+      "city": "Vigo",
+      "latitude": 42.2036,
+      "longitude": -8.7225
     },
     "numbers": {
       "file": "data/a1-numbers.json",
@@ -240,7 +246,9 @@
           "es": "Relaciona las palabras con una situación real: día, fecha y hora de la cita."
         }
       },
-      "city": "Lugo"
+      "city": "Lugo",
+      "latitude": 43.0013,
+      "longitude": -7.5649
     },
     "date-time": {
       "file": "data/a1-date-time.json",
@@ -277,7 +285,9 @@
           "es": "Relaciona las palabras con una situación real: día, fecha y hora de la cita."
         }
       },
-      "city": "Ourense"
+      "city": "Ourense",
+      "latitude": 42.3507,
+      "longitude": -7.8899
     },
     "countries-nationalities": {
       "file": "data/a1-countries-nationalities.json",
@@ -314,7 +324,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Oviedo"
+      "city": "Oviedo",
+      "latitude": 43.3497,
+      "longitude": -5.8736
     },
     "definite-articles": {
       "file": "data/a1-articles.json",
@@ -351,7 +363,9 @@
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
       },
-      "city": "Gijón"
+      "city": "Gijón",
+      "latitude": 43.5008,
+      "longitude": -5.6824
     },
     "indefinite-articles": {
       "file": "data/a1-indefinite-articles.json",
@@ -389,7 +403,9 @@
         }
       },
       "city": "Santander",
-      "cityImage": "a2/assets/a2-17-santander.webp"
+      "cityImage": "a2/assets/a2-17-santander.webp",
+      "latitude": 43.464,
+      "longitude": -3.8328
     },
     "noun-gender": {
       "file": "data/a1-noun-gender.json",
@@ -427,7 +443,9 @@
         }
       },
       "city": "Bilbao",
-      "cityImage": "a2/assets/a2-12-bilbao.webp"
+      "cityImage": "a2/assets/a2-12-bilbao.webp",
+      "latitude": 43.2541,
+      "longitude": -2.9374
     },
     "noun-plural": {
       "file": "data/a1-noun-plural.json",
@@ -464,7 +482,9 @@
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
       },
-      "city": "San Sebastián"
+      "city": "San Sebastián",
+      "latitude": 43.2954,
+      "longitude": -1.988
     },
     "article-noun-agreement": {
       "file": "data/a1-article-noun-agreement.json",
@@ -501,7 +521,9 @@
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
       },
-      "city": "Vitoria"
+      "city": "Vitoria",
+      "latitude": 42.8503,
+      "longitude": -2.6879
     },
     "subject-pronouns": {
       "file": "data/a1-subject-pronouns.json",
@@ -538,7 +560,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Pamplona"
+      "city": "Pamplona",
+      "latitude": 42.8149,
+      "longitude": -1.6514
     },
     "basic-word-order": {
       "file": "data/a1-basic-word-order.json",
@@ -575,7 +599,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Logroño"
+      "city": "Logroño",
+      "latitude": 42.4638,
+      "longitude": -2.4543
     },
     "negation-no": {
       "file": "data/a1-negation-no.json",
@@ -613,7 +639,9 @@
         }
       },
       "city": "León",
-      "cityImage": "a2/assets/a2-22-leon.webp"
+      "cityImage": "a2/assets/a2-22-leon.webp",
+      "latitude": 42.5886,
+      "longitude": -5.5763
     },
     "basic-questions": {
       "file": "data/a1-basic-questions.json",
@@ -650,7 +678,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Burgos"
+      "city": "Burgos",
+      "latitude": 42.3515,
+      "longitude": -3.682
     },
     "question-words": {
       "file": "data/a1-question-words.json",
@@ -687,7 +717,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Valladolid"
+      "city": "Valladolid",
+      "latitude": 41.6616,
+      "longitude": -4.7774
     },
     "ser-present": {
       "file": "data/a1-ser-estar-hay.json",
@@ -724,7 +756,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Zamora"
+      "city": "Zamora",
+      "latitude": 41.5163,
+      "longitude": -5.8055
     },
     "ser-basic-uses": {
       "file": "data/a1-ser-estar-hay.json",
@@ -762,7 +796,9 @@
         }
       },
       "city": "Salamanca",
-      "cityImage": "a2/assets/a2-16-salamanca.webp"
+      "cityImage": "a2/assets/a2-16-salamanca.webp",
+      "latitude": 40.9617,
+      "longitude": -5.6797
     },
     "estar-present": {
       "file": "data/a1-ser-estar-hay.json",
@@ -800,7 +836,9 @@
         }
       },
       "city": "Segovia",
-      "cityImage": "a2/assets/a2-21-segovia.webp"
+      "cityImage": "a2/assets/a2-21-segovia.webp",
+      "latitude": 40.9024,
+      "longitude": -4.1688
     },
     "estar-basic-uses": {
       "file": "data/a1-ser-estar-hay.json",
@@ -837,7 +875,9 @@
           "es": "Describe dónde están las personas y los objetos."
         }
       },
-      "city": "Ávila"
+      "city": "Ávila",
+      "latitude": 40.6622,
+      "longitude": -4.6458
     },
     "hay": {
       "file": "data/a1-ser-estar-hay.json",
@@ -875,7 +915,9 @@
         }
       },
       "city": "Madrid",
-      "cityImage": "a2/assets/a2-03-madrid.webp"
+      "cityImage": "a2/assets/a2-03-madrid.webp",
+      "latitude": 40.4654,
+      "longitude": -3.6965
     },
     "ser-estar-hay": {
       "file": "data/a1-ser-estar-hay.json",
@@ -913,7 +955,9 @@
         }
       },
       "city": "Toledo",
-      "cityImage": "a2/assets/a2-15-toledo.webp"
+      "cityImage": "a2/assets/a2-15-toledo.webp",
+      "latitude": 39.87,
+      "longitude": -4.0152
     },
     "present-ar": {
       "file": "data/a1-regular-present.json",
@@ -950,7 +994,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Guadalajara"
+      "city": "Guadalajara",
+      "latitude": 40.6401,
+      "longitude": -3.1758
     },
     "present-er": {
       "file": "data/a1-regular-present.json",
@@ -988,7 +1034,9 @@
         }
       },
       "city": "Cuenca",
-      "cityImage": "a2/assets/a2-34-cuenca.webp"
+      "cityImage": "a2/assets/a2-34-cuenca.webp",
+      "latitude": 40.2054,
+      "longitude": -1.9939
     },
     "present-ir": {
       "file": "data/a1-regular-present.json",
@@ -1025,7 +1073,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Soria"
+      "city": "Soria",
+      "latitude": 41.8222,
+      "longitude": -2.6799
     },
     "present-mixed-regular": {
       "file": "data/a1-regular-present.json",
@@ -1063,7 +1113,9 @@
         }
       },
       "city": "Zaragoza",
-      "cityImage": "a2/assets/a2-11-zaragoza.webp"
+      "cityImage": "a2/assets/a2-11-zaragoza.webp",
+      "latitude": 41.6808,
+      "longitude": -0.9276
     },
     "present-regular-trainer": {
       "file": "data/a1-regular-present.json",
@@ -1100,7 +1152,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Huesca"
+      "city": "Huesca",
+      "latitude": 42.128,
+      "longitude": -0.4299
     },
     "tener": {
       "file": "data/a1-irregular-present.json",
@@ -1137,7 +1191,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Teruel"
+      "city": "Teruel",
+      "latitude": 40.3564,
+      "longitude": -1.1198
     },
     "ir": {
       "file": "data/a1-irregular-present.json",
@@ -1174,7 +1230,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Lleida"
+      "city": "Lleida",
+      "latitude": 41.6312,
+      "longitude": 0.5814
     },
     "hacer": {
       "file": "data/a1-irregular-present.json",
@@ -1211,7 +1269,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Girona"
+      "city": "Girona",
+      "latitude": 41.9848,
+      "longitude": 2.8353
     },
     "venir": {
       "file": "data/a1-irregular-present.json",
@@ -1248,7 +1308,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Barcelona"
+      "city": "Barcelona",
+      "latitude": 41.4,
+      "longitude": 2.1512
     },
     "querer": {
       "file": "data/a1-irregular-present.json",
@@ -1285,7 +1347,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Tarragona"
+      "city": "Tarragona",
+      "latitude": 41.1321,
+      "longitude": 1.269
     },
     "poder": {
       "file": "data/a1-irregular-present.json",
@@ -1322,7 +1386,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Castellón"
+      "city": "Castellón",
+      "latitude": 39.9973,
+      "longitude": -0.043
     },
     "decir": {
       "file": "data/a1-irregular-present.json",
@@ -1360,7 +1426,9 @@
         }
       },
       "city": "Valencia",
-      "cityImage": "a2/assets/a2-01-valencia.webp"
+      "cityImage": "a2/assets/a2-01-valencia.webp",
+      "latitude": 39.4206,
+      "longitude": -0.3584
     },
     "irregular-present-mixed": {
       "file": "data/a1-irregular-present.json",
@@ -1398,7 +1466,9 @@
         }
       },
       "city": "Alicante",
-      "cityImage": "a2/assets/a2-26-alicante.webp"
+      "cityImage": "a2/assets/a2-26-alicante.webp",
+      "latitude": 38.3822,
+      "longitude": -0.5376
     },
     "reflexive-pronouns": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1435,7 +1505,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Murcia"
+      "city": "Murcia",
+      "latitude": 37.9217,
+      "longitude": -1.1072
     },
     "reflexive-present": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1472,7 +1544,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Albacete"
+      "city": "Albacete",
+      "latitude": 38.956,
+      "longitude": -1.8916
     },
     "daily-routine": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1509,7 +1583,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Ciudad Real"
+      "city": "Ciudad Real",
+      "latitude": 38.971,
+      "longitude": -3.9734
     },
     "reflexive-practice": {
       "file": "data/a1-reflexive-verbs.json",
@@ -1547,7 +1623,9 @@
         }
       },
       "city": "Córdoba",
-      "cityImage": "a2/assets/a2-08-cordoba.webp"
+      "cityImage": "a2/assets/a2-08-cordoba.webp",
+      "latitude": 37.8493,
+      "longitude": -4.7018
     },
     "adjectives": {
       "file": "data/a1-adjectives.json",
@@ -1584,7 +1662,9 @@
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
       },
-      "city": "Jaén"
+      "city": "Jaén",
+      "latitude": 37.8092,
+      "longitude": -3.7513
     },
     "adjective-agreement": {
       "file": "data/a1-adjectives.json",
@@ -1622,7 +1702,9 @@
         }
       },
       "city": "Granada",
-      "cityImage": "a2/assets/a2-07-granada.webp"
+      "cityImage": "a2/assets/a2-07-granada.webp",
+      "latitude": 37.1856,
+      "longitude": -3.5914
     },
     "possessives": {
       "file": "data/a1-possessives.json",
@@ -1659,7 +1741,9 @@
           "es": "Observa los objetos y la cantidad: relaciona la gramática con el significado."
         }
       },
-      "city": "Almería"
+      "city": "Almería",
+      "latitude": 36.8757,
+      "longitude": -2.3423
     },
     "demonstratives": {
       "file": "data/a1-demonstratives.json",
@@ -1697,7 +1781,9 @@
         }
       },
       "city": "Málaga",
-      "cityImage": "a2/assets/a2-09-malaga.webp"
+      "cityImage": "a2/assets/a2-09-malaga.webp",
+      "latitude": 36.7676,
+      "longitude": -4.4239
     },
     "comparisons-basic": {
       "file": "data/a1-comparisons.json",
@@ -1735,7 +1821,9 @@
         }
       },
       "city": "Cádiz",
-      "cityImage": "a2/assets/a2-19-cadiz.webp"
+      "cityImage": "a2/assets/a2-19-cadiz.webp",
+      "latitude": 36.4946,
+      "longitude": -6.2664
     },
     "prepositions-basic": {
       "file": "data/a1-prepositions.json",
@@ -1773,7 +1861,9 @@
         }
       },
       "city": "Sevilla",
-      "cityImage": "a2/assets/a2-05-sevilla.webp"
+      "cityImage": "a2/assets/a2-05-sevilla.webp",
+      "latitude": 37.3922,
+      "longitude": -5.9565
     },
     "location-prepositions": {
       "file": "data/a1-location-prepositions.json",
@@ -1810,7 +1900,9 @@
           "es": "Describe dónde están las personas y los objetos."
         }
       },
-      "city": "Huelva"
+      "city": "Huelva",
+      "latitude": 37.2725,
+      "longitude": -6.9293
     },
     "a-de-contractions": {
       "file": "data/a1-contractions.json",
@@ -1847,7 +1939,9 @@
           "es": "Describe dónde están las personas y los objetos."
         }
       },
-      "city": "Badajoz"
+      "city": "Badajoz",
+      "latitude": 38.869,
+      "longitude": -6.8546
     },
     "city-directions": {
       "file": "data/a1-city-directions.json",
@@ -1884,7 +1978,9 @@
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
       },
-      "city": "Cáceres"
+      "city": "Cáceres",
+      "latitude": 39.3707,
+      "longitude": -6.4492
     },
     "gustar": {
       "file": "data/a1-gustar.json",
@@ -1921,7 +2017,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Mérida"
+      "city": "Mérida",
+      "latitude": 38.9741,
+      "longitude": -6.4131
     },
     "encantar-interesar": {
       "file": "data/a1-encantar-interesar.json",
@@ -1958,7 +2056,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Plasencia"
+      "city": "Plasencia",
+      "latitude": 40.0148,
+      "longitude": -6.141
     },
     "ir-a-infinitive": {
       "file": "data/a1-ir-a-infinitive.json",
@@ -1995,7 +2095,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Alcalá de Henares"
+      "city": "Alcalá de Henares",
+      "latitude": 40.4946,
+      "longitude": -3.3696
     },
     "tener-que": {
       "file": "data/a1-tener-que.json",
@@ -2032,7 +2134,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Getafe"
+      "city": "Getafe",
+      "latitude": 40.2991,
+      "longitude": -3.6734
     },
     "querer-infinitive": {
       "file": "data/a1-querer-infinitive.json",
@@ -2069,7 +2173,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Aranjuez"
+      "city": "Aranjuez",
+      "latitude": 39.9949,
+      "longitude": -3.6789
     },
     "poder-infinitive": {
       "file": "data/a1-poder-infinitive.json",
@@ -2106,7 +2212,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Alcázar de San Juan"
+      "city": "Alcázar de San Juan",
+      "latitude": 39.2842,
+      "longitude": -3.2393
     },
     "family": {
       "file": "data/a1-family.json",
@@ -2143,7 +2251,9 @@
           "es": "Nombra a las personas y di qué relación tienen."
         }
       },
-      "city": "Requena"
+      "city": "Requena",
+      "latitude": 39.4368,
+      "longitude": -1.1361
     },
     "home": {
       "file": "data/a1-home.json",
@@ -2180,7 +2290,9 @@
           "es": "Describe dónde están las personas y los objetos."
         }
       },
-      "city": "Xàtiva"
+      "city": "Xàtiva",
+      "latitude": 39.0027,
+      "longitude": -0.5118
     },
     "food-drinks": {
       "file": "data/a1-food-drinks.json",
@@ -2217,7 +2329,9 @@
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
       },
-      "city": "Gandia"
+      "city": "Gandia",
+      "latitude": 38.9843,
+      "longitude": -0.2154
     },
     "shopping": {
       "file": "data/a1-shopping.json",
@@ -2254,7 +2368,9 @@
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
       },
-      "city": "Dénia"
+      "city": "Dénia",
+      "latitude": 38.8243,
+      "longitude": 0.0797
     },
     "city-places": {
       "file": "data/a1-city-places.json",
@@ -2292,7 +2408,9 @@
         }
       },
       "city": "Elche",
-      "cityImage": "a2/assets/a2-27-elche.webp"
+      "cityImage": "a2/assets/a2-27-elche.webp",
+      "latitude": 38.2472,
+      "longitude": -0.6648
     },
     "transport": {
       "file": "data/a1-transport.json",
@@ -2329,7 +2447,9 @@
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
       },
-      "city": "Cartagena"
+      "city": "Cartagena",
+      "latitude": 37.6387,
+      "longitude": -0.9896
     },
     "daily-routine-vocab": {
       "file": "data/a1-daily-routine-vocab.json",
@@ -2366,7 +2486,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Lorca"
+      "city": "Lorca",
+      "latitude": 37.699,
+      "longitude": -1.7545
     },
     "jobs": {
       "file": "data/a1-jobs.json",
@@ -2403,7 +2525,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Vera"
+      "city": "Vera",
+      "latitude": 37.2251,
+      "longitude": -1.8562
     },
     "weather-seasons": {
       "file": "data/a1-weather-seasons.json",
@@ -2440,7 +2564,9 @@
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
       },
-      "city": "Motril"
+      "city": "Motril",
+      "latitude": 36.7451,
+      "longitude": -3.4843
     },
     "free-time": {
       "file": "data/a1-free-time.json",
@@ -2477,7 +2603,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Ronda"
+      "city": "Ronda",
+      "latitude": 36.7778,
+      "longitude": -5.1285
     },
     "introduce-yourself": {
       "file": "data/a1-introduce-yourself.json",
@@ -2514,7 +2642,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Jerez"
+      "city": "Jerez",
+      "latitude": 36.682,
+      "longitude": -5.9667
     },
     "ask-personal-info": {
       "file": "data/a1-ask-personal-info.json",
@@ -2551,7 +2681,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Sanlúcar de Barrameda"
+      "city": "Sanlúcar de Barrameda",
+      "latitude": 36.8065,
+      "longitude": -6.3085
     },
     "order-food": {
       "file": "data/a1-order-food.json",
@@ -2588,7 +2720,9 @@
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
       },
-      "city": "Écija"
+      "city": "Écija",
+      "latitude": 37.522,
+      "longitude": -5.0921
     },
     "shopping-dialogue": {
       "file": "data/a1-shopping-dialogue.json",
@@ -2625,7 +2759,9 @@
           "es": "Relaciona la palabra con una situación: elegir, pedir, comprar y agradecer."
         }
       },
-      "city": "Antequera"
+      "city": "Antequera",
+      "latitude": 37.0363,
+      "longitude": -4.5839
     },
     "ask-directions": {
       "file": "data/a1-ask-directions.json",
@@ -2662,7 +2798,9 @@
           "es": "Usa una situación urbana: lugar, dirección, transporte y plan."
         }
       },
-      "city": "Úbeda"
+      "city": "Úbeda",
+      "latitude": 37.9936,
+      "longitude": -3.3094
     },
     "talk-routine": {
       "file": "data/a1-talk-routine.json",
@@ -2699,7 +2837,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Baeza"
+      "city": "Baeza",
+      "latitude": 37.9453,
+      "longitude": -3.4908
     },
     "make-simple-plans": {
       "file": "data/a1-make-simple-plans.json",
@@ -2736,7 +2876,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Linares"
+      "city": "Linares",
+      "latitude": 38.0961,
+      "longitude": -3.6368
     },
     "reading": {
       "file": "data/a1-reading.json",
@@ -2773,7 +2915,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Adra"
+      "city": "Adra",
+      "latitude": 36.7722,
+      "longitude": -3.0505
     },
     "listening": {
       "file": "data/a1-listening.json",
@@ -2810,7 +2954,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Águilas"
+      "city": "Águilas",
+      "latitude": 37.468,
+      "longitude": -1.5901
     },
     "writing": {
       "file": "data/a1-writing.json",
@@ -2847,7 +2993,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Torrevieja"
+      "city": "Torrevieja",
+      "latitude": 38.0004,
+      "longitude": -0.7047
     },
     "speaking": {
       "file": "data/a1-speaking.json",
@@ -2884,7 +3032,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Benidorm"
+      "city": "Benidorm",
+      "latitude": 38.5549,
+      "longitude": -0.1289
     },
     "mixed-review": {
       "file": "data/a1-mixed-review.json",
@@ -2921,7 +3071,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Altea"
+      "city": "Altea",
+      "latitude": 38.6253,
+      "longitude": -0.0472
     },
     "grammar-check": {
       "file": "data/a1-grammar-check.json",
@@ -2958,7 +3110,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Sagunto"
+      "city": "Sagunto",
+      "latitude": 39.6901,
+      "longitude": -0.2782
     },
     "vocabulary-check": {
       "file": "data/a1-vocabulary-check.json",
@@ -2995,7 +3149,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Peñíscola"
+      "city": "Peñíscola",
+      "latitude": 40.3569,
+      "longitude": 0.3551
     },
     "skills-check": {
       "file": "data/a1-skills-check.json",
@@ -3032,7 +3188,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Tortosa"
+      "city": "Tortosa",
+      "latitude": 40.8196,
+      "longitude": 0.5327
     },
     "final-test": {
       "file": "data/a1-final-test.json",
@@ -3069,7 +3227,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Reus"
+      "city": "Reus",
+      "latitude": 41.1487,
+      "longitude": 1.1201
     },
     "weak-spots": {
       "file": "data/a1-weak-spots.json",
@@ -3106,7 +3266,9 @@
           "es": "Relaciona la forma con la persona, el origen y la profesión."
         }
       },
-      "city": "Sitges"
+      "city": "Sitges",
+      "latitude": 41.256,
+      "longitude": 1.8601
     },
     "tambien-tampoco-nunca": {
       "file": "data/a1-tambien-tampoco-nunca.json",
@@ -3143,7 +3305,9 @@
           "es": "Imagina la acción en una secuencia real del día."
         }
       },
-      "city": "Alcoy"
+      "city": "Alcoy",
+      "latitude": 38.6823,
+      "longitude": -0.5166
     }
   }
 }
