@@ -1,0 +1,485 @@
+{
+  "a2-27": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-28",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Действие в процессе: estar + gerundio",
+        "goal": "Говорить о том, что происходит сейчас.",
+        "intro": "Estar + gerundio показывает действие в процессе, часто в момент речи.",
+        "rules": [
+          [
+            "Сравни",
+            "Estudio español — я изучаю испанский вообще. Estoy estudiando español — я сейчас изучаю испанский, действие в процессе."
+          ],
+          [
+            "Как строится",
+            "Личная форма estar + gerundio: Estoy paseando por Alicante — я гуляю по Аликанте. Меняется estar, а герундий остаётся неизменным.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando"
+          ],
+          [
+            "Образование герундия",
+            "У правильных глаголов: -ar → -ando (hablar → hablando); -er и -ir → -iendo (comer → comiendo; vivir → viviendo)."
+          ],
+          [
+            "Неправильные формы",
+            "leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Отрицание: No estoy trabajando — я сейчас не работаю."
+          ],
+          [
+            "Действие в процессе: estar + gerundio",
+            "Estar + gerundio показывает действие в процессе, часто в момент речи."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Дія в процесі: estar + gerundio",
+        "goal": "Говорити про те, що відбувається зараз.",
+        "intro": "Estar + gerundio показує дію в процесі, часто в момент мовлення.",
+        "rules": [
+          [
+            "Порівняй",
+            "Estudio español — я вивчаю іспанську загалом. Estoy estudiando español — я зараз вивчаю іспанську, дія триває."
+          ],
+          [
+            "Як утворюється",
+            "Особова форма estar + gerundio: Estoy paseando por Alicante — я гуляю Аліканте. Змінюється estar, а герундій залишається незмінним.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando"
+          ],
+          [
+            "Утворення герундія",
+            "У правильних дієсловах: -ar → -ando (hablar → hablando); -er та -ir → -iendo (comer → comiendo; vivir → viviendo)."
+          ],
+          [
+            "Неправильні форми",
+            "leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Заперечення: No estoy trabajando — я зараз не працюю."
+          ],
+          [
+            "Дія в процесі: estar + gerundio",
+            "Estar + gerundio показує дію в процесі, часто в момент мовлення."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Actions in progress: estar + gerundio",
+        "goal": "Talk about what is happening now.",
+        "intro": "Estar + gerundio describes an action in progress, often at the moment of speaking.",
+        "rules": [
+          [
+            "Compare",
+            "Estudio español — I study Spanish in general. Estoy estudiando español — I am studying Spanish now, with focus on the ongoing action."
+          ],
+          [
+            "The structure",
+            "A personal form of estar + gerundio: Estoy paseando por Alicante — I am walking around Alicante. Estar changes; the gerund stays the same.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando"
+          ],
+          [
+            "Forming the gerund",
+            "For regular verbs: -ar → -ando (hablar → hablando); -er and -ir → -iendo (comer → comiendo; vivir → viviendo)."
+          ],
+          [
+            "Irregular forms",
+            "leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Negative: No estoy trabajando — I am not working now."
+          ],
+          [
+            "Actions in progress: estar + gerundio",
+            "Estar + gerundio describes an action in progress, often at the moment of speaking."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Acciones en curso: estar + gerundio",
+        "goal": "Hablar de acciones que están ocurriendo.",
+        "intro": "Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar.",
+        "rules": [
+          [
+            "Compara",
+            "Estudio español expresa una actividad habitual o general. Estoy estudiando español destaca la acción en desarrollo."
+          ],
+          [
+            "La estructura",
+            "Forma personal de estar + gerundio: Estoy paseando por Alicante. Estar se conjuga y el gerundio permanece invariable.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando"
+          ],
+          [
+            "Formación del gerundio",
+            "En los verbos regulares: -ar → -ando (hablar → hablando); -er e -ir → -iendo (comer → comiendo; vivir → viviendo)."
+          ],
+          [
+            "Formas irregulares",
+            "leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Negación: No estoy trabajando."
+          ],
+          [
+            "Acciones en curso: estar + gerundio",
+            "Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Estoy paseando por Alicante.",
+        "translations": {
+          "ru": "Я гуляю по Аликанте.",
+          "uk": "Я гуляю Аліканте.",
+          "en": "I am walking around Alicante.",
+          "es": "Acción en curso."
+        }
+      },
+      {
+        "word": "Estamos comiendo en casa.",
+        "translations": {
+          "ru": "Мы едим дома.",
+          "uk": "Ми їмо вдома.",
+          "en": "We are eating at home.",
+          "es": "Acción en curso."
+        }
+      },
+      {
+        "word": "Ella está leyendo.",
+        "translations": {
+          "ru": "Она читает.",
+          "uk": "Вона читає.",
+          "en": "She is reading.",
+          "es": "Gerundio de leer."
+        }
+      },
+      {
+        "word": "Ellos están durmiendo.",
+        "translations": {
+          "ru": "Они спят.",
+          "uk": "Вони сплять.",
+          "en": "They are sleeping.",
+          "es": "Gerundio de dormir."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Yo ___ por Alicante. (pasear) — Я сейчас гуляю по Аликанте.",
+          "uk": "Yo ___ por Alicante. (pasear) — Я зараз гуляю Аліканте.",
+          "en": "Yo ___ por Alicante. (pasear) — I am walking around Alicante now.",
+          "es": "Yo ___ por Alicante. (pasear)"
+        },
+        "answer": "estoy paseando",
+        "options": [
+          "estoy paseando",
+          "estoy paseo",
+          "está paseando"
+        ],
+        "id": "a2-26-7d52e0e90223",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ en casa. (comer) — Ты сейчас ешь дома.",
+          "uk": "Tú ___ en casa. (comer) — Ти зараз їси вдома.",
+          "en": "Tú ___ en casa. (comer) — You are eating at home now.",
+          "es": "Tú ___ en casa. (comer)"
+        },
+        "answer": "estás comiendo",
+        "options": [
+          "estás comiendo",
+          "está comiendo",
+          "estás comer"
+        ],
+        "id": "a2-26-b0036fdf106c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ella ___ un libro. (leer) — Она сейчас читает книгу.",
+          "uk": "Ella ___ un libro. (leer) — Вона зараз читає книжку.",
+          "en": "Ella ___ un libro. (leer) — She is reading a book now.",
+          "es": "Ella ___ un libro. (leer)"
+        },
+        "answer": "está leyendo",
+        "options": [
+          "está leyendo",
+          "está leendo",
+          "estoy leyendo"
+        ],
+        "id": "a2-26-6c23350f0ce9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nosotros ___ español. (estudiar) — Мы сейчас изучаем испанский.",
+          "uk": "Nosotros ___ español. (estudiar) — Ми зараз вивчаємо іспанську.",
+          "en": "Nosotros ___ español. (estudiar) — We are studying Spanish now.",
+          "es": "Nosotros ___ español. (estudiar)"
+        },
+        "answer": "estamos estudiando",
+        "options": [
+          "estamos estudiando",
+          "estamos estudiendo",
+          "están estudiando"
+        ],
+        "id": "a2-26-d550511df9a2",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros ___ una película. (ver) — Вы сейчас смотрите фильм.",
+          "uk": "Vosotros ___ una película. (ver) — Ви зараз дивитеся фільм.",
+          "en": "Vosotros ___ una película. (ver) — You are watching a film now.",
+          "es": "Vosotros ___ una película. (ver)"
+        },
+        "answer": "estáis viendo",
+        "options": [
+          "estáis viendo",
+          "estáis veyendo",
+          "estamos viendo"
+        ],
+        "id": "a2-26-c711a445b6a8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ellos ___ ahora. (dormir) — Они сейчас спят.",
+          "uk": "Ellos ___ ahora. (dormir) — Вони зараз сплять.",
+          "en": "Ellos ___ ahora. (dormir) — They are sleeping now.",
+          "es": "Ellos ___ ahora. (dormir)"
+        },
+        "answer": "están durmiendo",
+        "options": [
+          "están durmiendo",
+          "están dormiendo",
+          "está durmiendo"
+        ],
+        "id": "a2-26-a4e5d824e501",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ana ___ un libro. (leer) — Ана сейчас читает книгу.",
+          "uk": "Ana ___ un libro. (leer) — Ана зараз читає книжку.",
+          "en": "Ana ___ un libro. (leer) — Ana is reading a book now.",
+          "es": "Ana ___ un libro. (leer)"
+        },
+        "answer": "está leyendo",
+        "options": [
+          "está leyendo",
+          "está leendo",
+          "están leyendo"
+        ],
+        "id": "a2-26-eefadec09a22",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ café. (pedir) — Я сейчас заказываю кофе.",
+          "uk": "Yo ___ café. (pedir) — Я зараз замовляю каву.",
+          "en": "Yo ___ café. (pedir) — I am ordering coffee now.",
+          "es": "Yo ___ café. (pedir)"
+        },
+        "answer": "estoy pidiendo",
+        "options": [
+          "estoy pidiendo",
+          "estoy pediendo",
+          "estás pidiendo"
+        ],
+        "id": "a2-26-f17ad0b22fa4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ahora no ___ . (trabajar, yo) — Я сейчас не работаю.",
+          "uk": "Ahora no ___ . (trabajar, yo) — Я зараз не працюю.",
+          "en": "Ahora no ___ . (trabajar, yo) — I am not working now.",
+          "es": "Ahora no ___ . (trabajar, yo)"
+        },
+        "answer": "estoy trabajando",
+        "options": [
+          "estoy trabajando",
+          "estoy trabajo",
+          "está trabajando"
+        ],
+        "id": "a2-26-7e114e19d04f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nosotras ___ música. (escuchar) — Мы сейчас слушаем музыку.",
+          "uk": "Nosotras ___ música. (escuchar) — Ми зараз слухаємо музику.",
+          "en": "Nosotras ___ música. (escuchar) — We are listening to music now.",
+          "es": "Nosotras ___ música. (escuchar)"
+        },
+        "answer": "estamos escuchando",
+        "options": [
+          "estamos escuchando",
+          "estamos escuchiendo",
+          "estáis escuchando"
+        ],
+        "id": "a2-26-c06ecd141f25",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-26-practice-001",
+        "prompt": {
+          "ru": "Ahora los niños ___ en el parque. (jugar)",
+          "uk": "Ahora los niños ___ en el parque. (jugar)",
+          "en": "Ahora los niños ___ en el parque. (jugar)",
+          "es": "Ahora los niños ___ en el parque. (jugar)"
+        },
+        "answer": "están jugando",
+        "options": [
+          "están jugando",
+          "están jugado",
+          "están juegando"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-26-practice-002",
+        "prompt": {
+          "ru": "En este momento yo ___ un correo. (escribir)",
+          "uk": "En este momento yo ___ un correo. (escribir)",
+          "en": "En este momento yo ___ un correo. (escribir)",
+          "es": "En este momento yo ___ un correo. (escribir)"
+        },
+        "answer": "estoy escribiendo",
+        "options": [
+          "estoy escribiendo",
+          "estoy escribido",
+          "soy escribiendo"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-26-practice-003",
+        "prompt": {
+          "ru": "¿Qué ___ tú ahora? (hacer)",
+          "uk": "¿Qué ___ tú ahora? (hacer)",
+          "en": "¿Qué ___ tú ahora? (hacer)",
+          "es": "¿Qué ___ tú ahora? (hacer)"
+        },
+        "answer": "estás haciendo",
+        "options": [
+          "estás haciendo",
+          "estás hacido",
+          "eres haciendo"
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Мы сейчас едим.",
+          "uk": "Переклади: Ми зараз їмо.",
+          "en": "Translate: We are eating now.",
+          "es": "Elige la acción en curso de nosotros."
+        },
+        "type": "translation",
+        "options": [
+          "Estamos comiendo.",
+          "Somos comiendo.",
+          "Estamos comer."
+        ],
+        "id": "a2-src-26-extension-001",
+        "prompt": {
+          "ru": "Переведи: Мы сейчас едим.",
+          "uk": "Переклади: Ми зараз їмо.",
+          "en": "Translate: We are eating now.",
+          "es": "Elige la acción en curso de nosotros."
+        },
+        "tag": "topic",
+        "answer": "Estamos comiendo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Она сейчас читает.",
+          "uk": "Переклади: Вона зараз читає.",
+          "en": "Translate: She is reading now.",
+          "es": "Elige la acción en curso de ella."
+        },
+        "type": "translation",
+        "options": [
+          "Está leyendo.",
+          "Está leendo.",
+          "Estoy leyendo."
+        ],
+        "id": "a2-src-26-extension-002",
+        "prompt": {
+          "ru": "Переведи: Она сейчас читает.",
+          "uk": "Переклади: Вона зараз читає.",
+          "en": "Translate: She is reading now.",
+          "es": "Elige la acción en curso de ella."
+        },
+        "tag": "topic",
+        "answer": "Está leyendo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Yo estoy comendo. — Я сейчас ем.",
+          "uk": "Виправ: Yo estoy comendo. — Я зараз їм.",
+          "en": "Correct: Yo estoy comendo. — I am eating.",
+          "es": "Corrige: Yo estoy comendo."
+        },
+        "type": "correction",
+        "options": [
+          "Yo estoy comiendo.",
+          "Yo estoy comendo.",
+          "Yo estoy comer."
+        ],
+        "id": "a2-src-26-extension-003",
+        "prompt": {
+          "ru": "Исправь: Yo estoy comendo. — Я сейчас ем.",
+          "uk": "Виправ: Yo estoy comendo. — Я зараз їм.",
+          "en": "Correct: Yo estoy comendo. — I am eating.",
+          "es": "Corrige: Yo estoy comendo."
+        },
+        "tag": "topic",
+        "answer": "Yo estoy comiendo."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я сейчас разговариваю.",
+          "uk": "Склади: Я зараз розмовляю.",
+          "en": "Build: I am speaking now.",
+          "es": "Ordena la frase: hablar ahora."
+        },
+        "type": "ordering",
+        "options": [
+          "Estoy",
+          "hablando",
+          "ahora."
+        ],
+        "answer": "Estoy hablando ahora.",
+        "id": "a2-src-26-extension-004",
+        "prompt": {
+          "ru": "Собери: Я сейчас разговариваю.",
+          "uk": "Склади: Я зараз розмовляю.",
+          "en": "Build: I am speaking now.",
+          "es": "Ordena la frase: hablar ahora."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "a2-13": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-14",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Два местоимения вместе: se lo",
+        "goal": "Говорить, кому и что мы передаём, показываем или объясняем.",
+        "intro": "Два местоимения могут заменять получателя и предмет: кому? + что? + глагол.",
+        "rules": [
+          [
+            "Порядок",
+            "Me das el mapa → Me lo das. Сначала получатель: me; затем предмет: lo; затем глагол."
+          ],
+          [
+            "Le и les → se",
+            "Перед lo, la, los и las местоимения le и les превращаются в se: Le doy el mapa → Se lo doy."
+          ],
+          [
+            "Примеры",
+            "Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy."
+          ],
+          [
+            "Кому именно?",
+            "Se может означать ему, ей, Вам или им; контекст или a Ana / a ellos уточняет получателя."
+          ],
+          [
+            "Два местоимения вместе: se lo",
+            "Два местоимения могут заменять получателя и предмет: кому? + что? + глагол."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Два займенники разом: se lo",
+        "goal": "Говорити, кому і що ми передаємо, показуємо або пояснюємо.",
+        "intro": "Два займенники можуть замінити отримувача і предмет: кому? + що? + дієслово.",
+        "rules": [
+          [
+            "Порядок",
+            "Me das el mapa → Me lo das. Спочатку отримувач: me; потім предмет: lo; потім дієслово."
+          ],
+          [
+            "Le і les → se",
+            "Перед lo, la, los і las займенники le та les змінюються на se: Le doy el mapa → Se lo doy."
+          ],
+          [
+            "Приклади",
+            "Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy."
+          ],
+          [
+            "Кому саме?",
+            "Se може означати йому, їй, Вам або їм; контекст чи a Ana / a ellos уточнює отримувача."
+          ],
+          [
+            "Два займенники разом: se lo",
+            "Два займенники можуть замінити отримувача і предмет: кому? + що? + дієслово."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Two object pronouns: se lo",
+        "goal": "Say who receives an object and what they receive.",
+        "intro": "Two pronouns can replace the recipient and the object: to whom? + what? + verb.",
+        "rules": [
+          [
+            "Order",
+            "Me das el mapa → Me lo das. Recipient first (me), then object (lo), then verb."
+          ],
+          [
+            "Le and les → se",
+            "Before lo, la, los or las, le and les change to se: Le doy el mapa → Se lo doy."
+          ],
+          [
+            "Examples",
+            "Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy."
+          ],
+          [
+            "To whom?",
+            "Se can mean to him, her, you or them; context or a Ana / a ellos makes the recipient clear."
+          ],
+          [
+            "Two object pronouns: se lo",
+            "Two pronouns can replace the recipient and the object: to whom? + what? + verb."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Dos pronombres juntos: se lo",
+        "goal": "Expresar a quién damos, mostramos o explicamos algo.",
+        "intro": "Dos pronombres pueden sustituir al destinatario y al objeto: ¿a quién? + ¿qué? + verbo.",
+        "rules": [
+          [
+            "Orden",
+            "Me das el mapa → Me lo das. Primero el destinatario (me), luego el objeto (lo) y después el verbo."
+          ],
+          [
+            "Le y les → se",
+            "Ante lo, la, los o las, le y les cambian a se: Le doy el mapa → Se lo doy."
+          ],
+          [
+            "Ejemplos",
+            "Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy."
+          ],
+          [
+            "¿A quién?",
+            "Se puede referirse a él, ella, usted o ellos; el contexto o a Ana / a ellos aclara el destinatario."
+          ],
+          [
+            "Dos pronombres juntos: se lo",
+            "Dos pronombres pueden sustituir al destinatario y al objeto: ¿a quién? + ¿qué? + verbo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Doy el mapa a Ana. → Se lo doy.",
+        "translations": {
+          "ru": "Я даю Ане карту. → Я даю её ей.",
+          "uk": "Я даю Ані мапу. → Я даю її їй.",
+          "en": "I give Ana the map. → I give it to her.",
+          "es": "Se = a Ana; lo = el mapa."
+        }
+      },
+      {
+        "word": "Doy la entrada a Luis. → Se la doy.",
+        "translations": {
+          "ru": "Я даю Луису билет. → Я даю его ему.",
+          "uk": "Я даю Луїсу квиток. → Я даю його йому.",
+          "en": "I give Luis the ticket. → I give it to him.",
+          "es": "Se = a Luis; la = la entrada."
+        }
+      },
+      {
+        "word": "Damos los mapas a Ana y Luis. → Se los damos.",
+        "translations": {
+          "ru": "Мы даём Ане и Луису карты. → Мы даём их им.",
+          "uk": "Ми даємо Ані та Луїсу мапи. → Ми даємо їх їм.",
+          "en": "We give Ana and Luis the maps. → We give them to them.",
+          "es": "Se = a Ana y Luis; los = los mapas."
+        }
+      },
+      {
+        "word": "¿Me das las entradas? → Sí, te las doy.",
+        "translations": {
+          "ru": "Ты дашь мне билеты? → Да, я дам их тебе.",
+          "uk": "Ти даси мені квитки? → Так, я дам їх тобі.",
+          "en": "Will you give me the tickets? → Yes, I will give them to you.",
+          "es": "Te = a ti; las = las entradas."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Doy el mapa a Ana. → ___ doy.",
+          "uk": "Doy el mapa a Ana. → ___ doy.",
+          "en": "Doy el mapa a Ana. → ___ doy.",
+          "es": "Doy el mapa a Ana. → ___ doy."
+        },
+        "answer": "Se lo",
+        "options": [
+          "Se lo",
+          "Le lo",
+          "Lo se"
+        ],
+        "id": "a2-13-37ef59043fae",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy la entrada a Luis. → ___ doy.",
+          "uk": "Doy la entrada a Luis. → ___ doy.",
+          "en": "Doy la entrada a Luis. → ___ doy.",
+          "es": "Doy la entrada a Luis. → ___ doy."
+        },
+        "answer": "Se la",
+        "options": [
+          "Se la",
+          "Le la",
+          "La se"
+        ],
+        "id": "a2-13-77dc68e7549d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy los mapas a Ana. → ___ doy.",
+          "uk": "Doy los mapas a Ana. → ___ doy.",
+          "en": "Doy los mapas a Ana. → ___ doy.",
+          "es": "Doy los mapas a Ana. → ___ doy."
+        },
+        "answer": "Se los",
+        "options": [
+          "Se los",
+          "Le los",
+          "Los se"
+        ],
+        "id": "a2-13-81b9898d2a9c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy las entradas a Luis. → ___ doy.",
+          "uk": "Doy las entradas a Luis. → ___ doy.",
+          "en": "Doy las entradas a Luis. → ___ doy.",
+          "es": "Doy las entradas a Luis. → ___ doy."
+        },
+        "answer": "Se las",
+        "options": [
+          "Se las",
+          "Le las",
+          "Las se"
+        ],
+        "id": "a2-13-e1626a3a12f8",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Damos el mapa a Ana y Luis. → ___ damos.",
+          "uk": "Damos el mapa a Ana y Luis. → ___ damos.",
+          "en": "Damos el mapa a Ana y Luis. → ___ damos.",
+          "es": "Damos el mapa a Ana y Luis. → ___ damos."
+        },
+        "answer": "Se lo",
+        "options": [
+          "Se lo",
+          "Les lo",
+          "Lo se"
+        ],
+        "id": "a2-13-ae92e8ead127",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Damos la entrada a Ana y Luis. → ___ damos.",
+          "uk": "Damos la entrada a Ana y Luis. → ___ damos.",
+          "en": "Damos la entrada a Ana y Luis. → ___ damos.",
+          "es": "Damos la entrada a Ana y Luis. → ___ damos."
+        },
+        "answer": "Se la",
+        "options": [
+          "Se la",
+          "Les la",
+          "La se"
+        ],
+        "id": "a2-13-56439ab49cf7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Damos los mapas a Ana y Luis. → ___ damos.",
+          "uk": "Damos los mapas a Ana y Luis. → ___ damos.",
+          "en": "Damos los mapas a Ana y Luis. → ___ damos.",
+          "es": "Damos los mapas a Ana y Luis. → ___ damos."
+        },
+        "answer": "Se los",
+        "options": [
+          "Se los",
+          "Les los",
+          "Los se"
+        ],
+        "id": "a2-13-ac234f082a77",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Damos las entradas a Ana y Luis. → ___ damos.",
+          "uk": "Damos las entradas a Ana y Luis. → ___ damos.",
+          "en": "Damos las entradas a Ana y Luis. → ___ damos.",
+          "es": "Damos las entradas a Ana y Luis. → ___ damos."
+        },
+        "answer": "Se las",
+        "options": [
+          "Se las",
+          "Les las",
+          "Las se"
+        ],
+        "id": "a2-13-ea845503cd36",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Me das el mapa. → ___ das.",
+          "uk": "Me das el mapa. → ___ das.",
+          "en": "Me das el mapa. → ___ das.",
+          "es": "Me das el mapa. → ___ das."
+        },
+        "answer": "Me lo",
+        "options": [
+          "Me lo",
+          "Lo me",
+          "Se lo"
+        ],
+        "id": "a2-13-6644a3029f78",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Te doy la entrada. → ___ doy.",
+          "uk": "Te doy la entrada. → ___ doy.",
+          "en": "Te doy la entrada. → ___ doy.",
+          "es": "Te doy la entrada. → ___ doy."
+        },
+        "answer": "Te la",
+        "options": [
+          "Te la",
+          "La te",
+          "Se la"
+        ],
+        "id": "a2-13-51209010cdd5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nos enseñan los mapas. → ___ enseñan.",
+          "uk": "Nos enseñan los mapas. → ___ enseñan.",
+          "en": "Nos enseñan los mapas. → ___ enseñan.",
+          "es": "Nos enseñan los mapas. → ___ enseñan."
+        },
+        "answer": "Nos los",
+        "options": [
+          "Nos los",
+          "Los nos",
+          "Se los"
+        ],
+        "id": "a2-13-a588b1f375ba",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Os venden las entradas. → ___ venden.",
+          "uk": "Os venden las entradas. → ___ venden.",
+          "en": "Os venden las entradas. → ___ venden.",
+          "es": "Os venden las entradas. → ___ venden."
+        },
+        "answer": "Os las",
+        "options": [
+          "Os las",
+          "Las os",
+          "Se las"
+        ],
+        "id": "a2-13-4dcab4082366",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я даю его ей. (el mapa)",
+          "uk": "Переклади: Я даю його їй. (el mapa)",
+          "en": "Translate: I give it to her. (el mapa)",
+          "es": "Sustituye: Doy el mapa a Ana."
+        },
+        "type": "translation",
+        "options": [
+          "Se lo doy.",
+          "Le lo doy.",
+          "Se la doy."
+        ],
+        "id": "a2-src-13-extension-001",
+        "prompt": {
+          "ru": "Переведи: Я даю его ей. (el mapa)",
+          "uk": "Переклади: Я даю його їй. (el mapa)",
+          "en": "Translate: I give it to her. (el mapa)",
+          "es": "Sustituye: Doy el mapa a Ana."
+        },
+        "tag": "topic",
+        "answer": "Se lo doy."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Мы даём их им. (las entradas)",
+          "uk": "Переклади: Ми даємо їх їм. (las entradas)",
+          "en": "Translate: We give them to them. (las entradas)",
+          "es": "Sustituye: Damos las entradas a Ana y Luis."
+        },
+        "type": "translation",
+        "options": [
+          "Se las damos.",
+          "Les las damos.",
+          "Se los damos."
+        ],
+        "id": "a2-src-13-extension-002",
+        "prompt": {
+          "ru": "Переведи: Мы даём их им. (las entradas)",
+          "uk": "Переклади: Ми даємо їх їм. (las entradas)",
+          "en": "Translate: We give them to them. (las entradas)",
+          "es": "Sustituye: Damos las entradas a Ana y Luis."
+        },
+        "tag": "topic",
+        "answer": "Se las damos."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Le lo doy. (a Ana, el mapa)",
+          "uk": "Виправ: Le lo doy. (a Ana, el mapa)",
+          "en": "Correct: Le lo doy. (a Ana, el mapa)",
+          "es": "Corrige: Le lo doy. (a Ana, el mapa)"
+        },
+        "type": "correction",
+        "options": [
+          "Se lo doy.",
+          "Le lo doy.",
+          "Lo se doy."
+        ],
+        "id": "a2-src-13-extension-003",
+        "prompt": {
+          "ru": "Исправь: Le lo doy. (a Ana, el mapa)",
+          "uk": "Виправ: Le lo doy. (a Ana, el mapa)",
+          "en": "Correct: Le lo doy. (a Ana, el mapa)",
+          "es": "Corrige: Le lo doy. (a Ana, el mapa)"
+        },
+        "tag": "topic",
+        "answer": "Se lo doy."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Las te doy. (a ti, las entradas)",
+          "uk": "Виправ: Las te doy. (a ti, las entradas)",
+          "en": "Correct: Las te doy. (a ti, las entradas)",
+          "es": "Corrige: Las te doy. (a ti, las entradas)"
+        },
+        "type": "correction",
+        "options": [
+          "Te las doy.",
+          "Las te doy.",
+          "Te los doy."
+        ],
+        "id": "a2-src-13-extension-004",
+        "prompt": {
+          "ru": "Исправь: Las te doy. (a ti, las entradas)",
+          "uk": "Виправ: Las te doy. (a ti, las entradas)",
+          "en": "Correct: Las te doy. (a ti, las entradas)",
+          "es": "Corrige: Las te doy. (a ti, las entradas)"
+        },
+        "tag": "topic",
+        "answer": "Te las doy."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я даю его ей. (el mapa)",
+          "uk": "Склади: Я даю його їй. (el mapa)",
+          "en": "Build: I give it to her. (el mapa)",
+          "es": "Ordena: Doy el mapa a Ana. Usa dos pronombres."
+        },
+        "type": "ordering",
+        "options": [
+          "Se",
+          "lo",
+          "doy."
+        ],
+        "answer": "Se lo doy.",
+        "id": "a2-src-13-extension-005",
+        "prompt": {
+          "ru": "Собери: Я даю его ей. (el mapa)",
+          "uk": "Склади: Я даю його їй. (el mapa)",
+          "en": "Build: I give it to her. (el mapa)",
+          "es": "Ordena: Doy el mapa a Ana. Usa dos pronombres."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Мы даём их тебе. (las entradas)",
+          "uk": "Склади: Ми даємо їх тобі. (las entradas)",
+          "en": "Build: We give them to you. (las entradas, tú)",
+          "es": "Ordena: Damos las entradas a ti. Usa dos pronombres."
+        },
+        "type": "ordering",
+        "options": [
+          "Te",
+          "las",
+          "damos."
+        ],
+        "answer": "Te las damos.",
+        "id": "a2-src-13-extension-006",
+        "prompt": {
+          "ru": "Собери: Мы даём их тебе. (las entradas)",
+          "uk": "Склади: Ми даємо їх тобі. (las entradas)",
+          "en": "Build: We give them to you. (las entradas, tú)",
+          "es": "Ordena: Damos las entradas a ti. Usa dos pronombres."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

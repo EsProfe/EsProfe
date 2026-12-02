@@ -1,0 +1,431 @@
+{
+  "a2-24": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-25",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Притяжательные формы: mío, tuyo, suyo",
+        "goal": "Говорить, кому принадлежит предмет.",
+        "intro": "Говорить, кому принадлежит предмет.",
+        "rules": [
+          [
+            "Когда говорим о принадлежности",
+            "После ser: El libro es mío — книга моя. Без артикля мы сообщаем, кому она принадлежит."
+          ],
+          [
+            "Формы и согласование",
+            "mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Род и число зависят от предмета или человека, а не от владельца."
+          ],
+          [
+            "Чтобы не повторять слово",
+            "Артикль + форма mío, tuyo и т. д. заменяет уже названное существительное: Tu niño estudia en el colegio y el mío no. — Твой ребёнок учится в школе, а мой — нет. El mío = mi niño."
+          ],
+          [
+            "После существительного",
+            "Un amigo mío — один из моих друзей; mi amigo — мой друг. Форма mío стоит после существительного. Подробнее такие конструкции изучим на B1. Suyo может означать его, её, Ваш или их; уточняем: de él, de ella, de usted, de ellos."
+          ],
+          [
+            "Притяжательные формы: mío, tuyo, suyo",
+            "Говорить, кому принадлежит предмет."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Присвійні форми: mío, tuyo, suyo",
+        "goal": "Говорити, кому належить предмет.",
+        "intro": "Говорити, кому належить предмет.",
+        "rules": [
+          [
+            "Коли говоримо про належність",
+            "Після ser: El libro es mío — книга моя. Без артикля ми повідомляємо, кому вона належить."
+          ],
+          [
+            "Форми та узгодження",
+            "mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Рід і число залежать від предмета чи людини, а не від власника."
+          ],
+          [
+            "Щоб не повторювати слово",
+            "Артикль + форма mío, tuyo тощо замінює вже названий іменник: Tu niño estudia en el colegio y el mío no. — Твоя дитина навчається в школі, а моя — ні. El mío = mi niño."
+          ],
+          [
+            "Після іменника",
+            "Un amigo mío — один із моїх друзів; mi amigo — мій друг. Форма mío стоїть після іменника. Докладніше такі конструкції вивчимо на B1. Suyo може означати його, її, Ваш або їхній; уточнюємо: de él, de ella, de usted, de ellos."
+          ],
+          [
+            "Присвійні форми: mío, tuyo, suyo",
+            "Говорити, кому належить предмет."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Possessive forms: mío, tuyo, suyo",
+        "goal": "Say who something belongs to.",
+        "intro": "Say who something belongs to.",
+        "rules": [
+          [
+            "Expressing possession",
+            "After ser: El libro es mío — the book is mine. Without an article, the phrase states who it belongs to."
+          ],
+          [
+            "Forms and agreement",
+            "mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>Gender and number agree with the thing or person referred to, not the owner."
+          ],
+          [
+            "Avoiding repetition",
+            "Article + mío, tuyo, etc. stands for an already mentioned noun: Tu niño estudia en el colegio y el mío no. — Your child goes to school, and mine does not. El mío = mi niño."
+          ],
+          [
+            "After a noun",
+            "Un amigo mío — a friend of mine; mi amigo — my friend. Mío follows the noun. We will explore these constructions in more detail at B1. Suyo can mean his, hers, yours or theirs; clarify with de él, de ella, de usted or de ellos."
+          ],
+          [
+            "Possessive forms: mío, tuyo, suyo",
+            "Say who something belongs to."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Posesivos: mío, tuyo, suyo",
+        "goal": "Decir a quién pertenece algo.",
+        "intro": "Decir a quién pertenece algo.",
+        "rules": [
+          [
+            "Para expresar posesión",
+            "Después de ser: El libro es mío. Sin artículo indicamos a quién pertenece."
+          ],
+          [
+            "Formas y concordancia",
+            "mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>El género y el número concuerdan con lo poseído o la persona mencionada, no con el poseedor."
+          ],
+          [
+            "Para evitar repeticiones",
+            "Artículo + mío, tuyo, etc. permite omitir un sustantivo ya mencionado: Tu niño estudia en el colegio y el mío no. El mío = mi niño."
+          ],
+          [
+            "Después del sustantivo",
+            "Un amigo mío — uno de mis amigos; mi amigo. Mío va después del sustantivo. Estudiaremos estas construcciones con más detalle en B1. Suyo puede referirse a él, ella, usted o ellos; aclara con de él, de ella, de usted o de ellos."
+          ],
+          [
+            "Posesivos: mío, tuyo, suyo",
+            "Decir a quién pertenece algo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Este libro es mío.",
+        "translations": {
+          "ru": "Эта книга моя.",
+          "uk": "Ця книга моя.",
+          "en": "This book is mine.",
+          "es": "Este libro es mío."
+        }
+      },
+      {
+        "word": "La mochila es tuya.",
+        "translations": {
+          "ru": "Рюкзак твой.",
+          "uk": "Рюкзак твій.",
+          "en": "The backpack is yours.",
+          "es": "La mochila es tuya."
+        }
+      },
+      {
+        "word": "Mi libro es rojo; el tuyo es azul.",
+        "translations": {
+          "ru": "Моя книга красная, а твоя — синяя.",
+          "uk": "Моя книга червона, а твоя — синя.",
+          "en": "My book is red; yours is blue.",
+          "es": "Mi libro es rojo; el tuyo es azul."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Este libro es ___. (yo) — Эта книга моя.",
+          "uk": "Este libro es ___. (yo) — Ця книга моя.",
+          "en": "Este libro es ___. (yo) — This book is mine.",
+          "es": "Este libro es ___. (yo)"
+        },
+        "answer": "mío",
+        "options": [
+          "mío",
+          "mía",
+          "tuyo"
+        ],
+        "id": "a2-34-7458af8851a9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La mochila es ___. (tú) — Рюкзак твой.",
+          "uk": "La mochila es ___. (tú) — Рюкзак твій.",
+          "en": "La mochila es ___. (tú) — The backpack is yours.",
+          "es": "La mochila es ___. (tú)"
+        },
+        "answer": "tuya",
+        "options": [
+          "tuya",
+          "tuyo",
+          "suyo"
+        ],
+        "id": "a2-34-63440070caba",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Estos libros son ___. (yo) — Эти книги мои.",
+          "uk": "Estos libros son ___. (yo) — Ці книжки мої.",
+          "en": "Estos libros son ___. (yo) — These books are mine.",
+          "es": "Estos libros son ___. (yo)"
+        },
+        "answer": "míos",
+        "options": [
+          "míos",
+          "mías",
+          "mío"
+        ],
+        "id": "a2-34-0fba1409b07c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Estas llaves son ___. (yo) — Эти ключи мои.",
+          "uk": "Estas llaves son ___. (yo) — Ці ключі мої.",
+          "en": "Estas llaves son ___. (yo) — These keys are mine.",
+          "es": "Estas llaves son ___. (yo)"
+        },
+        "answer": "mías",
+        "options": [
+          "mías",
+          "míos",
+          "mía"
+        ],
+        "id": "a2-34-791dd63a5638",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mi casa es blanca; la ___ es azul. (tú) — Мой дом белый, а твой — синий.",
+          "uk": "Mi casa es blanca; la ___ es azul. (tú) — Мій дім білий, а твій — синій.",
+          "en": "Mi casa es blanca; la ___ es azul. (tú) — My house is white; yours is blue.",
+          "es": "Mi casa es blanca; la ___ es azul. (tú)"
+        },
+        "answer": "tuya",
+        "options": [
+          "tuya",
+          "tuyo",
+          "tuyas"
+        ],
+        "id": "a2-34-3c47e38bbe1f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Nuestro coche es viejo; el ___ es nuevo. (vosotros) — Наша машина старая, а ваша — новая.",
+          "uk": "Nuestro coche es viejo; el ___ es nuevo. (vosotros) — Наша машина стара, а ваша — нова.",
+          "en": "Nuestro coche es viejo; el ___ es nuevo. (vosotros) — Our car is old; yours is new.",
+          "es": "Nuestro coche es viejo; el ___ es nuevo. (vosotros)"
+        },
+        "answer": "vuestro",
+        "options": [
+          "vuestro",
+          "vuestra",
+          "vuestros"
+        ],
+        "id": "a2-34-4b07e0a6ee68",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Esta chaqueta es ___? (ella) — Эта куртка её?",
+          "uk": "¿Esta chaqueta es ___? (ella) — Ця куртка її?",
+          "en": "¿Esta chaqueta es ___? (ella) — Is this jacket hers?",
+          "es": "¿Esta chaqueta es ___? (ella)"
+        },
+        "answer": "suya",
+        "options": [
+          "suya",
+          "suyo",
+          "suyos"
+        ],
+        "id": "a2-34-6f5c1296f80f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Los perros son ___. (nosotros) — Собаки наши.",
+          "uk": "Los perros son ___. (nosotros) — Собаки наші.",
+          "en": "Los perros son ___. (nosotros) — The dogs are ours.",
+          "es": "Los perros son ___. (nosotros)"
+        },
+        "answer": "nuestros",
+        "options": [
+          "nuestros",
+          "nuestras",
+          "nuestro"
+        ],
+        "id": "a2-34-5d864db84891",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Estas maletas son ___? (vosotros) — Эти чемоданы ваши?",
+          "uk": "¿Estas maletas son ___? (vosotros) — Ці валізи ваші?",
+          "en": "¿Estas maletas son ___? (vosotros) — Are these suitcases yours?",
+          "es": "¿Estas maletas son ___? (vosotros)"
+        },
+        "answer": "vuestras",
+        "options": [
+          "vuestras",
+          "vuestros",
+          "vuestra"
+        ],
+        "id": "a2-34-59005ffeadad",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta mesa es de Ana. Es ___. — Этот стол принадлежит Ане. Он её.",
+          "uk": "Esta mesa es de Ana. Es ___. — Цей стіл належить Ані. Він її.",
+          "en": "Esta mesa es de Ana. Es ___. — This table belongs to Ana. It is hers.",
+          "es": "Esta mesa es de Ana. Es ___."
+        },
+        "answer": "suya",
+        "options": [
+          "suya",
+          "suyo",
+          "suyos"
+        ],
+        "id": "a2-34-e5d677d29081",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-34-practice-001",
+        "prompt": {
+          "ru": "Estas gafas son de nosotros. Son ___.",
+          "uk": "Estas gafas son de nosotros. Son ___.",
+          "en": "Estas gafas son de nosotros. Son ___.",
+          "es": "Estas gafas son de nosotros. Son ___."
+        },
+        "answer": "nuestras",
+        "options": [
+          "nuestras",
+          "nuestros",
+          "nuestro"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-34-practice-002",
+        "prompt": {
+          "ru": "¿Este paraguas es de ti? ¿Es ___?",
+          "uk": "¿Este paraguas es de ti? ¿Es ___?",
+          "en": "¿Este paraguas es de ti? ¿Es ___?",
+          "es": "¿Este paraguas es de ti? ¿Es ___?"
+        },
+        "answer": "tuyo",
+        "options": [
+          "tuyo",
+          "tuya",
+          "tuyos"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-34-practice-003",
+        "prompt": {
+          "ru": "Mi coche es rojo y el ___ (ella) es blanco.",
+          "uk": "Mi coche es rojo y el ___ (ella) es blanco.",
+          "en": "Mi coche es rojo y el ___ (ella) es blanco.",
+          "es": "Mi coche es rojo y el ___ (ella) es blanco."
+        },
+        "answer": "suyo",
+        "options": [
+          "suyo",
+          "suya",
+          "suyas"
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Эта сумка моя.",
+          "uk": "Склади: Ця сумка моя.",
+          "en": "Build: This bag is mine.",
+          "es": "Ordena las palabras."
+        },
+        "type": "ordering",
+        "options": [
+          "Esta",
+          "bolsa",
+          "es",
+          "mía."
+        ],
+        "answer": "Esta bolsa es mía.",
+        "id": "a2-src-34-extension-001",
+        "prompt": {
+          "ru": "Собери: Эта сумка моя.",
+          "uk": "Склади: Ця сумка моя.",
+          "en": "Build: This bag is mine.",
+          "es": "Ordena las palabras."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: La mochila es mío.",
+          "uk": "Виправ помилку: La mochila es mío.",
+          "en": "Correct: La mochila es mío.",
+          "es": "Corrige el error: La mochila es mío."
+        },
+        "type": "correction",
+        "options": [
+          "La mochila es mía.",
+          "La mochila es mío.",
+          "La mochila es míos."
+        ],
+        "id": "a2-src-34-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: La mochila es mío.",
+          "uk": "Виправ помилку: La mochila es mío.",
+          "en": "Correct: La mochila es mío.",
+          "es": "Corrige el error: La mochila es mío."
+        },
+        "tag": "topic",
+        "answer": "La mochila es mía."
+      }
+    ],
+    "listening": null
+  }
+}

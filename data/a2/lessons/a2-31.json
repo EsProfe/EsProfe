@@ -1,0 +1,751 @@
+{
+  "a2-31": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-32",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "В дороге: билеты и пересадки",
+        "goal": "Купить билет и уточнить время отправления и пересадку.",
+        "intro": "Купить билет и уточнить время отправления и пересадку.",
+        "rules": [
+          [
+            "Билет",
+            "Quisiera un billete a Toledo, por favor. — Мне билет в Толедо, пожалуйста. ¿Solo ida o ida y vuelta? — В одну сторону или туда и обратно?"
+          ],
+          [
+            "Отправление",
+            "¿A qué hora sale el tren? — Во сколько отправляется поезд? Sale a las diez. — Он отправляется в десять."
+          ],
+          [
+            "Пересадка",
+            "¿Es directo o hay que hacer transbordo? — Он прямой или нужна пересадка? Hay que cambiar en Madrid. — Нужно пересесть в Мадриде."
+          ],
+          [
+            "Платформа",
+            "¿De qué andén sale? — С какой платформы он отправляется? Del andén dos. — Со второй платформы."
+          ],
+          [
+            "В дороге: билеты и пересадки",
+            "Купить билет и уточнить время отправления и пересадку."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "У дорозі: квитки й пересадки",
+        "goal": "Купити квиток та уточнити час відправлення і пересадку.",
+        "intro": "Купити квиток та уточнити час відправлення і пересадку.",
+        "rules": [
+          [
+            "Квиток",
+            "Quisiera un billete a Toledo, por favor. — Мені квиток до Толедо, будь ласка. ¿Solo ida o ida y vuelta? — В один бік чи туди й назад?"
+          ],
+          [
+            "Відправлення",
+            "¿A qué hora sale el tren? — О котрій відправляється потяг? Sale a las diez. — Він відправляється о десятій."
+          ],
+          [
+            "Пересадка",
+            "¿Es directo o hay que hacer transbordo? — Він прямий чи потрібна пересадка? Hay que cambiar en Madrid. — Треба пересісти в Мадриді."
+          ],
+          [
+            "Платформа",
+            "¿De qué andén sale? — З якої платформи він відправляється? Del andén dos. — З другої платформи."
+          ],
+          [
+            "У дорозі: квитки й пересадки",
+            "Купити квиток та уточнити час відправлення і пересадку."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Travelling: tickets and connections",
+        "goal": "Buy a ticket and ask about departure and connections.",
+        "intro": "Buy a ticket and ask about departure and connections.",
+        "rules": [
+          [
+            "Ticket",
+            "Quisiera un billete a Toledo, por favor. — I would like a ticket to Toledo, please. ¿Solo ida o ida y vuelta? — One-way or return?"
+          ],
+          [
+            "Departure",
+            "¿A qué hora sale el tren? — What time does the train leave? Sale a las diez. — It leaves at ten."
+          ],
+          [
+            "Connection",
+            "¿Es directo o hay que hacer transbordo? — Is it direct or must I change? Hay que cambiar en Madrid. — You have to change in Madrid."
+          ],
+          [
+            "Platform",
+            "¿De qué andén sale? — Which platform does it leave from? Del andén dos. — From platform two."
+          ],
+          [
+            "Travelling: tickets and connections",
+            "Buy a ticket and ask about departure and connections."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "De viaje: billetes y transbordos",
+        "goal": "Comprar un billete y preguntar por la salida y el transbordo.",
+        "intro": "Comprar un billete y preguntar por la salida y el transbordo.",
+        "rules": [
+          [
+            "Billete",
+            "Quisiera un billete a Toledo, por favor. ¿Solo ida o ida y vuelta?"
+          ],
+          [
+            "Salida",
+            "¿A qué hora sale el tren? Sale a las diez."
+          ],
+          [
+            "Transbordo",
+            "¿Es directo o hay que hacer transbordo? Hay que cambiar en Madrid."
+          ],
+          [
+            "Andén",
+            "¿De qué andén sale? Del andén dos."
+          ],
+          [
+            "De viaje: billetes y transbordos",
+            "Comprar un billete y preguntar por la salida y el transbordo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Quisiera un billete a Toledo.",
+        "translations": {
+          "ru": "Мне билет до Толедо.",
+          "uk": "Мені квиток до Толедо.",
+          "en": "I would like a ticket to Toledo.",
+          "es": "Pedir un billete."
+        }
+      },
+      {
+        "word": "¿A qué hora sale el tren?",
+        "translations": {
+          "ru": "Во сколько отправляется поезд?",
+          "uk": "О котрій відправляється потяг?",
+          "en": "What time does the train leave?",
+          "es": "Preguntar la hora."
+        }
+      },
+      {
+        "word": "¿Hay que hacer transbordo?",
+        "translations": {
+          "ru": "Нужна пересадка?",
+          "uk": "Потрібна пересадка?",
+          "en": "Do I have to change?",
+          "es": "Preguntar por el transbordo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Quisiera un ___ a Toledo. — Мне билет до Толедо.",
+          "uk": "Quisiera un ___ a Toledo. — Мені квиток до Толедо.",
+          "en": "Quisiera un ___ a Toledo. — I would like a ticket to Toledo.",
+          "es": "Quisiera un ___ a Toledo."
+        },
+        "answer": "billete",
+        "options": [
+          "billete",
+          "probador",
+          "tenedor"
+        ],
+        "id": "a2-30-80f7b5a756f7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿A qué hora ___ el tren? — Во сколько отправляется поезд?",
+          "uk": "¿A qué hora ___ el tren? — О котрій відправляється потяг?",
+          "en": "¿A qué hora ___ el tren? — What time does the train leave?",
+          "es": "¿A qué hora ___ el tren?"
+        },
+        "answer": "sale",
+        "options": [
+          "sale",
+          "sales",
+          "salen"
+        ],
+        "id": "a2-30-e2b301252915",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Solo ida o ida y ___? — В одну сторону или туда и обратно?",
+          "uk": "¿Solo ida o ida y ___? — В один бік чи туди й назад?",
+          "en": "¿Solo ida o ida y ___? — One-way or return?",
+          "es": "¿Solo ida o ida y ___?"
+        },
+        "answer": "vuelta",
+        "options": [
+          "vuelta",
+          "cuenta",
+          "camisa"
+        ],
+        "id": "a2-30-cb430bfcda4d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Hay que hacer ___. — Нужно сделать пересадку.",
+          "uk": "Hay que hacer ___. — Треба зробити пересадку.",
+          "en": "Hay que hacer ___. — You have to change.",
+          "es": "Hay que hacer ___."
+        },
+        "answer": "transbordo",
+        "options": [
+          "transbordo",
+          "talla",
+          "cebolla"
+        ],
+        "id": "a2-30-018a39cab978",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿De qué ___ sale el tren? — С какой платформы отправляется поезд?",
+          "uk": "¿De qué ___ sale el tren? — З якої платформи відправляється потяг?",
+          "en": "¿De qué ___ sale el tren? — Which platform does the train leave from?",
+          "es": "¿De qué ___ sale el tren?"
+        },
+        "answer": "andén",
+        "options": [
+          "andén",
+          "comida",
+          "plato"
+        ],
+        "id": "a2-30-c3c31e91ca57",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿El tren sale ___ las ocho?",
+          "uk": "¿El tren sale ___ las ocho?",
+          "en": "¿El tren sale ___ las ocho?",
+          "es": "¿El tren sale ___ las ocho?"
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "en",
+          "de"
+        ],
+        "id": "a2-src-30-extra-001",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El autobús llega ___ Toledo a las diez.",
+          "uk": "El autobús llega ___ Toledo a las diez.",
+          "en": "El autobús llega ___ Toledo a las diez.",
+          "es": "El autobús llega ___ Toledo a las diez."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "por",
+          "desde"
+        ],
+        "id": "a2-src-30-extra-002",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quisiera un billete de ida y ___.",
+          "uk": "Quisiera un billete de ida y ___.",
+          "en": "Quisiera un billete de ida y ___.",
+          "es": "Quisiera un billete de ida y ___."
+        },
+        "answer": "vuelta",
+        "options": [
+          "vuelta",
+          "viaje",
+          "estación"
+        ],
+        "id": "a2-src-30-extra-003",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El tren tiene diez minutos de ___.",
+          "uk": "El tren tiene diez minutos de ___.",
+          "en": "El tren tiene diez minutos de ___.",
+          "es": "El tren tiene diez minutos de ___."
+        },
+        "answer": "retraso",
+        "options": [
+          "retraso",
+          "equipaje",
+          "asiento"
+        ],
+        "id": "a2-src-30-extra-004",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Dónde está la estación de ___?",
+          "uk": "¿Dónde está la estación de ___?",
+          "en": "¿Dónde está la estación de ___?",
+          "es": "¿Dónde está la estación de ___?"
+        },
+        "answer": "autobuses",
+        "options": [
+          "autobuses",
+          "zapatos",
+          "mesas"
+        ],
+        "id": "a2-src-30-extra-005",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Hay un tren ___ Alicante?",
+          "uk": "¿Hay un tren ___ Alicante?",
+          "en": "¿Hay un tren ___ Alicante?",
+          "es": "¿Hay un tren ___ Alicante?"
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "con",
+          "desde"
+        ],
+        "id": "a2-src-30-extra-006",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mi tren sale del andén ___.",
+          "uk": "Mi tren sale del andén ___.",
+          "en": "Mi tren sale del andén ___.",
+          "es": "Mi tren sale del andén ___."
+        },
+        "answer": "tres",
+        "options": [
+          "tres",
+          "tres veces",
+          "tres días"
+        ],
+        "id": "a2-src-30-extra-007",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Puedo pagar el billete con ___?",
+          "uk": "¿Puedo pagar el billete con ___?",
+          "en": "¿Puedo pagar el billete con ___?",
+          "es": "¿Puedo pagar el billete con ___?"
+        },
+        "answer": "tarjeta",
+        "options": [
+          "tarjeta",
+          "maleta",
+          "ventana"
+        ],
+        "id": "a2-src-30-extra-008",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tengo una maleta y una ___.",
+          "uk": "Tengo una maleta y una ___.",
+          "en": "Tengo una maleta y una ___.",
+          "es": "Tengo una maleta y una ___."
+        },
+        "answer": "mochila",
+        "options": [
+          "mochila",
+          "cocina",
+          "entrada"
+        ],
+        "id": "a2-src-30-extra-009",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿A qué hora ___ el autobús a Madrid?",
+          "uk": "¿A qué hora ___ el autobús a Madrid?",
+          "en": "¿A qué hora ___ el autobús a Madrid?",
+          "es": "¿A qué hora ___ el autobús a Madrid?"
+        },
+        "answer": "llega",
+        "options": [
+          "llega",
+          "llegas",
+          "llegamos"
+        ],
+        "id": "a2-src-30-extra-010",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si el tren sale a las 9:00, sale por la ___.",
+          "uk": "Si el tren sale a las 9:00, sale por la ___.",
+          "en": "Si el tren sale a las 9:00, sale por la ___.",
+          "es": "Si el tren sale a las 9:00, sale por la ___."
+        },
+        "answer": "mañana",
+        "options": [
+          "mañana",
+          "noche",
+          "tarde"
+        ],
+        "id": "a2-src-30-extra-011",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero viajar hoy y regresar ___. — Я хочу поехать сегодня и вернуться завтра.",
+          "uk": "Quiero viajar hoy y regresar ___. — Я хочу поїхати сьогодні й повернутися завтра.",
+          "en": "Quiero viajar hoy y regresar ___. — I want to travel today and return tomorrow.",
+          "es": "Quiero viajar hoy y regresar ___, al día siguiente."
+        },
+        "answer": "mañana",
+        "options": [
+          "mañana",
+          "esta noche",
+          "pasado mañana"
+        ],
+        "id": "a2-src-30-extra-012",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Hay un tren directo o tengo que hacer ___?",
+          "uk": "¿Hay un tren directo o tengo que hacer ___?",
+          "en": "¿Hay un tren directo o tengo que hacer ___?",
+          "es": "¿Hay un tren directo o tengo que hacer ___?"
+        },
+        "answer": "transbordo",
+        "options": [
+          "transbordo",
+          "desayuno",
+          "alquiler"
+        ],
+        "id": "a2-src-30-extra-013",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Dónde puedo ___ el billete?",
+          "uk": "¿Dónde puedo ___ el billete?",
+          "en": "¿Dónde puedo ___ el billete?",
+          "es": "¿Dónde puedo ___ el billete?"
+        },
+        "answer": "comprar",
+        "options": [
+          "comprar",
+          "compro",
+          "compras"
+        ],
+        "id": "a2-src-30-extra-014",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Cuánto ___ un billete a Valencia?",
+          "uk": "¿Cuánto ___ un billete a Valencia?",
+          "en": "¿Cuánto ___ un billete a Valencia?",
+          "es": "¿Cuánto ___ un billete a Valencia?"
+        },
+        "answer": "cuesta",
+        "options": [
+          "cuesta",
+          "cuestan",
+          "cuestas"
+        ],
+        "id": "a2-src-30-extra-015",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El asiento está junto a la ___.",
+          "uk": "El asiento está junto a la ___.",
+          "en": "El asiento está junto a la ___.",
+          "es": "El asiento está junto a la ___."
+        },
+        "answer": "ventanilla",
+        "options": [
+          "ventanilla",
+          "farmacia",
+          "receta"
+        ],
+        "id": "a2-src-30-extra-016",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Este tren va ___ Barcelona? — Этот поезд едет в Барселону?",
+          "uk": "¿Este tren va ___ Barcelona? — Цей поїзд їде до Барселони?",
+          "en": "¿Este tren va ___ Barcelona? — Is this train going to Barcelona?",
+          "es": "¿Este tren va ___ Barcelona? (Destino: Barcelona.)"
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "de",
+          "sin"
+        ],
+        "id": "a2-src-30-extra-017",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Perdone, ¿dónde está la parada de ___?",
+          "uk": "Perdone, ¿dónde está la parada de ___?",
+          "en": "Perdone, ¿dónde está la parada de ___?",
+          "es": "Perdone, ¿dónde está la parada de ___?"
+        },
+        "answer": "autobús",
+        "options": [
+          "autobús",
+          "arroz",
+          "dolor"
+        ],
+        "id": "a2-src-30-extra-018",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si pierdo el tren, voy a tomar el ___.",
+          "uk": "Si pierdo el tren, voy a tomar el ___.",
+          "en": "Si pierdo el tren, voy a tomar el ___.",
+          "es": "Si pierdo el tren, voy a tomar el ___."
+        },
+        "answer": "siguiente",
+        "options": [
+          "siguiente",
+          "anterior",
+          "pasado"
+        ],
+        "id": "a2-src-30-extra-019",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿El billete es para hoy o para ___?",
+          "uk": "¿El billete es para hoy o para ___?",
+          "en": "¿El billete es para hoy o para ___?",
+          "es": "¿El billete es para hoy o para ___?"
+        },
+        "answer": "mañana",
+        "options": [
+          "mañana",
+          "ayer",
+          "anteayer"
+        ],
+        "id": "a2-src-30-extra-020",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El viaje dura dos ___.",
+          "uk": "El viaje dura dos ___.",
+          "en": "El viaje dura dos ___.",
+          "es": "El viaje dura dos ___."
+        },
+        "answer": "horas",
+        "options": [
+          "horas",
+          "recetas",
+          "habitaciones"
+        ],
+        "id": "a2-src-30-extra-021",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Para subir al tren necesito mi ___.",
+          "uk": "Para subir al tren necesito mi ___.",
+          "en": "Para subir al tren necesito mi ___.",
+          "es": "Para subir al tren necesito mi ___."
+        },
+        "answer": "billete",
+        "options": [
+          "billete",
+          "tenedor",
+          "toalla"
+        ],
+        "id": "a2-src-30-extra-022",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Во сколько отправляется поезд?",
+          "uk": "Склади: О котрій відправляється потяг?",
+          "en": "Build: What time does the train leave?",
+          "es": "Ordena las palabras."
+        },
+        "type": "ordering",
+        "options": [
+          "¿A",
+          "qué",
+          "hora",
+          "sale",
+          "el",
+          "tren?"
+        ],
+        "answer": "¿A qué hora sale el tren?",
+        "id": "a2-src-30-extension-001",
+        "prompt": {
+          "ru": "Собери: Во сколько отправляется поезд?",
+          "uk": "Склади: О котрій відправляється потяг?",
+          "en": "Build: What time does the train leave?",
+          "es": "Ordena las palabras."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: ¿A qué hora salen el tren?",
+          "uk": "Виправ помилку: ¿A qué hora salen el tren?",
+          "en": "Correct the mistake: ¿A qué hora salen el tren?",
+          "es": "Corrige el error: ¿A qué hora salen el tren?"
+        },
+        "type": "correction",
+        "options": [
+          "¿A qué hora sale el tren?",
+          "¿A qué hora salen el tren?",
+          "¿A qué hora salgo el tren?"
+        ],
+        "id": "a2-src-30-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: ¿A qué hora salen el tren?",
+          "uk": "Виправ помилку: ¿A qué hora salen el tren?",
+          "en": "Correct the mistake: ¿A qué hora salen el tren?",
+          "es": "Corrige el error: ¿A qué hora salen el tren?"
+        },
+        "tag": "topic",
+        "answer": "¿A qué hora sale el tren?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Во сколько отправляется поезд?",
+          "uk": "Переклади: О котрій відправляється потяг?",
+          "en": "Translate: What time does the train leave?",
+          "es": "Elige la frase correcta."
+        },
+        "type": "translation",
+        "options": [
+          "¿A qué hora sale el tren?",
+          "¿A qué hora salen el tren?",
+          "¿A qué hora salgo el tren?"
+        ],
+        "id": "a2-src-30-extension-003",
+        "prompt": {
+          "ru": "Переведи: Во сколько отправляется поезд?",
+          "uk": "Переклади: О котрій відправляється потяг?",
+          "en": "Translate: What time does the train leave?",
+          "es": "Elige la frase correcta."
+        },
+        "tag": "topic",
+        "answer": "¿A qué hora sale el tren?"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Где находится вокзал?",
+          "uk": "Переклади: Де знаходиться вокзал?",
+          "en": "Translate: Where is the station?",
+          "es": "Elige la pregunta para buscar la estación."
+        },
+        "type": "translation",
+        "options": [
+          "¿Dónde está la estación?",
+          "¿A qué hora sale el tren?",
+          "¿Cuánto cuesta el billete?"
+        ],
+        "id": "a2-src-30-extension-append-001",
+        "prompt": {
+          "ru": "Переведи: Где находится вокзал?",
+          "uk": "Переклади: Де знаходиться вокзал?",
+          "en": "Translate: Where is the station?",
+          "es": "Elige la pregunta para buscar la estación."
+        },
+        "tag": "topic",
+        "answer": "¿Dónde está la estación?"
+      },
+      {
+        "q": {
+          "ru": "Исправь: El tren salen a las ocho.",
+          "uk": "Виправ: El tren salen a las ocho.",
+          "en": "Correct: El tren salen a las ocho.",
+          "es": "Corrige: El tren salen a las ocho."
+        },
+        "type": "correction",
+        "options": [
+          "El tren sale a las ocho.",
+          "El tren salen a las ocho.",
+          "El tren salimos a las ocho."
+        ],
+        "id": "a2-src-30-extension-append-002",
+        "prompt": {
+          "ru": "Исправь: El tren salen a las ocho.",
+          "uk": "Виправ: El tren salen a las ocho.",
+          "en": "Correct: El tren salen a las ocho.",
+          "es": "Corrige: El tren salen a las ocho."
+        },
+        "tag": "topic",
+        "answer": "El tren sale a las ocho."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я хотел бы билет до Толедо.",
+          "uk": "Склади: Я хотів би квиток до Толедо.",
+          "en": "Build: I would like a ticket to Toledo.",
+          "es": "Ordena la frase para comprar un billete."
+        },
+        "type": "ordering",
+        "options": [
+          "Quisiera",
+          "un",
+          "billete",
+          "a",
+          "Toledo."
+        ],
+        "answer": "Quisiera un billete a Toledo.",
+        "id": "a2-src-30-extension-append-003",
+        "prompt": {
+          "ru": "Собери: Я хотел бы билет до Толедо.",
+          "uk": "Склади: Я хотів би квиток до Толедо.",
+          "en": "Build: I would like a ticket to Toledo.",
+          "es": "Ordena la frase para comprar un billete."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

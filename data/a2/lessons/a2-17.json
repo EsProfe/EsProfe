@@ -1,0 +1,617 @@
+{
+  "a2-17": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-18",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Ser, estar и hay: описание",
+        "goal": "Описывать качества, состояния и расположение.",
+        "intro": "Выбор глагола зависит от того, какую информацию мы сообщаем.",
+        "rules": [
+          [
+            "Ser: характеристика",
+            "El edificio es antiguo — здание старинное. Ana es médica — Ана врач."
+          ],
+          [
+            "Estar: состояние и место",
+            "La puerta está abierta — дверь открыта. El museo está en el centro — музей в центре."
+          ],
+          [
+            "Hay: наличие",
+            "Hay показывает наличие: Hay un museo en el centro — в центре есть музей.<br>Единственное число: с исчисляемым существительным часто используем un / una: Hay un museo; hay una tienda.<br>Множественное число: часто без артикля — Hay museos. Unos / unas тоже возможны: Hay unas tiendas — есть несколько магазинов.<br>С неисчисляемыми словами артикль может отсутствовать: Hay agua."
+          ],
+          [
+            "Сравни",
+            "Hay un museo. El museo está en el centro. La ciudad es tranquila."
+          ],
+          [
+            "Ser, estar и hay: описание",
+            "Выбор глагола зависит от того, какую информацию мы сообщаем."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Ser, estar і hay: опис",
+        "goal": "Описувати якості, стани й розташування.",
+        "intro": "Вибір дієслова залежить від того, яку інформацію ми повідомляємо.",
+        "rules": [
+          [
+            "Ser: характеристика",
+            "El edificio es antiguo — будівля старовинна. Ana es médica — Ана лікарка."
+          ],
+          [
+            "Estar: стан і місце",
+            "La puerta está abierta — двері відчинені. El museo está en el centro — музей у центрі."
+          ],
+          [
+            "Hay: наявність",
+            "Hay виражає наявність: Hay un museo en el centro — у центрі є музей.<br>Однина: зі злічуваним іменником часто вживаємо un / una: Hay un museo; hay una tienda.<br>Множина: часто без артикля — Hay museos. Unos / unas теж можливі: Hay unas tiendas — є кілька магазинів.<br>З незлічуваними словами артикль може бути відсутній: Hay agua."
+          ],
+          [
+            "Порівняй",
+            "Hay un museo. El museo está en el centro. La ciudad es tranquila."
+          ],
+          [
+            "Ser, estar і hay: опис",
+            "Вибір дієслова залежить від того, яку інформацію ми повідомляємо."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Ser, estar and hay: descriptions",
+        "goal": "Describe characteristics, states and locations.",
+        "intro": "The choice depends on what information you want to express.",
+        "rules": [
+          [
+            "Ser: characteristics",
+            "El edificio es antiguo — the building is old. Ana es médica — Ana is a doctor."
+          ],
+          [
+            "Estar: state and location",
+            "La puerta está abierta — the door is open. El museo está en el centro — the museum is downtown."
+          ],
+          [
+            "Hay: existence",
+            "Hay expresses existence: Hay un museo en el centro — there is a museum in the centre.<br>Singular: a countable noun often takes un / una: Hay un museo; hay una tienda.<br>Plural: often no article — Hay museos. Unos / unas are also possible: Hay unas tiendas — there are a few shops.<br>Uncountable nouns can have no article: Hay agua."
+          ],
+          [
+            "Compare",
+            "Hay un museo. El museo está en el centro. La ciudad es tranquila."
+          ],
+          [
+            "Ser, estar and hay: descriptions",
+            "The choice depends on what information you want to express."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Ser, estar y hay: descripciones",
+        "goal": "Describir características, estados y ubicación.",
+        "intro": "La elección depende de la información que queremos dar.",
+        "rules": [
+          [
+            "Ser: características",
+            "El edificio es antiguo. Ana es médica."
+          ],
+          [
+            "Estar: estado y ubicación",
+            "La puerta está abierta. El museo está en el centro."
+          ],
+          [
+            "Hay: existencia",
+            "Hay expresa existencia: Hay un museo en el centro.<br>Singular: con un sustantivo contable se usa frecuentemente un / una: Hay un museo; hay una tienda.<br>Plural: a menudo sin artículo — Hay museos. También son posibles unos / unas: Hay unas tiendas — hay varias tiendas.<br>Los sustantivos incontables pueden aparecer sin artículo: Hay agua."
+          ],
+          [
+            "Compara",
+            "Hay un museo. El museo está en el centro. La ciudad es tranquila."
+          ],
+          [
+            "Ser, estar y hay: descripciones",
+            "La elección depende de la información que queremos dar."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "El edificio es antiguo.",
+        "translations": {
+          "ru": "Здание старинное.",
+          "uk": "Будівля старовинна.",
+          "en": "The building is old.",
+          "es": "Característica."
+        }
+      },
+      {
+        "word": "La puerta está abierta.",
+        "translations": {
+          "ru": "Дверь открыта.",
+          "uk": "Двері відчинені.",
+          "en": "The door is open.",
+          "es": "Estado."
+        }
+      },
+      {
+        "word": "Hay un museo aquí.",
+        "translations": {
+          "ru": "Здесь есть музей.",
+          "uk": "Тут є музей.",
+          "en": "There is a museum here.",
+          "es": "Existencia."
+        }
+      },
+      {
+        "word": "El museo está en el centro.",
+        "translations": {
+          "ru": "Музей находится в центре.",
+          "uk": "Музей розташований у центрі.",
+          "en": "The museum is downtown.",
+          "es": "Ubicación."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "El edificio ___ antiguo.",
+          "uk": "El edificio ___ antiguo.",
+          "en": "El edificio ___ antiguo.",
+          "es": "El edificio ___ antiguo."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "id": "a2-17-67a2ab6e8b48",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La puerta ___ abierta.",
+          "uk": "La puerta ___ abierta.",
+          "en": "La puerta ___ abierta.",
+          "es": "La puerta ___ abierta."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ],
+        "id": "a2-17-3c4d7889c755",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "En la plaza ___ un museo.",
+          "uk": "En la plaza ___ un museo.",
+          "en": "En la plaza ___ un museo.",
+          "es": "En la plaza ___ un museo."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "es",
+          "está"
+        ],
+        "id": "a2-17-fcb2e40f91d6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El museo ___ en el centro.",
+          "uk": "El museo ___ en el centro.",
+          "en": "El museo ___ en el centro.",
+          "es": "El museo ___ en el centro."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ],
+        "id": "a2-17-15e118144950",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ana ___ médica.",
+          "uk": "Ana ___ médica.",
+          "en": "Ana ___ médica.",
+          "es": "Ana ___ médica."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "id": "a2-17-850f6e56195c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Hoy nosotros ___ cansados.",
+          "uk": "Hoy nosotros ___ cansados.",
+          "en": "Hoy nosotros ___ cansados.",
+          "es": "Hoy nosotros ___ cansados."
+        },
+        "answer": "estamos",
+        "options": [
+          "estamos",
+          "somos",
+          "hay"
+        ],
+        "id": "a2-17-31e2d06aca05",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "En Santander ___ una playa.",
+          "uk": "En Santander ___ una playa.",
+          "en": "En Santander ___ una playa.",
+          "es": "En Santander ___ una playa."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "está",
+          "es"
+        ],
+        "id": "a2-17-cfe08be53835",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Las calles ___ tranquilas.",
+          "uk": "Las calles ___ tranquilas.",
+          "en": "Las calles ___ tranquilas.",
+          "es": "Las calles ___ tranquilas."
+        },
+        "answer": "son",
+        "options": [
+          "son",
+          "somos",
+          "hay"
+        ],
+        "id": "a2-17-911dc4bed492",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Los libros ___ en la mesa.",
+          "uk": "Los libros ___ en la mesa.",
+          "en": "Los libros ___ en la mesa.",
+          "es": "Los libros ___ en la mesa."
+        },
+        "answer": "están",
+        "options": [
+          "están",
+          "son",
+          "hay"
+        ],
+        "id": "a2-17-11c3a4eeedce",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "En la mesa ___ tres libros.",
+          "uk": "En la mesa ___ tres libros.",
+          "en": "En la mesa ___ tres libros.",
+          "es": "En la mesa ___ tres libros."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "son",
+          "están"
+        ],
+        "id": "a2-17-cb4fa7c14d6b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ de España.",
+          "uk": "Yo ___ de España.",
+          "en": "Yo ___ de España.",
+          "es": "Yo ___ de España."
+        },
+        "answer": "soy",
+        "options": [
+          "soy",
+          "estoy",
+          "hay"
+        ],
+        "id": "a2-17-0bc7613ad15e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ en casa.",
+          "uk": "Tú ___ en casa.",
+          "en": "Tú ___ en casa.",
+          "es": "Tú ___ en casa."
+        },
+        "answer": "estás",
+        "options": [
+          "estás",
+          "eres",
+          "hay"
+        ],
+        "id": "a2-17-b2aea2b1e06e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: La mesa ___ de madera. La mesa ___ en la cocina.",
+          "uk": "Встав форми ser та estar в обидва пропуски: La mesa ___ de madera. La mesa ___ en la cocina.",
+          "en": "Fill both gaps with forms of ser and estar: La mesa ___ de madera. La mesa ___ en la cocina.",
+          "es": "Completa los dos huecos con formas de ser y estar: La mesa ___ de madera. La mesa ___ en la cocina."
+        },
+        "answer": "es / está",
+        "options": [
+          "es / está",
+          "está / es"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-c6fbbb711d58",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: Nosotros ___ de México. Nosotros ___ en España ahora.",
+          "uk": "Встав форми ser та estar в обидва пропуски: Nosotros ___ de México. Nosotros ___ en España ahora.",
+          "en": "Fill both gaps with forms of ser and estar: Nosotros ___ de México. Nosotros ___ en España ahora.",
+          "es": "Completa los dos huecos con formas de ser y estar: Nosotros ___ de México. Nosotros ___ en España ahora."
+        },
+        "answer": "somos / estamos",
+        "options": [
+          "somos / estamos",
+          "estamos / somos"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-daaa3b5dfb75",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: El museo ___ un edificio antiguo. El museo ___ en el centro.",
+          "uk": "Встав форми ser та estar в обидва пропуски: El museo ___ un edificio antiguo. El museo ___ en el centro.",
+          "en": "Fill both gaps with forms of ser and estar: El museo ___ un edificio antiguo. El museo ___ en el centro.",
+          "es": "Completa los dos huecos con formas de ser y estar: El museo ___ un edificio antiguo. El museo ___ en el centro."
+        },
+        "answer": "es / está",
+        "options": [
+          "es / está",
+          "está / es"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-510745e7009f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: Las llaves ___ de mi hermana. Las llaves ___ en la mesa.",
+          "uk": "Встав форми ser та estar в обидва пропуски: Las llaves ___ de mi hermana. Las llaves ___ en la mesa.",
+          "en": "Fill both gaps with forms of ser and estar: Las llaves ___ de mi hermana. Las llaves ___ en la mesa.",
+          "es": "Completa los dos huecos con formas de ser y estar: Las llaves ___ de mi hermana. Las llaves ___ en la mesa."
+        },
+        "answer": "son / están",
+        "options": [
+          "son / están",
+          "están / son"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-f6ee88329dc3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: Yo ___ de Valencia. Yo ___ en casa ahora.",
+          "uk": "Встав форми ser та estar в обидва пропуски: Yo ___ de Valencia. Yo ___ en casa ahora.",
+          "en": "Fill both gaps with forms of ser and estar: Yo ___ de Valencia. Yo ___ en casa ahora.",
+          "es": "Completa los dos huecos con formas de ser y estar: Yo ___ de Valencia. Yo ___ en casa ahora."
+        },
+        "answer": "soy / estoy",
+        "options": [
+          "soy / estoy",
+          "estoy / soy"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-6f4d2d3c14fb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Вставь формы ser и estar в оба пропуска: Las profesoras ___ de Perú. Las profesoras ___ en el aula.",
+          "uk": "Встав форми ser та estar в обидва пропуски: Las profesoras ___ de Perú. Las profesoras ___ en el aula.",
+          "en": "Fill both gaps with forms of ser and estar: Las profesoras ___ de Perú. Las profesoras ___ en el aula.",
+          "es": "Completa los dos huecos con formas de ser y estar: Las profesoras ___ de Perú. Las profesoras ___ en el aula."
+        },
+        "answer": "son / están",
+        "options": [
+          "son / están",
+          "están / son"
+        ],
+        "pairedSerEstar": true,
+        "id": "a2-17-b74a9fdaffb4",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: El museo es en el centro.",
+          "uk": "Виправ помилку: El museo es en el centro.",
+          "en": "Correct the mistake: El museo es en el centro.",
+          "es": "Corrige el error: El museo es en el centro."
+        },
+        "type": "correction",
+        "options": [
+          "El museo está en el centro.",
+          "El museo es en el centro.",
+          "El museo hay en el centro."
+        ],
+        "id": "a2-src-17-extension-001",
+        "prompt": {
+          "ru": "Исправь ошибку: El museo es en el centro.",
+          "uk": "Виправ помилку: El museo es en el centro.",
+          "en": "Correct the mistake: El museo es en el centro.",
+          "es": "Corrige el error: El museo es en el centro."
+        },
+        "tag": "topic",
+        "answer": "El museo está en el centro."
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: En la plaza hay museo un.",
+          "uk": "Виправ помилку: En la plaza hay museo un.",
+          "en": "Correct the mistake: En la plaza hay museo un.",
+          "es": "Corrige el error: En la plaza hay museo un."
+        },
+        "type": "correction",
+        "options": [
+          "En la plaza hay un museo.",
+          "En la plaza hay museo un.",
+          "En la plaza es un museo."
+        ],
+        "id": "a2-src-17-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: En la plaza hay museo un.",
+          "uk": "Виправ помилку: En la plaza hay museo un.",
+          "en": "Correct the mistake: En la plaza hay museo un.",
+          "es": "Corrige el error: En la plaza hay museo un."
+        },
+        "tag": "topic",
+        "answer": "En la plaza hay un museo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Здесь есть музей.",
+          "uk": "Переклади: Тут є музей.",
+          "en": "Translate: There is a museum here.",
+          "es": "Expresa existencia: un museo aquí."
+        },
+        "type": "translation",
+        "options": [
+          "Hay un museo aquí.",
+          "Es un museo aquí.",
+          "Está un museo aquí."
+        ],
+        "id": "a2-src-17-extension-003",
+        "prompt": {
+          "ru": "Переведи: Здесь есть музей.",
+          "uk": "Переклади: Тут є музей.",
+          "en": "Translate: There is a museum here.",
+          "es": "Expresa existencia: un museo aquí."
+        },
+        "tag": "topic",
+        "answer": "Hay un museo aquí."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Дверь открыта.",
+          "uk": "Переклади: Двері відчинені.",
+          "en": "Translate: The door is open.",
+          "es": "Expresa estado: la puerta / abierta."
+        },
+        "type": "translation",
+        "options": [
+          "La puerta está abierta.",
+          "La puerta es abierta.",
+          "La puerta hay abierta."
+        ],
+        "id": "a2-src-17-extension-004",
+        "prompt": {
+          "ru": "Переведи: Дверь открыта.",
+          "uk": "Переклади: Двері відчинені.",
+          "en": "Translate: The door is open.",
+          "es": "Expresa estado: la puerta / abierta."
+        },
+        "tag": "topic",
+        "answer": "La puerta está abierta."
+      },
+      {
+        "q": {
+          "ru": "Собери: Музей находится в центре.",
+          "uk": "Склади: Музей розташований у центрі.",
+          "en": "Build: The museum is downtown.",
+          "es": "Ordena: ubicación del museo."
+        },
+        "type": "ordering",
+        "options": [
+          "El",
+          "museo",
+          "está",
+          "en",
+          "el",
+          "centro."
+        ],
+        "answer": "El museo está en el centro.",
+        "id": "a2-src-17-extension-005",
+        "prompt": {
+          "ru": "Собери: Музей находится в центре.",
+          "uk": "Склади: Музей розташований у центрі.",
+          "en": "Build: The museum is downtown.",
+          "es": "Ordena: ubicación del museo."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: На площади есть музей.",
+          "uk": "Склади: На площі є музей.",
+          "en": "Build: There is a museum in the square.",
+          "es": "Ordena: existencia en la plaza."
+        },
+        "type": "ordering",
+        "options": [
+          "En",
+          "la",
+          "plaza",
+          "hay",
+          "un",
+          "museo."
+        ],
+        "answer": "En la plaza hay un museo.",
+        "id": "a2-src-17-extension-006",
+        "prompt": {
+          "ru": "Собери: На площади есть музей.",
+          "uk": "Склади: На площі є музей.",
+          "en": "Build: There is a museum in the square.",
+          "es": "Ordena: existencia en la plaza."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

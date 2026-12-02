@@ -1,0 +1,516 @@
+{
+  "a2-22": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-23",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Subjuntivo: неправильные формы",
+        "goal": "Узнать частые неправильные формы presente de subjuntivo.",
+        "intro": "Некоторые глаголы меняют основу или имеют особые формы. Начнём с часто употребляемых.",
+        "rules": [
+          [
+            "От формы yo",
+            "У многих глаголов основа связана с yo настоящего времени: tengo → tenga; hago → haga; digo → diga."
+          ],
+          [
+            "Другие основы",
+            "vengo → venga; pongo → ponga; salgo → salga. Дальше добавляются окончания subjuntivo."
+          ],
+          [
+            "Особые глаголы",
+            "ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé."
+          ],
+          [
+            "Пример",
+            "Просьба, надежда, сомнение и эмоция: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Подробнее другие конструкции рассмотрим на следующих уровнях."
+          ],
+          [
+            "Subjuntivo: неправильные формы",
+            "Некоторые глаголы меняют основу или имеют особые формы. Начнём с часто употребляемых."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Subjuntivo: неправильні форми",
+        "goal": "Вивчити часті неправильні форми presente de subjuntivo.",
+        "intro": "Деякі дієслова змінюють основу або мають особливі форми. Почнімо з частотних.",
+        "rules": [
+          [
+            "Від форми yo",
+            "У багатьох дієслів основа пов’язана з yo теперішнього часу: tengo → tenga; hago → haga; digo → diga."
+          ],
+          [
+            "Інші основи",
+            "vengo → venga; pongo → ponga; salgo → salga. Далі додаємо закінчення subjuntivo."
+          ],
+          [
+            "Особливі дієслова",
+            "ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé."
+          ],
+          [
+            "Приклад",
+            "Прохання, надія, сумнів та емоція: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Інші конструкції докладніше розглянемо на наступних рівнях."
+          ],
+          [
+            "Subjuntivo: неправильні форми",
+            "Деякі дієслова змінюють основу або мають особливі форми. Почнімо з частотних."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Subjunctive: irregular forms",
+        "goal": "Learn common irregular present subjunctive forms.",
+        "intro": "Some verbs change their stem or have special forms. Start with frequent examples.",
+        "rules": [
+          [
+            "From the yo form",
+            "For many verbs the stem relates to present yo: tengo → tenga; hago → haga; digo → diga."
+          ],
+          [
+            "Other stems",
+            "vengo → venga; pongo → ponga; salgo → salga. Then add subjunctive endings."
+          ],
+          [
+            "Special verbs",
+            "ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé."
+          ],
+          [
+            "Example",
+            "Requests, hopes, doubts and emotions: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Other constructions will be explored at later levels."
+          ],
+          [
+            "Subjunctive: irregular forms",
+            "Some verbs change their stem or have special forms. Start with frequent examples."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Subjuntivo: formas irregulares",
+        "goal": "Aprender formas frecuentes del presente de subjuntivo.",
+        "intro": "Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.",
+        "rules": [
+          [
+            "Desde la forma yo",
+            "En muchos verbos la raíz se relaciona con el yo del presente: tengo → tenga; hago → haga; digo → diga."
+          ],
+          [
+            "Otras raíces",
+            "vengo → venga; pongo → ponga; salgo → salga. Después se añaden las terminaciones del subjuntivo."
+          ],
+          [
+            "Verbos especiales",
+            "ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé."
+          ],
+          [
+            "Ejemplo",
+            "Petición, esperanza, duda y emoción: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Otras construcciones se estudiarán en niveles posteriores."
+          ],
+          [
+            "Subjuntivo: formas irregulares",
+            "Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Espero que tengas tiempo.",
+        "translations": {
+          "ru": "Надеюсь, что у тебя будет время.",
+          "uk": "Сподіваюся, що в тебе буде час.",
+          "en": "I hope you have time.",
+          "es": "Esperanza: espero que + subjuntivo."
+        }
+      },
+      {
+        "word": "Te pido que hagas la tarea.",
+        "translations": {
+          "ru": "Я прошу тебя сделать задание.",
+          "uk": "Я прошу тебе виконати завдання.",
+          "en": "I ask you to do the task.",
+          "es": "Petición: te pido que + subjuntivo."
+        }
+      },
+      {
+        "word": "Dudo que vengas mañana.",
+        "translations": {
+          "ru": "Я сомневаюсь, что ты придёшь завтра.",
+          "uk": "Я сумніваюся, що ти прийдеш завтра.",
+          "en": "I doubt you will come tomorrow.",
+          "es": "Duda: dudo que + subjuntivo."
+        }
+      },
+      {
+        "word": "Me alegra que estés bien.",
+        "translations": {
+          "ru": "Я рад(а), что у тебя всё хорошо.",
+          "uk": "Я радий / рада, що в тебе все добре.",
+          "en": "I am glad you are well.",
+          "es": "Emoción: me alegra que + subjuntivo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Espero que tú ___ tiempo. (tener)",
+          "uk": "Espero que tú ___ tiempo. (tener)",
+          "en": "Espero que tú ___ tiempo. (tener)",
+          "es": "Espero que tú ___ tiempo. (tener)"
+        },
+        "answer": "tengas",
+        "options": [
+          "tengas",
+          "tienes",
+          "tener"
+        ],
+        "id": "a2-22-329f3e1db13e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Dudo que él ___ tiempo. (tener)",
+          "uk": "Dudo que él ___ tiempo. (tener)",
+          "en": "Dudo que él ___ tiempo. (tener)",
+          "es": "Dudo que él ___ tiempo. (tener)"
+        },
+        "answer": "tenga",
+        "options": [
+          "tenga",
+          "tiene",
+          "tener"
+        ],
+        "id": "a2-22-f996abd6939d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Espero que nosotros ___ tiempo. (tener)",
+          "uk": "Espero que nosotros ___ tiempo. (tener)",
+          "en": "Espero que nosotros ___ tiempo. (tener)",
+          "es": "Espero que nosotros ___ tiempo. (tener)"
+        },
+        "answer": "tengamos",
+        "options": [
+          "tengamos",
+          "tenemos",
+          "tener"
+        ],
+        "id": "a2-22-6f62530e88f9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Dudo que ellos ___ tiempo. (tener)",
+          "uk": "Dudo que ellos ___ tiempo. (tener)",
+          "en": "Dudo que ellos ___ tiempo. (tener)",
+          "es": "Dudo que ellos ___ tiempo. (tener)"
+        },
+        "answer": "tengan",
+        "options": [
+          "tengan",
+          "tienen",
+          "tener"
+        ],
+        "id": "a2-22-ecc9e3a65993",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Te pido que tú ___ la tarea. (hacer)",
+          "uk": "Te pido que tú ___ la tarea. (hacer)",
+          "en": "Te pido que tú ___ la tarea. (hacer)",
+          "es": "Te pido que tú ___ la tarea. (hacer)"
+        },
+        "answer": "hagas",
+        "options": [
+          "hagas",
+          "haces",
+          "hacer"
+        ],
+        "id": "a2-22-a161a5656afc",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Le pido que él ___ la tarea. (hacer)",
+          "uk": "Le pido que él ___ la tarea. (hacer)",
+          "en": "Le pido que él ___ la tarea. (hacer)",
+          "es": "Le pido que él ___ la tarea. (hacer)"
+        },
+        "answer": "haga",
+        "options": [
+          "haga",
+          "hace",
+          "hacer"
+        ],
+        "id": "a2-22-cffa5407f282",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Espero que tú ___ mañana. (venir)",
+          "uk": "Espero que tú ___ mañana. (venir)",
+          "en": "Espero que tú ___ mañana. (venir)",
+          "es": "Espero que tú ___ mañana. (venir)"
+        },
+        "answer": "vengas",
+        "options": [
+          "vengas",
+          "vienes",
+          "venir"
+        ],
+        "id": "a2-22-0f5a29a2518a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Te pido que tú ___ la verdad. (decir)",
+          "uk": "Te pido que tú ___ la verdad. (decir)",
+          "en": "Te pido que tú ___ la verdad. (decir)",
+          "es": "Te pido que tú ___ la verdad. (decir)"
+        },
+        "answer": "digas",
+        "options": [
+          "digas",
+          "dices",
+          "decir"
+        ],
+        "id": "a2-22-10a38c58fd8f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Me alegra que tú ___ aquí. (estar)",
+          "uk": "Me alegra que tú ___ aquí. (estar)",
+          "en": "Me alegra que tú ___ aquí. (estar)",
+          "es": "Me alegra que tú ___ aquí. (estar)"
+        },
+        "answer": "estés",
+        "options": [
+          "estés",
+          "estás",
+          "estar"
+        ],
+        "id": "a2-22-25ca9dcd678e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Te pido que tú ___ amable. (ser)",
+          "uk": "Te pido que tú ___ amable. (ser)",
+          "en": "Te pido que tú ___ amable. (ser)",
+          "es": "Te pido que tú ___ amable. (ser)"
+        },
+        "answer": "seas",
+        "options": [
+          "seas",
+          "eres",
+          "ser"
+        ],
+        "id": "a2-22-eb70cc4c2ae3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Espero que tú ___ conmigo. (ir)",
+          "uk": "Espero que tú ___ conmigo. (ir)",
+          "en": "Espero que tú ___ conmigo. (ir)",
+          "es": "Espero que tú ___ conmigo. (ir)"
+        },
+        "answer": "vayas",
+        "options": [
+          "vayas",
+          "vas",
+          "ir"
+        ],
+        "id": "a2-22-265f95858f26",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Dudo que tú ___ la respuesta. (saber)",
+          "uk": "Dudo que tú ___ la respuesta. (saber)",
+          "en": "Dudo que tú ___ la respuesta. (saber)",
+          "es": "Dudo que tú ___ la respuesta. (saber)"
+        },
+        "answer": "sepas",
+        "options": [
+          "sepas",
+          "sabes",
+          "saber"
+        ],
+        "id": "a2-22-09fd2547c562",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я хочу, чтобы у тебя было время.",
+          "uk": "Переклади: Я хочу, щоб у тебе був час.",
+          "en": "Translate: I want you to have time.",
+          "es": "Deseo: yo / querer que / tú / tener tiempo."
+        },
+        "type": "translation",
+        "options": [
+          "Quiero que tengas tiempo.",
+          "Quiero que tienes tiempo.",
+          "Quiero tener tiempo."
+        ],
+        "id": "a2-src-22-extension-001",
+        "prompt": {
+          "ru": "Переведи: Я хочу, чтобы у тебя было время.",
+          "uk": "Переклади: Я хочу, щоб у тебе був час.",
+          "en": "Translate: I want you to have time.",
+          "es": "Deseo: yo / querer que / tú / tener tiempo."
+        },
+        "tag": "topic",
+        "answer": "Quiero que tengas tiempo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я хочу, чтобы ты пришёл завтра.",
+          "uk": "Переклади: Я хочу, щоб ти прийшов завтра.",
+          "en": "Translate: I want you to come tomorrow.",
+          "es": "Deseo: yo / querer que / tú / venir mañana."
+        },
+        "type": "translation",
+        "options": [
+          "Quiero que vengas mañana.",
+          "Quiero que vienes mañana.",
+          "Quiero venir mañana."
+        ],
+        "id": "a2-src-22-extension-002",
+        "prompt": {
+          "ru": "Переведи: Я хочу, чтобы ты пришёл завтра.",
+          "uk": "Переклади: Я хочу, щоб ти прийшов завтра.",
+          "en": "Translate: I want you to come tomorrow.",
+          "es": "Deseo: yo / querer que / tú / venir mañana."
+        },
+        "tag": "topic",
+        "answer": "Quiero que vengas mañana."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Quiero que tú tienes tiempo.",
+          "uk": "Виправ: Quiero que tú tienes tiempo.",
+          "en": "Correct: Quiero que tú tienes tiempo.",
+          "es": "Corrige: Quiero que tú tienes tiempo."
+        },
+        "type": "correction",
+        "options": [
+          "Quiero que tú tengas tiempo.",
+          "Quiero que tú tienes tiempo.",
+          "Quiero que tú tener tiempo."
+        ],
+        "id": "a2-src-22-extension-003",
+        "prompt": {
+          "ru": "Исправь: Quiero que tú tienes tiempo.",
+          "uk": "Виправ: Quiero que tú tienes tiempo.",
+          "en": "Correct: Quiero que tú tienes tiempo.",
+          "es": "Corrige: Quiero que tú tienes tiempo."
+        },
+        "tag": "topic",
+        "answer": "Quiero que tú tengas tiempo."
+      },
+      {
+        "q": {
+          "ru": "Исправь: Quiero que tú estás bien.",
+          "uk": "Виправ: Quiero que tú estás bien.",
+          "en": "Correct: Quiero que tú estás bien.",
+          "es": "Corrige: Quiero que tú estás bien."
+        },
+        "type": "correction",
+        "options": [
+          "Quiero que tú estés bien.",
+          "Quiero que tú estás bien.",
+          "Quiero que tú estar bien."
+        ],
+        "id": "a2-src-22-extension-004",
+        "prompt": {
+          "ru": "Исправь: Quiero que tú estás bien.",
+          "uk": "Виправ: Quiero que tú estás bien.",
+          "en": "Correct: Quiero que tú estás bien.",
+          "es": "Corrige: Quiero que tú estás bien."
+        },
+        "tag": "topic",
+        "answer": "Quiero que tú estés bien."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я хочу, чтобы ты пришёл.",
+          "uk": "Склади: Я хочу, щоб ти прийшов.",
+          "en": "Build: I want you to come.",
+          "es": "Ordena: deseo de que tú vengas."
+        },
+        "type": "ordering",
+        "options": [
+          "Quiero",
+          "que",
+          "vengas."
+        ],
+        "answer": "Quiero que vengas.",
+        "id": "a2-src-22-extension-005",
+        "prompt": {
+          "ru": "Собери: Я хочу, чтобы ты пришёл.",
+          "uk": "Склади: Я хочу, щоб ти прийшов.",
+          "en": "Build: I want you to come.",
+          "es": "Ordena: deseo de que tú vengas."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Я хочу, чтобы ты был в порядке.",
+          "uk": "Склади: Я хочу, щоб з тобою все було добре.",
+          "en": "Build: I want you to be well.",
+          "es": "Ordena: deseo de que tú estés bien."
+        },
+        "type": "ordering",
+        "options": [
+          "Quiero",
+          "que",
+          "estés",
+          "bien."
+        ],
+        "answer": "Quiero que estés bien.",
+        "id": "a2-src-22-extension-006",
+        "prompt": {
+          "ru": "Собери: Я хочу, чтобы ты был в порядке.",
+          "uk": "Склади: Я хочу, щоб з тобою все було добре.",
+          "en": "Build: I want you to be well.",
+          "es": "Ordena: deseo de que tú estés bien."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "a2-30": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-31",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Встреча: приглашение и договорённость",
+        "goal": "Пригласить, договориться о времени и изменить планы.",
+        "intro": "Пригласить, договориться о времени и изменить планы.",
+        "rules": [
+          [
+            "Приглашение",
+            "¿Te apetece pasear? — Хочешь прогуляться? ¿Quedamos mañana? — Встретимся завтра?"
+          ],
+          [
+            "Время и место",
+            "¿A qué hora quedamos? — Во сколько встречаемся? A las seis, delante de la estación. — В шесть, перед станцией."
+          ],
+          [
+            "Согласие",
+            "Sí, me va bien. / Sí, me viene bien. — Да, мне подходит. Оба выражения употребляются, когда договариваются о времени. Perfecto, hasta mañana. — Отлично, до завтра."
+          ],
+          [
+            "Изменение планов",
+            "Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Извини, не могу в шесть. Можем встретиться в семь?"
+          ],
+          [
+            "Встреча: приглашение и договорённость",
+            "Пригласить, договориться о времени и изменить планы."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Зустріч: запрошення й домовленість",
+        "goal": "Запросити, домовитися про час і змінити плани.",
+        "intro": "Запросити, домовитися про час і змінити плани.",
+        "rules": [
+          [
+            "Запрошення",
+            "¿Te apetece pasear? — Хочеш прогулятися? ¿Quedamos mañana? — Зустрінемося завтра?"
+          ],
+          [
+            "Час і місце",
+            "¿A qué hora quedamos? — О котрій зустрічаємося? A las seis, delante de la estación. — О шостій, перед станцією."
+          ],
+          [
+            "Згода",
+            "Sí, me va bien. / Sí, me viene bien. — Так, мені підходить. Обидва вирази вживають, коли домовляються про час. Perfecto, hasta mañana. — Чудово, до завтра."
+          ],
+          [
+            "Зміна планів",
+            "Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Вибач, не можу о шостій. Можемо зустрітися о сьомій?"
+          ],
+          [
+            "Зустріч: запрошення й домовленість",
+            "Запросити, домовитися про час і змінити плани."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Making plans: invitations and arrangements",
+        "goal": "Invite someone, agree on a time and change plans.",
+        "intro": "Invite someone, agree on a time and change plans.",
+        "rules": [
+          [
+            "Inviting",
+            "¿Te apetece pasear? — Would you like to go for a walk? ¿Quedamos mañana? — Shall we meet tomorrow?"
+          ],
+          [
+            "Time and place",
+            "¿A qué hora quedamos? — What time shall we meet? A las seis, delante de la estación. — At six, in front of the station."
+          ],
+          [
+            "Accepting",
+            "Sí, me va bien. / Sí, me viene bien. — Yes, that works for me. Both expressions are used when agreeing on a time. Perfecto, hasta mañana. — Great, see you tomorrow."
+          ],
+          [
+            "Changing plans",
+            "Lo siento, no puedo a las seis. ¿Podemos quedar a las siete? — Sorry, I cannot make six. Can we meet at seven?"
+          ],
+          [
+            "Making plans: invitations and arrangements",
+            "Invite someone, agree on a time and change plans."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Quedar: invitaciones y planes",
+        "goal": "Invitar, acordar la hora y cambiar planes.",
+        "intro": "Invitar, acordar la hora y cambiar planes.",
+        "rules": [
+          [
+            "Invitar",
+            "¿Te apetece pasear? ¿Quedamos mañana?"
+          ],
+          [
+            "Hora y lugar",
+            "¿A qué hora quedamos? A las seis, delante de la estación."
+          ],
+          [
+            "Aceptar",
+            "Sí, me va bien. / Sí, me viene bien. Ambas expresiones se usan para aceptar una hora propuesta. Perfecto, hasta mañana."
+          ],
+          [
+            "Cambiar planes",
+            "Lo siento, no puedo a las seis. ¿Podemos quedar a las siete?"
+          ],
+          [
+            "Quedar: invitaciones y planes",
+            "Invitar, acordar la hora y cambiar planes."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "¿Te apetece pasear?",
+        "translations": {
+          "ru": "Хочешь прогуляться?",
+          "uk": "Хочеш прогулятися?",
+          "en": "Would you like to go for a walk?",
+          "es": "Una invitación."
+        }
+      },
+      {
+        "word": "¿A qué hora quedamos?",
+        "translations": {
+          "ru": "Во сколько встречаемся?",
+          "uk": "О котрій зустрічаємося?",
+          "en": "What time shall we meet?",
+          "es": "Pregunta por la hora."
+        }
+      },
+      {
+        "word": "Sí, me va bien.",
+        "translations": {
+          "ru": "Да, мне подходит.",
+          "uk": "Так, мені підходить.",
+          "en": "Yes, that works for me.",
+          "es": "Aceptar la propuesta."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "¿Te ___ pasear? — Хочешь прогуляться?",
+          "uk": "¿Te ___ pasear? — Хочеш прогулятися?",
+          "en": "¿Te ___ pasear? — Would you like to go for a walk?",
+          "es": "¿Te ___ pasear?"
+        },
+        "answer": "apetece",
+        "options": [
+          "apetece",
+          "apetezco",
+          "apetecen"
+        ],
+        "id": "a2-29-6f38f5ed7d49",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿A qué ___ quedamos? — Во сколько встречаемся?",
+          "uk": "¿A qué ___ quedamos? — О котрій зустрічаємося?",
+          "en": "¿A qué ___ quedamos? — What time shall we meet?",
+          "es": "¿A qué ___ quedamos?"
+        },
+        "answer": "hora",
+        "options": [
+          "hora",
+          "talla",
+          "precio"
+        ],
+        "id": "a2-29-026127b42031",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Sí, me ___ bien. — Да, мне подходит.",
+          "uk": "Sí, me ___ bien. — Так, мені підходить.",
+          "en": "Sí, me ___ bien. — Yes, that works for me.",
+          "es": "Sí, me ___ bien."
+        },
+        "answer": "va",
+        "options": [
+          "va",
+          "vas",
+          "van"
+        ],
+        "id": "a2-29-8640a440c399",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quedamos ___ las seis. — Встречаемся в шесть.",
+          "uk": "Quedamos ___ las seis. — Зустрічаємося о шостій.",
+          "en": "Quedamos ___ las seis. — We are meeting at six.",
+          "es": "Quedamos ___ las seis."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "de",
+          "en"
+        ],
+        "id": "a2-29-dab12844fa8f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Podemos ___ mañana? — Можем встретиться завтра?",
+          "uk": "¿Podemos ___ mañana? — Можемо зустрітися завтра?",
+          "en": "¿Podemos ___ mañana? — Can we meet tomorrow?",
+          "es": "¿Podemos ___ mañana?"
+        },
+        "answer": "quedar",
+        "options": [
+          "quedar",
+          "queda",
+          "quedamos"
+        ],
+        "id": "a2-29-dc6df7df7bd5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Te apetece tomar ___? — Хочешь выпить кофе?",
+          "uk": "¿Te apetece tomar ___? — Хочеш випити кави?",
+          "en": "¿Te apetece tomar ___? — Would you like to have a coffee?",
+          "es": "¿Te apetece tomar ___? (bebida)"
+        },
+        "answer": "un café",
+        "options": [
+          "un café",
+          "una estación",
+          "una cuenta"
+        ],
+        "id": "a2-29-ef92e9e33b69",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿___ quedamos? — Где встречаемся?",
+          "uk": "¿___ quedamos? — Де зустрічаємося?",
+          "en": "¿___ quedamos? — Where shall we meet?",
+          "es": "Pregunta por el lugar: ¿___ quedamos?"
+        },
+        "answer": "Dónde",
+        "options": [
+          "Dónde",
+          "Cuándo",
+          "Quién"
+        ],
+        "id": "a2-29-a49bb88faae3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Hoy no me ___ bien. — Сегодня мне неудобно. (ir)",
+          "uk": "Hoy no me ___ bien. — Сьогодні мені незручно. (ir)",
+          "en": "Hoy no me ___ bien. — Today does not work for me. (ir)",
+          "es": "Hoy no me ___ bien. (ir)"
+        },
+        "answer": "va",
+        "options": [
+          "va",
+          "vas",
+          "van"
+        ],
+        "id": "a2-29-909bd502a99f",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Podemos quedar ___ las siete? — Можем встретиться в семь?",
+          "uk": "¿Podemos quedar ___ las siete? — Можемо зустрітися о сьомій?",
+          "en": "¿Podemos quedar ___ las siete? — Can we meet at seven?",
+          "es": "¿Podemos quedar ___ las siete?"
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "de",
+          "en"
+        ],
+        "id": "a2-29-0a2c8fd96194",
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-29-practice-001",
+        "prompt": {
+          "ru": "Hoy no puedo. ¿Te va bien ___ por la tarde?",
+          "uk": "Hoy no puedo. ¿Te va bien ___ por la tarde?",
+          "en": "Hoy no puedo. ¿Te va bien ___ por la tarde?",
+          "es": "Hoy no puedo. ¿Te va bien ___ por la tarde?"
+        },
+        "answer": "mañana",
+        "options": [
+          "mañana",
+          "ayer",
+          "anoche"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-29-practice-002",
+        "prompt": {
+          "ru": "—¿Quedamos a las seis? —Sí, me parece ___.",
+          "uk": "—¿Quedamos a las seis? —Sí, me parece ___.",
+          "en": "—¿Quedamos a las seis? —Sí, me parece ___.",
+          "es": "—¿Quedamos a las seis? —Sí, me parece ___."
+        },
+        "answer": "bien",
+        "options": [
+          "bien",
+          "nunca",
+          "tarde"
+        ],
+        "tag": "topic"
+      },
+      {
+        "id": "a2-src-29-practice-003",
+        "prompt": {
+          "ru": "—¿Dónde nos vemos? —___ la entrada del cine.",
+          "uk": "—¿Dónde nos vemos? —___ la entrada del cine.",
+          "en": "—¿Dónde nos vemos? —___ la entrada del cine.",
+          "es": "—¿Dónde nos vemos? —___ la entrada del cine."
+        },
+        "answer": "Delante de",
+        "options": [
+          "Delante de",
+          "Hace",
+          "Después"
+        ],
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Во сколько встречаемся?",
+          "uk": "Склади: О котрій зустрічаємося?",
+          "en": "Build: What time shall we meet?",
+          "es": "Ordena las palabras."
+        },
+        "type": "ordering",
+        "options": [
+          "¿A",
+          "qué",
+          "hora",
+          "quedamos?"
+        ],
+        "answer": "¿A qué hora quedamos?",
+        "id": "a2-src-29-extension-001",
+        "prompt": {
+          "ru": "Собери: Во сколько встречаемся?",
+          "uk": "Склади: О котрій зустрічаємося?",
+          "en": "Build: What time shall we meet?",
+          "es": "Ordena las palabras."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Исправь ошибку: En las seis.",
+          "uk": "Виправ помилку: En las seis.",
+          "en": "Correct the mistake: En las seis.",
+          "es": "Corrige el error: En las seis."
+        },
+        "type": "correction",
+        "options": [
+          "A las seis.",
+          "En las seis.",
+          "De las seis."
+        ],
+        "id": "a2-src-29-extension-002",
+        "prompt": {
+          "ru": "Исправь ошибку: En las seis.",
+          "uk": "Виправ помилку: En las seis.",
+          "en": "Correct the mistake: En las seis.",
+          "es": "Corrige el error: En las seis."
+        },
+        "tag": "topic",
+        "answer": "A las seis."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Во сколько встречаемся?",
+          "uk": "Переклади: О котрій зустрічаємося?",
+          "en": "Translate: What time shall we meet?",
+          "es": "Elige la frase correcta."
+        },
+        "type": "translation",
+        "options": [
+          "¿A qué hora quedamos?",
+          "¿Dónde está la estación?",
+          "¿Cuánto cuesta?"
+        ],
+        "id": "a2-src-29-extension-003",
+        "prompt": {
+          "ru": "Переведи: Во сколько встречаемся?",
+          "uk": "Переклади: О котрій зустрічаємося?",
+          "en": "Translate: What time shall we meet?",
+          "es": "Elige la frase correcta."
+        },
+        "tag": "topic",
+        "answer": "¿A qué hora quedamos?"
+      }
+    ],
+    "listening": null
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "version": 1,
+  "level": "A2",
+  "modules": {
+    "a2-course": {
+      "ru": "Курс A2",
+      "uk": "Курс A2",
+      "en": "A2 course",
+      "es": "Curso A2"
+    }
+  },
+  "lessons": {
+    "a2-01": {
+      "file": "data/a2/lessons/a2-01.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Рассказываем о том, что уже произошло",
+        "Цель: рассказать о событиях сегодняшнего дня и текущей недели."
+      ],
+      "uk": [
+        "Розповідаємо про те, що вже сталося",
+        "Мета: розповісти про події сьогоднішнього дня та поточного тижня."
+      ],
+      "en": [
+        "Talking about what has already happened",
+        "Goal: talk about events today and during the current week."
+      ],
+      "es": [
+        "Contamos lo que ya ha sucedido",
+        "Objetivo: hablar de acontecimientos de hoy y de esta semana."
+      ]
+    },
+    "a2-02": {
+      "file": "data/a2/lessons/a2-02.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Pretérito perfecto · Часть 2: неправильные причастия",
+        "Научиться использовать основные неправильные причастия с haber в pretérito perfecto."
+      ],
+      "uk": [
+        "Pretérito perfecto · Частина 2: неправильні дієприкметники",
+        "Навчитися вживати основні неправильні дієприкметники з haber у pretérito perfecto."
+      ],
+      "en": [
+        "Pretérito perfecto · Part 2: irregular participles",
+        "Use the main irregular participles with haber in the pretérito perfecto."
+      ],
+      "es": [
+        "Pretérito perfecto · Parte 2: participios irregulares",
+        "Utilizar los principales participios irregulares con haber en el pretérito perfecto."
+      ]
+    },
+    "a2-03": {
+      "file": "data/a2/lessons/a2-03.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Уже, ещё не и жизненный опыт",
+        "Спросить об опыте и сказать, что уже сделано или ещё не сделано."
+      ],
+      "uk": [
+        "Уже, ще не та життєвий досвід",
+        "Запитати про досвід і сказати, що вже зроблено або ще не зроблено."
+      ],
+      "en": [
+        "Already, not yet and life experience",
+        "Ask about experience and say what has or has not happened yet."
+      ],
+      "es": [
+        "Ya, todavía no y experiencias",
+        "Preguntar por experiencias y decir qué se ha hecho ya o todavía no."
+      ]
+    },
+    "a2-04": {
+      "file": "data/a2/lessons/a2-04.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Эта неделя, этот месяц: говорим о времени",
+        "Использовать временные выражения с pretérito perfecto в понятном контексте."
+      ],
+      "uk": [
+        "Цей тиждень, цей місяць: говоримо про час",
+        "Вживати часові вирази з pretérito perfecto у зрозумілому контексті."
+      ],
+      "en": [
+        "This week, this month: talking about time",
+        "Use time expressions with pretérito perfecto in a clear context."
+      ],
+      "es": [
+        "Esta semana, este mes: hablamos del tiempo",
+        "Usar expresiones temporales con el pretérito perfecto en un contexto claro."
+      ]
+    },
+    "a2-05": {
+      "file": "data/a2/lessons/a2-05.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Pretérito indefinido: завершённое прошлое",
+        "Говорить о завершённых событиях в законченном периоде."
+      ],
+      "uk": [
+        "Pretérito indefinido: завершене минуле",
+        "Говорити про завершені події в завершеному періоді."
+      ],
+      "en": [
+        "Pretérito indefinido: completed past",
+        "Talk about completed events in a finished period."
+      ],
+      "es": [
+        "Pretérito indefinido: hechos terminados",
+        "Hablar de hechos terminados en un período pasado."
+      ]
+    },
+    "a2-06": {
+      "file": "data/a2/lessons/a2-06.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Pretérito indefinido · Неправильные глаголы",
+        "Узнать частые неправильные формы и применять их в прошлом."
+      ],
+      "uk": [
+        "Pretérito indefinido · Неправильні дієслова",
+        "Вивчити часті неправильні форми та вживати їх у минулому."
+      ],
+      "en": [
+        "Pretérito indefinido · Irregular verbs",
+        "Learn and use common irregular past forms."
+      ],
+      "es": [
+        "Pretérito indefinido · Verbos irregulares",
+        "Aprender y usar formas irregulares frecuentes del pasado."
+      ]
+    },
+    "a2-07": {
+      "file": "data/a2/lessons/a2-07.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Pretérito imperfecto: привычки в прошлом",
+        "Рассказывать о привычных действиях и описывать прошлое."
+      ],
+      "uk": [
+        "Pretérito imperfecto: звички в минулому",
+        "Розповідати про звичні дії й описувати минуле."
+      ],
+      "en": [
+        "Pretérito imperfecto: past habits",
+        "Describe past habits and situations."
+      ],
+      "es": [
+        "Pretérito imperfecto: hábitos en el pasado",
+        "Hablar de hábitos y describir situaciones pasadas."
+      ]
+    },
+    "a2-08": {
+      "file": "data/a2/lessons/a2-08.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Indefinido и imperfecto: рассказываем о прошлом",
+        "Сравнить завершённые события с привычками и фоном в прошлом."
+      ],
+      "uk": [
+        "Indefinido та imperfecto: розповідаємо про минуле",
+        "Порівняти завершені події зі звичками й тлом у минулому."
+      ],
+      "en": [
+        "Indefinido and imperfecto: talking about the past",
+        "Compare completed events with past habits and background."
+      ],
+      "es": [
+        "Indefinido e imperfecto: contamos el pasado",
+        "Comparar hechos terminados con hábitos y situaciones de fondo."
+      ]
+    },
+    "a2-09": {
+      "file": "data/a2/lessons/a2-09.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Планы на будущее: ir a + infinitivo",
+        "Говорить о планах и намерениях."
+      ],
+      "uk": [
+        "Плани на майбутнє: ir a + infinitivo",
+        "Говорити про плани й наміри."
+      ],
+      "en": [
+        "Future plans: ir a + infinitive",
+        "Talk about plans and intentions."
+      ],
+      "es": [
+        "Planes de futuro: ir a + infinitivo",
+        "Hablar de planes e intenciones."
+      ]
+    },
+    "a2-10": {
+      "file": "data/a2/lessons/a2-10.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Futuro simple: будущее время",
+        "Говорить о будущих действиях."
+      ],
+      "uk": [
+        "Futuro simple: майбутній час",
+        "Говорити про майбутні дії."
+      ],
+      "en": [
+        "Futuro simple: the future",
+        "Talk about future actions."
+      ],
+      "es": [
+        "Futuro simple",
+        "Hablar de acciones futuras."
+      ]
+    },
+    "a2-11": {
+      "file": "data/a2/lessons/a2-11.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Просьбы и советы: Imperativo afirmativo",
+        "Давать простые указания и обращаться с просьбой."
+      ],
+      "uk": [
+        "Прохання та поради: Imperativo afirmativo",
+        "Давати прості вказівки та висловлювати прохання."
+      ],
+      "en": [
+        "Requests and advice: affirmative imperatives",
+        "Give simple directions and make requests."
+      ],
+      "es": [
+        "Peticiones y consejos: imperativo afirmativo",
+        "Dar indicaciones sencillas y hacer peticiones."
+      ]
+    },
+    "a2-12": {
+      "file": "data/a2/lessons/a2-12.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Местоимения дополнения: lo, la, le",
+        "Заменять существительные местоимениями в простых предложениях."
+      ],
+      "uk": [
+        "Займенники додатка: lo, la, le",
+        "Замінювати іменники займенниками у простих реченнях."
+      ],
+      "en": [
+        "Object pronouns: lo, la, le",
+        "Replace nouns with pronouns in simple sentences."
+      ],
+      "es": [
+        "Pronombres de complemento: lo, la, le",
+        "Sustituir complementos con pronombres en frases sencillas."
+      ]
+    },
+    "a2-13": {
+      "file": "data/a2/lessons/a2-13.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Два местоимения вместе: se lo",
+        "Говорить, кому и что мы передаём, показываем или объясняем."
+      ],
+      "uk": [
+        "Два займенники разом: se lo",
+        "Говорити, кому і що ми передаємо, показуємо або пояснюємо."
+      ],
+      "en": [
+        "Two object pronouns: se lo",
+        "Say who receives an object and what they receive."
+      ],
+      "es": [
+        "Dos pronombres juntos: se lo",
+        "Expresar a quién damos, mostramos o explicamos algo."
+      ]
+    },
+    "a2-14": {
+      "file": "data/a2/lessons/a2-14.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Императив с местоимениями",
+        "Давать просьбы с местоимениями в утвердительном императиве."
+      ],
+      "uk": [
+        "Імператив із займенниками",
+        "Висловлювати прохання із займенниками у стверджувальному імперативі."
+      ],
+      "en": [
+        "Imperatives with pronouns",
+        "Make affirmative requests with object pronouns."
+      ],
+      "es": [
+        "Imperativo con pronombres",
+        "Hacer peticiones afirmativas con pronombres."
+      ]
+    },
+    "a2-15": {
+      "file": "data/a2/lessons/a2-15.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Сравнения: más, menos, tan",
+        "Сравнивать людей, места и количество."
+      ],
+      "uk": [
+        "Порівняння: más, menos, tan",
+        "Порівнювати людей, місця та кількість."
+      ],
+      "en": [
+        "Comparisons: más, menos, tan",
+        "Compare people, places and quantities."
+      ],
+      "es": [
+        "Comparaciones: más, menos, tan",
+        "Comparar personas, lugares y cantidades."
+      ]
+    },
+    "a2-16": {
+      "file": "data/a2/lessons/a2-16.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Обязанность и возможность",
+        "Говорить о необходимости, запрете и возможности."
+      ],
+      "uk": [
+        "Обов’язок і можливість",
+        "Говорити про необхідність, заборону й можливість."
+      ],
+      "en": [
+        "Obligation and possibility",
+        "Talk about necessity, prohibition and possibility."
+      ],
+      "es": [
+        "Obligación y posibilidad",
+        "Hablar de necesidad, prohibición y posibilidad."
+      ]
+    },
+    "a2-17": {
+      "file": "data/a2/lessons/a2-17.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Ser, estar и hay: описание",
+        "Описывать качества, состояния и расположение."
+      ],
+      "uk": [
+        "Ser, estar і hay: опис",
+        "Описувати якості, стани й розташування."
+      ],
+      "en": [
+        "Ser, estar and hay: descriptions",
+        "Describe characteristics, states and locations."
+      ],
+      "es": [
+        "Ser, estar y hay: descripciones",
+        "Describir características, estados y ubicación."
+      ]
+    },
+    "a2-18": {
+      "file": "data/a2/lessons/a2-18.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Изменения: ponerse и volverse",
+        "Описывать изменения состояния и характера."
+      ],
+      "uk": [
+        "Зміни: ponerse і volverse",
+        "Описувати зміни стану та характеру."
+      ],
+      "en": [
+        "Changes: ponerse and volverse",
+        "Describe changes in states and character."
+      ],
+      "es": [
+        "Cambios: ponerse y volverse",
+        "Describir cambios de estado y carácter."
+      ]
+    },
+    "a2-19": {
+      "file": "data/a2/lessons/a2-19.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Причина и цель: porque и para",
+        "Объяснять причину действия и его цель."
+      ],
+      "uk": [
+        "Причина і мета: porque та para",
+        "Пояснювати причину дії та її мету."
+      ],
+      "en": [
+        "Reason and purpose: porque and para",
+        "Explain why you do something and what for."
+      ],
+      "es": [
+        "Causa y finalidad: porque y para",
+        "Explicar la causa y la finalidad de una acción."
+      ]
+    },
+    "a2-20": {
+      "file": "data/a2/lessons/a2-20.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Реальное условие: si + presente",
+        "Говорить о возможном условии и результате."
+      ],
+      "uk": [
+        "Реальна умова: si + presente",
+        "Говорити про можливу умову та результат."
+      ],
+      "en": [
+        "Real conditions: si + present",
+        "Talk about a possible condition and result."
+      ],
+      "es": [
+        "Condición real: si + presente",
+        "Hablar de una condición posible y su resultado."
+      ]
+    },
+    "a2-21": {
+      "file": "data/a2/lessons/a2-21.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Subjuntivo: предварительное знакомство",
+        "Выражать желание, обращённое к другому человеку."
+      ],
+      "uk": [
+        "Subjuntivo: попереднє знайомство",
+        "Висловлювати бажання щодо дії іншої людини."
+      ],
+      "en": [
+        "Subjunctive: a first introduction",
+        "Express a wish about another person’s action."
+      ],
+      "es": [
+        "Subjuntivo: primer acercamiento",
+        "Expresar un deseo sobre la acción de otra persona."
+      ]
+    },
+    "a2-22": {
+      "file": "data/a2/lessons/a2-22.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Subjuntivo: неправильные формы",
+        "Узнать частые неправильные формы presente de subjuntivo."
+      ],
+      "uk": [
+        "Subjuntivo: неправильні форми",
+        "Вивчити часті неправильні форми presente de subjuntivo."
+      ],
+      "en": [
+        "Subjunctive: irregular forms",
+        "Learn common irregular present subjunctive forms."
+      ],
+      "es": [
+        "Subjuntivo: formas irregulares",
+        "Aprender formas frecuentes del presente de subjuntivo."
+      ]
+    },
+    "a2-23": {
+      "file": "data/a2/lessons/a2-23.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Отрицательный императив",
+        "Выражать запреты и просьбы не делать что-либо."
+      ],
+      "uk": [
+        "Заперечний імператив",
+        "Висловлювати заборони і прохання чогось не робити."
+      ],
+      "en": [
+        "Negative imperatives",
+        "Express prohibitions and requests not to do something."
+      ],
+      "es": [
+        "Imperativo negativo",
+        "Expresar prohibiciones y peticiones de no hacer algo."
+      ]
+    },
+    "a2-24": {
+      "file": "data/a2/lessons/a2-24.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Притяжательные формы: mío, tuyo, suyo",
+        "Говорить, кому принадлежит предмет."
+      ],
+      "uk": [
+        "Присвійні форми: mío, tuyo, suyo",
+        "Говорити, кому належить предмет."
+      ],
+      "en": [
+        "Possessive forms: mío, tuyo, suyo",
+        "Say who something belongs to."
+      ],
+      "es": [
+        "Posesivos: mío, tuyo, suyo",
+        "Decir a quién pertenece algo."
+      ]
+    },
+    "a2-25": {
+      "file": "data/a2/lessons/a2-25.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Повторение A2: грамматика в контексте",
+        "Повторить ключевые формы пройденного курса."
+      ],
+      "uk": [
+        "Повторення A2: граматика в контексті",
+        "Повторити ключові форми пройденого курсу."
+      ],
+      "en": [
+        "A2 review: grammar in context",
+        "Review the key forms covered in the course."
+      ],
+      "es": [
+        "Repaso A2: gramática en contexto",
+        "Repasar las formas principales estudiadas en el curso."
+      ]
+    },
+    "a2-26": {
+      "file": "data/a2/lessons/a2-26.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Повторение A2: смешанная практика",
+        "Повторять грамматику и переводить фразы в разных ситуациях."
+      ],
+      "uk": [
+        "Повторення A2: змішана практика",
+        "Повторювати граматику та перекладати фрази в різних ситуаціях."
+      ],
+      "en": [
+        "A2 review: mixed practice",
+        "Review grammar and translate phrases in different situations."
+      ],
+      "es": [
+        "Repaso A2: práctica variada",
+        "Repasar la gramática y practicar la comprensión en distintos contextos."
+      ]
+    },
+    "a2-27": {
+      "file": "data/a2/lessons/a2-27.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Действие в процессе: estar + gerundio",
+        "Говорить о том, что происходит сейчас."
+      ],
+      "uk": [
+        "Дія в процесі: estar + gerundio",
+        "Говорити про те, що відбувається зараз."
+      ],
+      "en": [
+        "Actions in progress: estar + gerundio",
+        "Talk about what is happening now."
+      ],
+      "es": [
+        "Acciones en curso: estar + gerundio",
+        "Hablar de acciones que están ocurriendo."
+      ]
+    },
+    "a2-28": {
+      "file": "data/a2/lessons/a2-28.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "В магазине: размер, примерка и обмен",
+        "Попросить другой размер или цвет и уточнить возможность обмена."
+      ],
+      "uk": [
+        "У магазині: розмір, примірка й обмін",
+        "Попросити інший розмір або колір і дізнатися про обмін."
+      ],
+      "en": [
+        "At the shop: size, fitting and exchange",
+        "Ask for a different size or colour and enquire about an exchange."
+      ],
+      "es": [
+        "En la tienda: talla, prueba y cambio",
+        "Pedir otra talla o color y preguntar si es posible cambiar una prenda."
+      ]
+    },
+    "a2-29": {
+      "file": "data/a2/lessons/a2-29.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "В кафе: заказ и уточнения",
+        "Заказать блюдо и уточнить его состав."
+      ],
+      "uk": [
+        "У кафе: замовлення й уточнення",
+        "Замовити страву й уточнити її склад."
+      ],
+      "en": [
+        "At a café: ordering and clarifying",
+        "Order a dish and ask about its ingredients."
+      ],
+      "es": [
+        "En la cafetería: pedir y aclarar",
+        "Pedir un plato y preguntar por sus ingredientes."
+      ]
+    },
+    "a2-30": {
+      "file": "data/a2/lessons/a2-30.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Встреча: приглашение и договорённость",
+        "Пригласить, договориться о времени и изменить планы."
+      ],
+      "uk": [
+        "Зустріч: запрошення й домовленість",
+        "Запросити, домовитися про час і змінити плани."
+      ],
+      "en": [
+        "Making plans: invitations and arrangements",
+        "Invite someone, agree on a time and change plans."
+      ],
+      "es": [
+        "Quedar: invitaciones y planes",
+        "Invitar, acordar la hora y cambiar planes."
+      ]
+    },
+    "a2-31": {
+      "file": "data/a2/lessons/a2-31.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "В дороге: билеты и пересадки",
+        "Купить билет и уточнить время отправления и пересадку."
+      ],
+      "uk": [
+        "У дорозі: квитки й пересадки",
+        "Купити квиток та уточнити час відправлення і пересадку."
+      ],
+      "en": [
+        "Travelling: tickets and connections",
+        "Buy a ticket and ask about departure and connections."
+      ],
+      "es": [
+        "De viaje: billetes y transbordos",
+        "Comprar un billete y preguntar por la salida y el transbordo."
+      ]
+    },
+    "a2-32": {
+      "file": "data/a2/lessons/a2-32.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Жильё: аренда и проблемы дома",
+        "Уточнить условия аренды и сообщить о неполадке."
+      ],
+      "uk": [
+        "Житло: оренда та проблеми вдома",
+        "Уточнити умови оренди та повідомити про несправність."
+      ],
+      "en": [
+        "Housing: renting and problems at home",
+        "Ask about a rental and report a problem."
+      ],
+      "es": [
+        "Vivienda: alquiler y problemas en casa",
+        "Preguntar por un alquiler y comunicar una avería."
+      ]
+    },
+    "a2-33": {
+      "file": "data/a2/lessons/a2-33.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Самочувствие: записаться к врачу",
+        "Кратко описать самочувствие и попросить запись."
+      ],
+      "uk": [
+        "Самопочуття: записатися до лікаря",
+        "Коротко описати самопочуття та попросити запис."
+      ],
+      "en": [
+        "Feeling unwell: making an appointment",
+        "Describe how you feel and ask for an appointment."
+      ],
+      "es": [
+        "Salud: pedir cita médica",
+        "Describir cómo te encuentras y pedir una cita."
+      ]
+    },
+    "a2-34": {
+      "file": "data/a2/lessons/a2-34.json",
+      "status": "planned",
+      "icon": "📘",
+      "ru": [
+        "Читаем сообщения: время и планы",
+        "Понимать короткие сообщения и находить важные детали."
+      ],
+      "uk": [
+        "Читаємо повідомлення: час і плани",
+        "Розуміти короткі повідомлення та знаходити важливі деталі."
+      ],
+      "en": [
+        "Reading messages: time and plans",
+        "Understand short messages and find important details."
+      ],
+      "es": [
+        "Leemos mensajes: hora y planes",
+        "Comprender mensajes breves e identificar datos importantes."
+      ]
+    }
+  }
+}

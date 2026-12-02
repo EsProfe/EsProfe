@@ -1,0 +1,600 @@
+{
+  "a2-26": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-27",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Повторение A2: смешанная практика",
+        "goal": "Повторять грамматику и переводить фразы в разных ситуациях.",
+        "intro": "Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях.",
+        "rules": [
+          [
+            "Прошедшее",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Будущее и просьбы",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Местоимения и сравнения",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Обязанность и условия",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Повторение A2: смешанная практика",
+            "Сначала вспомни изученные конструкции, затем проверь себя на смешанных заданиях."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Повторення A2: змішана практика",
+        "goal": "Повторювати граматику та перекладати фрази в різних ситуаціях.",
+        "intro": "Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях.",
+        "rules": [
+          [
+            "Минулий час",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Майбутнє і прохання",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Займенники й порівняння",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Обов’язок і умови",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Повторення A2: змішана практика",
+            "Спочатку пригадай вивчені конструкції, потім перевір себе на змішаних завданнях."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "A2 review: mixed practice",
+        "goal": "Review grammar and translate phrases in different situations.",
+        "intro": "Review the constructions, then check yourself with mixed exercises.",
+        "rules": [
+          [
+            "Past tenses",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Future and requests",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Pronouns and comparisons",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Obligation and conditions",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "A2 review: mixed practice",
+            "Review the constructions, then check yourself with mixed exercises."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Repaso A2: práctica variada",
+        "goal": "Repasar la gramática y practicar la comprensión en distintos contextos.",
+        "intro": "Repasa las construcciones y comprueba lo aprendido con ejercicios variados.",
+        "rules": [
+          [
+            "Pasados",
+            "Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día."
+          ],
+          [
+            "Futuro y peticiones",
+            "Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!"
+          ],
+          [
+            "Pronombres y comparaciones",
+            "Le doy el mapa → Se lo doy. Esta calle es más larga que esa."
+          ],
+          [
+            "Obligación y condiciones",
+            "Tengo que trabajar. Si tengo tiempo, te llamo."
+          ],
+          [
+            "Repaso A2: práctica variada",
+            "Repasa las construcciones y comprueba lo aprendido con ejercicios variados."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Esta semana he estudiado.",
+        "translations": {
+          "ru": "На этой неделе я учился / училась.",
+          "uk": "Цього тижня я навчався / навчалася.",
+          "en": "I have studied this week.",
+          "es": "Pretérito perfecto."
+        }
+      },
+      {
+        "word": "Ayer estudié en casa.",
+        "translations": {
+          "ru": "Вчера я занимался / занималась дома.",
+          "uk": "Учора я навчався / навчалася вдома.",
+          "en": "I studied at home yesterday.",
+          "es": "Pretérito indefinido."
+        }
+      },
+      {
+        "word": "Si tengo tiempo, te llamo.",
+        "translations": {
+          "ru": "Если будет время, я тебе позвоню.",
+          "uk": "Якщо буде час, я тобі зателефоную.",
+          "en": "If I have time, I will call you.",
+          "es": "Condición real."
+        }
+      },
+      {
+        "word": "Le doy el mapa. → Se lo doy.",
+        "translations": {
+          "ru": "Я даю ему / ей карту.",
+          "uk": "Я даю йому / їй мапу.",
+          "en": "I give him / her the map.",
+          "es": "Dos pronombres."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "a2-03-01",
+        "tag": "ya",
+        "prompt": {
+          "ru": "Выбери перевод «уже»: ___ he reservado la mesa.",
+          "uk": "Обери переклад «уже»: ___ he reservado la mesa.",
+          "en": "Choose the translation of “already”: ___ he reservado la mesa.",
+          "es": "Elige la traducción de «already»: ___ he reservado la mesa."
+        },
+        "options": [
+          "Ya",
+          "Nunca",
+          "Todavía no"
+        ],
+        "answer": "Ya"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ café. (tomar)",
+          "uk": "Ayer tú ___ café. (tomar)",
+          "en": "Ayer tú ___ café. (tomar)",
+          "es": "Ayer tú ___ café. (tomar)"
+        },
+        "answer": "tomaste",
+        "options": [
+          "tomaste",
+          "tomó",
+          "tomamos"
+        ],
+        "id": "a2-25-519b87e5abd0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ella ___ tiempo. (tener)",
+          "uk": "Ayer ella ___ tiempo. (tener)",
+          "en": "Ayer ella ___ tiempo. (tener)",
+          "es": "Ayer ella ___ tiempo. (tener)"
+        },
+        "answer": "tuvo",
+        "options": [
+          "tuvo",
+          "tenió",
+          "tiene"
+        ],
+        "id": "a2-25-7e6a827fbba9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes nosotros ___ juntos cada día. (comer)",
+          "uk": "Antes nosotros ___ juntos cada día. (comer)",
+          "en": "Antes nosotros ___ juntos cada día. (comer)",
+          "es": "Antes nosotros ___ juntos cada día. (comer)"
+        },
+        "answer": "comíamos",
+        "options": [
+          "comíamos",
+          "comieron",
+          "coméis"
+        ],
+        "id": "a2-25-1e3b81f2d6b0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mientras yo leía, el teléfono ___. (sonar) — Пока я читал(а), телефон зазвонил.",
+          "uk": "Mientras yo leía, el teléfono ___. (sonar) — Поки я читав / читала, телефон задзвонив.",
+          "en": "Mientras yo leía, el teléfono ___. (sonar) — While I was reading, the phone rang.",
+          "es": "Mientras yo leía, el teléfono ___. (sonar) — El teléfono empezó a sonar de repente."
+        },
+        "answer": "sonó",
+        "options": [
+          "sonó",
+          "sonaba",
+          "sonará"
+        ],
+        "id": "a2-25-d222bfcb3854",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana ellos ___ a trabajar.",
+          "uk": "Mañana ellos ___ a trabajar.",
+          "en": "Mañana ellos ___ a trabajar.",
+          "es": "Mañana ellos ___ a trabajar."
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "vas",
+          "vamos"
+        ],
+        "id": "a2-25-4763305e62b1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ tiempo. (tener)",
+          "uk": "Mañana yo ___ tiempo. (tener)",
+          "en": "Mañana yo ___ tiempo. (tener)",
+          "es": "Mañana yo ___ tiempo. (tener)"
+        },
+        "answer": "tendré",
+        "options": [
+          "tendré",
+          "teneré",
+          "tendrán"
+        ],
+        "id": "a2-25-a81d4476d320",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Leo las cartas. → ___ leo.",
+          "uk": "Leo las cartas. → ___ leo.",
+          "en": "Leo las cartas. → ___ leo.",
+          "es": "Leo las cartas. → ___ leo."
+        },
+        "answer": "Las",
+        "options": [
+          "Las",
+          "Los",
+          "Le"
+        ],
+        "id": "a2-25-7f37bb6017b1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Este libro es ___ que aquel. (bueno)",
+          "uk": "Este libro es ___ que aquel. (bueno)",
+          "en": "Este libro es ___ que aquel. (bueno)",
+          "es": "Este libro es ___ que aquel. (bueno)"
+        },
+        "answer": "mejor",
+        "options": [
+          "mejor",
+          "más mejor",
+          "más bueno que"
+        ],
+        "id": "a2-25-f03f0e6acba6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "En la mesa ___ tres libros.",
+          "uk": "En la mesa ___ tres libros.",
+          "en": "En la mesa ___ tres libros.",
+          "es": "En la mesa ___ tres libros."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "son",
+          "están"
+        ],
+        "id": "a2-25-cb4fa7c14d6b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros ___ más pacientes. (volverse, indefinido) — Вы стали терпеливее.",
+          "uk": "Vosotros ___ más pacientes. (volverse, indefinido) — Ви стали терплячішими.",
+          "en": "Vosotros ___ más pacientes. (volverse, indefinido) — You all became more patient.",
+          "es": "Vosotros ___ más pacientes. (volverse, indefinido)"
+        },
+        "answer": "os volvisteis",
+        "options": [
+          "os volvisteis",
+          "nos volvimos",
+          "se volvieron"
+        ],
+        "id": "a2-25-9f58c5b4cda6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero ___ aquí. (yo / vivir)",
+          "uk": "Quiero ___ aquí. (yo / vivir)",
+          "en": "Quiero ___ aquí. (yo / vivir)",
+          "es": "Quiero ___ aquí. (yo / vivir)"
+        },
+        "answer": "vivir",
+        "options": [
+          "vivir",
+          "vivas",
+          "viva"
+        ],
+        "id": "a2-25-74cb423c4858",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Este libro es ___. (yo) — Эта книга моя.",
+          "uk": "Este libro es ___. (yo) — Ця книга моя.",
+          "en": "Este libro es ___. (yo) — This book is mine.",
+          "es": "Este libro es ___. (yo)"
+        },
+        "answer": "mío",
+        "options": [
+          "mío",
+          "mía",
+          "tuyo"
+        ],
+        "possessiveReview": true,
+        "id": "a2-25-044b01d9dbb3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mi casa es blanca; la ___ es azul. (tú) — Мой дом белый, а твой — синий.",
+          "uk": "Mi casa es blanca; la ___ es azul. (tú) — Мій дім білий, а твій — синій.",
+          "en": "Mi casa es blanca; la ___ es azul. (tú) — My house is white; yours is blue.",
+          "es": "Mi casa es blanca; la ___ es azul. (tú)"
+        },
+        "answer": "tuya",
+        "options": [
+          "tuya",
+          "tuyo",
+          "tuyas"
+        ],
+        "possessiveReview": true,
+        "id": "a2-25-a1bebb92f2f8",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Вчера я посетил(а) музей.",
+          "uk": "Переклади: Учора я відвідав / відвідала музей.",
+          "en": "Translate: Yesterday I visited the museum.",
+          "es": "Elige la frase: visita terminada ayer."
+        },
+        "type": "translation",
+        "options": [
+          "Ayer visité el museo.",
+          "Ayer he visitado el museo.",
+          "Ayer visitaré el museo."
+        ],
+        "id": "a2-src-25-extension-001",
+        "prompt": {
+          "ru": "Переведи: Вчера я посетил(а) музей.",
+          "uk": "Переклади: Учора я відвідав / відвідала музей.",
+          "en": "Translate: Yesterday I visited the museum.",
+          "es": "Elige la frase: visita terminada ayer."
+        },
+        "tag": "topic",
+        "answer": "Ayer visité el museo."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Я хочу, чтобы ты говорил медленно.",
+          "uk": "Переклади: Я хочу, щоб ти говорив повільно.",
+          "en": "Translate: I want you to speak slowly.",
+          "es": "Elige: mi deseo sobre lo que haces tú."
+        },
+        "type": "translation",
+        "options": [
+          "Quiero que hables despacio.",
+          "Quiero hablas despacio.",
+          "Quiero que hablar despacio."
+        ],
+        "id": "a2-src-25-extension-002",
+        "prompt": {
+          "ru": "Переведи: Я хочу, чтобы ты говорил медленно.",
+          "uk": "Переклади: Я хочу, щоб ти говорив повільно.",
+          "en": "Translate: I want you to speak slowly.",
+          "es": "Elige: mi deseo sobre lo que haces tú."
+        },
+        "tag": "topic",
+        "answer": "Quiero que hables despacio."
+      },
+      {
+        "q": {
+          "ru": "Выбери перевод: La semana pasada fuimos a León.",
+          "uk": "Обери переклад: La semana pasada fuimos a León.",
+          "en": "Choose the translation: La semana pasada fuimos a León.",
+          "es": "Elige el significado: La semana pasada fuimos a León."
+        },
+        "type": "translation",
+        "options": [
+          "На прошлой неделе мы ездили в Леон.",
+          "На этой неделе мы едем в Леон.",
+          "На прошлой неделе они ездили в Леон."
+        ],
+        "translations": {
+          "ru": [
+            "На прошлой неделе мы ездили в Леон.",
+            "На этой неделе мы едем в Леон.",
+            "На прошлой неделе они ездили в Леон."
+          ],
+          "uk": [
+            "Минулого тижня ми їздили до Леона.",
+            "Цього тижня ми їдемо до Леона.",
+            "Минулого тижня вони їздили до Леона."
+          ],
+          "en": [
+            "Last week we went to León.",
+            "This week we are going to León.",
+            "Last week they went to León."
+          ],
+          "es": [
+            "El viaje a León ocurrió la semana pasada.",
+            "El viaje a León ocurre esta semana.",
+            "Ellos viajaron a León la semana pasada."
+          ]
+        },
+        "id": "a2-src-25-extension-003",
+        "prompt": {
+          "ru": "Выбери перевод: La semana pasada fuimos a León.",
+          "uk": "Обери переклад: La semana pasada fuimos a León.",
+          "en": "Choose the translation: La semana pasada fuimos a León.",
+          "es": "Elige el significado: La semana pasada fuimos a León."
+        },
+        "tag": "topic",
+        "answer": "На прошлой неделе мы ездили в Леон.",
+        "optionsByLang": {
+          "ru": [
+            "На прошлой неделе мы ездили в Леон.",
+            "На этой неделе мы едем в Леон.",
+            "На прошлой неделе они ездили в Леон."
+          ],
+          "uk": [
+            "Минулого тижня ми їздили до Леона.",
+            "Цього тижня ми їдемо до Леона.",
+            "Минулого тижня вони їздили до Леона."
+          ],
+          "en": [
+            "Last week we went to León.",
+            "This week we are going to León.",
+            "Last week they went to León."
+          ],
+          "es": [
+            "El viaje a León ocurrió la semana pasada.",
+            "El viaje a León ocurre esta semana.",
+            "Ellos viajaron a León la semana pasada."
+          ]
+        },
+        "answers": {
+          "ru": "На прошлой неделе мы ездили в Леон.",
+          "uk": "Минулого тижня ми їздили до Леона.",
+          "en": "Last week we went to León.",
+          "es": "El viaje a León ocurrió la semana pasada."
+        }
+      },
+      {
+        "q": {
+          "ru": "Исправь: Ayer he ido al mercado.",
+          "uk": "Виправ: Ayer he ido al mercado.",
+          "en": "Correct: Ayer he ido al mercado.",
+          "es": "Corrige: Ayer he ido al mercado."
+        },
+        "type": "correction",
+        "options": [
+          "Ayer fui al mercado.",
+          "Ayer he ido al mercado.",
+          "Ayer voy al mercado."
+        ],
+        "id": "a2-src-25-extension-004",
+        "prompt": {
+          "ru": "Исправь: Ayer he ido al mercado.",
+          "uk": "Виправ: Ayer he ido al mercado.",
+          "en": "Correct: Ayer he ido al mercado.",
+          "es": "Corrige: Ayer he ido al mercado."
+        },
+        "tag": "topic",
+        "answer": "Ayer fui al mercado."
+      },
+      {
+        "q": {
+          "ru": "Собери: Я собираюсь посетить Леон.",
+          "uk": "Склади: Я збираюся відвідати Леон.",
+          "en": "Build: I am going to visit León.",
+          "es": "Ordena: un plan para visitar León."
+        },
+        "type": "ordering",
+        "options": [
+          "Voy",
+          "a",
+          "visitar",
+          "León."
+        ],
+        "answer": "Voy a visitar León.",
+        "id": "a2-src-25-extension-005",
+        "prompt": {
+          "ru": "Собери: Я собираюсь посетить Леон.",
+          "uk": "Склади: Я збираюся відвідати Леон.",
+          "en": "Build: I am going to visit León.",
+          "es": "Ordena: un plan para visitar León."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Дай мне книгу.",
+          "uk": "Склади: Дай мені книжку.",
+          "en": "Build: Give me the book.",
+          "es": "Ordena: pide el libro a una persona de tú."
+        },
+        "type": "ordering",
+        "options": [
+          "Dame",
+          "el",
+          "libro."
+        ],
+        "answer": "Dame el libro.",
+        "id": "a2-src-25-extension-006",
+        "prompt": {
+          "ru": "Собери: Дай мне книгу.",
+          "uk": "Склади: Дай мені книжку.",
+          "en": "Build: Give me the book.",
+          "es": "Ordena: pide el libro a una persona de tú."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

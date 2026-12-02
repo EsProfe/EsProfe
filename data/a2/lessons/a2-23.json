@@ -1,0 +1,515 @@
+{
+  "a2-23": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-24",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Отрицательный императив",
+        "goal": "Выражать запреты и просьбы не делать что-либо.",
+        "intro": "Отрицательный императив строится с no и формой presente de subjuntivo.",
+        "rules": [
+          [
+            "Tú",
+            "No hables — не говори; no comas — не ешь; no vivas — не живи."
+          ],
+          [
+            "Vosotros",
+            "No habléis — не говорите; no comáis — не ешьте; no viváis — не живите."
+          ],
+          [
+            "Неправильные формы",
+            "ir: no vayas / no vayáis; ser: no seas / no seáis."
+          ],
+          [
+            "Местоимение",
+            "В отрицании местоимение стоит перед глаголом: ¡No lo mires! — Не смотри на него."
+          ],
+          [
+            "Отрицательный императив",
+            "Отрицательный императив строится с no и формой presente de subjuntivo."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Заперечний імператив",
+        "goal": "Висловлювати заборони і прохання чогось не робити.",
+        "intro": "Заперечний імператив утворюється з no і формою presente de subjuntivo.",
+        "rules": [
+          [
+            "Tú",
+            "No hables — не говори; no comas — не їж; no vivas — не живи."
+          ],
+          [
+            "Vosotros",
+            "No habléis — не говоріть; no comáis — не їжте; no viváis — не живіть."
+          ],
+          [
+            "Неправильні форми",
+            "ir: no vayas / no vayáis; ser: no seas / no seáis."
+          ],
+          [
+            "Займенник",
+            "У запереченні займенник стоїть перед дієсловом: ¡No lo mires! — Не дивися на нього."
+          ],
+          [
+            "Заперечний імператив",
+            "Заперечний імператив утворюється з no і формою presente de subjuntivo."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Negative imperatives",
+        "goal": "Express prohibitions and requests not to do something.",
+        "intro": "Negative commands use no and the present subjunctive form.",
+        "rules": [
+          [
+            "Tú",
+            "No hables — do not speak; no comas — do not eat; no vivas — do not live."
+          ],
+          [
+            "Vosotros",
+            "No habléis — do not speak; no comáis — do not eat; no viváis — do not live."
+          ],
+          [
+            "Irregular forms",
+            "ir: no vayas / no vayáis; ser: no seas / no seáis."
+          ],
+          [
+            "Pronoun",
+            "In a negative command the pronoun comes before the verb: ¡No lo mires! — Do not look at it."
+          ],
+          [
+            "Negative imperatives",
+            "Negative commands use no and the present subjunctive form."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Imperativo negativo",
+        "goal": "Expresar prohibiciones y peticiones de no hacer algo.",
+        "intro": "El imperativo negativo se forma con no y el presente de subjuntivo.",
+        "rules": [
+          [
+            "Tú",
+            "No hables; no comas; no vivas."
+          ],
+          [
+            "Vosotros",
+            "No habléis; no comáis; no viváis."
+          ],
+          [
+            "Formas irregulares",
+            "ir: no vayas / no vayáis; ser: no seas / no seáis."
+          ],
+          [
+            "Pronombre",
+            "En la forma negativa el pronombre va antes del verbo: ¡No lo mires!"
+          ],
+          [
+            "Imperativo negativo",
+            "El imperativo negativo se forma con no y el presente de subjuntivo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "No hables tan rápido.",
+        "translations": {
+          "ru": "Не говори так быстро.",
+          "uk": "Не говори так швидко.",
+          "en": "Do not speak so fast.",
+          "es": "Tú: hablar."
+        }
+      },
+      {
+        "word": "No comáis aquí.",
+        "translations": {
+          "ru": "Не ешьте здесь.",
+          "uk": "Не їжте тут.",
+          "en": "Do not eat here.",
+          "es": "Vosotros: comer."
+        }
+      },
+      {
+        "word": "No vayas solo.",
+        "translations": {
+          "ru": "Не иди один.",
+          "uk": "Не йди сам.",
+          "en": "Do not go alone.",
+          "es": "Tú: ir."
+        }
+      },
+      {
+        "word": "¡No lo mires!",
+        "translations": {
+          "ru": "Не смотри на него.",
+          "uk": "Не дивися на нього.",
+          "en": "Do not look at it.",
+          "es": "Pronombre antes del verbo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Tú: no ___ tan rápido. (hablar)",
+          "uk": "Tú: no ___ tan rápido. (hablar)",
+          "en": "Tú: no ___ tan rápido. (hablar)",
+          "es": "Tú: no ___ tan rápido. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "habléis"
+        ],
+        "id": "a2-23-e01e8b784f00",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ aquí. (comer)",
+          "uk": "Tú: no ___ aquí. (comer)",
+          "en": "Tú: no ___ aquí. (comer)",
+          "es": "Tú: no ___ aquí. (comer)"
+        },
+        "answer": "comas",
+        "options": [
+          "comas",
+          "comes",
+          "comáis"
+        ],
+        "id": "a2-23-1e44a703469e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ lejos. (vivir)",
+          "uk": "Tú: no ___ lejos. (vivir)",
+          "en": "Tú: no ___ lejos. (vivir)",
+          "es": "Tú: no ___ lejos. (vivir)"
+        },
+        "answer": "vivas",
+        "options": [
+          "vivas",
+          "vives",
+          "viváis"
+        ],
+        "id": "a2-23-b73d3446754b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ tan rápido. (hablar)",
+          "uk": "Vosotros: no ___ tan rápido. (hablar)",
+          "en": "Vosotros: no ___ tan rápido. (hablar)",
+          "es": "Vosotros: no ___ tan rápido. (hablar)"
+        },
+        "answer": "habléis",
+        "options": [
+          "habléis",
+          "habláis",
+          "hables"
+        ],
+        "id": "a2-23-2c41c8c99705",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ aquí. (comer)",
+          "uk": "Vosotros: no ___ aquí. (comer)",
+          "en": "Vosotros: no ___ aquí. (comer)",
+          "es": "Vosotros: no ___ aquí. (comer)"
+        },
+        "answer": "comáis",
+        "options": [
+          "comáis",
+          "coméis",
+          "comas"
+        ],
+        "id": "a2-23-520c7b36e6a5",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ lejos. (vivir)",
+          "uk": "Vosotros: no ___ lejos. (vivir)",
+          "en": "Vosotros: no ___ lejos. (vivir)",
+          "es": "Vosotros: no ___ lejos. (vivir)"
+        },
+        "answer": "viváis",
+        "options": [
+          "viváis",
+          "vivís",
+          "vivas"
+        ],
+        "id": "a2-23-5323360694bc",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ solo. (ir)",
+          "uk": "Tú: no ___ solo. (ir)",
+          "en": "Tú: no ___ solo. (ir)",
+          "es": "Tú: no ___ solo. (ir)"
+        },
+        "answer": "vayas",
+        "options": [
+          "vayas",
+          "vas",
+          "vayáis"
+        ],
+        "id": "a2-23-54afe6a98145",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ solos. (ir)",
+          "uk": "Vosotros: no ___ solos. (ir)",
+          "en": "Vosotros: no ___ solos. (ir)",
+          "es": "Vosotros: no ___ solos. (ir)"
+        },
+        "answer": "vayáis",
+        "options": [
+          "vayáis",
+          "vais",
+          "vayas"
+        ],
+        "id": "a2-23-1e5490251bf7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ impaciente. (ser)",
+          "uk": "Tú: no ___ impaciente. (ser)",
+          "en": "Tú: no ___ impaciente. (ser)",
+          "es": "Tú: no ___ impaciente. (ser)"
+        },
+        "answer": "seas",
+        "options": [
+          "seas",
+          "eres",
+          "seáis"
+        ],
+        "id": "a2-23-011d762ad01a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ impacientes. (ser)",
+          "uk": "Vosotros: no ___ impacientes. (ser)",
+          "en": "Vosotros: no ___ impacientes. (ser)",
+          "es": "Vosotros: no ___ impacientes. (ser)"
+        },
+        "answer": "seáis",
+        "options": [
+          "seáis",
+          "sois",
+          "seas"
+        ],
+        "id": "a2-23-ab307b1fc27b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ mires. (el mapa)",
+          "uk": "Tú: no ___ mires. (el mapa)",
+          "en": "Tú: no ___ mires. (el mapa)",
+          "es": "Tú: no ___ mires. (el mapa)"
+        },
+        "answer": "lo",
+        "options": [
+          "lo",
+          "se",
+          "te"
+        ],
+        "id": "a2-23-dcd273fb1459",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Vosotros: no ___ compréis. (las entradas)",
+          "uk": "Vosotros: no ___ compréis. (las entradas)",
+          "en": "Vosotros: no ___ compréis. (las entradas)",
+          "es": "Vosotros: no ___ compréis. (las entradas)"
+        },
+        "answer": "las",
+        "options": [
+          "las",
+          "los",
+          "le"
+        ],
+        "id": "a2-23-eb60c181a56d",
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Переведи: Не говори так быстро. (tú)",
+          "uk": "Переклади: Не говори так швидко. (tú)",
+          "en": "Translate: Do not speak so fast. (tú)",
+          "es": "Petición negativa: tú / hablar tan rápido."
+        },
+        "type": "translation",
+        "options": [
+          "No hables tan rápido.",
+          "No hablas tan rápido.",
+          "No habléis tan rápido."
+        ],
+        "id": "a2-src-23-extension-001",
+        "prompt": {
+          "ru": "Переведи: Не говори так быстро. (tú)",
+          "uk": "Переклади: Не говори так швидко. (tú)",
+          "en": "Translate: Do not speak so fast. (tú)",
+          "es": "Petición negativa: tú / hablar tan rápido."
+        },
+        "tag": "topic",
+        "answer": "No hables tan rápido."
+      },
+      {
+        "q": {
+          "ru": "Переведи: Не ешьте здесь. (vosotros)",
+          "uk": "Переклади: Не їжте тут. (vosotros)",
+          "en": "Translate: Do not eat here. (vosotros)",
+          "es": "Petición negativa: vosotros / comer aquí."
+        },
+        "type": "translation",
+        "options": [
+          "No comáis aquí.",
+          "No coméis aquí.",
+          "No comas aquí."
+        ],
+        "id": "a2-src-23-extension-002",
+        "prompt": {
+          "ru": "Переведи: Не ешьте здесь. (vosotros)",
+          "uk": "Переклади: Не їжте тут. (vosotros)",
+          "en": "Translate: Do not eat here. (vosotros)",
+          "es": "Petición negativa: vosotros / comer aquí."
+        },
+        "tag": "topic",
+        "answer": "No comáis aquí."
+      },
+      {
+        "q": {
+          "ru": "Исправь: No hablas tan rápido. (tú)",
+          "uk": "Виправ: No hablas tan rápido. (tú)",
+          "en": "Correct: No hablas tan rápido. (command, tú)",
+          "es": "Corrige: No hablas tan rápido. (orden a tú)"
+        },
+        "type": "correction",
+        "options": [
+          "No hables tan rápido.",
+          "No hablas tan rápido.",
+          "No habléis tan rápido."
+        ],
+        "id": "a2-src-23-extension-003",
+        "prompt": {
+          "ru": "Исправь: No hablas tan rápido. (tú)",
+          "uk": "Виправ: No hablas tan rápido. (tú)",
+          "en": "Correct: No hablas tan rápido. (command, tú)",
+          "es": "Corrige: No hablas tan rápido. (orden a tú)"
+        },
+        "tag": "topic",
+        "answer": "No hables tan rápido."
+      },
+      {
+        "q": {
+          "ru": "Исправь: No mireslo. (el mapa, tú)",
+          "uk": "Виправ: No mireslo. (el mapa, tú)",
+          "en": "Correct: No mireslo. (el mapa, tú)",
+          "es": "Corrige: No mireslo. (el mapa, tú)"
+        },
+        "type": "correction",
+        "options": [
+          "No lo mires.",
+          "No mireslo.",
+          "No lo miras."
+        ],
+        "id": "a2-src-23-extension-004",
+        "prompt": {
+          "ru": "Исправь: No mireslo. (el mapa, tú)",
+          "uk": "Виправ: No mireslo. (el mapa, tú)",
+          "en": "Correct: No mireslo. (el mapa, tú)",
+          "es": "Corrige: No mireslo. (el mapa, tú)"
+        },
+        "tag": "topic",
+        "answer": "No lo mires."
+      },
+      {
+        "q": {
+          "ru": "Собери: Не смотри на него. (el mapa, tú)",
+          "uk": "Склади: Не дивися на нього. (el mapa, tú)",
+          "en": "Build: Do not look at it. (el mapa, tú)",
+          "es": "Ordena: no mirar el mapa; usa el pronombre."
+        },
+        "type": "ordering",
+        "options": [
+          "No",
+          "lo",
+          "mires."
+        ],
+        "answer": "No lo mires.",
+        "id": "a2-src-23-extension-005",
+        "prompt": {
+          "ru": "Собери: Не смотри на него. (el mapa, tú)",
+          "uk": "Склади: Не дивися на нього. (el mapa, tú)",
+          "en": "Build: Do not look at it. (el mapa, tú)",
+          "es": "Ordena: no mirar el mapa; usa el pronombre."
+        },
+        "tag": "topic"
+      },
+      {
+        "q": {
+          "ru": "Собери: Не ешьте здесь. (vosotros)",
+          "uk": "Склади: Не їжте тут. (vosotros)",
+          "en": "Build: Do not eat here. (vosotros)",
+          "es": "Ordena: no comer aquí, vosotros."
+        },
+        "type": "ordering",
+        "options": [
+          "No",
+          "comáis",
+          "aquí."
+        ],
+        "answer": "No comáis aquí.",
+        "id": "a2-src-23-extension-006",
+        "prompt": {
+          "ru": "Собери: Не ешьте здесь. (vosotros)",
+          "uk": "Склади: Не їжте тут. (vosotros)",
+          "en": "Build: Do not eat here. (vosotros)",
+          "es": "Ordena: no comer aquí, vosotros."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}

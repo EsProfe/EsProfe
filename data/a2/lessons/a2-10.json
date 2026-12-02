@@ -1,0 +1,515 @@
+{
+  "a2-10": {
+    "level": "A2",
+    "moduleId": "a2-course",
+    "nextLessonId": "a2-11",
+    "ruleTags": {
+      "topic": 4
+    },
+    "i18n": {
+      "ru": {
+        "title": "Futuro simple: будущее время",
+        "goal": "Говорить о будущих действиях.",
+        "intro": "Futuro simple помогает говорить о будущем. К инфинитиву прибавляются окончания.",
+        "rules": [
+          [
+            "Образование",
+            "hablar + é → hablaré; comer + ás → comerás; vivir + á → vivirá."
+          ],
+          [
+            "Окончания",
+            "yo -é · tú -ás · él/ella -á · nosotros -emos · vosotros -éis · ellos/ellas -án"
+          ],
+          [
+            "Три группы",
+            "Окончания одинаковы для -ar, -er и -ir: hablaré, comeré, viviré."
+          ],
+          [
+            "Неправильные основы",
+            "tener → tendré; poder → podré; hacer → haré; salir → saldré; decir → diré. Окончания сохраняются."
+          ],
+          [
+            "Futuro simple: будущее время",
+            "Futuro simple помогает говорить о будущем. К инфинитиву прибавляются окончания."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Futuro simple: майбутній час",
+        "goal": "Говорити про майбутні дії.",
+        "intro": "Futuro simple допомагає говорити про майбутнє. До інфінітива додаємо закінчення.",
+        "rules": [
+          [
+            "Утворення",
+            "hablar + é → hablaré; comer + ás → comerás; vivir + á → vivirá."
+          ],
+          [
+            "Закінчення",
+            "yo -é · tú -ás · él/ella -á · nosotros -emos · vosotros -éis · ellos/ellas -án"
+          ],
+          [
+            "Три групи",
+            "Закінчення однакові для -ar, -er та -ir: hablaré, comeré, viviré."
+          ],
+          [
+            "Неправильні основи",
+            "tener → tendré; poder → podré; hacer → haré; salir → saldré; decir → diré. Закінчення залишаються тими самими."
+          ],
+          [
+            "Futuro simple: майбутній час",
+            "Futuro simple допомагає говорити про майбутнє. До інфінітива додаємо закінчення."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Futuro simple: the future",
+        "goal": "Talk about future actions.",
+        "intro": "Futuro simple helps us talk about the future. Add endings to the infinitive.",
+        "rules": [
+          [
+            "Formation",
+            "hablar + é → hablaré; comer + ás → comerás; vivir + á → vivirá."
+          ],
+          [
+            "Endings",
+            "yo -é · tú -ás · él/ella -á · nosotros -emos · vosotros -éis · ellos/ellas -án"
+          ],
+          [
+            "Three groups",
+            "The endings are the same for -ar, -er and -ir: hablaré, comeré, viviré."
+          ],
+          [
+            "Irregular stems",
+            "tener → tendré; poder → podré; hacer → haré; salir → saldré; decir → diré. The endings stay the same."
+          ],
+          [
+            "Futuro simple: the future",
+            "Futuro simple helps us talk about the future. Add endings to the infinitive."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Futuro simple",
+        "goal": "Hablar de acciones futuras.",
+        "intro": "El futuro simple permite hablar del futuro. Añadimos las terminaciones al infinitivo.",
+        "rules": [
+          [
+            "Formación",
+            "hablar + é → hablaré; comer + ás → comerás; vivir + á → vivirá."
+          ],
+          [
+            "Terminaciones",
+            "yo -é · tú -ás · él/ella -á · nosotros -emos · vosotros -éis · ellos/ellas -án"
+          ],
+          [
+            "Tres grupos",
+            "Las terminaciones son iguales para -ar, -er e -ir: hablaré, comeré, viviré."
+          ],
+          [
+            "Raíces irregulares",
+            "tener → tendré; poder → podré; hacer → haré; salir → saldré; decir → diré. Las terminaciones no cambian."
+          ],
+          [
+            "Futuro simple",
+            "El futuro simple permite hablar del futuro. Añadimos las terminaciones al infinitivo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Mañana estudiaré.",
+        "translations": {
+          "ru": "Завтра я буду учиться.",
+          "uk": "Завтра я навчатимуся.",
+          "en": "I will study tomorrow.",
+          "es": "Una acción futura."
+        }
+      },
+      {
+        "word": "Visitaremos Málaga.",
+        "translations": {
+          "ru": "Мы посетим Малагу.",
+          "uk": "Ми відвідаємо Малагу.",
+          "en": "We will visit Málaga.",
+          "es": "Una visita futura."
+        }
+      },
+      {
+        "word": "Tendré tiempo.",
+        "translations": {
+          "ru": "У меня будет время.",
+          "uk": "У мене буде час.",
+          "en": "I will have time.",
+          "es": "Una forma irregular."
+        }
+      },
+      {
+        "word": "No trabajarán el sábado.",
+        "translations": {
+          "ru": "Они не будут работать в субботу.",
+          "uk": "Вони не працюватимуть у суботу.",
+          "en": "They will not work on Saturday.",
+          "es": "Una acción futura en negativo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ español. (estudiar)",
+          "uk": "Mañana yo ___ español. (estudiar)",
+          "en": "Mañana yo ___ español. (estudiar)",
+          "es": "Mañana yo ___ español. (estudiar)"
+        },
+        "answer": "estudiaré",
+        "options": [
+          "estudiaré",
+          "estudiarás",
+          "estudiarán"
+        ],
+        "id": "a2-10-6a536a3f4d7d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana tú ___ paella. (comer)",
+          "uk": "Mañana tú ___ paella. (comer)",
+          "en": "Mañana tú ___ paella. (comer)",
+          "es": "Mañana tú ___ paella. (comer)"
+        },
+        "answer": "comerás",
+        "options": [
+          "comerás",
+          "comeré",
+          "comeremos"
+        ],
+        "id": "a2-10-a82f20830787",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana ella ___ en Málaga. (vivir)",
+          "uk": "Mañana ella ___ en Málaga. (vivir)",
+          "en": "Mañana ella ___ en Málaga. (vivir)",
+          "es": "Mañana ella ___ en Málaga. (vivir)"
+        },
+        "answer": "vivirá",
+        "options": [
+          "vivirá",
+          "vivirán",
+          "viviréis"
+        ],
+        "id": "a2-10-fddaeca43327",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El próximo año nosotros ___ más. (viajar)",
+          "uk": "El próximo año nosotros ___ más. (viajar)",
+          "en": "El próximo año nosotros ___ más. (viajar)",
+          "es": "El próximo año nosotros ___ más. (viajar)"
+        },
+        "answer": "viajaremos",
+        "options": [
+          "viajaremos",
+          "viajaré",
+          "viajarán"
+        ],
+        "id": "a2-10-4837e485fee0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana vosotros ___ en casa. (trabajar)",
+          "uk": "Mañana vosotros ___ en casa. (trabajar)",
+          "en": "Mañana vosotros ___ en casa. (trabajar)",
+          "es": "Mañana vosotros ___ en casa. (trabajar)"
+        },
+        "answer": "trabajaréis",
+        "options": [
+          "trabajaréis",
+          "trabajaremos",
+          "trabajarán"
+        ],
+        "id": "a2-10-4580dd991cf1",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana ellos ___ temprano. (llegar)",
+          "uk": "Mañana ellos ___ temprano. (llegar)",
+          "en": "Mañana ellos ___ temprano. (llegar)",
+          "es": "Mañana ellos ___ temprano. (llegar)"
+        },
+        "answer": "llegarán",
+        "options": [
+          "llegarán",
+          "llegará",
+          "llegarás"
+        ],
+        "id": "a2-10-38f1c3fcfdc4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ tiempo. (tener)",
+          "uk": "Mañana yo ___ tiempo. (tener)",
+          "en": "Mañana yo ___ tiempo. (tener)",
+          "es": "Mañana yo ___ tiempo. (tener)"
+        },
+        "answer": "tendré",
+        "options": [
+          "tendré",
+          "teneré",
+          "tendrán"
+        ],
+        "id": "a2-10-a81d4476d320",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana nosotros ___ venir. (poder)",
+          "uk": "Mañana nosotros ___ venir. (poder)",
+          "en": "Mañana nosotros ___ venir. (poder)",
+          "es": "Mañana nosotros ___ venir. (poder)"
+        },
+        "answer": "podremos",
+        "options": [
+          "podremos",
+          "poderemos",
+          "podrán"
+        ],
+        "id": "a2-10-4cb29a804d33",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana ella ___ la compra. (hacer)",
+          "uk": "Mañana ella ___ la compra. (hacer)",
+          "en": "Mañana ella ___ la compra. (hacer)",
+          "es": "Mañana ella ___ la compra. (hacer)"
+        },
+        "answer": "hará",
+        "options": [
+          "hará",
+          "hacerá",
+          "harán"
+        ],
+        "id": "a2-10-184a4c766a95",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Esta noche yo ___ temprano. (salir)",
+          "uk": "Esta noche yo ___ temprano. (salir)",
+          "en": "Esta noche yo ___ temprano. (salir)",
+          "es": "Esta noche yo ___ temprano. (salir)"
+        },
+        "answer": "saldré",
+        "options": [
+          "saldré",
+          "saliré",
+          "saldrán"
+        ],
+        "id": "a2-10-c17173f0310c",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana tú ___ la verdad. (decir)",
+          "uk": "Mañana tú ___ la verdad. (decir)",
+          "en": "Mañana tú ___ la verdad. (decir)",
+          "es": "Mañana tú ___ la verdad. (decir)"
+        },
+        "answer": "dirás",
+        "options": [
+          "dirás",
+          "decirás",
+          "dirán"
+        ],
+        "id": "a2-10-38aa5a53ba36",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El sábado ellas ___ el museo. (visitar)",
+          "uk": "El sábado ellas ___ el museo. (visitar)",
+          "en": "El sábado ellas ___ el museo. (visitar)",
+          "es": "El sábado ellas ___ el museo. (visitar)"
+        },
+        "answer": "visitarán",
+        "options": [
+          "visitarán",
+          "visitará",
+          "visitaréis"
+        ],
+        "id": "a2-10-5022566ca5bf",
+        "tag": "topic"
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Завтра я буду учиться.",
+          "uk": "Переклади: Завтра я навчатимуся.",
+          "en": "Translate: I will study tomorrow.",
+          "es": "Elige: estudiaré mañana."
+        },
+        "options": [
+          "Mañana estudiaré.",
+          "Mañana estudiarás.",
+          "Mañana estudiar."
+        ],
+        "id": "a2-src-10-extension-001",
+        "prompt": {
+          "ru": "Переведи: Завтра я буду учиться.",
+          "uk": "Переклади: Завтра я навчатимуся.",
+          "en": "Translate: I will study tomorrow.",
+          "es": "Elige: estudiaré mañana."
+        },
+        "tag": "topic",
+        "answer": "Mañana estudiaré."
+      },
+      {
+        "type": "translation",
+        "q": {
+          "ru": "Переведи: Мы посетим Малагу.",
+          "uk": "Переклади: Ми відвідаємо Малагу.",
+          "en": "Translate: We will visit Málaga.",
+          "es": "Elige: visitaremos Málaga."
+        },
+        "options": [
+          "Visitaremos Málaga.",
+          "Visitarán Málaga.",
+          "Visitará Málaga."
+        ],
+        "id": "a2-src-10-extension-002",
+        "prompt": {
+          "ru": "Переведи: Мы посетим Малагу.",
+          "uk": "Переклади: Ми відвідаємо Малагу.",
+          "en": "Translate: We will visit Málaga.",
+          "es": "Elige: visitaremos Málaga."
+        },
+        "tag": "topic",
+        "answer": "Visitaremos Málaga."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Yo teneré tiempo.",
+          "uk": "Виправ помилку: Yo teneré tiempo.",
+          "en": "Correct: Yo teneré tiempo.",
+          "es": "Corrige: Yo teneré tiempo."
+        },
+        "options": [
+          "Yo tendré tiempo.",
+          "Yo teneré tiempo.",
+          "Yo tendrás tiempo."
+        ],
+        "id": "a2-src-10-extension-003",
+        "prompt": {
+          "ru": "Исправь ошибку: Yo teneré tiempo.",
+          "uk": "Виправ помилку: Yo teneré tiempo.",
+          "en": "Correct: Yo teneré tiempo.",
+          "es": "Corrige: Yo teneré tiempo."
+        },
+        "tag": "topic",
+        "answer": "Yo tendré tiempo."
+      },
+      {
+        "type": "correction",
+        "q": {
+          "ru": "Исправь ошибку: Nosotros poderemos venir.",
+          "uk": "Виправ помилку: Nosotros poderemos venir.",
+          "en": "Correct: Nosotros poderemos venir.",
+          "es": "Corrige: Nosotros poderemos venir."
+        },
+        "options": [
+          "Nosotros podremos venir.",
+          "Nosotros poderemos venir.",
+          "Nosotros podrán venir."
+        ],
+        "id": "a2-src-10-extension-004",
+        "prompt": {
+          "ru": "Исправь ошибку: Nosotros poderemos venir.",
+          "uk": "Виправ помилку: Nosotros poderemos venir.",
+          "en": "Correct: Nosotros poderemos venir.",
+          "es": "Corrige: Nosotros poderemos venir."
+        },
+        "tag": "topic",
+        "answer": "Nosotros podremos venir."
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Завтра я не буду работать.",
+          "uk": "Склади: Завтра я не працюватиму.",
+          "en": "Build: I will not work tomorrow.",
+          "es": "Ordena: mañana no trabajaré."
+        },
+        "options": [
+          "Mañana",
+          "no",
+          "trabajaré."
+        ],
+        "answer": "Mañana no trabajaré.",
+        "id": "a2-src-10-extension-005",
+        "prompt": {
+          "ru": "Собери: Завтра я не буду работать.",
+          "uk": "Склади: Завтра я не працюватиму.",
+          "en": "Build: I will not work tomorrow.",
+          "es": "Ordena: mañana no trabajaré."
+        },
+        "tag": "topic"
+      },
+      {
+        "type": "ordering",
+        "q": {
+          "ru": "Собери: Мы посетим Малагу.",
+          "uk": "Склади: Ми відвідаємо Малагу.",
+          "en": "Build: We will visit Málaga.",
+          "es": "Ordena: visitaremos Málaga."
+        },
+        "options": [
+          "Nosotros",
+          "visitaremos",
+          "Málaga."
+        ],
+        "answer": "Nosotros visitaremos Málaga.",
+        "id": "a2-src-10-extension-006",
+        "prompt": {
+          "ru": "Собери: Мы посетим Малагу.",
+          "uk": "Склади: Ми відвідаємо Малагу.",
+          "en": "Build: We will visit Málaga.",
+          "es": "Ordena: visitaremos Málaga."
+        },
+        "tag": "topic"
+      }
+    ],
+    "listening": null
+  }
+}
