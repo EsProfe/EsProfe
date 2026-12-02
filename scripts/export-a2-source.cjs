@@ -21,6 +21,10 @@ function inlineArray(prefix) {
   if (!line) throw new Error(`Missing inline source: ${prefix}`);
   return JSON.parse(line.slice(line.indexOf('['), line.lastIndexOf(']') + 1));
 }
+const listeningStart = app.indexOf('const listeningIntro=');
+const listeningEnd = app.indexOf('const listeningLabels=', listeningStart);
+if (listeningStart < 0 || listeningEnd < 0) throw new Error('A2 listening sources not found');
+vm.runInContext(app.slice(listeningStart, listeningEnd) + '\nglobalThis.listeningSources = listeningIntro;', ctx, { timeout: 5000 });
 const first = ctx.lessonOneSource;
 first.firstQuestions.push(...inlineArray('firstQuestions.push(...['));
 ctx.window.A2_LESSON_2.questions.push(...inlineArray('if(secondLesson) questions.push(...['));
@@ -30,7 +34,7 @@ for (let display = 1; display <= 34; display++) {
   const lesson = source === 1 ? { i18n: first.copy, questions: first.firstQuestions } : ctx.window[`A2_LESSON_${source}`];
   if (!lesson) throw new Error(`Missing lesson ${source}`);
   const extra = ctx.window.A2_EXTRA_QUESTIONS[source] || [];
-  lessons.push({ displayNumber: display, sourceNumber: source, lesson, additionalQuestions: extra });
+  lessons.push({ displayNumber: display, sourceNumber: source, lesson, additionalQuestions: extra, listening: ctx.listeningSources[source] || null });
 }
 const result = { version: 1, level: 'A2', lessons };
 fs.mkdirSync(path.dirname(destination), { recursive: true });

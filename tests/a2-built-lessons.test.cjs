@@ -19,6 +19,7 @@ try {
    assert.equal(entry.status,'planned');
    const file=JSON.parse(fs.readFileSync(path.join(out,'lessons',id+'.json')))[id];
    const original=[...(rawLesson.lesson.questionBank||rawLesson.lesson.questions||[]),...rawLesson.additionalQuestions];
+   if (i < 2) { assert.ok(file.examples.length >= 3, `${id}: listening examples`); assert.ok(file.listening?.notes?.ru?.length >= 3, `${id}: translations`); }
    assert.equal(file.questionBank.length,original.length,`${id}: question count`);
    assert.deepEqual(file.questionBank.map(q=>q.id),original.map(q=>q.id),`${id}: question IDs`);
    for(const q of file.questionBank) {
