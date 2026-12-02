@@ -73,7 +73,7 @@ for (const item of source.lessons) {
  if (!listening || listening.words.length !== 3 || ['ru','uk','en'].some(lang => listening.notes?.[lang]?.length !== 3)) throw new Error(`${id}: missing listening data`);
  const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening,illustration,explanationPages:pages};
  fs.writeFileSync(path.join(output,'lessons',id+'.json'),JSON.stringify({[id]:entry},null,2)+'\n');
- catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'ready',icon:'📘',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
+ catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'ready',icon:'📘',city:item.illustration?.city || '',image:illustration?.src || '',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
 }
 fs.writeFileSync(path.join(output,'catalog.json'),JSON.stringify(catalog,null,2)+'\n');
 console.log(`Built ${Object.keys(catalog.lessons).length} A2 lesson files`);

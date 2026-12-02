@@ -19,6 +19,7 @@ try {
  for (const [i,rawLesson] of raw.lessons.entries()) {
    const id=`a2-${String(i+1).padStart(2,'0')}`; const entry=cat.lessons[id];
    assert.equal(entry.status,'ready');
+   assert.ok(entry.city && entry.image, `${id}: city and image in route`);
    const file=JSON.parse(fs.readFileSync(path.join(out,'lessons',id+'.json')))[id];
    const original=[...(rawLesson.lesson.questionBank||rawLesson.lesson.questions||[]),...rawLesson.additionalQuestions];
    assert.ok(file.illustration?.src && fs.existsSync(path.join(root,file.illustration.src)), `${id}: missing city illustration`);
