@@ -26,3 +26,6 @@ const loaderIndex = html.indexOf('js/course-lesson-catalog.js');
 const registryIndex = html.indexOf('js/course-catalog-registry.js');
 const a2Index = html.indexOf('js/a2-catalog.js');
 assert.ok(loaderIndex >= 0 && loaderIndex < registryIndex && registryIndex < a2Index,'bootstrap order');
+const routeIndex = html.indexOf('js/course-route.js');
+const a2RouteIndex = html.indexOf('js/a2-route.js');
+assert.ok(a2Index < routeIndex && routeIndex < a2RouteIndex,'course route bootstrap order');

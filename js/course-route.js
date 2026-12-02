@@ -1,0 +1,66 @@
+'use strict';
+(function () {
+  const routes = window.EsProfeCourseRoutes || Object.create(null);
+  const text = {
+    ru:{title:'Курс',back:'← На главную',open:'Открыть урок',planned:'Скоро',locked:'Следующий урок откроется после завершения предыдущего',done:'Пройдено',review:'Нужно повторить',error:'Не удалось загрузить курс'},
+    uk:{title:'Курс',back:'← На головну',open:'Відкрити урок',planned:'Незабаром',locked:'Наступний урок відкриється після завершення попереднього',done:'Пройдено',review:'Потрібно повторити',error:'Не вдалося завантажити курс'},
+    en:{title:'Course',back:'← Home',open:'Open lesson',planned:'Coming soon',locked:'The next lesson opens after completing the previous one',done:'Completed',review:'Review needed',error:'Unable to load the course'},
+    es:{title:'Curso',back:'← Inicio',open:'Abrir lección',planned:'Próximamente',locked:'La siguiente lección se abre al completar la anterior',done:'Completado',review:'Necesita repaso',error:'No se pudo cargar el curso'}
+  };
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const language = () => document.getElementById('language')?.value || 'ru';
+  let viewVersion = 0;
+  async function open(level, options = {}) {
+    const version = ++viewVersion;
+    const root = document.getElementById('grammarSection');
+    const catalog = window.EsProfeCourseCatalogs?.[level];
+    const mode = options.mode || document.documentElement.dataset.learningMode || 'free';
+    if (!root || !catalog) return;
+    if (!['free','course'].includes(mode) || mode !== document.documentElement.dataset.learningMode) throw new Error('Course route mode does not match platform mode');
+    if (mode === 'course' && !window.EsProfeStudentAccount?.user) { window.EsProfeStudentAccount?.open(); return; }
+    document.querySelector('.trainer')?.style.setProperty('display','none');
+    root.style.display = 'block';
+    try {
+      const data = await catalog.catalog();
+      if (version !== viewVersion) return;
+      if (data.level !== level) throw new Error('Catalog level mismatch');
+      const locale = language(), labels = text[locale] || text.ru;
+      const entries = Object.entries(data.lessons || {});
+      const progress = window.getProgressData?.();
+      const ready = entry => entry?.status === 'ready';
+      function state(id,index,entry) {
+        if (!ready(entry)) return {disabled:true,label:labels.planned};
+        if (mode === 'free') return {disabled:false,label:labels.open};
+        const cleared = window.isLessonCleared?.(level,id,progress) || false;
+        const passed = window.isLessonPassed?.(level,id,progress) || false;
+        if (cleared) return {disabled:false,label:labels.done};
+        if (passed) return {disabled:false,label:labels.review};
+        const previous = entries[index-1]?.[0];
+        if (previous && !window.isLessonCleared?.(level,previous,progress)) return {disabled:true,label:labels.locked};
+        return {disabled:false,label:labels.open};
+      }
+      root.innerHTML = `<div class="a1-route"><div class="grammar-header"><div><div class="grammar-kicker">🎓 ${esc(level)}</div><h2>${esc(labels.title)} ${esc(level)}</h2></div><button id="courseRouteBack">${esc(labels.back)}</button></div><div class="a1-topic-grid">${entries.map(([id,entry],index)=>{const a=entry[locale]||entry.ru||[id,''];const st=state(id,index,entry);return `<button type="button" class="a1-topic-card ${st.disabled?'locked':'ready'}" data-course-topic="${esc(id)}" ${st.disabled?'disabled':''}><span class="a1-topic-icon">${esc(entry.icon||'📘')}</span><span class="a1-topic-copy"><strong>${esc(a[0])}</strong><span class="a1-topic-description">${esc(a[1]||'')}</span><small>${esc(st.label)}</small></span></button>`;}).join('')}</div></div>`;
+      root.querySelectorAll('[data-course-topic]:not(:disabled)').forEach(button => button.addEventListener('click',()=>{
+        const id=button.dataset.courseTopic, index=entries.findIndex(([key])=>key===id);
+        if(index<0 || state(id,index,entries[index][1]).disabled) return;
+        if(mode !== 'free') {
+          const weak=Object.values(window.getProgressData?.().reviewQueue||{}).find(x=>x.level===level&&x.lessonId===id&&x.active!==false&&x.mistakes>0);
+          if(weak) { window.openCourseLesson?.(level,id,{reviewTag:weak.tag}); return; }
+        }
+        window.openCourseLesson?.(level,id);
+      }));
+      document.getElementById('courseRouteBack').onclick = () => document.dispatchEvent(new CustomEvent('esprofe:a1Back',{detail:{mode}}));
+    } catch (error) {
+      if (version !== viewVersion) return;
+      console.error(error);
+      root.innerHTML = `<div class="a1-route"><p>${esc((text[language()]||text.ru).error)}</p></div>`;
+    }
+  }
+  function register(level) {
+    if (!window.EsProfeCourseCatalogs?.[level]) throw new Error(`Catalog not registered: ${level}`);
+    if (routes[level]) throw new Error(`Route already registered: ${level}`);
+    routes[level] = options => open(level, options);
+  }
+  window.EsProfeCourseRoutes = routes;
+  window.EsProfeCourseRoute = { register };
+})();
