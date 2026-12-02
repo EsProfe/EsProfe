@@ -510,6 +510,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-12-bilbao.webp",
+      "alt": {
+        "ru": "Museo Guggenheim, Bilbao",
+        "uk": "Museo Guggenheim, Bilbao",
+        "en": "Museo Guggenheim, Bilbao",
+        "es": "Museo Guggenheim, Bilbao"
+      },
+      "caption": {
+        "ru": "BILBAO",
+        "uk": "BILBAO",
+        "en": "BILBAO",
+        "es": "BILBAO"
+      }
+    }
   }
 }

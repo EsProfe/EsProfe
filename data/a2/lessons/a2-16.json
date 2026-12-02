@@ -510,6 +510,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-16-salamanca.webp",
+      "alt": {
+        "ru": "Plaza Mayor, Salamanca",
+        "uk": "Plaza Mayor, Salamanca",
+        "en": "Plaza Mayor, Salamanca",
+        "es": "Plaza Mayor, Salamanca"
+      },
+      "caption": {
+        "ru": "SALAMANCA",
+        "uk": "SALAMANCA",
+        "en": "SALAMANCA",
+        "es": "SALAMANCA"
+      }
+    }
   }
 }

@@ -541,6 +541,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-21-segovia.webp",
+      "alt": {
+        "ru": "Acueducto de Segovia",
+        "uk": "Acueducto de Segovia",
+        "en": "Acueducto de Segovia",
+        "es": "Acueducto de Segovia"
+      },
+      "caption": {
+        "ru": "SEGOVIA",
+        "uk": "SEGOVIA",
+        "en": "SEGOVIA",
+        "es": "SEGOVIA"
+      }
+    }
   }
 }

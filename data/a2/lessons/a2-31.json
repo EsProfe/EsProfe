@@ -746,6 +746,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-15-toledo.webp",
+      "alt": {
+        "ru": "Toledo y río Tajo",
+        "uk": "Toledo y río Tajo",
+        "en": "Toledo y río Tajo",
+        "es": "Toledo y río Tajo"
+      },
+      "caption": {
+        "ru": "TOLEDO",
+        "uk": "TOLEDO",
+        "en": "TOLEDO",
+        "es": "TOLEDO"
+      }
+    }
   }
 }

@@ -640,6 +640,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-06-sevilla.webp",
+      "alt": {
+        "ru": "Catedral y Giralda, Sevilla",
+        "uk": "Catedral y Giralda, Sevilla",
+        "en": "Catedral y Giralda, Sevilla",
+        "es": "Catedral y Giralda, Sevilla"
+      },
+      "caption": {
+        "ru": "SEVILLA",
+        "uk": "SEVILLA",
+        "en": "SEVILLA",
+        "es": "SEVILLA"
+      }
+    }
   }
 }

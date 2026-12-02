@@ -25,6 +25,16 @@ const listeningStart = app.indexOf('const listeningIntro=');
 const listeningEnd = app.indexOf('const listeningLabels=', listeningStart);
 if (listeningStart < 0 || listeningEnd < 0) throw new Error('A2 listening sources not found');
 vm.runInContext(app.slice(listeningStart, listeningEnd) + '\nglobalThis.listeningSources = listeningIntro;', ctx, { timeout: 5000 });
+const artStart = app.indexOf("$('city-name').textContent=");
+const artEnd = app.indexOf("$('level-label').textContent=", artStart);
+if (artStart < 0 || artEnd < 0) throw new Error('A2 lesson illustration sources not found');
+const artSource = app.slice(artStart, artEnd);
+function extractArt(number) {
+ const artContext = {lessonNumber:number, secondLesson:number===2, extraLesson:number>=3, nodes:{'city-name':{},'lesson-art':{}}};
+ artContext.$ = id => artContext.nodes[id];
+ vm.runInNewContext(artSource, artContext, { timeout:5000 });
+ return {city:artContext.nodes['city-name'].textContent, src:artContext.nodes['lesson-art'].src, alt:artContext.nodes['lesson-art'].alt};
+}
 const first = ctx.lessonOneSource;
 first.firstQuestions.push(...inlineArray('firstQuestions.push(...['));
 ctx.window.A2_LESSON_2.questions.push(...inlineArray('if(secondLesson) questions.push(...['));
@@ -34,7 +44,7 @@ for (let display = 1; display <= 34; display++) {
   const lesson = source === 1 ? { i18n: first.copy, questions: first.firstQuestions } : ctx.window[`A2_LESSON_${source}`];
   if (!lesson) throw new Error(`Missing lesson ${source}`);
   const extra = ctx.window.A2_EXTRA_QUESTIONS[source] || [];
-  lessons.push({ displayNumber: display, sourceNumber: source, lesson, additionalQuestions: extra, listening: ctx.listeningSources[source] || null });
+  lessons.push({ displayNumber: display, sourceNumber: source, lesson, additionalQuestions: extra, listening: ctx.listeningSources[source] || null, illustration: extractArt(source) });
 }
 const result = { version: 1, level: 'A2', lessons };
 fs.mkdirSync(path.dirname(destination), { recursive: true });

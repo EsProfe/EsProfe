@@ -426,6 +426,21 @@
         "answer": "La mochila es mía."
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-34-cuenca.webp",
+      "alt": {
+        "ru": "Casas Colgadas, Cuenca",
+        "uk": "Casas Colgadas, Cuenca",
+        "en": "Casas Colgadas, Cuenca",
+        "es": "Casas Colgadas, Cuenca"
+      },
+      "caption": {
+        "ru": "CUENCA",
+        "uk": "CUENCA",
+        "en": "CUENCA",
+        "es": "CUENCA"
+      }
+    }
   }
 }

@@ -480,6 +480,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-26-alicante.webp",
+      "alt": {
+        "ru": "Alicante y castillo de Santa Bárbara",
+        "uk": "Alicante y castillo de Santa Bárbara",
+        "en": "Alicante y castillo de Santa Bárbara",
+        "es": "Alicante y castillo de Santa Bárbara"
+      },
+      "caption": {
+        "ru": "ALICANTE",
+        "uk": "ALICANTE",
+        "en": "ALICANTE",
+        "es": "ALICANTE"
+      }
+    }
   }
 }

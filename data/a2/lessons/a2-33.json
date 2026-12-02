@@ -752,6 +752,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-07-granada.webp",
+      "alt": {
+        "ru": "Alhambra de Granada",
+        "uk": "Alhambra de Granada",
+        "en": "Alhambra de Granada",
+        "es": "Alhambra de Granada"
+      },
+      "caption": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      }
+    }
   }
 }

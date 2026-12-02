@@ -511,6 +511,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-19-cadiz.webp",
+      "alt": {
+        "ru": "Catedral de Cádiz",
+        "uk": "Catedral de Cádiz",
+        "en": "Catedral de Cádiz",
+        "es": "Catedral de Cádiz"
+      },
+      "caption": {
+        "ru": "CADIZ",
+        "uk": "CADIZ",
+        "en": "CADIZ",
+        "es": "CADIZ"
+      }
+    }
   }
 }

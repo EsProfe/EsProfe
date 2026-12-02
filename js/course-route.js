@@ -49,7 +49,7 @@
         }
         window.openCourseLesson?.(level,id);
       }));
-      document.getElementById('courseRouteBack').onclick = () => document.dispatchEvent(new CustomEvent('esprofe:a1Back',{detail:{mode}}));
+      document.getElementById('courseRouteBack').onclick = () => document.dispatchEvent(new CustomEvent('esprofe:courseBack',{detail:{mode,level}}));
     } catch (error) {
       if (version !== viewVersion) return;
       console.error(error);

@@ -642,6 +642,21 @@
           "I have visited Madrid this month."
         ]
       }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-04-madrid.webp",
+      "alt": {
+        "ru": "Palacio Real, Madrid",
+        "uk": "Palacio Real, Madrid",
+        "en": "Palacio Real, Madrid",
+        "es": "Palacio Real, Madrid"
+      },
+      "caption": {
+        "ru": "MADRID",
+        "uk": "MADRID",
+        "en": "MADRID",
+        "es": "MADRID"
+      }
     }
   }
 }

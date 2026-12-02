@@ -465,6 +465,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-27-elche.webp",
+      "alt": {
+        "ru": "Elche y Basílica de Santa María",
+        "uk": "Elche y Basílica de Santa María",
+        "en": "Elche y Basílica de Santa María",
+        "es": "Elche y Basílica de Santa María"
+      },
+      "caption": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      }
+    }
   }
 }

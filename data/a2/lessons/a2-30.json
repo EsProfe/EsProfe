@@ -433,6 +433,21 @@
         "answer": "¿A qué hora quedamos?"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-19-cadiz.webp",
+      "alt": {
+        "ru": "Catedral de Cádiz",
+        "uk": "Catedral de Cádiz",
+        "en": "Catedral de Cádiz",
+        "es": "Catedral de Cádiz"
+      },
+      "caption": {
+        "ru": "CÁDIZ",
+        "uk": "CÁDIZ",
+        "en": "CÁDIZ",
+        "es": "CÁDIZ"
+      }
+    }
   }
 }

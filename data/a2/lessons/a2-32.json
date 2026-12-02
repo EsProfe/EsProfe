@@ -753,6 +753,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-05-sevilla.webp",
+      "alt": {
+        "ru": "Plaza de España, Sevilla",
+        "uk": "Plaza de España, Sevilla",
+        "en": "Plaza de España, Sevilla",
+        "es": "Plaza de España, Sevilla"
+      },
+      "caption": {
+        "ru": "SEVILLA",
+        "uk": "SEVILLA",
+        "en": "SEVILLA",
+        "es": "SEVILLA"
+      }
+    }
   }
 }

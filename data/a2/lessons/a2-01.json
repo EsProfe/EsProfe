@@ -1078,6 +1078,21 @@
           "Have you seen the sea?"
         ]
       }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-01-valencia.webp",
+      "alt": {
+        "ru": "Ciudad de las Artes y las Ciencias, Valencia",
+        "uk": "Ciudad de las Artes y las Ciencias, Valencia",
+        "en": "Ciudad de las Artes y las Ciencias, Valencia",
+        "es": "Ciudad de las Artes y las Ciencias, Valencia"
+      },
+      "caption": {
+        "ru": "VALENCIA",
+        "uk": "VALENCIA",
+        "en": "VALENCIA",
+        "es": "VALENCIA"
+      }
     }
   }
 }

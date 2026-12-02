@@ -548,6 +548,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-22-leon.webp",
+      "alt": {
+        "ru": "Catedral de León",
+        "uk": "Catedral de León",
+        "en": "Catedral de León",
+        "es": "Catedral de León"
+      },
+      "caption": {
+        "ru": "LEÓN",
+        "uk": "LEÓN",
+        "en": "LEÓN",
+        "es": "LEÓN"
+      }
+    }
   }
 }

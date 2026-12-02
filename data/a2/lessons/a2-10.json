@@ -510,6 +510,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-10-malaga.webp",
+      "alt": {
+        "ru": "Puerto de Málaga",
+        "uk": "Puerto de Málaga",
+        "en": "Puerto de Málaga",
+        "es": "Puerto de Málaga"
+      },
+      "caption": {
+        "ru": "MÁLAGA",
+        "uk": "MÁLAGA",
+        "en": "MÁLAGA",
+        "es": "MÁLAGA"
+      }
+    }
   }
 }

@@ -449,6 +449,21 @@
         "answer": "¿Puedo pagar con tarjeta?"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-16-salamanca.webp",
+      "alt": {
+        "ru": "Plaza Mayor de Salamanca",
+        "uk": "Plaza Mayor de Salamanca",
+        "en": "Plaza Mayor de Salamanca",
+        "es": "Plaza Mayor de Salamanca"
+      },
+      "caption": {
+        "ru": "SALAMANCA",
+        "uk": "SALAMANCA",
+        "en": "SALAMANCA",
+        "es": "SALAMANCA"
+      }
+    }
   }
 }

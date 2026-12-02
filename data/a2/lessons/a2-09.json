@@ -513,6 +513,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-09-malaga.webp",
+      "alt": {
+        "ru": "Alcazaba, Málaga",
+        "uk": "Alcazaba, Málaga",
+        "en": "Alcazaba, Málaga",
+        "es": "Alcazaba, Málaga"
+      },
+      "caption": {
+        "ru": "MÁLAGA",
+        "uk": "MÁLAGA",
+        "en": "MÁLAGA",
+        "es": "MÁLAGA"
+      }
+    }
   }
 }

@@ -761,6 +761,21 @@
           "I have returned the book."
         ]
       }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-02-valencia.webp",
+      "alt": {
+        "ru": "Mercado Central, Valencia",
+        "uk": "Mercado Central, Valencia",
+        "en": "Mercado Central, Valencia",
+        "es": "Mercado Central, Valencia"
+      },
+      "caption": {
+        "ru": "VALENCIA",
+        "uk": "VALENCIA",
+        "en": "VALENCIA",
+        "es": "VALENCIA"
+      }
     }
   }
 }

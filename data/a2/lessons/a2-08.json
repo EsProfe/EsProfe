@@ -514,6 +514,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-08-cordoba.webp",
+      "alt": {
+        "ru": "Puente romano, Córdoba",
+        "uk": "Puente romano, Córdoba",
+        "en": "Puente romano, Córdoba",
+        "es": "Puente romano, Córdoba"
+      },
+      "caption": {
+        "ru": "CÓRDOBA",
+        "uk": "CÓRDOBA",
+        "en": "CÓRDOBA",
+        "es": "CÓRDOBA"
+      }
+    }
   }
 }

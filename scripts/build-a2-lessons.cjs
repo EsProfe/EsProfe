@@ -58,7 +58,8 @@ for (const item of source.lessons) {
  const originalExamples = lesson.examples || (item.listening?.words || []).map(word => ({word}));
  const exampleNotes = lesson.exampleNotes || item.listening?.notes;
  const examples = originalExamples.map((value,index) => ({...value, translations:exampleNotes ? Object.fromEntries(languages.map(lang=>[lang,exampleNotes[lang]?.[index]||''])) : undefined}));
- const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening:item.listening};
+ const illustration = item.illustration?.src ? {src:`a2/${item.illustration.src}`,alt:Object.fromEntries(languages.map(lang=>[lang,item.illustration.alt || item.illustration.city || ''])),caption:Object.fromEntries(languages.map(lang=>[lang,item.illustration.city || '']))} : undefined;
+ const entry = {level:'A2',moduleId:'a2-course',nextLessonId,ruleTags,i18n,examples,questionBank,listening:item.listening,illustration};
  fs.writeFileSync(path.join(output,'lessons',id+'.json'),JSON.stringify({[id]:entry},null,2)+'\n');
  catalog.lessons[id] = {file:`data/a2/lessons/${id}.json`,status:'planned',icon:'📘',...Object.fromEntries(languages.map(lang=>[lang,[i18n[lang].title,i18n[lang].goal||'']]))};
 }

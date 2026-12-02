@@ -678,6 +678,21 @@
           "Have you ever visited Madrid?"
         ]
       }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-03-madrid.webp",
+      "alt": {
+        "ru": "Plaza Mayor, Madrid",
+        "uk": "Plaza Mayor, Madrid",
+        "en": "Plaza Mayor, Madrid",
+        "es": "Plaza Mayor, Madrid"
+      },
+      "caption": {
+        "ru": "MADRID",
+        "uk": "MADRID",
+        "en": "MADRID",
+        "es": "MADRID"
+      }
     }
   }
 }

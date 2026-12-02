@@ -612,6 +612,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-17-santander.webp",
+      "alt": {
+        "ru": "Palacio de la Magdalena, Santander",
+        "uk": "Palacio de la Magdalena, Santander",
+        "en": "Palacio de la Magdalena, Santander",
+        "es": "Palacio de la Magdalena, Santander"
+      },
+      "caption": {
+        "ru": "SANTANDER",
+        "uk": "SANTANDER",
+        "en": "SANTANDER",
+        "es": "SANTANDER"
+      }
+    }
   }
 }

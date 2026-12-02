@@ -510,6 +510,21 @@
         "tag": "topic"
       }
     ],
-    "listening": null
+    "listening": null,
+    "illustration": {
+      "src": "a2/assets/a2-11-zaragoza.webp",
+      "alt": {
+        "ru": "Basílica del Pilar, Zaragoza",
+        "uk": "Basílica del Pilar, Zaragoza",
+        "en": "Basílica del Pilar, Zaragoza",
+        "es": "Basílica del Pilar, Zaragoza"
+      },
+      "caption": {
+        "ru": "ZARAGOZA",
+        "uk": "ZARAGOZA",
+        "en": "ZARAGOZA",
+        "es": "ZARAGOZA"
+      }
+    }
   }
 }
