@@ -2066,3 +2066,13 @@
 .a1-lesson-illustration img{display:block;width:100%;aspect-ratio:16/5;object-fit:cover;object-position:center;}
 .a1-lesson-illustration figcaption{padding:9px 13px;color:#315579;font-size:.88rem;line-height:1.35;background:linear-gradient(90deg,#f8fcff,#fffaf0)}
 @media (max-width:640px){.a1-lesson-illustration{margin:10px 0 12px;border-radius:14px}.a1-lesson-illustration img{aspect-ratio:16/6}.a1-lesson-illustration figcaption{padding:8px 11px;font-size:.82rem}}
+
+/* Each expression keeps its illustration and translation together. */
+.a1-tener-pictures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(100%,980px);margin:16px auto 20px}
+.a1-tener-pictures figure{margin:0;min-width:0;overflow:hidden;border:1px solid #c9dcf6;border-radius:12px;background:#fff}
+.a1-tener-picture{position:relative;overflow:hidden;width:100%;aspect-ratio:512 / 415}
+.a1-tener-picture img{position:absolute;max-width:none;width:300%;height:auto;top:-32.5%;left:0}
+.a1-tener-picture-1 img,.a1-tener-picture-4 img{left:-100%}.a1-tener-picture-2 img,.a1-tener-picture-5 img{left:-200%}
+.a1-tener-picture-3 img,.a1-tener-picture-4 img,.a1-tener-picture-5 img{top:-134%}
+.a1-tener-pictures figcaption{padding:7px 5px 9px;color:#334d66;font-size:.95rem;font-weight:650;line-height:1.25;text-align:center}
+@media(max-width:620px){.a1-tener-pictures{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.a1-tener-pictures figcaption{font-size:.875rem}}
