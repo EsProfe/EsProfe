@@ -295,3 +295,5 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson:has(.a2-source-explanation) .a1-result-actions{margin-top:8px;gap:8px;align-items:center}
 .a1-lesson:has(.a2-source-explanation) .a1-result-actions button{padding:8px 14px;min-height:40px}
 @media (max-width:640px){.a1-lesson:has(.a2-source-explanation) .a1-lesson-illustration img{height:70px}.a1-lesson:has(.a2-source-explanation) .a1-stepper{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.a1-lesson:has(.a2-source-explanation)>h2.a1-kicker{font-size:14px;line-height:1.25;margin:3px 0 5px}
