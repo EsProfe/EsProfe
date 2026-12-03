@@ -8,3 +8,5 @@
 
 /* A1 route: consistent, font-independent lesson thumbnails. */
 .course-card-badge{display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#e6f4f8,#d4eaf3);color:#176080;border:1px solid #c8e4ed}.course-card-city{width:76%;height:76%}.course-card-label{font-size:clamp(.78rem,1.1vw,1.05rem);font-weight:850;letter-spacing:.025em;text-align:center;line-height:1.1;overflow-wrap:anywhere;padding:3px}@media(max-width:560px){.course-card-label{font-size:.76rem}}
+
+.course-image-credits{margin:18px 0;color:#526174;font-size:.82rem}.course-image-credits summary{cursor:pointer;color:#175c84;font-weight:650}.course-image-credits ul{padding-left:1.3rem}.course-image-credits li{margin:.35rem 0}.course-city-picture img{background:#e7f4f7}
