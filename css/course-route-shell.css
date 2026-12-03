@@ -357,3 +357,11 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 @media (min-width:851px){.a1-lesson .a2-source-explanation .content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;align-items:start}.a1-lesson .a2-source-explanation .content>h2,.a1-lesson .a2-source-explanation .content>p{grid-column:1/-1}}
 /* Reset older primary-button margins that shifted Next below Back. */
 .a1-lesson .a1-result-actions button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{margin:0}
+
+/* Keep lesson tasks compact without clipping their contents. */
+.a1-lesson:has(#courseListen)>h2.a1-kicker{font-size:14px;line-height:1.25;margin:3px 0}
+.a1-lesson:has(#courseListen) .a1-listening-count{margin:3px 0;font-size:13px}
+.a1-lesson:has(#courseListen) #courseListen,.a1-lesson:has(#courseListen) #courseRead,.a1-lesson:has(#courseListen) #courseListenNext{min-height:40px;padding:7px 12px;font-size:13px;margin:4px 4px 4px 0}
+.a1-lesson:has(#courseListen) .a1-options{gap:6px;margin:6px 0}
+.a1-lesson:has(#courseListen) .a1-options button{min-height:40px;padding:8px 12px;font-size:14px;line-height:1.25}
+@media(min-width:851px){.a1-lesson:has(#courseListen) .a1-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
