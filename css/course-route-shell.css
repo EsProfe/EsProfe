@@ -349,3 +349,9 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .course-current-city:has(.course-city-thumb){display:inline-flex;align-items:center;gap:7px;padding:3px 8px 3px 3px}
 .course-city-thumb{width:50px;height:40px;object-fit:cover;border-radius:7px;display:block}
 @media(max-width:640px){.course-city-thumb{width:40px;height:34px}}
+
+/* Shared lesson controls: aligned text and consistent hit areas. */
+.a1-lesson .a1-lesson-navigation,.a1-lesson .a1-result-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.a1-lesson .a1-lesson-navigation button,.a1-lesson .a1-stepper button,.a1-lesson .a1-result-actions button,.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{box-sizing:border-box;min-height:40px;padding:6px 12px;font-size:13px;line-height:1.2;vertical-align:middle}
+.a1-lesson .a1-result-actions>span{display:inline-flex;align-items:center;justify-content:center;min-height:40px;line-height:1.2}
+@media (min-width:851px){.a1-lesson .a2-source-explanation .content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;align-items:start}.a1-lesson .a2-source-explanation .content>h2,.a1-lesson .a2-source-explanation .content>p{grid-column:1/-1}}
