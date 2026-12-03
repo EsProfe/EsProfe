@@ -322,3 +322,9 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 /* Compact explanations and their controls without clipping long content. */
 .a1-lesson .a2-source-explanation,.a1-lesson .a2-source-explanation p,.a1-lesson .a2-source-explanation li,.a1-lesson .a2-source-explanation td,.a1-lesson .a2-source-explanation th{font-size:.8rem;line-height:1.24}
 .a1-lesson:has(.a2-source-explanation) .a1-result-actions button,.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button{font-size:13px}
+
+/* Compact lesson controls, retaining comfortable tap targets. */
+.legacy-workspace:has(.a1-lesson) .platform-back-home{font-size:13px;padding:7px 11px;min-height:36px}
+.legacy-workspace:has(.a1-lesson) .session-profile-nudge button{font-size:13px;padding:6px 9px;min-height:36px}
+.a1-lesson .a1-lesson-navigation button,.a1-lesson .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{font-size:13px;line-height:1.2;padding:6px 9px;min-height:36px}
+@media (max-width:640px){.a1-lesson .a1-lesson-navigation button,.a1-lesson .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{min-height:40px}}
