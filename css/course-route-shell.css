@@ -334,3 +334,13 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson:has(.a2-source-explanation) .a1-stepper button,
 .a1-lesson:has(.a2-source-explanation) .a1-result-actions button{font-size:12px;line-height:1.15;padding:6px 9px;min-height:36px}
 @media (max-width:640px){.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{min-height:40px}}
+
+/* Use horizontal space for A2 rules on short desktop screens. */
+@media (min-width:851px) and (max-height:850px){
+ .legacy-workspace:has(.a2-source-explanation) .a1-lesson-illustration img{height:65px}
+ .legacy-workspace:has(.a2-source-explanation) .a1-lesson-illustration{margin:3px 0 5px}
+ .a1-lesson .a2-source-explanation .content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;align-items:start}
+ .a1-lesson .a2-source-explanation .content>h2,.a1-lesson .a2-source-explanation .content>p{grid-column:1 / -1}
+ .a1-lesson .a2-source-explanation .content>.rule{margin:3px 0}
+ .a1-lesson .a2-source-explanation .ir-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+}
