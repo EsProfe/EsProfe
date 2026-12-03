@@ -299,6 +299,6 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson:has(.a2-source-explanation)>h2.a1-kicker{font-size:14px;line-height:1.25;margin:3px 0 5px}
 
 /* A2 explanation text: slightly smaller while preserving browser text scaling. */
-.a1-lesson .a2-source-explanation{font-size:.9rem;line-height:1.3}
-.a1-lesson .a2-source-explanation p,.a1-lesson .a2-source-explanation li,.a1-lesson .a2-source-explanation td,.a1-lesson .a2-source-explanation th{font-size:.9rem;line-height:1.3}
+.a1-lesson .a2-source-explanation{font-size:.825rem;line-height:1.25}
+.a1-lesson .a2-source-explanation p,.a1-lesson .a2-source-explanation li,.a1-lesson .a2-source-explanation td,.a1-lesson .a2-source-explanation th{font-size:.825rem;line-height:1.25}
 .a1-lesson .a2-source-explanation h2,.a1-lesson .a2-source-explanation h3{font-size:1rem;line-height:1.25;margin:5px 0}
