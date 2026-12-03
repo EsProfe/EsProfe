@@ -274,3 +274,24 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .platform-back-home{background:#0d6efd;color:#fff;border:0;border-radius:10px;padding:13px 22px;min-height:44px;font-size:16px;line-height:1.2}
 .platform-back-home:hover{background:#0953c7;color:#fff}
 .platform-back-home:focus-visible{outline:3px solid #90baff;outline-offset:2px}
+
+/* Compact lesson layout: retain readable text and natural page scrolling for long content. */
+.legacy-workspace:has(.a2-source-explanation) .platform-back-home{padding:8px 14px;min-height:36px;font-size:14px;margin-bottom:5px}
+.legacy-workspace:has(.a2-source-explanation) .session-progress{padding:6px 10px;margin-bottom:5px;gap:8px}
+.legacy-workspace:has(.a2-source-explanation) .session-progress-visual{font-size:22px}
+.legacy-workspace:has(.a2-source-explanation) .session-progress-bar{margin:3px 0}
+.legacy-workspace:has(.a2-source-explanation) .session-profile-nudge{margin-top:3px;padding-top:3px}
+.legacy-workspace:has(.a2-source-explanation) .session-profile-nudge button{padding:6px 10px;font-size:13px}
+.a1-lesson:has(.a2-source-explanation){margin-top:4px}
+.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation,.a1-lesson:has(.a2-source-explanation) .a1-stepper{margin-bottom:5px}
+.a1-lesson:has(.a2-source-explanation) .a1-kicker{font-size:12px}
+.a1-lesson:has(.a2-source-explanation)>h2{font-size:clamp(20px,1.8vw,25px);margin:3px 0}
+.a1-lesson:has(.a2-source-explanation) .a1-goal{padding:6px 10px;margin:4px 0}
+.a1-lesson:has(.a2-source-explanation) .a1-lesson-illustration{margin:4px 0 8px}
+.a1-lesson:has(.a2-source-explanation) .a1-lesson-illustration img{height:clamp(75px,13vh,125px);aspect-ratio:auto;object-fit:cover}
+.a1-lesson:has(.a2-source-explanation) .a1-lesson-illustration figcaption{padding:3px 10px;font-size:13px}
+.a1-lesson:has(.a2-source-explanation) .a2-source-explanation{line-height:1.32}
+.a1-lesson:has(.a2-source-explanation) .a2-source-explanation .rule{padding:8px 10px;margin:5px 0}
+.a1-lesson:has(.a2-source-explanation) .a1-result-actions{margin-top:8px;gap:8px;align-items:center}
+.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{padding:8px 14px;min-height:40px}
+@media (max-width:640px){.a1-lesson:has(.a2-source-explanation) .a1-lesson-illustration img{height:70px}.a1-lesson:has(.a2-source-explanation) .a1-stepper{grid-template-columns:repeat(4,minmax(0,1fr))}}
