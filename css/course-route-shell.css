@@ -269,3 +269,8 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 
 .home-question-trainer{margin:10px 0}.home-question-link{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #c9e1ef;border-radius:12px;background:#eaf5fa;color:#125a7b;font-weight:700;text-decoration:none}.home-question-link:focus-visible{outline:3px solid #1b6ff0;outline-offset:2px}
 @media(max-width:850px){.platform-nav>a[data-question-trainer]{grid-column:span 2;font-size:13px;gap:5px;color:#125a7b;background:#eaf5fa}.platform-nav>a[data-question-trainer] span:last-child{display:inline;font-size:13px;line-height:1.2}}
+
+/* Primary navigation uses the same blue button as the course back action. */
+.platform-back-home{background:#0d6efd;color:#fff;border:0;border-radius:10px;padding:13px 22px;min-height:44px;font-size:16px;line-height:1.2}
+.platform-back-home:hover{background:#0953c7;color:#fff}
+.platform-back-home:focus-visible{outline:3px solid #90baff;outline-offset:2px}
