@@ -344,3 +344,8 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
  .a1-lesson .a2-source-explanation .content>.rule{margin:3px 0}
  .a1-lesson .a2-source-explanation .ir-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
 }
+
+/* City photo accompanies navigation on every A2 stage. */
+.course-current-city:has(.course-city-thumb){display:inline-flex;align-items:center;gap:7px;padding:3px 8px 3px 3px}
+.course-city-thumb{width:50px;height:40px;object-fit:cover;border-radius:7px;display:block}
+@media(max-width:640px){.course-city-thumb{width:40px;height:34px}}
