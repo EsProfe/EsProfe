@@ -328,3 +328,9 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .legacy-workspace:has(.a1-lesson) .session-profile-nudge button{font-size:13px;padding:6px 9px;min-height:36px}
 .a1-lesson .a1-lesson-navigation button,.a1-lesson .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{font-size:13px;line-height:1.2;padding:6px 9px;min-height:36px}
 @media (max-width:640px){.a1-lesson .a1-lesson-navigation button,.a1-lesson .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{min-height:40px}}
+
+/* Match the explanation-specific selector so compact controls take effect. */
+.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,
+.a1-lesson:has(.a2-source-explanation) .a1-stepper button,
+.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{font-size:12px;line-height:1.15;padding:6px 9px;min-height:36px}
+@media (max-width:640px){.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-result-actions button{min-height:40px}}
