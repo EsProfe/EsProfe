@@ -318,3 +318,7 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .session-toolbar .session-profile-nudge{grid-column:2;grid-row:1 / span 3;border:0;margin:0;padding:0}
 .session-toolbar .session-profile-nudge button{font-size:12px;min-height:36px;padding:6px 10px}
 @media(max-width:640px){.session-toolbar{gap:6px}.session-toolbar .platform-back-home{min-height:36px;padding:7px 10px;font-size:14px}.session-toolbar .session-progress{flex-basis:220px}.session-toolbar .session-progress-body{display:block}.session-toolbar .session-profile-nudge{margin-top:4px}.session-toolbar .session-profile-nudge button{width:auto}}
+
+/* Compact explanations and their controls without clipping long content. */
+.a1-lesson .a2-source-explanation,.a1-lesson .a2-source-explanation p,.a1-lesson .a2-source-explanation li,.a1-lesson .a2-source-explanation td,.a1-lesson .a2-source-explanation th{font-size:.8rem;line-height:1.24}
+.a1-lesson:has(.a2-source-explanation) .a1-result-actions button,.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button{font-size:13px}
