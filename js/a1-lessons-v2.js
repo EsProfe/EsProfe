@@ -1274,6 +1274,47 @@
   document.addEventListener("esprofe:languageChanged", () => {
     if (lesson && currentView && document.querySelector(".a1-lesson")) currentView();
   });
+  // Search opens lessons in free mode; it never completes a stage or records an attempt.
+  window.EsProfeShowSearchMatch = ({ query, hit, highlighted }) => {
+    if (!lesson || !query || !hit || typeof highlighted !== "function") return false;
+    const fold = value => String(value || "").toLocaleLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+    const needle = fold(query).trim();
+    const examples = lesson.examples || [];
+    const exampleFound = hit.section === "examples" && examples.some(example =>
+      fold(example.word).includes(needle) || fold(example.translations?.[lang()] || example.translations?.ru).includes(needle));
+    if (exampleFound) renderExamples();
+    if (hit.section === "explanation" || exampleFound) {
+      const pages = lesson.explanationPages?.[lang()] || lesson.explanationPages?.ru;
+      if (hit.section === "explanation" && Array.isArray(pages) && pages.length) {
+        const pageText = html => { const template=document.createElement("template"); template.innerHTML=html; return fold(template.content.textContent); };
+        let index = pages.findIndex(page => pageText(page).includes(fold(hit.text)));
+        if (index < 0) index = pages.findIndex(page => pageText(page).includes(needle));
+        if (index >= 0 && index !== explanationPageIndex) { explanationPageIndex=index; renderExplanation(); }
+      }
+      const container = root()?.querySelector(".a1-lesson");
+      if (container && needle) {
+        const walker = document.createTreeWalker(container, 4), nodes=[];
+        while (walker.nextNode()) {
+          const node=walker.currentNode, parent=node.parentElement;
+          if (parent && !parent.closest("select, option, script, style, svg, mark") && (!parent.closest("button") || (exampleFound && parent.closest("button.a1-example"))) && fold(node.nodeValue).includes(needle)) nodes.push(node);
+        }
+        let first = null;
+        for (const node of nodes) {
+          const wrapper=document.createElement("span"); wrapper.innerHTML=highlighted(node.nodeValue, query);
+          const fragment=document.createDocumentFragment();
+          while (wrapper.firstChild) { const child=wrapper.firstChild; if (!first && child.nodeName === "MARK") first=child; fragment.appendChild(child); }
+          node.replaceWith(fragment);
+        }
+        if (first) { first.scrollIntoView({block:"center",behavior:"smooth"}); return true; }
+      }
+    }
+    const container=root()?.querySelector(".a1-lesson"); if (!container) return false;
+    const labels={ru:"Найденный фрагмент",uk:"Знайдений фрагмент",en:"Matching passage",es:"Fragmento encontrado"};
+    const notes={ru:"Фрагмент может находиться в примерах, упражнении или другом языке урока.",uk:"Фрагмент може бути у прикладах, вправі або іншій мові уроку.",en:"This passage may appear in an example, exercise, or another lesson language.",es:"Este fragmento puede aparecer en un ejemplo, ejercicio u otro idioma de la lección."};
+    const panel=document.createElement("aside"); panel.className="lesson-search-match"; panel.setAttribute("role","region");
+    panel.innerHTML=`<strong>${esc(labels[lang()] || labels.ru)}</strong><p>${highlighted(hit.text, query)}</p><small>${esc(notes[lang()] || notes.ru)}</small>`;
+    container.prepend(panel); panel.scrollIntoView({block:"center",behavior:"smooth"}); return false;
+  };
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();

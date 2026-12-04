@@ -1,0 +1,8 @@
+/* Search matches remain legible in results and in lesson excerpts. */
+.search-highlight{background:#ffdf72;color:#172033;border-radius:3px;padding:0 1px}
+.site-search-hit{display:block;width:100%;border:0;border-radius:6px;padding:5px 7px;text-align:left;background:transparent;color:inherit;font:inherit;line-height:1.35;cursor:pointer}
+.site-search-hit:hover,.site-search-hit:focus-visible{background:#eaf2ff}
+.lesson-search-match{margin:0 0 10px;padding:10px 12px;border:1px solid #e8c35e;border-radius:10px;background:#fff9e6;color:#172033;font-size:13px;line-height:1.4}
+.lesson-search-match p{margin:5px 0}.lesson-search-match small{color:#536174}
+
+.site-search-first{list-style:none;padding:0 7px;margin:0}

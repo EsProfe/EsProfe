@@ -39,7 +39,7 @@ async function environment() {
   function type(query) { input.value = query; input.handlers.input(); }
   function flush() { const callbacks = [...timers.values()]; timers.clear(); callbacks.forEach(fn => fn()); }
   const result = title => [{ id: 'family', title: Object.fromEntries(['ru','uk','en','es'].map(l => [l, [title + '-' + l, 'description']])) }];
-  return { input, box, label, language, listeners, timers, requests, opened, type, flush, result };
+  return { context:c, input, box, label, language, listeners, timers, requests, opened, type, flush, result };
 }
 
 test('a slow older query never overwrites a newer result', async () => {
@@ -83,4 +83,31 @@ test('a pending curriculum response cannot replace the selected lesson', async (
   c.EsProfeA1Curriculum.cancel(); root.innerHTML = 'selected lesson';
   request.resolve({ ok: true, json: async () => JSON.parse(await source('data/curriculum-a1.json')) });
   await opening; assert.equal(root.innerHTML, 'selected lesson');
+});
+
+test('content search treats ñ and n equally, ignores accents and supports prefixes', async () => {
+  const data = { lessons: [
+    { id: 'one', matches: [{ text: 'niño juega fútbol' }] },
+    { id: 'two', matches: [{ text: 'nino juega futbol' }] }
+  ] };
+  const c = vm.createContext({ fetch: async () => ({ ok: true, json: async () => data }) });
+  c.window = c; vm.runInContext(await source('js/course-catalog.js'), c);
+  assert.deepEqual(Array.from(await c.EsProfeCourseCatalog.searchContent('NIÑ'), x => x.id), ['one','two']);
+  assert.deepEqual(Array.from(await c.EsProfeCourseCatalog.searchContent('nin'), x => x.id), ['one','two']);
+  assert.deepEqual(Array.from(await c.EsProfeCourseCatalog.searchContent('niño'), x => x.id), ['one','two']);
+  assert.deepEqual(Array.from(await c.EsProfeCourseCatalog.searchContent('futbol'), x => x.id), ['one','two']);
+});
+
+test('matching fragments highlight safely and clicking a fragment opens its lesson', async () => {
+  const e = await environment(); let selected;
+  e.context.EsProfeShowSearchMatch = value => { selected = value; };
+  e.input.value = 'cafe'; e.input.handlers.input(); e.flush();
+  const hit = { section:'explanation', text:'El café <bueno>' };
+  const result = e.result('Comida'); result[0].matches = [hit];
+  e.requests[0].resolve(result); await settle();
+  assert.match(e.box.innerHTML, /<mark class="search-highlight">café<\/mark>/);
+  assert.match(e.box.innerHTML, /&lt;bueno&gt;/);
+  e.box.handlers.click({ target: { closest: selector => selector === '[data-search-hit]' ? {dataset:{searchHit:'0'}} : null } });
+  await settle(); assert.deepEqual(e.opened, ['family']);
+  assert.equal(selected.query, 'cafe'); assert.equal(selected.hit.text, 'El café <bueno>');
 });

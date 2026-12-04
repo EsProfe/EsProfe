@@ -67,7 +67,7 @@
   }
 
   function plain(value) {
-    return String(value || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase();
+    return String(value || "").toLocaleLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   }
 
   async function search(query, filters = {}) {
