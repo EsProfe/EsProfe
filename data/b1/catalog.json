@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "level": "B1",
+  "modules": {
+    "b1-course": {
+      "ru": "Курс B1",
+      "uk": "Курс B1",
+      "en": "B1 course",
+      "es": "Curso B1"
+    }
+  },
+  "lessons": {
+    "b1-01": {
+      "file": "data/b1/lessons/b1-01.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ALICANTE",
+      "latitude": 38.3452,
+      "longitude": -0.481,
+      "image": "a2/assets/a2-26-alicante.webp",
+      "ru": [
+        "Проверяем базу A2",
+        "Повторить основные времена, связки и понимание короткого сообщения перед B1."
+      ],
+      "uk": [
+        "Перевіряємо базу A2",
+        "Повторити основні часи, зв’язки та розуміння короткого повідомлення перед B1."
+      ],
+      "en": [
+        "Reviewing the A2 foundations",
+        "Review key tenses, connectors and a short message before B1."
+      ],
+      "es": [
+        "Repasamos las bases de A2",
+        "Repasar los tiempos principales, los conectores y la comprensión de un mensaje breve antes de B1."
+      ]
+    }
+  }
+}
