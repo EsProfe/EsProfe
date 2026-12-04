@@ -402,10 +402,10 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson-intro{display:contents}
 .a1-lesson .a1-lesson-intro .a1-lesson-illustration{float:right;width:clamp(210px,24%,285px);max-width:285px;margin:0 0 10px 14px}
 .a1-lesson-intro-text{display:flow-root}
-.a1-explanation-font-trial>.a1-rule-grid{margin-top:6px;gap:6px}
+.a1-explanation-font-trial>.a1-rule-grid{margin:6px 0 3px;gap:6px}
 .a1-explanation-font-trial>.a1-rule-grid article{min-height:0;padding:7px 10px}
 .a1-explanation-font-trial>.a1-rule-grid p{font-size:13px;line-height:1.35}
-.a1-explanation-font-trial>.a1-main{clear:both}
+.a1-explanation-font-trial>.a1-main{clear:both;margin-top:4px}
 }
 
 /* Typography scale shared by course explanations, exercises and controls. */
