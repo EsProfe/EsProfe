@@ -4,7 +4,7 @@
   const url = () => new URL(window.location.href);
   function read() {
     const u=url(), level=u.searchParams.get('level'), id=u.searchParams.get('lesson');
-    return ['A1','A2'].includes(level) && /^[a-z0-9][a-z0-9-]{0,100}$/.test(id||'') ? {level,id} : null;
+    return ['A1','A2','B1'].includes(level) && /^[a-z0-9][a-z0-9-]{0,100}$/.test(id||'') ? {level,id} : null;
   }
   function write(level,id) {
     const u=url();
@@ -23,7 +23,7 @@
   }
   document.addEventListener('esprofe:lessonOpened',event=>{
     const {level,id}=event.detail||{};
-    if(['A1','A2'].includes(level)&&/^[a-z0-9][a-z0-9-]{0,100}$/.test(id||''))write(level,id);
+    if(['A1','A2','B1'].includes(level)&&/^[a-z0-9][a-z0-9-]{0,100}$/.test(id||''))write(level,id);
   });
   document.addEventListener('click',event=>{
     if(event.target.closest('[data-a1-go-route]'))return clear();
