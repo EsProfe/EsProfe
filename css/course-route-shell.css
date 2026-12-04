@@ -392,7 +392,7 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:12px;align-items:start;margin:5px 0 10px}
 .a1-lesson-intro-text{min-width:0}.a1-lesson-intro-text p{margin:0 0 8px}
 .a1-lesson .a1-lesson-intro .a1-lesson-illustration{width:100%;max-width:320px;margin:0;justify-self:end}
-.a1-lesson .a1-lesson-intro .a1-lesson-illustration img{max-height:150px}
+.a1-lesson .a1-lesson-intro .a1-lesson-illustration img{max-height:130px}
 .a1-lesson-intro:not(:has(.a1-lesson-illustration)){grid-template-columns:1fr}
 @media(min-width:851px){.a1-lesson .a1-stepper button{min-height:34px;padding:4px 8px}}
 @media(max-width:640px){.a1-lesson-intro{grid-template-columns:1fr;gap:6px}.a1-lesson .a1-lesson-intro .a1-lesson-illustration{justify-self:start;max-width:280px}.a1-lesson .a1-lesson-intro .a1-lesson-illustration img{max-height:130px}}
@@ -402,14 +402,14 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson-intro{display:contents}
 .a1-lesson .a1-lesson-intro .a1-lesson-illustration{float:right;width:clamp(210px,24%,285px);max-width:285px;margin:0 0 10px 14px}
 .a1-lesson-intro-text{display:flow-root}
-.a1-explanation-font-trial>.a1-rule-grid{margin-top:8px;gap:8px}
-.a1-explanation-font-trial>.a1-rule-grid article{min-height:0;padding:9px 11px}
+.a1-explanation-font-trial>.a1-rule-grid{margin-top:6px;gap:6px}
+.a1-explanation-font-trial>.a1-rule-grid article{min-height:0;padding:7px 10px}
 .a1-explanation-font-trial>.a1-rule-grid p{font-size:13px;line-height:1.35}
 .a1-explanation-font-trial>.a1-main{clear:both}
 }
 
 /* Typography scale shared by course explanations, exercises and controls. */
-:root{--lesson-title-size:24px;--lesson-section-size:15px;--lesson-text-size:13px;--lesson-control-size:13px;--lesson-control-height:40px}
+:root{--lesson-title-size:22px;--lesson-section-size:14px;--lesson-text-size:12px;--lesson-control-size:13px;--lesson-control-height:40px}
 .a1-lesson{font-family:Arial,Helvetica,sans-serif}
 .a1-lesson:not(:has(.a2-source-explanation))>h2:not(.a1-kicker){font-size:var(--lesson-title-size);line-height:1.2}
 .a1-lesson :is(.a1-rule-grid,.a1-special,.a1-review-card) h3,.a1-lesson .a1-memory>strong,.a1-lesson .a2-source-explanation :is(h2,h3){font-size:var(--lesson-section-size);line-height:1.25}
