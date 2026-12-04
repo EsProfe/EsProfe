@@ -422,3 +422,12 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson:has(.a2-source-explanation)>h2.a1-kicker{font-size:var(--lesson-title-size);line-height:1.2}
 .a1-lesson:has(.a2-source-explanation)>.a1-goal,.a1-lesson:has(#courseListen) .a1-listening-count{font-size:var(--lesson-text-size);line-height:1.4}
 .a1-lesson:has(#courseListen) .a1-options button{font-size:var(--lesson-control-size);min-height:var(--lesson-control-height)}
+
+/* Compact desktop lesson navigation; touch controls retain their larger size. */
+@media (min-width:851px){
+ .a1-lesson.a1-lesson .a1-lesson-navigation button,.a1-lesson.a1-lesson .a1-stepper button,.a1-lesson:has(.a2-source-explanation) .a1-lesson-navigation button,.a1-lesson:has(.a2-source-explanation) .a1-stepper button{min-height:30px;padding:3px 9px;line-height:1.15}
+ .a1-lesson.a1-lesson .a1-lesson-navigation,.a1-lesson.a1-lesson .a1-stepper{margin-bottom:4px}
+ .legacy-workspace:has(.a1-lesson) .platform-back-home{min-height:30px;padding:4px 10px}
+ .legacy-workspace:has(.a1-lesson) .session-toolbar{margin-bottom:4px}
+ .legacy-workspace:has(.a1-lesson) .session-toolbar .session-progress{padding:3px 10px}
+}
