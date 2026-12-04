@@ -407,3 +407,16 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-explanation-font-trial>.a1-rule-grid p{font-size:13px;line-height:1.35}
 .a1-explanation-font-trial>.a1-main{clear:both}
 }
+
+/* Typography scale shared by course explanations, exercises and controls. */
+:root{--lesson-title-size:24px;--lesson-section-size:15px;--lesson-text-size:13px;--lesson-control-size:13px;--lesson-control-height:40px}
+.a1-lesson{font-family:Arial,Helvetica,sans-serif}
+.a1-lesson:not(:has(.a2-source-explanation))>h2:not(.a1-kicker){font-size:var(--lesson-title-size);line-height:1.2}
+.a1-lesson :is(.a1-rule-grid,.a1-special,.a1-review-card) h3,.a1-lesson .a1-memory>strong,.a1-lesson .a2-source-explanation :is(h2,h3){font-size:var(--lesson-section-size);line-height:1.25}
+.a1-lesson .a1-lesson-intro-text>p,.a1-lesson .a1-rule-grid p,.a1-lesson .a1-special :is(p,li),.a1-lesson .a1-review-card p,.a1-lesson .a1-question-card p,.a1-lesson .a2-source-explanation :is(p,li,td,th){font-size:var(--lesson-text-size);line-height:1.4}
+.a1-lesson .a1-question-card h2{font-size:var(--lesson-section-size);line-height:1.3}
+.a1-lesson :is(.a1-lesson-navigation,.a1-stepper,.a1-result-actions,.a1-options) button,.a1-lesson :is(.a1-main,.a1-audio),.a1-lesson:has(#courseListen) :is(#courseListen,#courseRead,#courseListenNext){box-sizing:border-box;font-family:inherit;font-size:var(--lesson-control-size);line-height:1.2;min-height:var(--lesson-control-height);padding:6px 12px}
+@media (min-width:851px){.platform-nav-button{font-size:var(--lesson-control-size)}}
+@media (max-width:640px){.a1-lesson .a1-stepper button{padding:5px 3px}}
+.a1-explanation-font-trial .a1-lesson-intro-text>p,.a1-explanation-font-trial .a1-lesson-intro-text>.a1-goal{font-size:var(--lesson-text-size);line-height:1.4}
+.a1-lesson:has(.a2-source-explanation)>h2.a1-kicker{font-size:var(--lesson-title-size);line-height:1.2}
