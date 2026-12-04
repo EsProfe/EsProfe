@@ -149,7 +149,7 @@ main{padding:0;min-width:0}
 .platform-shell{min-height:calc(100dvh - 86px);grid-template-columns:190px minmax(0,1fr)}
 .platform-sidebar{top:62px;width:190px;height:calc(100dvh - 86px);padding:10px}
 .platform-nav{gap:5px}
-.platform-nav-button{min-height:42px;padding:8px 10px;font-size:13px}
+.platform-nav-button{min-height:42px;padding:8px 10px;font-size:12px}
 .platform-main{padding:12px clamp(10px,1.7vw,22px) 16px}
 footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .platform-back-home{margin-bottom:8px;padding:6px 10px;min-height:32px}
@@ -373,3 +373,11 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-explanation-font-trial .a1-rule-grid h3{font-size:15px}
 .a1-explanation-font-trial .a1-lesson-navigation button,.a1-explanation-font-trial .a1-stepper button{font-size:10px;min-height:40px}
 .a1-explanation-font-trial>.a1-kicker{font-size:11px}
+
+/* Shared compact typography for lesson explanations and embedded learning blocks. */
+.a1-lesson .a1-special h2{font-size:20px;line-height:1.2}
+.a1-lesson .a1-special h3,.a1-lesson .a1-memory>strong{font-size:15px;line-height:1.25}
+.a1-lesson .a1-special p,.a1-lesson .a1-special li{font-size:12px;line-height:1.35}
+.a1-lesson .a1-syllables b{font-size:1.35rem}
+.a1-lesson .a1-pairs b{font-size:1rem}
+.a1-lesson .a1-pairs small{font-size:12px}
