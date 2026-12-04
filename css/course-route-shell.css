@@ -396,3 +396,14 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson-intro:not(:has(.a1-lesson-illustration)){grid-template-columns:1fr}
 @media(min-width:851px){.a1-lesson .a1-stepper button{min-height:34px;padding:4px 8px}}
 @media(max-width:640px){.a1-lesson-intro{grid-template-columns:1fr;gap:6px}.a1-lesson .a1-lesson-intro .a1-lesson-illustration{justify-self:start;max-width:280px}.a1-lesson .a1-lesson-intro .a1-lesson-illustration img{max-height:130px}}
+
+/* Let the first rules use the space alongside the illustration. */
+@media(min-width:851px){
+.a1-lesson-intro{display:contents}
+.a1-lesson .a1-lesson-intro .a1-lesson-illustration{float:right;width:clamp(210px,24%,285px);max-width:285px;margin:0 0 10px 14px}
+.a1-lesson-intro-text{display:flow-root}
+.a1-explanation-font-trial>.a1-rule-grid{margin-top:8px;gap:8px}
+.a1-explanation-font-trial>.a1-rule-grid article{min-height:0;padding:9px 11px}
+.a1-explanation-font-trial>.a1-rule-grid p{font-size:13px;line-height:1.35}
+.a1-explanation-font-trial>.a1-main{clear:both}
+}
