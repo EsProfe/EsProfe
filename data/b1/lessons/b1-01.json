@@ -337,7 +337,35 @@
           "Sí",
           "No",
           "No se sabe"
-        ]
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Да",
+            "Нет",
+            "Неизвестно"
+          ],
+          "uk": [
+            "Так",
+            "Ні",
+            "Невідомо"
+          ],
+          "en": [
+            "Yes",
+            "No",
+            "Not stated"
+          ],
+          "es": [
+            "Yes",
+            "No",
+            "Not stated"
+          ]
+        },
+        "answers": {
+          "ru": "Да",
+          "uk": "Так",
+          "en": "Yes",
+          "es": "Yes"
+        }
       },
       {
         "id": "b1-01-q12",
@@ -353,7 +381,35 @@
           "Mañana",
           "Hoy",
           "Ayer"
-        ]
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Завтра",
+            "Сегодня",
+            "Вчера"
+          ],
+          "uk": [
+            "Завтра",
+            "Сьогодні",
+            "Учора"
+          ],
+          "en": [
+            "Tomorrow",
+            "Today",
+            "Yesterday"
+          ],
+          "es": [
+            "Tomorrow",
+            "Today",
+            "Yesterday"
+          ]
+        },
+        "answers": {
+          "ru": "Завтра",
+          "uk": "Завтра",
+          "en": "Tomorrow",
+          "es": "Tomorrow"
+        }
       },
       {
         "id": "b1-01-q13",
@@ -433,7 +489,35 @@
           "Viajar a Elche",
           "Estudiar en Madrid",
           "Quedarse en casa"
-        ]
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Поехать в Эльче",
+            "Учиться в Мадриде",
+            "Остаться дома"
+          ],
+          "uk": [
+            "Поїхати до Ельче",
+            "Навчатися в Мадриді",
+            "Залишитися вдома"
+          ],
+          "en": [
+            "Travel to Elche",
+            "Study in Madrid",
+            "Stay at home"
+          ],
+          "es": [
+            "Travel to Elche",
+            "Study in Madrid",
+            "Stay at home"
+          ]
+        },
+        "answers": {
+          "ru": "Поехать в Эльче",
+          "uk": "Поїхати до Ельче",
+          "en": "Travel to Elche",
+          "es": "Travel to Elche"
+        }
       },
       {
         "id": "b1-01-q18",
@@ -449,7 +533,35 @@
           "El viernes por la mañana",
           "El jueves por la tarde",
           "El viernes por la tarde"
-        ]
+        ],
+        "optionsByLang": {
+          "ru": [
+            "В пятницу утром",
+            "В четверг днём",
+            "В пятницу днём"
+          ],
+          "uk": [
+            "У п’ятницю вранці",
+            "У четвер після обіду",
+            "У п’ятницю після обіду"
+          ],
+          "en": [
+            "On Friday morning",
+            "On Thursday afternoon",
+            "On Friday afternoon"
+          ],
+          "es": [
+            "On Friday morning",
+            "On Thursday afternoon",
+            "On Friday afternoon"
+          ]
+        },
+        "answers": {
+          "ru": "В пятницу утром",
+          "uk": "У п’ятницю вранці",
+          "en": "On Friday morning",
+          "es": "On Friday morning"
+        }
       },
       {
         "id": "b1-01-q19",
