@@ -69,7 +69,7 @@ function showLesson(id){showWorkspace();setMode("free");hideContent();window.EsP
 function showCourseLesson(id){if(!window.EsProfeStudentAccount?.user){window.EsProfeStudentAccount?.open();return;}showWorkspace();setMode("course");hideContent();setPersonalVisibility(false);window.EsProfeA1Curriculum?.cancel();const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";return window.openA1Lesson?.(id);}
 function showSharedLesson(level,id){
   if(level === "A1") return showLesson(id);
-  if(level !== "A2") return;
+  if(level !== "A2" && level !== "B1") return;
   showWorkspace();setMode("free");hideContent();window.EsProfeA1Curriculum?.cancel();
   const topic=document.querySelector(".topic-menu");if(topic)topic.style.display="none";
   return window.openCourseLesson?.(level,id);
