@@ -431,3 +431,10 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
  .legacy-workspace:has(.a1-lesson) .session-toolbar{margin-bottom:4px}
  .legacy-workspace:has(.a1-lesson) .session-toolbar .session-progress{padding:3px 10px}
 }
+
+/* B1: compact spacing between explanation cards. */
+.b1-compact-explanation > .a1-rule-grid { gap: 6px; margin: 6px 0 3px; }
+.b1-compact-explanation > .a1-rule-grid article { min-height: 0; padding: 7px 10px; }
+.b1-compact-explanation > .a1-rule-grid h3 { margin: 0 0 4px; }
+.b1-compact-explanation > .a1-rule-grid p { margin: 0; }
+.b1-compact-explanation > .a1-main { clear: both; margin-top: 4px; }
