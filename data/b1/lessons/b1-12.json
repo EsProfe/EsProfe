@@ -1,0 +1,639 @@
+{
+  "b1-12": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Прекратить, закончить и сделать снова",
+        "goal": "Различать прекращение, завершение и повторение действия.",
+        "intro": "Обратите внимание на разницу: прекратить не всегда значит закончить.",
+        "rules": [
+          [
+            "Прекратить: dejar de",
+            "Dejo de leer. — Я перестаю читать. Действие прекращается, но книга не обязательно дочитана."
+          ],
+          [
+            "Закончить: terminar de",
+            "Termino de leer. — Я заканчиваю читать. Подчёркивается завершение действия."
+          ],
+          [
+            "Сделать снова: volver a",
+            "Vuelvo a leer. — Я снова читаю. Действие повторяется."
+          ],
+          [
+            "После связки — инфинитив",
+            "dejar de leer; terminar de leer; volver a leer. Изменяется первый глагол."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Припинити, закінчити й зробити знову",
+        "goal": "Розрізняти припинення, завершення та повторення дії.",
+        "intro": "Зверніть увагу на різницю: припинити не завжди означає закінчити.",
+        "rules": [
+          [
+            "Припинити: dejar de",
+            "Dejo de leer. — Я перестаю читати. Дія припиняється, але книжку не обов’язково дочитано."
+          ],
+          [
+            "Закінчити: terminar de",
+            "Termino de leer. — Я закінчую читати. Наголошується завершення дії."
+          ],
+          [
+            "Зробити знову: volver a",
+            "Vuelvo a leer. — Я знову читаю. Дія повторюється."
+          ],
+          [
+            "Після конструкції — інфінітив",
+            "dejar de leer; terminar de leer; volver a leer. Змінюється перше дієслово."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Stop, finish and do something again",
+        "goal": "Distinguish stopping, finishing and doing an action again.",
+        "intro": "Notice the difference: stopping does not always mean finishing.",
+        "rules": [
+          [
+            "Stop: dejar de",
+            "Dejo de leer. — I stop reading. The book is not necessarily finished."
+          ],
+          [
+            "Finish: terminar de",
+            "Termino de leer. — I finish reading. The action is completed."
+          ],
+          [
+            "Do again: volver a",
+            "Vuelvo a leer. — I read again. The action is repeated."
+          ],
+          [
+            "Use an infinitive",
+            "dejar de leer; terminar de leer; volver a leer. The first verb changes with the subject."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Dejar, terminar y volver a hacer algo",
+        "goal": "Distinguir entre dejar, terminar y volver a hacer una acción.",
+        "intro": "Observa la diferencia: dejar una acción no siempre significa terminarla.",
+        "rules": [
+          [
+            "Interrumpir: dejar de",
+            "Dejo de leer. La acción se detiene, pero el libro no necesariamente está terminado."
+          ],
+          [
+            "Completar: terminar de",
+            "Termino de leer. Se destaca que la lectura se completa."
+          ],
+          [
+            "Repetir: volver a",
+            "Vuelvo a leer. La acción se realiza otra vez."
+          ],
+          [
+            "Infinitivo",
+            "dejar de leer; terminar de leer; volver a leer. Se conjuga el primer verbo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Dejo de leer.",
+        "translations": {
+          "ru": "Я перестаю читать.",
+          "uk": "Я перестаю читати.",
+          "en": "I stop reading.",
+          "es": "Interrupción."
+        }
+      },
+      {
+        "word": "Termino de leer.",
+        "translations": {
+          "ru": "Я заканчиваю читать.",
+          "uk": "Я закінчую читати.",
+          "en": "I finish reading.",
+          "es": "Acción completada."
+        }
+      },
+      {
+        "word": "Vuelvo a leer.",
+        "translations": {
+          "ru": "Я снова читаю.",
+          "uk": "Я знову читаю.",
+          "en": "I read again.",
+          "es": "Repetición."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-12-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт читать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає читати.",
+          "en": "Choose the Spanish sentence: She stops reading.",
+          "es": "Elige la frase: Ella interrumpe la acción de leer."
+        },
+        "answer": "Ella deja de leer.",
+        "options": [
+          "Ella deja de leer.",
+          "Ella termina de leer.",
+          "Ella vuelve a leer."
+        ]
+      },
+      {
+        "id": "b1-12-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает читать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує читати.",
+          "en": "Choose the Spanish sentence: She finishes reading.",
+          "es": "Elige la frase: Ella completa la acción de leer."
+        },
+        "answer": "Ella termina de leer.",
+        "options": [
+          "Ella deja de leer.",
+          "Ella termina de leer.",
+          "Ella vuelve a leer."
+        ]
+      },
+      {
+        "id": "b1-12-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова читает.",
+          "uk": "Оберіть іспанську фразу: Вона знову читає.",
+          "en": "Choose the Spanish sentence: She reads again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de leer."
+        },
+        "answer": "Ella vuelve a leer.",
+        "options": [
+          "Ella deja de leer.",
+          "Ella termina de leer.",
+          "Ella vuelve a leer."
+        ]
+      },
+      {
+        "id": "b1-12-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт учиться.",
+          "uk": "Оберіть іспанську фразу: Вона перестає навчатися.",
+          "en": "Choose the Spanish sentence: She stops studying.",
+          "es": "Elige la frase: Ella interrumpe la acción de estudiar."
+        },
+        "answer": "Ella deja de estudiar.",
+        "options": [
+          "Ella deja de estudiar.",
+          "Ella termina de estudiar.",
+          "Ella vuelve a estudiar."
+        ]
+      },
+      {
+        "id": "b1-12-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает учиться.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує навчатися.",
+          "en": "Choose the Spanish sentence: She finishes studying.",
+          "es": "Elige la frase: Ella completa la acción de estudiar."
+        },
+        "answer": "Ella termina de estudiar.",
+        "options": [
+          "Ella deja de estudiar.",
+          "Ella termina de estudiar.",
+          "Ella vuelve a estudiar."
+        ]
+      },
+      {
+        "id": "b1-12-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова учится.",
+          "uk": "Оберіть іспанську фразу: Вона знову навчається.",
+          "en": "Choose the Spanish sentence: She studies again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de estudiar."
+        },
+        "answer": "Ella vuelve a estudiar.",
+        "options": [
+          "Ella deja de estudiar.",
+          "Ella termina de estudiar.",
+          "Ella vuelve a estudiar."
+        ]
+      },
+      {
+        "id": "b1-12-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт готовить.",
+          "uk": "Оберіть іспанську фразу: Вона перестає готувати.",
+          "en": "Choose the Spanish sentence: She stops cooking.",
+          "es": "Elige la frase: Ella interrumpe la acción de cocinar."
+        },
+        "answer": "Ella deja de cocinar.",
+        "options": [
+          "Ella deja de cocinar.",
+          "Ella termina de cocinar.",
+          "Ella vuelve a cocinar."
+        ]
+      },
+      {
+        "id": "b1-12-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает готовить.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує готувати.",
+          "en": "Choose the Spanish sentence: She finishes cooking.",
+          "es": "Elige la frase: Ella completa la acción de cocinar."
+        },
+        "answer": "Ella termina de cocinar.",
+        "options": [
+          "Ella deja de cocinar.",
+          "Ella termina de cocinar.",
+          "Ella vuelve a cocinar."
+        ]
+      },
+      {
+        "id": "b1-12-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова готовит.",
+          "uk": "Оберіть іспанську фразу: Вона знову готує.",
+          "en": "Choose the Spanish sentence: She cooks again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de cocinar."
+        },
+        "answer": "Ella vuelve a cocinar.",
+        "options": [
+          "Ella deja de cocinar.",
+          "Ella termina de cocinar.",
+          "Ella vuelve a cocinar."
+        ]
+      },
+      {
+        "id": "b1-12-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт работать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає працювати.",
+          "en": "Choose the Spanish sentence: She stops working.",
+          "es": "Elige la frase: Ella interrumpe la acción de trabajar."
+        },
+        "answer": "Ella deja de trabajar.",
+        "options": [
+          "Ella deja de trabajar.",
+          "Ella termina de trabajar.",
+          "Ella vuelve a trabajar."
+        ]
+      },
+      {
+        "id": "b1-12-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает работать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує працювати.",
+          "en": "Choose the Spanish sentence: She finishes working.",
+          "es": "Elige la frase: Ella completa la acción de trabajar."
+        },
+        "answer": "Ella termina de trabajar.",
+        "options": [
+          "Ella deja de trabajar.",
+          "Ella termina de trabajar.",
+          "Ella vuelve a trabajar."
+        ]
+      },
+      {
+        "id": "b1-12-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова работает.",
+          "uk": "Оберіть іспанську фразу: Вона знову працює.",
+          "en": "Choose the Spanish sentence: She works again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de trabajar."
+        },
+        "answer": "Ella vuelve a trabajar.",
+        "options": [
+          "Ella deja de trabajar.",
+          "Ella termina de trabajar.",
+          "Ella vuelve a trabajar."
+        ]
+      },
+      {
+        "id": "b1-12-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт идти.",
+          "uk": "Оберіть іспанську фразу: Вона перестає іти.",
+          "en": "Choose the Spanish sentence: She stops walking.",
+          "es": "Elige la frase: Ella interrumpe la acción de caminar."
+        },
+        "answer": "Ella deja de caminar.",
+        "options": [
+          "Ella deja de caminar.",
+          "Ella termina de caminar.",
+          "Ella vuelve a caminar."
+        ]
+      },
+      {
+        "id": "b1-12-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает идти.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує іти.",
+          "en": "Choose the Spanish sentence: She finishes walking.",
+          "es": "Elige la frase: Ella completa la acción de caminar."
+        },
+        "answer": "Ella termina de caminar.",
+        "options": [
+          "Ella deja de caminar.",
+          "Ella termina de caminar.",
+          "Ella vuelve a caminar."
+        ]
+      },
+      {
+        "id": "b1-12-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова идёт.",
+          "uk": "Оберіть іспанську фразу: Вона знову іде.",
+          "en": "Choose the Spanish sentence: She walks again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de caminar."
+        },
+        "answer": "Ella vuelve a caminar.",
+        "options": [
+          "Ella deja de caminar.",
+          "Ella termina de caminar.",
+          "Ella vuelve a caminar."
+        ]
+      },
+      {
+        "id": "b1-12-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт писать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає писати.",
+          "en": "Choose the Spanish sentence: She stops writing.",
+          "es": "Elige la frase: Ella interrumpe la acción de escribir."
+        },
+        "answer": "Ella deja de escribir.",
+        "options": [
+          "Ella deja de escribir.",
+          "Ella termina de escribir.",
+          "Ella vuelve a escribir."
+        ]
+      },
+      {
+        "id": "b1-12-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает писать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує писати.",
+          "en": "Choose the Spanish sentence: She finishes writing.",
+          "es": "Elige la frase: Ella completa la acción de escribir."
+        },
+        "answer": "Ella termina de escribir.",
+        "options": [
+          "Ella deja de escribir.",
+          "Ella termina de escribir.",
+          "Ella vuelve a escribir."
+        ]
+      },
+      {
+        "id": "b1-12-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова пишет.",
+          "uk": "Оберіть іспанську фразу: Вона знову пише.",
+          "en": "Choose the Spanish sentence: She writes again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de escribir."
+        },
+        "answer": "Ella vuelve a escribir.",
+        "options": [
+          "Ella deja de escribir.",
+          "Ella termina de escribir.",
+          "Ella vuelve a escribir."
+        ]
+      },
+      {
+        "id": "b1-12-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт ждать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає чекати.",
+          "en": "Choose the Spanish sentence: She stops waiting.",
+          "es": "Elige la frase: Ella interrumpe la acción de esperar."
+        },
+        "answer": "Ella deja de esperar.",
+        "options": [
+          "Ella deja de esperar.",
+          "Ella termina de esperar.",
+          "Ella vuelve a esperar."
+        ]
+      },
+      {
+        "id": "b1-12-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает ждать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує чекати.",
+          "en": "Choose the Spanish sentence: She finishes waiting.",
+          "es": "Elige la frase: Ella completa la acción de esperar."
+        },
+        "answer": "Ella termina de esperar.",
+        "options": [
+          "Ella deja de esperar.",
+          "Ella termina de esperar.",
+          "Ella vuelve a esperar."
+        ]
+      },
+      {
+        "id": "b1-12-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова ждёт.",
+          "uk": "Оберіть іспанську фразу: Вона знову чекає.",
+          "en": "Choose the Spanish sentence: She waits again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de esperar."
+        },
+        "answer": "Ella vuelve a esperar.",
+        "options": [
+          "Ella deja de esperar.",
+          "Ella termina de esperar.",
+          "Ella vuelve a esperar."
+        ]
+      },
+      {
+        "id": "b1-12-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт говорить.",
+          "uk": "Оберіть іспанську фразу: Вона перестає говорити.",
+          "en": "Choose the Spanish sentence: She stops talking.",
+          "es": "Elige la frase: Ella interrumpe la acción de hablar."
+        },
+        "answer": "Ella deja de hablar.",
+        "options": [
+          "Ella deja de hablar.",
+          "Ella termina de hablar.",
+          "Ella vuelve a hablar."
+        ]
+      },
+      {
+        "id": "b1-12-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает говорить.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує говорити.",
+          "en": "Choose the Spanish sentence: She finishes talking.",
+          "es": "Elige la frase: Ella completa la acción de hablar."
+        },
+        "answer": "Ella termina de hablar.",
+        "options": [
+          "Ella deja de hablar.",
+          "Ella termina de hablar.",
+          "Ella vuelve a hablar."
+        ]
+      },
+      {
+        "id": "b1-12-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова говорит.",
+          "uk": "Оберіть іспанську фразу: Вона знову говорить.",
+          "en": "Choose the Spanish sentence: She talks again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de hablar."
+        },
+        "answer": "Ella vuelve a hablar.",
+        "options": [
+          "Ella deja de hablar.",
+          "Ella termina de hablar.",
+          "Ella vuelve a hablar."
+        ]
+      },
+      {
+        "id": "b1-12-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт искать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає шукати.",
+          "en": "Choose the Spanish sentence: She stops searching.",
+          "es": "Elige la frase: Ella interrumpe la acción de buscar."
+        },
+        "answer": "Ella deja de buscar.",
+        "options": [
+          "Ella deja de buscar.",
+          "Ella termina de buscar.",
+          "Ella vuelve a buscar."
+        ]
+      },
+      {
+        "id": "b1-12-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает искать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує шукати.",
+          "en": "Choose the Spanish sentence: She finishes searching.",
+          "es": "Elige la frase: Ella completa la acción de buscar."
+        },
+        "answer": "Ella termina de buscar.",
+        "options": [
+          "Ella deja de buscar.",
+          "Ella termina de buscar.",
+          "Ella vuelve a buscar."
+        ]
+      },
+      {
+        "id": "b1-12-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова ищет.",
+          "uk": "Оберіть іспанську фразу: Вона знову шукає.",
+          "en": "Choose the Spanish sentence: She searches again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de buscar."
+        },
+        "answer": "Ella vuelve a buscar.",
+        "options": [
+          "Ella deja de buscar.",
+          "Ella termina de buscar.",
+          "Ella vuelve a buscar."
+        ]
+      },
+      {
+        "id": "b1-12-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она перестаёт убирать.",
+          "uk": "Оберіть іспанську фразу: Вона перестає прибирати.",
+          "en": "Choose the Spanish sentence: She stops cleaning.",
+          "es": "Elige la frase: Ella interrumpe la acción de limpiar."
+        },
+        "answer": "Ella deja de limpiar.",
+        "options": [
+          "Ella deja de limpiar.",
+          "Ella termina de limpiar.",
+          "Ella vuelve a limpiar."
+        ]
+      },
+      {
+        "id": "b1-12-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она заканчивает убирать.",
+          "uk": "Оберіть іспанську фразу: Вона закінчує прибирати.",
+          "en": "Choose the Spanish sentence: She finishes cleaning.",
+          "es": "Elige la frase: Ella completa la acción de limpiar."
+        },
+        "answer": "Ella termina de limpiar.",
+        "options": [
+          "Ella deja de limpiar.",
+          "Ella termina de limpiar.",
+          "Ella vuelve a limpiar."
+        ]
+      },
+      {
+        "id": "b1-12-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она снова убирает.",
+          "uk": "Оберіть іспанську фразу: Вона знову прибирає.",
+          "en": "Choose the Spanish sentence: She cleans again.",
+          "es": "Elige la frase: Ella realiza de nuevo la acción de limpiar."
+        },
+        "answer": "Ella vuelve a limpiar.",
+        "options": [
+          "Ella deja de limpiar.",
+          "Ella termina de limpiar.",
+          "Ella vuelve a limpiar."
+        ]
+      }
+    ]
+  }
+}

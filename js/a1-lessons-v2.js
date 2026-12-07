@@ -860,7 +860,7 @@
       document.getElementById('courseExplanationNext').onclick = () => { if (explanationPageIndex + 1 < pages.length) { explanationPageIndex++; renderExplanation(); } else renderExamples(); };
       return;
     }
-    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : currentLevel() === "B1" ? "b1-compact-explanation" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
     document.getElementById("a1Examples").onclick = renderExamples;
     initSupplements();
     const vocabCards=[...r.querySelectorAll(".a1-vocab-card")];
@@ -1008,8 +1008,10 @@
         Math.min(count, bank.length),
       );
     items.forEach((q) => usedQuestionIds.add(q.id));
-    if (kind === "practice") practiceTotal = items.length;
-    if (kind === "trainer") trainerTotal = items.length;
+    const firstAttemptTotal = items.length;
+    const seenAttempts = new Set(), pendingRetries = new Set();
+    if (kind === "practice") practiceTotal = firstAttemptTotal;
+    if (kind === "trainer") trainerTotal = firstAttemptTotal;
     let i = 0, score = 0, answered = null, ordered = null;
     function show() {
       currentView = show;
@@ -1026,7 +1028,7 @@
           return runStage("assessment", 10);
         }
         assessmentScore = score;
-        return renderResult(items.length);
+        return renderResult(firstAttemptTotal);
       }
       const q = items[i],
         opts = shuffle(localizedOptions(q));
@@ -1055,9 +1057,22 @@
     function check(q, value) {
       if (answered !== null) return;
       const ok = value === correctAnswer(q);
+      const firstAttempt = !seenAttempts.has(q.id);
+      seenAttempts.add(q.id);
       answered = ok;
-      if (ok) score++;
-      else weak[q.tag] = (weak[q.tag] || 0) + 1;
+      if (ok && firstAttempt) score++;
+      if (!ok) {
+        if (!pendingRetries.has(q.id)) {
+          pendingRetries.add(q.id);
+          weak[q.tag] = (weak[q.tag] || 0) + 1;
+        }
+        // Retry this exact question after one or two other questions where possible.
+        const gap = 1 + Math.floor(Math.random() * 2);
+        items.splice(Math.min(i + 1 + gap, items.length), 0, q);
+      } else if (pendingRetries.delete(q.id)) {
+        weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
+        if (!weak[q.tag]) delete weak[q.tag];
+      }
       window.EsProfeLearningProgress?.recordPracticeAnswer?.(ok);
       show();
       schedule(() => { i++; answered = null; show(); }, kind === "assessment" ? 350 : 650);

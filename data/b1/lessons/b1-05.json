@@ -1,0 +1,941 @@
+{
+  "b1-05": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "base": 0,
+      "experience": 1,
+      "background": 2,
+      "future": 3
+    },
+    "i18n": {
+      "ru": {
+        "title": "Повторение: переход к B1",
+        "goal": "Проверить основные времена, связки и понимание перед следующими темами B1.",
+        "intro": "Это повторение изученного: прочитайте напоминания, затем выполните задания.",
+        "rules": [
+          [
+            "База A2",
+            "Повторите связки porque и así que и намерение ir a + инфинитив."
+          ],
+          [
+            "Опыт и завершённый период",
+            "He visitado Sevilla. La semana pasada viajé a Madrid. Сравните опыт и завершённый период."
+          ],
+          [
+            "Событие и фон",
+            "Leía cuando sonó el teléfono. Действие в процессе и отдельное событие."
+          ],
+          [
+            "Планы и прогнозы",
+            "Voy a estudiar / Estudiaré. Выбор зависит от смысла и контекста."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Повторення: перехід до B1",
+        "goal": "Перевірити основні часи, зв’язки та розуміння перед наступними темами B1.",
+        "intro": "Це повторення вивченого: прочитайте нагадування, а потім виконайте завдання.",
+        "rules": [
+          [
+            "База A2",
+            "Повторіть зв’язки porque та así que і намір ir a + інфінітив."
+          ],
+          [
+            "Досвід і завершений період",
+            "He visitado Sevilla. La semana pasada viajé a Madrid. Порівняйте досвід і завершений період."
+          ],
+          [
+            "Подія та тло",
+            "Leía cuando sonó el teléfono. Дія в процесі й окрема подія."
+          ],
+          [
+            "Плани та прогнози",
+            "Voy a estudiar / Estudiaré. Вибір залежить від змісту й контексту."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Review: moving on to B1",
+        "goal": "Check key tenses, connectors and comprehension before the next B1 topics.",
+        "intro": "This is a review: read the reminders, then complete the exercises.",
+        "rules": [
+          [
+            "A2 foundations",
+            "Review porque and así que and the intention ir a + infinitive."
+          ],
+          [
+            "Experience and a finished period",
+            "He visitado Sevilla. La semana pasada viajé a Madrid. Compare experience and a finished period."
+          ],
+          [
+            "Event and background",
+            "Leía cuando sonó el teléfono. An ongoing action and a separate event."
+          ],
+          [
+            "Plans and predictions",
+            "Voy a estudiar / Estudiaré. The choice depends on meaning and context."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Repaso: paso a B1",
+        "goal": "Comprobar tiempos principales, conectores y comprensión antes de los siguientes temas de B1.",
+        "intro": "Es un repaso: lee los recordatorios y después realiza las actividades.",
+        "rules": [
+          [
+            "Bases de A2",
+            "Repasa porque y así que y la intención ir a + infinitivo."
+          ],
+          [
+            "Experiencia y periodo cerrado",
+            "He visitado Sevilla. La semana pasada viajé a Madrid. Compara experiencia y periodo terminado."
+          ],
+          [
+            "Hecho y contexto",
+            "Leía cuando sonó el teléfono. Una acción en desarrollo y un acontecimiento."
+          ],
+          [
+            "Planes y predicciones",
+            "Voy a estudiar / Estudiaré. La elección depende del sentido y del contexto."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Mañana voy a estudiar porque tengo un examen.",
+        "translations": {
+          "ru": "Завтра я собираюсь заниматься, потому что у меня экзамен.",
+          "uk": "Завтра я збираюся вчитися, бо маю іспит.",
+          "en": "Tomorrow I am going to study because I have an exam.",
+          "es": "Un plan y su causa."
+        }
+      },
+      {
+        "word": "He visitado Sevilla.",
+        "translations": {
+          "ru": "Я бывал(а) в Севилье.",
+          "uk": "Я бував / бувала в Севільї.",
+          "en": "I have visited Seville.",
+          "es": "Experiencia sin fecha concreta."
+        }
+      },
+      {
+        "word": "Leía cuando sonó el teléfono.",
+        "translations": {
+          "ru": "Я читал(а), когда зазвонил телефон.",
+          "uk": "Я читав / читала, коли задзвонив телефон.",
+          "en": "I was reading when the phone rang.",
+          "es": "Acción en desarrollo y hecho."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-05-q01",
+        "tag": "base",
+        "prompt": {
+          "ru": "Hoy yo ___ español durante una hora. (estudiar)",
+          "uk": "Hoy yo ___ español durante una hora. (estudiar)",
+          "en": "Hoy yo ___ español durante una hora. (estudiar)",
+          "es": "Hoy yo ___ español durante una hora. (estudiar)"
+        },
+        "answer": "he estudiado",
+        "options": [
+          "he estudiado",
+          "estudié ayer",
+          "estudiaré mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q02",
+        "tag": "base",
+        "prompt": {
+          "ru": "Ayer Marta ___ al centro de Alicante. (ir)",
+          "uk": "Ayer Marta ___ al centro de Alicante. (ir)",
+          "en": "Ayer Marta ___ al centro de Alicante. (ir)",
+          "es": "Ayer Marta ___ al centro de Alicante. (ir)"
+        },
+        "answer": "fue",
+        "options": [
+          "fue",
+          "irá",
+          "va"
+        ]
+      },
+      {
+        "id": "b1-05-q03",
+        "tag": "base",
+        "prompt": {
+          "ru": "De pequeño, Pablo ___ al parque todos los días. (ir)",
+          "uk": "De pequeño, Pablo ___ al parque todos los días. (ir)",
+          "en": "De pequeño, Pablo ___ al parque todos los días. (ir)",
+          "es": "De pequeño, Pablo ___ al parque todos los días. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "irá",
+          "va"
+        ]
+      },
+      {
+        "id": "b1-05-q04",
+        "tag": "base",
+        "prompt": {
+          "ru": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "uk": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "en": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "es": "Cuando sonó el teléfono, yo ___ un libro. (leer)"
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leeré",
+          "leo"
+        ]
+      },
+      {
+        "id": "b1-05-q05",
+        "tag": "base",
+        "prompt": {
+          "ru": "Mañana nosotros ___ visitar a Ana. (ir)",
+          "uk": "Mañana nosotros ___ visitar a Ana. (ir)",
+          "en": "Mañana nosotros ___ visitar a Ana. (ir)",
+          "es": "Mañana nosotros ___ visitar a Ana. (ir)"
+        },
+        "answer": "vamos a",
+        "options": [
+          "vamos a",
+          "fuimos",
+          "hemos"
+        ]
+      },
+      {
+        "id": "b1-05-q06",
+        "tag": "base",
+        "prompt": {
+          "ru": "Tengo frío, ___ cierro la ventana.",
+          "uk": "Tengo frío, ___ cierro la ventana.",
+          "en": "Tengo frío, ___ cierro la ventana.",
+          "es": "Tengo frío, ___ cierro la ventana."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "aunque",
+          "porque"
+        ]
+      },
+      {
+        "id": "b1-05-q07",
+        "tag": "base",
+        "prompt": {
+          "ru": "Estudio español ___ quiero trabajar en España.",
+          "uk": "Estudio español ___ quiero trabajar en España.",
+          "en": "Estudio español ___ quiero trabajar en España.",
+          "es": "Estudio español ___ quiero trabajar en España."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "pero",
+          "mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q08",
+        "tag": "base",
+        "prompt": {
+          "ru": "Esta semana nosotros ___ el museo dos veces. (visitar)",
+          "uk": "Esta semana nosotros ___ el museo dos veces. (visitar)",
+          "en": "Esta semana nosotros ___ el museo dos veces. (visitar)",
+          "es": "Esta semana nosotros ___ el museo dos veces. (visitar)"
+        },
+        "answer": "hemos visitado",
+        "options": [
+          "hemos visitado",
+          "visitaremos mañana",
+          "visitar"
+        ]
+      },
+      {
+        "id": "b1-05-q09",
+        "tag": "base",
+        "prompt": {
+          "ru": "El año pasado tú ___ en Sevilla. (vivir)",
+          "uk": "El año pasado tú ___ en Sevilla. (vivir)",
+          "en": "El año pasado tú ___ en Sevilla. (vivir)",
+          "es": "El año pasado tú ___ en Sevilla. (vivir)"
+        },
+        "answer": "viviste",
+        "options": [
+          "viviste",
+          "vivirás",
+          "vives"
+        ]
+      },
+      {
+        "id": "b1-05-q10",
+        "tag": "base",
+        "prompt": {
+          "ru": "Antes, mis abuelos ___ en el campo. (vivir)",
+          "uk": "Antes, mis abuelos ___ en el campo. (vivir)",
+          "en": "Antes, mis abuelos ___ en el campo. (vivir)",
+          "es": "Antes, mis abuelos ___ en el campo. (vivir)"
+        },
+        "answer": "vivían",
+        "options": [
+          "vivían",
+          "vivirán",
+          "viven"
+        ]
+      },
+      {
+        "id": "b1-05-q11",
+        "tag": "base",
+        "prompt": {
+          "ru": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?",
+          "uk": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?",
+          "en": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?",
+          "es": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?"
+        },
+        "answer": "Sí",
+        "options": [
+          "Sí",
+          "No",
+          "No se sabe"
+        ]
+      },
+      {
+        "id": "b1-05-q12",
+        "tag": "base",
+        "prompt": {
+          "ru": "Lucía no puede ir hoy, pero puede ir mañana. ¿Cuándo puede ir?",
+          "uk": "Lucía no puede ir hoy, pero puede ir mañana. ¿Cuándo puede ir?",
+          "en": "Lucía no puede ir hoy, pero puede ir mañana. ¿Cuándo puede ir?",
+          "es": "Lucía no puede ir hoy, pero puede ir mañana. ¿Cuándo puede ir?"
+        },
+        "answer": "Mañana",
+        "options": [
+          "Mañana",
+          "Hoy",
+          "Ayer"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Завтра",
+            "Сегодня",
+            "Вчера"
+          ],
+          "uk": [
+            "Завтра",
+            "Сьогодні",
+            "Учора"
+          ],
+          "en": [
+            "Tomorrow",
+            "Today",
+            "Yesterday"
+          ],
+          "es": [
+            "Tomorrow",
+            "Today",
+            "Yesterday"
+          ]
+        },
+        "answers": {
+          "ru": "Завтра",
+          "uk": "Завтра",
+          "en": "Tomorrow",
+          "es": "Tomorrow"
+        }
+      },
+      {
+        "id": "b1-05-q13",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Hoy yo ___ visitado el museo. (haber)",
+          "uk": "Hoy yo ___ visitado el museo. (haber)",
+          "en": "Hoy yo ___ visitado el museo. (haber)",
+          "es": "Hoy yo ___ visitado el museo. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-05-q14",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "uk": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "en": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "es": "Esta semana Marta ___ preparado dos informes. (haber)"
+        },
+        "answer": "ha",
+        "options": [
+          "ha",
+          "has",
+          "hemos"
+        ]
+      },
+      {
+        "id": "b1-05-q15",
+        "tag": "experience",
+        "prompt": {
+          "ru": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "uk": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "en": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "es": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)"
+        },
+        "answer": "alquilamos",
+        "options": [
+          "alquilamos",
+          "alquilaré",
+          "alquilas"
+        ]
+      },
+      {
+        "id": "b1-05-q16",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Ayer tú ___ al centro. (ir)",
+          "uk": "Ayer tú ___ al centro. (ir)",
+          "en": "Ayer tú ___ al centro. (ir)",
+          "es": "Ayer tú ___ al centro. (ir)"
+        },
+        "answer": "fuiste",
+        "options": [
+          "fuiste",
+          "iremos",
+          "voy"
+        ]
+      },
+      {
+        "id": "b1-05-q17",
+        "tag": "experience",
+        "prompt": {
+          "ru": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "uk": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "en": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "es": "¿Tú ___ estado alguna vez en Granada? (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "han",
+          "ha"
+        ]
+      },
+      {
+        "id": "b1-05-q18",
+        "tag": "experience",
+        "prompt": {
+          "ru": "La semana pasada Elena ___ a su familia. (ver)",
+          "uk": "La semana pasada Elena ___ a su familia. (ver)",
+          "en": "La semana pasada Elena ___ a su familia. (ver)",
+          "es": "La semana pasada Elena ___ a su familia. (ver)"
+        },
+        "answer": "vio",
+        "options": [
+          "vio",
+          "verá",
+          "vemos"
+        ]
+      },
+      {
+        "id": "b1-05-q19",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "uk": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "en": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "es": "Este año nosotros ya ___ dos viajes. (hacer)"
+        },
+        "answer": "hemos hecho",
+        "options": [
+          "hemos hecho",
+          "hemos hacer",
+          "han hecho"
+        ]
+      },
+      {
+        "id": "b1-05-q20",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "uk": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "en": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "es": "Ayer por la mañana ellos ___ tarde. (llegar)"
+        },
+        "answer": "llegaron",
+        "options": [
+          "llegaron",
+          "llegaré",
+          "llegamos mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q21",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Este mes tú ___ leído tres libros. (haber)",
+          "uk": "Este mes tú ___ leído tres libros. (haber)",
+          "en": "Este mes tú ___ leído tres libros. (haber)",
+          "es": "Este mes tú ___ leído tres libros. (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "ha",
+          "he"
+        ]
+      },
+      {
+        "id": "b1-05-q22",
+        "tag": "experience",
+        "prompt": {
+          "ru": "En 2020 Clara ___ en Madrid. (vivir)",
+          "uk": "En 2020 Clara ___ en Madrid. (vivir)",
+          "en": "En 2020 Clara ___ en Madrid. (vivir)",
+          "es": "En 2020 Clara ___ en Madrid. (vivir)"
+        },
+        "answer": "vivió",
+        "options": [
+          "vivió",
+          "vivirá mañana",
+          "vivimos mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q23",
+        "tag": "experience",
+        "prompt": {
+          "ru": "Hoy yo no ___ comido todavía. (haber)",
+          "uk": "Hoy yo no ___ comido todavía. (haber)",
+          "en": "Hoy yo no ___ comido todavía. (haber)",
+          "es": "Hoy yo no ___ comido todavía. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-05-q24",
+        "tag": "experience",
+        "prompt": {
+          "ru": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "uk": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "en": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "es": "El martes pasado vosotros ___ la exposición. (visitar)"
+        },
+        "answer": "visitasteis",
+        "options": [
+          "visitasteis",
+          "visitaréis mañana",
+          "visita mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q25",
+        "tag": "background",
+        "prompt": {
+          "ru": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "uk": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "en": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "es": "Cuando sonó el teléfono, yo ___ un libro. (leer)"
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leeré",
+          "leo"
+        ]
+      },
+      {
+        "id": "b1-05-q26",
+        "tag": "background",
+        "prompt": {
+          "ru": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "uk": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "en": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "es": "Mientras Ana caminaba, el teléfono ___. (sonar)"
+        },
+        "answer": "sonó",
+        "options": [
+          "sonó",
+          "sonará",
+          "suena mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q27",
+        "tag": "background",
+        "prompt": {
+          "ru": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "uk": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "en": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "es": "De pequeño, Pablo ___ al parque todos los domingos. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "irá mañana",
+          "va mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q28",
+        "tag": "background",
+        "prompt": {
+          "ru": "Ayer María ___ la puerta y entró. (abrir)",
+          "uk": "Ayer María ___ la puerta y entró. (abrir)",
+          "en": "Ayer María ___ la puerta y entró. (abrir)",
+          "es": "Ayer María ___ la puerta y entró. (abrir)"
+        },
+        "answer": "abrió",
+        "options": [
+          "abrió",
+          "abrirá mañana",
+          "abre mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q29",
+        "tag": "background",
+        "prompt": {
+          "ru": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "uk": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "en": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "es": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)"
+        },
+        "answer": "estábamos",
+        "options": [
+          "estábamos",
+          "estaremos mañana",
+          "estamos mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q30",
+        "tag": "background",
+        "prompt": {
+          "ru": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "uk": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "en": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "es": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)"
+        },
+        "answer": "llegó",
+        "options": [
+          "llegó",
+          "llegará mañana",
+          "llega mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q31",
+        "tag": "background",
+        "prompt": {
+          "ru": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "uk": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "en": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "es": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "irá mañana",
+          "va mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q32",
+        "tag": "background",
+        "prompt": {
+          "ru": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "uk": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "en": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "es": "Ayer por la tarde tú ___ el informe. (terminar)"
+        },
+        "answer": "terminaste",
+        "options": [
+          "terminaste",
+          "terminarás mañana",
+          "terminas mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q33",
+        "tag": "background",
+        "prompt": {
+          "ru": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "uk": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "en": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "es": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)"
+        },
+        "answer": "vivíamos",
+        "options": [
+          "vivíamos",
+          "viviremos mañana",
+          "vivimos mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q34",
+        "tag": "background",
+        "prompt": {
+          "ru": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "uk": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "en": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "es": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)"
+        },
+        "answer": "llamaron",
+        "options": [
+          "llamaron",
+          "llamarán mañana",
+          "llaman mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q35",
+        "tag": "background",
+        "prompt": {
+          "ru": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "uk": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "en": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "es": "Ayer, a las seis, Inés ___ la ventana. (cerrar)"
+        },
+        "answer": "cerró",
+        "options": [
+          "cerró",
+          "cerrará mañana",
+          "cierra mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q36",
+        "tag": "background",
+        "prompt": {
+          "ru": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "uk": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "en": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "es": "Antes, mis abuelos ___ café todas las mañanas. (tomar)"
+        },
+        "answer": "tomaban",
+        "options": [
+          "tomaban",
+          "tomarán mañana",
+          "toman mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q37",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Завтра я буду заниматься дома.",
+          "uk": "Оберіть іспанську фразу: Завтра я навчатимуся вдома.",
+          "en": "Choose the Spanish sentence: Tomorrow I will study at home.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante estudiará en casa al día siguiente."
+        },
+        "answer": "Mañana estudiaré en casa.",
+        "options": [
+          "Mañana estudiaré en casa.",
+          "Ayer estudié en casa.",
+          "Mañana estudiarás en casa."
+        ]
+      },
+      {
+        "id": "b1-05-q38",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: В следующем месяце мы поедем в Севилью.",
+          "uk": "Оберіть іспанську фразу: Наступного місяця ми поїдемо до Севільї.",
+          "en": "Choose the Spanish sentence: Next month we will travel to Seville.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes viajarán a Sevilla el próximo mes."
+        },
+        "answer": "El mes que viene viajaremos a Sevilla.",
+        "options": [
+          "El mes que viene viajaremos a Sevilla.",
+          "El mes pasado viajamos a Sevilla.",
+          "El mes que viene viajarán a Sevilla."
+        ]
+      },
+      {
+        "id": "b1-05-q39",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Завтра я собираюсь позвонить врачу.",
+          "uk": "Оберіть іспанську фразу: Завтра я збираюся зателефонувати лікарю.",
+          "en": "Choose the Spanish sentence: Tomorrow I am going to call the doctor.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante tiene previsto llamar al médico al día siguiente."
+        },
+        "answer": "Mañana voy a llamar al médico.",
+        "options": [
+          "Mañana voy a llamar al médico.",
+          "Ayer llamé al médico.",
+          "Mañana vas a llamar al médico."
+        ]
+      },
+      {
+        "id": "b1-05-q40",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Сегодня вечером мы собираемся приготовить ужин.",
+          "uk": "Оберіть іспанську фразу: Сьогодні ввечері ми збираємося приготувати вечерю.",
+          "en": "Choose the Spanish sentence: Tonight we are going to prepare dinner.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes tienen previsto preparar la cena esta noche."
+        },
+        "answer": "Esta noche vamos a preparar la cena.",
+        "options": [
+          "Esta noche vamos a preparar la cena.",
+          "Anoche preparamos la cena.",
+          "Esta noche van a preparar la cena."
+        ]
+      },
+      {
+        "id": "b1-05-q41",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: В понедельник Ана начнёт курс.",
+          "uk": "Оберіть іспанську фразу: У понеділок Ана почне курс.",
+          "en": "Choose the Spanish sentence: On Monday Ana will start a course.",
+          "es": "Elige la frase que expresa lo siguiente: Ana empezará un curso el próximo lunes."
+        },
+        "answer": "El lunes Ana empezará un curso.",
+        "options": [
+          "El lunes Ana empezará un curso.",
+          "El lunes pasado Ana empezó un curso.",
+          "El lunes nosotros empezaremos un curso."
+        ]
+      },
+      {
+        "id": "b1-05-q42",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Завтра у нас будет больше времени.",
+          "uk": "Оберіть іспанську фразу: Завтра у нас буде більше часу.",
+          "en": "Choose the Spanish sentence: Tomorrow we will have more time.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes dispondrán de más tiempo mañana."
+        },
+        "answer": "Mañana tendremos más tiempo.",
+        "options": [
+          "Mañana tendremos más tiempo.",
+          "Ayer tuvimos más tiempo.",
+          "Mañana tendrán más tiempo."
+        ]
+      },
+      {
+        "id": "b1-05-q43",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Завтра я собираюсь купить хлеб.",
+          "uk": "Оберіть іспанську фразу: Завтра я збираюся купити хліб.",
+          "en": "Choose the Spanish sentence: Tomorrow I am going to buy bread.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante tiene previsto comprar pan al día siguiente."
+        },
+        "answer": "Mañana voy a comprar pan.",
+        "options": [
+          "Mañana voy a comprar pan.",
+          "Ayer compré pan.",
+          "Mañana voy a comprar leche."
+        ]
+      },
+      {
+        "id": "b1-05-q44",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: В субботу Педро пойдёт на рынок.",
+          "uk": "Оберіть іспанську фразу: У суботу Педро піде на ринок.",
+          "en": "Choose the Spanish sentence: On Saturday Pedro will go to the market.",
+          "es": "Elige la frase que expresa lo siguiente: Pedro irá al mercado el próximo sábado."
+        },
+        "answer": "El sábado Pedro irá al mercado.",
+        "options": [
+          "El sábado Pedro irá al mercado.",
+          "El sábado pasado Pedro fue al mercado.",
+          "El sábado Pedro irá al cine."
+        ]
+      },
+      {
+        "id": "b1-05-q45",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: В следующем году я буду жить в Аликанте.",
+          "uk": "Оберіть іспанську фразу: Наступного року я житиму в Аліканте.",
+          "en": "Choose the Spanish sentence: Next year I will live in Alicante.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante residirá en Alicante el próximo año."
+        },
+        "answer": "El próximo año viviré en Alicante.",
+        "options": [
+          "El próximo año viviré en Alicante.",
+          "El año pasado viví en Alicante.",
+          "El próximo año vivirás en Alicante."
+        ]
+      },
+      {
+        "id": "b1-05-q46",
+        "tag": "future",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: После обеда мы сделаем покупки.",
+          "uk": "Оберіть іспанську фразу: Після обіду ми зробимо покупки.",
+          "en": "Choose the Spanish sentence: After lunch we will do the shopping.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes harán la compra tras comer."
+        },
+        "answer": "Después de comer haremos la compra.",
+        "options": [
+          "Después de comer haremos la compra.",
+          "Antes de comer hicimos la compra.",
+          "Después de comer harán la compra."
+        ]
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-26-alicante.webp",
+      "alt": {
+        "ru": "Alicante",
+        "uk": "Alicante",
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "caption": {
+        "ru": "ALICANTE",
+        "uk": "ALICANTE",
+        "en": "ALICANTE",
+        "es": "ALICANTE"
+      }
+    }
+  }
+}

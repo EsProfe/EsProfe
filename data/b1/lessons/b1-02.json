@@ -1,0 +1,799 @@
+{
+  "b1-02": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Недавний опыт и завершённые события",
+        "goal": "Рассказать об опыте и событиях, выбирая pretérito perfecto или indefinido по контексту.",
+        "intro": "Сравните типичное употребление в Испании: опыт без указания времени, незавершённый и завершённый периоды.",
+        "rules": [
+          [
+            "Опыт без даты",
+            "He visitado Sevilla. — Я бывал(а) в Севилье. Дата не указана; важен опыт."
+          ],
+          [
+            "Период ещё идёт",
+            "Esta semana he trabajado mucho. — На этой неделе я много работал(а). Неделя ещё не закончилась."
+          ],
+          [
+            "Период закончился",
+            "La semana pasada trabajé mucho. — На прошлой неделе я много работал(а). Период завершён."
+          ],
+          [
+            "Различия по регионам",
+            "Во многих районах Латинской Америки для недавнего прошлого чаще используют indefinido; в Испании употребление тоже различается."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Нещодавній досвід і завершені події",
+        "goal": "Розповісти про досвід і події, обираючи pretérito perfecto або indefinido за контекстом.",
+        "intro": "Порівняйте типове вживання в Іспанії: досвід без уточнення часу, незавершений і завершений періоди.",
+        "rules": [
+          [
+            "Досвід без дати",
+            "He visitado Sevilla. — Я бував / бувала в Севільї. Дату не вказано; важливий досвід."
+          ],
+          [
+            "Період ще триває",
+            "Esta semana he trabajado mucho. — Цього тижня я багато працював / працювала. Тиждень ще не закінчився."
+          ],
+          [
+            "Період завершився",
+            "La semana pasada trabajé mucho. — Минулого тижня я багато працював / працювала. Період завершився."
+          ],
+          [
+            "Регіональні відмінності",
+            "У багатьох районах Латинської Америки для недавнього минулого частіше вживають indefinido; в Іспанії вживання теж різниться."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Recent experience and completed events",
+        "goal": "Talk about experiences and events using pretérito perfecto or indefinido in context.",
+        "intro": "Compare common usage in Spain: experience without a specific time, an unfinished period and a finished period.",
+        "rules": [
+          [
+            "Experience without a date",
+            "He visitado Sevilla. — I have visited Seville. No date is given; the experience matters."
+          ],
+          [
+            "The period is still open",
+            "Esta semana he trabajado mucho. — I have worked a lot this week. The week is not over."
+          ],
+          [
+            "The period is finished",
+            "La semana pasada trabajé mucho. — I worked a lot last week. The period is over."
+          ],
+          [
+            "Regional variation",
+            "In many Latin American regions indefinido is more common for recent events; usage also varies within Spain."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Experiencias recientes y hechos terminados",
+        "goal": "Hablar de experiencias y acontecimientos con pretérito perfecto o indefinido según el contexto.",
+        "intro": "Compara el uso habitual en España: experiencia sin fecha concreta, periodo abierto y periodo cerrado.",
+        "rules": [
+          [
+            "Experiencia sin fecha",
+            "He visitado Sevilla. No se precisa cuándo; interesa la experiencia."
+          ],
+          [
+            "Periodo abierto",
+            "Esta semana he trabajado mucho. La semana todavía no ha terminado."
+          ],
+          [
+            "Periodo cerrado",
+            "La semana pasada trabajé mucho. Ese periodo ya ha terminado."
+          ],
+          [
+            "Variación regional",
+            "En muchas zonas de América Latina es más frecuente el indefinido para hechos recientes; también hay diferencias dentro de España."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "He visitado Sevilla.",
+        "translations": {
+          "ru": "Я бывал(а) в Севилье.",
+          "uk": "Я бував / бувала в Севільї.",
+          "en": "I have visited Seville.",
+          "es": "Experiencia sin fecha concreta."
+        }
+      },
+      {
+        "word": "Esta semana he trabajado mucho.",
+        "translations": {
+          "ru": "На этой неделе я много работал(а).",
+          "uk": "Цього тижня я багато працював / працювала.",
+          "en": "I have worked a lot this week.",
+          "es": "La semana sigue abierta."
+        }
+      },
+      {
+        "word": "La semana pasada trabajé mucho.",
+        "translations": {
+          "ru": "На прошлой неделе я много работал(а).",
+          "uk": "Минулого тижня я багато працював / працювала.",
+          "en": "I worked a lot last week.",
+          "es": "La semana pasada ya terminó."
+        }
+      },
+      {
+        "word": "¿Has estado alguna vez en Córdoba?",
+        "translations": {
+          "ru": "Ты когда-нибудь бывал(а) в Кордове?",
+          "uk": "Ти коли-небудь бував / бувала в Кордові?",
+          "en": "Have you ever been to Córdoba?",
+          "es": "Se pregunta por una experiencia sin fecha."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-02-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy yo ___ visitado el museo. (haber)",
+          "uk": "Hoy yo ___ visitado el museo. (haber)",
+          "en": "Hoy yo ___ visitado el museo. (haber)",
+          "es": "Hoy yo ___ visitado el museo. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-02-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "uk": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "en": "Esta semana Marta ___ preparado dos informes. (haber)",
+          "es": "Esta semana Marta ___ preparado dos informes. (haber)"
+        },
+        "answer": "ha",
+        "options": [
+          "ha",
+          "has",
+          "hemos"
+        ]
+      },
+      {
+        "id": "b1-02-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "uk": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "en": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)",
+          "es": "El mes pasado nosotros ___ un piso en Alicante. (alquilar)"
+        },
+        "answer": "alquilamos",
+        "options": [
+          "alquilamos",
+          "alquilaré",
+          "alquilas"
+        ]
+      },
+      {
+        "id": "b1-02-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer tú ___ al centro. (ir)",
+          "uk": "Ayer tú ___ al centro. (ir)",
+          "en": "Ayer tú ___ al centro. (ir)",
+          "es": "Ayer tú ___ al centro. (ir)"
+        },
+        "answer": "fuiste",
+        "options": [
+          "fuiste",
+          "iremos",
+          "voy"
+        ]
+      },
+      {
+        "id": "b1-02-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "uk": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "en": "¿Tú ___ estado alguna vez en Granada? (haber)",
+          "es": "¿Tú ___ estado alguna vez en Granada? (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "han",
+          "ha"
+        ]
+      },
+      {
+        "id": "b1-02-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana pasada Elena ___ a su familia. (ver)",
+          "uk": "La semana pasada Elena ___ a su familia. (ver)",
+          "en": "La semana pasada Elena ___ a su familia. (ver)",
+          "es": "La semana pasada Elena ___ a su familia. (ver)"
+        },
+        "answer": "vio",
+        "options": [
+          "vio",
+          "verá",
+          "vemos"
+        ]
+      },
+      {
+        "id": "b1-02-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "uk": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "en": "Este año nosotros ya ___ dos viajes. (hacer)",
+          "es": "Este año nosotros ya ___ dos viajes. (hacer)"
+        },
+        "answer": "hemos hecho",
+        "options": [
+          "hemos hecho",
+          "hemos hacer",
+          "han hecho"
+        ]
+      },
+      {
+        "id": "b1-02-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "uk": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "en": "Ayer por la mañana ellos ___ tarde. (llegar)",
+          "es": "Ayer por la mañana ellos ___ tarde. (llegar)"
+        },
+        "answer": "llegaron",
+        "options": [
+          "llegaron",
+          "llegaré",
+          "llegamos mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes tú ___ leído tres libros. (haber)",
+          "uk": "Este mes tú ___ leído tres libros. (haber)",
+          "en": "Este mes tú ___ leído tres libros. (haber)",
+          "es": "Este mes tú ___ leído tres libros. (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "ha",
+          "he"
+        ]
+      },
+      {
+        "id": "b1-02-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En 2020 Clara ___ en Madrid. (vivir)",
+          "uk": "En 2020 Clara ___ en Madrid. (vivir)",
+          "en": "En 2020 Clara ___ en Madrid. (vivir)",
+          "es": "En 2020 Clara ___ en Madrid. (vivir)"
+        },
+        "answer": "vivió",
+        "options": [
+          "vivió",
+          "vivirá mañana",
+          "vivimos mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy yo no ___ comido todavía. (haber)",
+          "uk": "Hoy yo no ___ comido todavía. (haber)",
+          "en": "Hoy yo no ___ comido todavía. (haber)",
+          "es": "Hoy yo no ___ comido todavía. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-02-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "uk": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "en": "El martes pasado vosotros ___ la exposición. (visitar)",
+          "es": "El martes pasado vosotros ___ la exposición. (visitar)"
+        },
+        "answer": "visitasteis",
+        "options": [
+          "visitasteis",
+          "visitaréis mañana",
+          "visita mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Vosotros ___ probado alguna vez la horchata? (haber)",
+          "uk": "¿Vosotros ___ probado alguna vez la horchata? (haber)",
+          "en": "¿Vosotros ___ probado alguna vez la horchata? (haber)",
+          "es": "¿Vosotros ___ probado alguna vez la horchata? (haber)"
+        },
+        "answer": "habéis",
+        "options": [
+          "habéis",
+          "hemos",
+          "ha"
+        ]
+      },
+      {
+        "id": "b1-02-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El verano pasado yo ___ a Valencia. (viajar)",
+          "uk": "El verano pasado yo ___ a Valencia. (viajar)",
+          "en": "El verano pasado yo ___ a Valencia. (viajar)",
+          "es": "El verano pasado yo ___ a Valencia. (viajar)"
+        },
+        "answer": "viajé",
+        "options": [
+          "viajé",
+          "viajaré mañana",
+          "viajan mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este año Ana ya ___ escrito a sus amigos. (haber)",
+          "uk": "Este año Ana ya ___ escrito a sus amigos. (haber)",
+          "en": "Este año Ana ya ___ escrito a sus amigos. (haber)",
+          "es": "Este año Ana ya ___ escrito a sus amigos. (haber)"
+        },
+        "answer": "ha",
+        "options": [
+          "ha",
+          "han",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-02-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En 2023 nosotros ___ en Córdoba. (estar)",
+          "uk": "En 2023 nosotros ___ en Córdoba. (estar)",
+          "en": "En 2023 nosotros ___ en Córdoba. (estar)",
+          "es": "En 2023 nosotros ___ en Córdoba. (estar)"
+        },
+        "answer": "estuvimos",
+        "options": [
+          "estuvimos",
+          "estaré mañana",
+          "están mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Pilar compró entradas. ¿Cuándo las compró?",
+          "uk": "Ayer Pilar compró entradas. ¿Cuándo las compró?",
+          "en": "Ayer Pilar compró entradas. ¿Cuándo las compró?",
+          "es": "Ayer Pilar compró entradas. ¿Cuándo las compró?"
+        },
+        "answer": "Yesterday",
+        "options": [
+          "Yesterday",
+          "Tomorrow",
+          "Next week"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Вчера",
+            "Завтра",
+            "На следующей неделе"
+          ],
+          "uk": [
+            "Учора",
+            "Завтра",
+            "Наступного тижня"
+          ],
+          "en": [
+            "Yesterday",
+            "Tomorrow",
+            "Next week"
+          ],
+          "es": [
+            "Yesterday",
+            "Tomorrow",
+            "Next week"
+          ]
+        },
+        "answers": {
+          "ru": "Вчера",
+          "uk": "Учора",
+          "en": "Yesterday",
+          "es": "Yesterday"
+        }
+      },
+      {
+        "id": "b1-02-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este año Miguel ha visitado Roma. ¿Qué ciudad ha visitado?",
+          "uk": "Este año Miguel ha visitado Roma. ¿Qué ciudad ha visitado?",
+          "en": "Este año Miguel ha visitado Roma. ¿Qué ciudad ha visitado?",
+          "es": "Este año Miguel ha visitado Roma. ¿Qué ciudad ha visitado?"
+        },
+        "answer": "Rome",
+        "options": [
+          "Rome",
+          "Paris",
+          "Berlin"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Рим",
+            "Париж",
+            "Берлин"
+          ],
+          "uk": [
+            "Рим",
+            "Париж",
+            "Берлін"
+          ],
+          "en": [
+            "Rome",
+            "Paris",
+            "Berlin"
+          ],
+          "es": [
+            "Rome",
+            "Paris",
+            "Berlin"
+          ]
+        },
+        "answers": {
+          "ru": "Рим",
+          "uk": "Рим",
+          "en": "Rome",
+          "es": "Rome"
+        }
+      },
+      {
+        "id": "b1-02-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana pasada Ana viajó por trabajo. ¿Por qué viajó?",
+          "uk": "La semana pasada Ana viajó por trabajo. ¿Por qué viajó?",
+          "en": "La semana pasada Ana viajó por trabajo. ¿Por qué viajó?",
+          "es": "La semana pasada Ana viajó por trabajo. ¿Por qué viajó?"
+        },
+        "answer": "For work",
+        "options": [
+          "For work",
+          "For a holiday",
+          "To study"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "По работе",
+            "В отпуск",
+            "Для учёбы"
+          ],
+          "uk": [
+            "У справах роботи",
+            "У відпустку",
+            "Для навчання"
+          ],
+          "en": [
+            "For work",
+            "For a holiday",
+            "To study"
+          ],
+          "es": [
+            "For work",
+            "For a holiday",
+            "To study"
+          ]
+        },
+        "answers": {
+          "ru": "По работе",
+          "uk": "У справах роботи",
+          "en": "For work",
+          "es": "For work"
+        }
+      },
+      {
+        "id": "b1-02-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes Luis ha leído tres libros. ¿Cuántos libros ha leído?",
+          "uk": "Este mes Luis ha leído tres libros. ¿Cuántos libros ha leído?",
+          "en": "Este mes Luis ha leído tres libros. ¿Cuántos libros ha leído?",
+          "es": "Este mes Luis ha leído tres libros. ¿Cuántos libros ha leído?"
+        },
+        "answer": "Three",
+        "options": [
+          "Three",
+          "One",
+          "Five"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Три",
+            "Один",
+            "Пять"
+          ],
+          "uk": [
+            "Три",
+            "Один",
+            "П’ять"
+          ],
+          "en": [
+            "Three",
+            "One",
+            "Five"
+          ],
+          "es": [
+            "Three",
+            "One",
+            "Five"
+          ]
+        },
+        "answers": {
+          "ru": "Три",
+          "uk": "Три",
+          "en": "Three",
+          "es": "Three"
+        }
+      },
+      {
+        "id": "b1-02-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este año yo ___ escrito a mi amiga. (haber)",
+          "uk": "Este año yo ___ escrito a mi amiga. (haber)",
+          "en": "Este año yo ___ escrito a mi amiga. (haber)",
+          "es": "Este año yo ___ escrito a mi amiga. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-02-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "uk": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "en": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "es": "¿Tú ___ visto alguna vez una ballena? (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "hemos",
+          "ha"
+        ]
+      },
+      {
+        "id": "b1-02-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana pasada nosotros ___ un partido. (ver)",
+          "uk": "La semana pasada nosotros ___ un partido. (ver)",
+          "en": "La semana pasada nosotros ___ un partido. (ver)",
+          "es": "La semana pasada nosotros ___ un partido. (ver)"
+        },
+        "answer": "vimos",
+        "options": [
+          "vimos",
+          "veremos mañana",
+          "vemos mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Marta ___ tarde a casa. (llegar)",
+          "uk": "Ayer Marta ___ tarde a casa. (llegar)",
+          "en": "Ayer Marta ___ tarde a casa. (llegar)",
+          "es": "Ayer Marta ___ tarde a casa. (llegar)"
+        },
+        "answer": "llegó",
+        "options": [
+          "llegó",
+          "llegará mañana",
+          "llega mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "uk": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "en": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "es": "Este mes ellas ___ aprendido nuevas palabras. (haber)"
+        },
+        "answer": "han",
+        "options": [
+          "han",
+          "he",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-02-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En 2019 tú ___ en Bilbao. (vivir)",
+          "uk": "En 2019 tú ___ en Bilbao. (vivir)",
+          "en": "En 2019 tú ___ en Bilbao. (vivir)",
+          "es": "En 2019 tú ___ en Bilbao. (vivir)"
+        },
+        "answer": "viviste",
+        "options": [
+          "viviste",
+          "vivirás mañana",
+          "vives mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "uk": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "en": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "es": "¿Vosotros ___ hecho ya la reserva? (haber)"
+        },
+        "answer": "habéis",
+        "options": [
+          "habéis",
+          "ha",
+          "he"
+        ]
+      },
+      {
+        "id": "b1-02-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "uk": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "en": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "es": "El año pasado yo ___ un curso de cocina. (hacer)"
+        },
+        "answer": "hice",
+        "options": [
+          "hice",
+          "haré mañana",
+          "hago mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "uk": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "en": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "es": "Esta semana Laura ___ llamado a su hermana. (haber)"
+        },
+        "answer": "ha",
+        "options": [
+          "ha",
+          "has",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-02-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "uk": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "en": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "es": "El sábado pasado nosotros ___ al teatro. (ir)"
+        },
+        "answer": "fuimos",
+        "options": [
+          "fuimos",
+          "iremos mañana",
+          "vamos mañana"
+        ]
+      }
+    ],
+    "listening": {
+      "words": [
+        "Esta semana he visitado a mi hermana.",
+        "El año pasado viajamos a Granada.",
+        "¿Has probado alguna vez la paella?"
+      ],
+      "notes": {
+        "ru": [
+          "На этой неделе я навестил(а) сестру.",
+          "В прошлом году мы ездили в Гранаду.",
+          "Ты когда-нибудь пробовал(а) паэлью?"
+        ],
+        "uk": [
+          "Цього тижня я відвідав / відвідала сестру.",
+          "Минулого року ми їздили до Гранади.",
+          "Ти коли-небудь куштував / куштувала паелью?"
+        ],
+        "en": [
+          "I have visited my sister this week.",
+          "Last year we travelled to Granada.",
+          "Have you ever tried paella?"
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-26-alicante.webp",
+      "alt": {
+        "ru": "Alicante",
+        "uk": "Alicante",
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "caption": {
+        "ru": "ALICANTE",
+        "uk": "ALICANTE",
+        "en": "ALICANTE",
+        "es": "ALICANTE"
+      }
+    }
+  }
+}
