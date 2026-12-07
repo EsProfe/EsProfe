@@ -1,0 +1,639 @@
+{
+  "b1-13": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Как долго продолжается действие",
+        "goal": "Сказать, как долго продолжается действие, используя llevar + герундий и desde hace.",
+        "intro": "Обе конструкции помогают говорить о действии, которое началось раньше и продолжается сейчас.",
+        "rules": [
+          [
+            "Длительность: llevar",
+            "Llevo dos años estudiando español. — Я изучаю испанский уже два года. Llevar согласуется с лицом."
+          ],
+          [
+            "Другая конструкция",
+            "Estudio español desde hace dos años. — Я изучаю испанский уже два года. Здесь desde hace вводит длительность."
+          ],
+          [
+            "Точка начала",
+            "Estudio español desde 2024. — Я изучаю испанский с 2024 года. Desde указывает начало периода."
+          ],
+          [
+            "Действие завершилось",
+            "Estudié español hace dos años. — Я изучал(а) испанский два года назад. Hace здесь указывает, когда это было."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Як довго триває дія",
+        "goal": "Сказати, як довго триває дія, використовуючи llevar + герундій і desde hace.",
+        "intro": "Обидві конструкції допомагають говорити про дію, яка почалася раніше і триває зараз.",
+        "rules": [
+          [
+            "Тривалість: llevar",
+            "Llevo dos años estudiando español. — Я вивчаю іспанську вже два роки. Llevar узгоджується з особою."
+          ],
+          [
+            "Інша конструкція",
+            "Estudio español desde hace dos años. — Я вивчаю іспанську вже два роки. Desde hace вводить тривалість."
+          ],
+          [
+            "Початок періоду",
+            "Estudio español desde 2024. — Я вивчаю іспанську з 2024 року. Desde вказує початок періоду."
+          ],
+          [
+            "Дія завершилася",
+            "Estudié español hace dos años. — Я вивчав / вивчала іспанську два роки тому. Hace вказує, коли це було."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "How long an action has continued",
+        "goal": "Say how long an action has continued using llevar + gerund and desde hace.",
+        "intro": "Both constructions describe an action that began earlier and is still continuing.",
+        "rules": [
+          [
+            "Duration: llevar",
+            "Llevo dos años estudiando español. — I have been studying Spanish for two years. Llevar agrees with the subject."
+          ],
+          [
+            "Another construction",
+            "Estudio español desde hace dos años. — I have been studying Spanish for two years. Desde hace introduces the duration."
+          ],
+          [
+            "Starting point",
+            "Estudio español desde 2024. — I have been studying Spanish since 2024. Desde introduces a starting point."
+          ],
+          [
+            "A finished event",
+            "Estudié español hace dos años. — I studied Spanish two years ago. Hace indicates when it happened."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Cuánto tiempo lleva una acción",
+        "goal": "Decir cuánto tiempo continúa una acción con llevar + gerundio y desde hace.",
+        "intro": "Ambas construcciones expresan una acción que comenzó antes y continúa ahora.",
+        "rules": [
+          [
+            "Duración: llevar",
+            "Llevo dos años estudiando español. Llevar concuerda con la persona."
+          ],
+          [
+            "Otra construcción",
+            "Estudio español desde hace dos años. Desde hace introduce la duración."
+          ],
+          [
+            "Momento inicial",
+            "Estudio español desde 2024. Desde introduce el inicio del periodo."
+          ],
+          [
+            "Un hecho terminado",
+            "Estudié español hace dos años. Aquí hace indica cuándo ocurrió."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Llevo dos años estudiando español.",
+        "translations": {
+          "ru": "Я изучаю испанский уже два года.",
+          "uk": "Я вивчаю іспанську вже два роки.",
+          "en": "I have been studying Spanish for two years.",
+          "es": "Una duración que continúa."
+        }
+      },
+      {
+        "word": "Estudio español desde 2024.",
+        "translations": {
+          "ru": "Я изучаю испанский с 2024 года.",
+          "uk": "Я вивчаю іспанську з 2024 року.",
+          "en": "I have been studying Spanish since 2024.",
+          "es": "El inicio del periodo."
+        }
+      },
+      {
+        "word": "Estudié español hace dos años.",
+        "translations": {
+          "ru": "Я изучал(а) испанский два года назад.",
+          "uk": "Я вивчав / вивчала іспанську два роки тому.",
+          "en": "I studied Spanish two years ago.",
+          "es": "Un hecho situado en el pasado."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-13-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года изучаю испанский и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки вивчаю іспанську і продовжую це робити.",
+          "en": "Choose the translation: I have been studying Spanish for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a estudiar español hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años estudiando español.",
+        "options": [
+          "Llevo dos años estudiando español.",
+          "Llevo tres meses estudiando español.",
+          "Dejé de estudiar español hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца изучаю испанский и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці вивчаю іспанську і продовжую це робити.",
+          "en": "Choose the translation: I have been studying Spanish for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a estudiar español hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses estudiando español.",
+        "options": [
+          "Llevo tres meses estudiando español.",
+          "Llevo dos años estudiando español.",
+          "Dejé de estudiar español hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года работаю в магазине и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки працюю в магазині і продовжую це робити.",
+          "en": "Choose the translation: I have been working in a shop for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a trabajar en una tienda hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años trabajando en una tienda.",
+        "options": [
+          "Llevo dos años trabajando en una tienda.",
+          "Llevo tres meses trabajando en una tienda.",
+          "Dejé de trabajar en una tienda hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца работаю в магазине и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці працюю в магазині і продовжую це робити.",
+          "en": "Choose the translation: I have been working in a shop for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a trabajar en una tienda hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses trabajando en una tienda.",
+        "options": [
+          "Llevo tres meses trabajando en una tienda.",
+          "Llevo dos años trabajando en una tienda.",
+          "Dejé de trabajar en una tienda hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года живу в Аликанте и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки живу в Аліканте і продовжую це робити.",
+          "en": "Choose the translation: I have been living in Alicante for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a vivir en Alicante hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años viviendo en Alicante.",
+        "options": [
+          "Llevo dos años viviendo en Alicante.",
+          "Llevo tres meses viviendo en Alicante.",
+          "Dejé de vivir en Alicante hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца живу в Аликанте и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці живу в Аліканте і продовжую це робити.",
+          "en": "Choose the translation: I have been living in Alicante for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a vivir en Alicante hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses viviendo en Alicante.",
+        "options": [
+          "Llevo tres meses viviendo en Alicante.",
+          "Llevo dos años viviendo en Alicante.",
+          "Dejé de vivir en Alicante hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа жду автобус и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години чекаю на автобус і продовжую це робити.",
+          "en": "Choose the translation: I have been waiting for the bus for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a esperar el autobús hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas esperando el autobús.",
+        "options": [
+          "Llevo dos horas esperando el autobús.",
+          "Llevo tres minutos esperando el autobús.",
+          "Dejé de esperar el autobús hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты жду автобус и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини чекаю на автобус і продовжую це робити.",
+          "en": "Choose the translation: I have been waiting for the bus for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a esperar el autobús hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos esperando el autobús.",
+        "options": [
+          "Llevo tres minutos esperando el autobús.",
+          "Llevo dos horas esperando el autobús.",
+          "Dejé de esperar el autobús hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа читаю эту книгу и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години читаю цю книжку і продовжую це робити.",
+          "en": "Choose the translation: I have been reading this book for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a leer este libro hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas leyendo este libro.",
+        "options": [
+          "Llevo dos horas leyendo este libro.",
+          "Llevo tres minutos leyendo este libro.",
+          "Dejé de leer este libro hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты читаю эту книгу и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини читаю цю книжку і продовжую це робити.",
+          "en": "Choose the translation: I have been reading this book for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a leer este libro hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos leyendo este libro.",
+        "options": [
+          "Llevo tres minutos leyendo este libro.",
+          "Llevo dos horas leyendo este libro.",
+          "Dejé de leer este libro hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года учусь готовить и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки вчуся готувати і продовжую це робити.",
+          "en": "Choose the translation: I have been learning to cook for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a aprender a cocinar hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años aprendiendo a cocinar.",
+        "options": [
+          "Llevo dos años aprendiendo a cocinar.",
+          "Llevo tres meses aprendiendo a cocinar.",
+          "Dejé de aprender a cocinar hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца учусь готовить и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці вчуся готувати і продовжую це робити.",
+          "en": "Choose the translation: I have been learning to cook for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a aprender a cocinar hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses aprendiendo a cocinar.",
+        "options": [
+          "Llevo tres meses aprendiendo a cocinar.",
+          "Llevo dos años aprendiendo a cocinar.",
+          "Dejé de aprender a cocinar hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года практикую испанский и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки практикую іспанську і продовжую це робити.",
+          "en": "Choose the translation: I have been practising Spanish for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a practicar español hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años practicando español.",
+        "options": [
+          "Llevo dos años practicando español.",
+          "Llevo tres meses practicando español.",
+          "Dejé de practicar español hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца практикую испанский и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці практикую іспанську і продовжую це робити.",
+          "en": "Choose the translation: I have been practising Spanish for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a practicar español hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses practicando español.",
+        "options": [
+          "Llevo tres meses practicando español.",
+          "Llevo dos años practicando español.",
+          "Dejé de practicar español hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года работаю из дома и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки працюю з дому і продовжую це робити.",
+          "en": "Choose the translation: I have been working from home for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a trabajar desde casa hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años trabajando desde casa.",
+        "options": [
+          "Llevo dos años trabajando desde casa.",
+          "Llevo tres meses trabajando desde casa.",
+          "Dejé de trabajar desde casa hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца работаю из дома и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці працюю з дому і продовжую це робити.",
+          "en": "Choose the translation: I have been working from home for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a trabajar desde casa hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses trabajando desde casa.",
+        "options": [
+          "Llevo tres meses trabajando desde casa.",
+          "Llevo dos años trabajando desde casa.",
+          "Dejé de trabajar desde casa hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года ищу работу и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки шукаю роботу і продовжую це робити.",
+          "en": "Choose the translation: I have been looking for a job for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a buscar trabajo hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años buscando trabajo.",
+        "options": [
+          "Llevo dos años buscando trabajo.",
+          "Llevo tres meses buscando trabajo.",
+          "Dejé de buscar trabajo hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца ищу работу и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці шукаю роботу і продовжую це робити.",
+          "en": "Choose the translation: I have been looking for a job for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a buscar trabajo hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses buscando trabajo.",
+        "options": [
+          "Llevo tres meses buscando trabajo.",
+          "Llevo dos años buscando trabajo.",
+          "Dejé de buscar trabajo hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа пишу отчёт и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години пишу звіт і продовжую це робити.",
+          "en": "Choose the translation: I have been writing a report for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a escribir un informe hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas escribiendo un informe.",
+        "options": [
+          "Llevo dos horas escribiendo un informe.",
+          "Llevo tres minutos escribiendo un informe.",
+          "Dejé de escribir un informe hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты пишу отчёт и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини пишу звіт і продовжую це робити.",
+          "en": "Choose the translation: I have been writing a report for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a escribir un informe hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos escribiendo un informe.",
+        "options": [
+          "Llevo tres minutos escribiendo un informe.",
+          "Llevo dos horas escribiendo un informe.",
+          "Dejé de escribir un informe hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа готовлю ужин и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години готую вечерю і продовжую це робити.",
+          "en": "Choose the translation: I have been preparing dinner for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a preparar la cena hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas preparando la cena.",
+        "options": [
+          "Llevo dos horas preparando la cena.",
+          "Llevo tres minutos preparando la cena.",
+          "Dejé de preparar la cena hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты готовлю ужин и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини готую вечерю і продовжую це робити.",
+          "en": "Choose the translation: I have been preparing dinner for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a preparar la cena hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos preparando la cena.",
+        "options": [
+          "Llevo tres minutos preparando la cena.",
+          "Llevo dos horas preparando la cena.",
+          "Dejé de preparar la cena hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа гуляю по парку и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години гуляю парком і продовжую це робити.",
+          "en": "Choose the translation: I have been walking in the park for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a caminar por el parque hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas caminando por el parque.",
+        "options": [
+          "Llevo dos horas caminando por el parque.",
+          "Llevo tres minutos caminando por el parque.",
+          "Dejé de caminar por el parque hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты гуляю по парку и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини гуляю парком і продовжую це робити.",
+          "en": "Choose the translation: I have been walking in the park for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a caminar por el parque hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos caminando por el parque.",
+        "options": [
+          "Llevo tres minutos caminando por el parque.",
+          "Llevo dos horas caminando por el parque.",
+          "Dejé de caminar por el parque hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года учусь через интернет и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки навчаюся через інтернет і продовжую це робити.",
+          "en": "Choose the translation: I have been studying online for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a estudiar por internet hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años estudiando por internet.",
+        "options": [
+          "Llevo dos años estudiando por internet.",
+          "Llevo tres meses estudiando por internet.",
+          "Dejé de estudiar por internet hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца учусь через интернет и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці навчаюся через інтернет і продовжую це робити.",
+          "en": "Choose the translation: I have been studying online for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a estudiar por internet hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses estudiando por internet.",
+        "options": [
+          "Llevo tres meses estudiando por internet.",
+          "Llevo dos años estudiando por internet.",
+          "Dejé de estudiar por internet hace tres meses."
+        ]
+      },
+      {
+        "id": "b1-13-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два часа слушаю радио и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже дві години слухаю радіо і продовжую це робити.",
+          "en": "Choose the translation: I have been listening to the radio for two hours and I am still doing it.",
+          "es": "Elige la frase: empecé a escuchar la radio hace dos horas y continúo haciéndolo."
+        },
+        "answer": "Llevo dos horas escuchando la radio.",
+        "options": [
+          "Llevo dos horas escuchando la radio.",
+          "Llevo tres minutos escuchando la radio.",
+          "Dejé de escuchar la radio hace dos horas."
+        ]
+      },
+      {
+        "id": "b1-13-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три минуты слушаю радио и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три хвилини слухаю радіо і продовжую це робити.",
+          "en": "Choose the translation: I have been listening to the radio for three minutes and I am still doing it.",
+          "es": "Elige la frase: empecé a escuchar la radio hace tres minutos y continúo haciéndolo."
+        },
+        "answer": "Llevo tres minutos escuchando la radio.",
+        "options": [
+          "Llevo tres minutos escuchando la radio.",
+          "Llevo dos horas escuchando la radio.",
+          "Dejé de escuchar la radio hace tres minutos."
+        ]
+      },
+      {
+        "id": "b1-13-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года учусь водить и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки навчаюся водити і продовжую це робити.",
+          "en": "Choose the translation: I have been learning to drive for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a aprender a conducir hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años aprendiendo a conducir.",
+        "options": [
+          "Llevo dos años aprendiendo a conducir.",
+          "Llevo tres meses aprendiendo a conducir.",
+          "Dejé de aprender a conducir hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца учусь водить и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці навчаюся водити і продовжую це робити.",
+          "en": "Choose the translation: I have been learning to drive for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a aprender a conducir hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses aprendiendo a conducir.",
+        "options": [
+          "Llevo tres meses aprendiendo a conducir.",
+          "Llevo dos años aprendiendo a conducir.",
+          "Dejé de aprender a conducir hace tres meses."
+        ]
+      }
+    ]
+  }
+}
