@@ -1,0 +1,922 @@
+{
+  "b1-10": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "sequence": 0,
+      "background": 1,
+      "earlier": 2,
+      "cause": 3
+    },
+    "i18n": {
+      "ru": {
+        "title": "Практика рассказа о прошлом",
+        "goal": "Повторить последовательность событий, фон и предшествующие действия в коротких ситуациях.",
+        "intro": "Это повторение раздела: прочитайте напоминания и примените их в заданиях.",
+        "rules": [
+          [
+            "Первое событие",
+            "Primero salí de casa. — Сначала я вышел / вышла из дома."
+          ],
+          [
+            "Объединяем",
+            "Leía un libro cuando sonó el teléfono. — Я читал(а) книгу, когда зазвонил телефон."
+          ],
+          [
+            "Два момента в прошлом",
+            "Cuando llegué, Ana ya había salido. — Когда я пришёл / пришла, Ана уже ушла. Сначала ушла Ана, затем пришёл говорящий."
+          ],
+          [
+            "Причина раньше результата",
+            "No pude entrar porque había perdido la llave. — Я не смог(ла) войти, потому что потерял(а) ключ раньше."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Практика розповіді про минуле",
+        "goal": "Повторити послідовність подій, тло та попередні дії в коротких ситуаціях.",
+        "intro": "Це повторення розділу: прочитайте нагадування та застосуйте їх у завданнях.",
+        "rules": [
+          [
+            "Перша подія",
+            "Primero salí de casa. — Спочатку я вийшов / вийшла з дому."
+          ],
+          [
+            "Поєднуємо",
+            "Leía un libro cuando sonó el teléfono. — Я читав / читала книжку, коли задзвонив телефон."
+          ],
+          [
+            "Два моменти в минулому",
+            "Cuando llegué, Ana ya había salido. — Коли я прийшов / прийшла, Ана вже пішла. Спочатку пішла Ана, потім прийшов мовець."
+          ],
+          [
+            "Причина раніше за наслідок",
+            "No pude entrar porque había perdido la llave. — Я не зміг / змогла увійти, бо раніше загубив / загубила ключ."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Practising a story about the past",
+        "goal": "Review event sequence, background and earlier actions in short situations.",
+        "intro": "This reviews the section: read the reminders and apply them in the activities.",
+        "rules": [
+          [
+            "First event",
+            "Primero salí de casa. — First I left home."
+          ],
+          [
+            "Put them together",
+            "Leía un libro cuando sonó el teléfono. — I was reading a book when the phone rang."
+          ],
+          [
+            "Two moments in the past",
+            "Cuando llegué, Ana ya había salido. — When I arrived, Ana had already left. Ana left first, then the speaker arrived."
+          ],
+          [
+            "Cause before consequence",
+            "No pude entrar porque había perdido la llave. — I could not get in because I had lost the key earlier."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Practicar un relato sobre el pasado",
+        "goal": "Repasar el orden de los hechos, el contexto y las acciones anteriores en situaciones breves.",
+        "intro": "Es un repaso de la sección: lee los recordatorios y aplícalos en las actividades.",
+        "rules": [
+          [
+            "Primer hecho",
+            "Primero salí de casa. Presenta el comienzo de la secuencia."
+          ],
+          [
+            "Juntos",
+            "Leía un libro cuando sonó el teléfono. Una acción en curso y un acontecimiento."
+          ],
+          [
+            "Dos momentos en el pasado",
+            "Cuando llegué, Ana ya había salido. Primero salió Ana; después llegó quien habla."
+          ],
+          [
+            "Causa anterior al resultado",
+            "No pude entrar porque había perdido la llave. La pérdida ocurrió antes de intentar entrar."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Primero salí de casa.",
+        "translations": {
+          "ru": "Сначала я вышел / вышла из дома.",
+          "uk": "Спочатку я вийшов / вийшла з дому.",
+          "en": "First I left home.",
+          "es": "El comienzo de una secuencia."
+        }
+      },
+      {
+        "word": "Leía un libro cuando sonó el teléfono.",
+        "translations": {
+          "ru": "Я читал(а) книгу, когда зазвонил телефон.",
+          "uk": "Я читав / читала книжку, коли задзвонив телефон.",
+          "en": "I was reading a book when the phone rang.",
+          "es": "Una lectura en curso y un hecho puntual."
+        }
+      },
+      {
+        "word": "Cuando llegué, Ana ya había salido.",
+        "translations": {
+          "ru": "Когда я пришёл / пришла, Ана уже ушла.",
+          "uk": "Коли я прийшов / прийшла, Ана вже пішла.",
+          "en": "When I arrived, Ana had already left.",
+          "es": "Ana salió antes de mi llegada."
+        }
+      },
+      {
+        "word": "No pude entrar porque había perdido la llave.",
+        "translations": {
+          "ru": "Я не смог(ла) войти, потому что потерял(а) ключ.",
+          "uk": "Я не зміг / змогла увійти, бо загубив / загубила ключ.",
+          "en": "I could not get in because I had lost the key.",
+          "es": "La pérdida fue anterior."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-10-q01",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "uk": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "en": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "es": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She left home",
+          "She read the message",
+          "She found the keys"
+        ],
+        "answer": "She left home",
+        "optionsByLang": {
+          "ru": [
+            "Вышла из дома",
+            "Прочитала сообщение",
+            "Нашла ключи"
+          ],
+          "uk": [
+            "Вийшла з дому",
+            "Прочитала повідомлення",
+            "Знайшла ключі"
+          ],
+          "en": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ],
+          "es": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из дома",
+          "uk": "Вийшла з дому",
+          "en": "She left home",
+          "es": "She left home"
+        }
+      },
+      {
+        "id": "b1-10-q02",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "uk": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "en": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "es": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She took the bus",
+          "She wrote an email",
+          "She spoke to the teacher"
+        ],
+        "answer": "She wrote an email",
+        "optionsByLang": {
+          "ru": [
+            "Села на автобус",
+            "Написала письмо",
+            "Поговорила с преподавателем"
+          ],
+          "uk": [
+            "Сіла на автобус",
+            "Написала листа",
+            "Поговорила з викладачем"
+          ],
+          "en": [
+            "She took the bus",
+            "She wrote an email",
+            "She spoke to the teacher"
+          ],
+          "es": [
+            "She took the bus",
+            "She wrote an email",
+            "She spoke to the teacher"
+          ]
+        },
+        "answers": {
+          "ru": "Написала письмо",
+          "uk": "Написала листа",
+          "en": "She wrote an email",
+          "es": "She wrote an email"
+        }
+      },
+      {
+        "id": "b1-10-q03",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "uk": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "en": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "es": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She bought bread",
+          "She opened the shop",
+          "She started the course"
+        ],
+        "answer": "She bought bread",
+        "optionsByLang": {
+          "ru": [
+            "Купила хлеб",
+            "Открыла магазин",
+            "Начала курс"
+          ],
+          "uk": [
+            "Купила хліб",
+            "Відкрила магазин",
+            "Почала курс"
+          ],
+          "en": [
+            "She bought bread",
+            "She opened the shop",
+            "She started the course"
+          ],
+          "es": [
+            "She bought bread",
+            "She opened the shop",
+            "She started the course"
+          ]
+        },
+        "answers": {
+          "ru": "Купила хлеб",
+          "uk": "Купила хліб",
+          "en": "She bought bread",
+          "es": "She bought bread"
+        }
+      },
+      {
+        "id": "b1-10-q04",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "uk": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "en": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "es": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She called her sister",
+          "She visited the museum",
+          "She paid the bill"
+        ],
+        "answer": "She visited the museum",
+        "optionsByLang": {
+          "ru": [
+            "Позвонила сестре",
+            "Посетила музей",
+            "Оплатила счёт"
+          ],
+          "uk": [
+            "Зателефонувала сестрі",
+            "Відвідала музей",
+            "Сплатила рахунок"
+          ],
+          "en": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ],
+          "es": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ]
+        },
+        "answers": {
+          "ru": "Посетила музей",
+          "uk": "Відвідала музей",
+          "en": "She visited the museum",
+          "es": "She visited the museum"
+        }
+      },
+      {
+        "id": "b1-10-q05",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "uk": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "en": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "es": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She finished work",
+          "She booked an appointment",
+          "She received the parcel"
+        ],
+        "answer": "She finished work",
+        "optionsByLang": {
+          "ru": [
+            "Закончила работу",
+            "Записалась на приём",
+            "Получила посылку"
+          ],
+          "uk": [
+            "Закінчила роботу",
+            "Записалася на прийом",
+            "Отримала посилку"
+          ],
+          "en": [
+            "She finished work",
+            "She booked an appointment",
+            "She received the parcel"
+          ],
+          "es": [
+            "She finished work",
+            "She booked an appointment",
+            "She received the parcel"
+          ]
+        },
+        "answers": {
+          "ru": "Закончила работу",
+          "uk": "Закінчила роботу",
+          "en": "She finished work",
+          "es": "She finished work"
+        }
+      },
+      {
+        "id": "b1-10-q06",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "uk": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "en": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "es": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?"
+        },
+        "options": [
+          "She prepared dinner",
+          "She lost the keys",
+          "She bought a ticket"
+        ],
+        "answer": "She lost the keys",
+        "optionsByLang": {
+          "ru": [
+            "Приготовила ужин",
+            "Потеряла ключи",
+            "Купила билет"
+          ],
+          "uk": [
+            "Приготувала вечерю",
+            "Загубила ключі",
+            "Купила квиток"
+          ],
+          "en": [
+            "She prepared dinner",
+            "She lost the keys",
+            "She bought a ticket"
+          ],
+          "es": [
+            "She prepared dinner",
+            "She lost the keys",
+            "She bought a ticket"
+          ]
+        },
+        "answers": {
+          "ru": "Потеряла ключи",
+          "uk": "Загубила ключі",
+          "en": "She lost the keys",
+          "es": "She lost the keys"
+        }
+      },
+      {
+        "id": "b1-10-q07",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "uk": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "en": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "es": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She closed the window",
+          "She found the keys",
+          "She arrived at the station"
+        ],
+        "answer": "She closed the window",
+        "optionsByLang": {
+          "ru": [
+            "Закрыла окно",
+            "Нашла ключи",
+            "Прибыла на вокзал"
+          ],
+          "uk": [
+            "Зачинила вікно",
+            "Знайшла ключі",
+            "Прибула на вокзал"
+          ],
+          "en": [
+            "She closed the window",
+            "She found the keys",
+            "She arrived at the station"
+          ],
+          "es": [
+            "She closed the window",
+            "She found the keys",
+            "She arrived at the station"
+          ]
+        },
+        "answers": {
+          "ru": "Закрыла окно",
+          "uk": "Зачинила вікно",
+          "en": "She closed the window",
+          "es": "She closed the window"
+        }
+      },
+      {
+        "id": "b1-10-q08",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "uk": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "en": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "es": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?"
+        },
+        "options": [
+          "She read the message",
+          "She spoke to the teacher",
+          "She washed the dishes"
+        ],
+        "answer": "She spoke to the teacher",
+        "optionsByLang": {
+          "ru": [
+            "Прочитала сообщение",
+            "Поговорила с преподавателем",
+            "Помыла посуду"
+          ],
+          "uk": [
+            "Прочитала повідомлення",
+            "Поговорила з викладачем",
+            "Помила посуд"
+          ],
+          "en": [
+            "She read the message",
+            "She spoke to the teacher",
+            "She washed the dishes"
+          ],
+          "es": [
+            "She read the message",
+            "She spoke to the teacher",
+            "She washed the dishes"
+          ]
+        },
+        "answers": {
+          "ru": "Поговорила с преподавателем",
+          "uk": "Поговорила з викладачем",
+          "en": "She spoke to the teacher",
+          "es": "She spoke to the teacher"
+        }
+      },
+      {
+        "id": "b1-10-q09",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я читал(а) книгу, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я читав / читала книжку, коли задзвонив телефон.",
+          "en": "Choose the translation: I was reading a book when the phone rang.",
+          "es": "Elige la frase: la acción «leer un libro» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo leía un libro cuando sonó el teléfono.",
+        "options": [
+          "Yo leía un libro cuando sonó el teléfono.",
+          "Yo leí un libro cuando sonaba el teléfono.",
+          "Yo leía un libro cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-10-q10",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я готовил(а) ужин, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я готував / готувала вечерю, коли прийшла Ана.",
+          "en": "Choose the translation: I was preparing dinner when Ana arrived.",
+          "es": "Elige la frase: la acción «preparar la cena» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo preparaba la cena cuando llegó Ana.",
+        "options": [
+          "Yo preparaba la cena cuando llegó Ana.",
+          "Yo preparé la cena cuando llegaba Ana.",
+          "Yo preparaba la cena cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-10-q11",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я писал(а) письмо, когда выключился свет.",
+          "uk": "Оберіть переклад: Я писав / писала листа, коли згасло світло.",
+          "en": "Choose the translation: I was writing an email when the power went out.",
+          "es": "Elige la frase: la acción «escribir un correo» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo escribía un correo cuando se fue la luz.",
+        "options": [
+          "Yo escribía un correo cuando se fue la luz.",
+          "Yo escribí un correo cuando se iba la luz.",
+          "Yo escribía un correo cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-10-q12",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я изучал(а) испанский, когда начался дождь.",
+          "uk": "Оберіть переклад: Я вивчав / вивчала іспанську, коли почався дощ.",
+          "en": "Choose the translation: I was studying Spanish when it started raining.",
+          "es": "Elige la frase: la acción «estudiar español» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo estudiaba español cuando empezó a llover.",
+        "options": [
+          "Yo estudiaba español cuando empezó a llover.",
+          "Yo estudié español cuando empezaba a llover.",
+          "Yo estudiaba español cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-10-q13",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я слушал(а) музыку, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я слухав / слухала музику, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was listening to music when someone knocked on the door.",
+          "es": "Elige la frase: la acción «escuchar música» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo escuchaba música cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo escuchaba música cuando alguien llamó a la puerta.",
+          "Yo escuché música cuando alguien llamaba a la puerta.",
+          "Yo escuchaba música cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-10-q14",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я мыл(а) посуду, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я мив / мила посуд, коли задзвонив телефон.",
+          "en": "Choose the translation: I was washing the dishes when the phone rang.",
+          "es": "Elige la frase: la acción «lavar los platos» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo lavaba los platos cuando sonó el teléfono.",
+        "options": [
+          "Yo lavaba los platos cuando sonó el teléfono.",
+          "Yo lavé los platos cuando sonaba el teléfono.",
+          "Yo lavaba los platos cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-10-q15",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я делал(а) покупки, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я робив / робила покупки, коли прийшла Ана.",
+          "en": "Choose the translation: I was shopping when Ana arrived.",
+          "es": "Elige la frase: la acción «hacer la compra» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo hacía la compra cuando llegó Ana.",
+        "options": [
+          "Yo hacía la compra cuando llegó Ana.",
+          "Yo hice la compra cuando llegaba Ana.",
+          "Yo hacía la compra cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-10-q16",
+        "tag": "background",
+        "prompt": {
+          "ru": "Выберите перевод: Я смотрел(а) фильм, когда выключился свет.",
+          "uk": "Оберіть переклад: Я дивився / дивилася фільм, коли згасло світло.",
+          "en": "Choose the translation: I was watching a film when the power went out.",
+          "es": "Elige la frase: la acción «ver una película» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo veía una película cuando se fue la luz.",
+        "options": [
+          "Yo veía una película cuando se fue la luz.",
+          "Yo vi una película cuando se iba la luz.",
+          "Yo veía una película cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-10-q17",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже прочитал(а) книгу.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже прочитав / прочитала книжку.",
+          "en": "Choose the translation: When Ana arrived, I already had read the book.",
+          "es": "Elige la frase: la acción «leer el libro» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había leído el libro.",
+        "options": [
+          "Cuando llegó Ana, yo ya había leído el libro.",
+          "Cuando llegó Ana, yo todavía no había leído el libro.",
+          "Cuando llegó Ana, yo iba a leer el libro."
+        ]
+      },
+      {
+        "id": "b1-10-q18",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже приготовил(а) ужин.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже приготував / приготувала вечерю.",
+          "en": "Choose the translation: When the meeting began, I already had prepared dinner.",
+          "es": "Elige la frase: la acción «preparar la cena» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había preparado la cena.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había preparado la cena.",
+          "Cuando empezó la reunión, yo todavía no había preparado la cena.",
+          "Cuando empezó la reunión, yo iba a preparar la cena."
+        ]
+      },
+      {
+        "id": "b1-10-q19",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда зазвонил телефон, я уже написал(а) письмо.",
+          "uk": "Оберіть переклад: Коли задзвонив телефон, я вже написав / написала листа.",
+          "en": "Choose the translation: When the phone rang, I already had written an email.",
+          "es": "Elige la frase: la acción «escribir un correo» ya estaba terminada antes del sonido del teléfono."
+        },
+        "answer": "Cuando sonó el teléfono, yo ya había escrito un correo.",
+        "options": [
+          "Cuando sonó el teléfono, yo ya había escrito un correo.",
+          "Cuando sonó el teléfono, yo todavía no había escrito un correo.",
+          "Cuando sonó el teléfono, yo iba a escribir un correo."
+        ]
+      },
+      {
+        "id": "b1-10-q20",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже закрыл(а) окно.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже зачинив / зачинила вікно.",
+          "en": "Choose the translation: When Luis arrived, I already had closed the window.",
+          "es": "Elige la frase: la acción «cerrar la ventana» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había cerrado la ventana.",
+        "options": [
+          "Cuando llegó Luis, yo ya había cerrado la ventana.",
+          "Cuando llegó Luis, yo todavía no había cerrado la ventana.",
+          "Cuando llegó Luis, yo iba a cerrar la ventana."
+        ]
+      },
+      {
+        "id": "b1-10-q21",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже купил(а) хлеб.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже купив / купила хліб.",
+          "en": "Choose the translation: When the film began, I already had bought the bread.",
+          "es": "Elige la frase: la acción «comprar el pan» ya estaba terminada antes del inicio de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había comprado el pan.",
+        "options": [
+          "Cuando empezó la película, yo ya había comprado el pan.",
+          "Cuando empezó la película, yo todavía no había comprado el pan.",
+          "Cuando empezó la película, yo iba a comprar el pan."
+        ]
+      },
+      {
+        "id": "b1-10-q22",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже закончил(а) отчёт.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже закінчив / закінчила звіт.",
+          "en": "Choose the translation: When Ana arrived, I already had finished the report.",
+          "es": "Elige la frase: la acción «terminar el informe» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había terminado el informe.",
+        "options": [
+          "Cuando llegó Ana, yo ya había terminado el informe.",
+          "Cuando llegó Ana, yo todavía no había terminado el informe.",
+          "Cuando llegó Ana, yo iba a terminar el informe."
+        ]
+      },
+      {
+        "id": "b1-10-q23",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже сделал(а) покупки.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже зробив / зробила покупки.",
+          "en": "Choose the translation: When the meeting began, I already had done the shopping.",
+          "es": "Elige la frase: la acción «hacer la compra» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había hecho la compra.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había hecho la compra.",
+          "Cuando empezó la reunión, yo todavía no había hecho la compra.",
+          "Cuando empezó la reunión, yo iba a hacer la compra."
+        ]
+      },
+      {
+        "id": "b1-10-q24",
+        "tag": "earlier",
+        "prompt": {
+          "ru": "Выберите перевод: Когда зазвонил телефон, я уже открыл(а) магазин.",
+          "uk": "Оберіть переклад: Коли задзвонив телефон, я вже відкрив / відкрила магазин.",
+          "en": "Choose the translation: When the phone rang, I already had opened the shop.",
+          "es": "Elige la frase: la acción «abrir la tienda» ya estaba terminada antes del sonido del teléfono."
+        },
+        "answer": "Cuando sonó el teléfono, yo ya había abierto la tienda.",
+        "options": [
+          "Cuando sonó el teléfono, yo ya había abierto la tienda.",
+          "Cuando sonó el teléfono, yo todavía no había abierto la tienda.",
+          "Cuando sonó el teléfono, yo iba a abrir la tienda."
+        ]
+      },
+      {
+        "id": "b1-10-q25",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "uk": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "en": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "es": "Ana no pudo entrar porque ella ___ la llave. (perder)"
+        },
+        "answer": "había perdido",
+        "options": [
+          "había perdido",
+          "perderá",
+          "va a perder"
+        ]
+      },
+      {
+        "id": "b1-10-q26",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "uk": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "en": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "es": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)"
+        },
+        "answer": "había comprado",
+        "options": [
+          "había comprado",
+          "compraré",
+          "voy a comprar"
+        ]
+      },
+      {
+        "id": "b1-10-q27",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "uk": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "en": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "es": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)"
+        },
+        "answer": "habíamos terminado",
+        "options": [
+          "habíamos terminado",
+          "terminaremos",
+          "vamos a terminar"
+        ]
+      },
+      {
+        "id": "b1-10-q28",
+        "tag": "cause",
+        "prompt": {
+          "ru": "El suelo estaba mojado porque antes ___. (llover)",
+          "uk": "El suelo estaba mojado porque antes ___. (llover)",
+          "en": "El suelo estaba mojado porque antes ___. (llover)",
+          "es": "El suelo estaba mojado porque antes ___. (llover)"
+        },
+        "answer": "había llovido",
+        "options": [
+          "había llovido",
+          "lloverá",
+          "va a llover"
+        ]
+      },
+      {
+        "id": "b1-10-q29",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "uk": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "en": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "es": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)"
+        },
+        "answer": "habían reservado",
+        "options": [
+          "habían reservado",
+          "reservarán",
+          "van a reservar"
+        ]
+      },
+      {
+        "id": "b1-10-q30",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "uk": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "en": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "es": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)"
+        },
+        "answer": "habías enviado",
+        "options": [
+          "habías enviado",
+          "enviarás",
+          "vas a enviar"
+        ]
+      },
+      {
+        "id": "b1-10-q31",
+        "tag": "cause",
+        "prompt": {
+          "ru": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "uk": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "en": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "es": "En aquel momento yo no tenía hambre porque ya ___. (comer)"
+        },
+        "answer": "había comido",
+        "options": [
+          "había comido",
+          "comeré",
+          "voy a comer"
+        ]
+      },
+      {
+        "id": "b1-10-q32",
+        "tag": "cause",
+        "prompt": {
+          "ru": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "uk": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "en": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "es": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)"
+        },
+        "answer": "habíais leído",
+        "options": [
+          "habíais leído",
+          "leeréis",
+          "vais a leer"
+        ]
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-27-elche.webp",
+      "alt": {
+        "ru": "Elche",
+        "uk": "Elche",
+        "en": "Elche",
+        "es": "Elche"
+      },
+      "caption": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      }
+    }
+  }
+}
