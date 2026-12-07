@@ -1,0 +1,687 @@
+{
+  "b1-04": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Планы и прогнозы",
+        "goal": "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple.",
+        "intro": "Обе конструкции могут выражать будущее. Выбор зависит от смысла и контекста.",
+        "rules": [
+          [
+            "Намерение: ir a + инфинитив",
+            "Voy a estudiar mañana. — Завтра я собираюсь заниматься. Форма ir меняется по лицам: voy, vas, va, vamos, vais, van."
+          ],
+          [
+            "Прогноз: futuro simple",
+            "Mañana lloverá. — Завтра будет дождь. Для регулярной формы добавляем к инфинитиву окончания é, ás, á, emos, éis, án."
+          ],
+          [
+            "Неправильные основы",
+            "Tener → tendré; hacer → haré; salir → saldré. Окончания те же, но основа меняется."
+          ],
+          [
+            "Смысл важнее маркера",
+            "В зависимости от ситуации возможны обе формы: Mañana voy a viajar / Mañana viajaré. Не считаем одну из них ошибкой автоматически."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Плани та прогнози",
+        "goal": "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple.",
+        "intro": "Обидві конструкції можуть виражати майбутнє. Вибір залежить від змісту й контексту.",
+        "rules": [
+          [
+            "Намір: ir a + інфінітив",
+            "Voy a estudiar mañana. — Завтра я збираюся вчитися. Форма ir змінюється за особами: voy, vas, va, vamos, vais, van."
+          ],
+          [
+            "Прогноз: futuro simple",
+            "Mañana lloverá. — Завтра буде дощ. До інфінітива додаємо закінчення é, ás, á, emos, éis, án."
+          ],
+          [
+            "Неправильні основи",
+            "Tener → tendré; hacer → haré; salir → saldré. Закінчення ті самі, але основа змінюється."
+          ],
+          [
+            "Контекст важливий",
+            "Залежно від ситуації можливі обидві форми: Mañana voy a viajar / Mañana viajaré. Жодну автоматично не вважаємо помилкою."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Plans and predictions",
+        "goal": "Talk about intentions and predictions using ir a + infinitive and futuro simple.",
+        "intro": "Both constructions can express the future. The choice depends on meaning and context.",
+        "rules": [
+          [
+            "Intention: ir a + infinitive",
+            "Voy a estudiar mañana. — I am going to study tomorrow. Conjugate ir: voy, vas, va, vamos, vais, van."
+          ],
+          [
+            "Prediction: futuro simple",
+            "Mañana lloverá. — It will rain tomorrow. Add é, ás, á, emos, éis, án to the regular infinitive."
+          ],
+          [
+            "Irregular stems",
+            "Tener → tendré; hacer → haré; salir → saldré. The endings remain the same, but the stem changes."
+          ],
+          [
+            "Context matters",
+            "Both forms may work depending on the situation: Mañana voy a viajar / Mañana viajaré. Neither is automatically wrong."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Planes y predicciones",
+        "goal": "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple.",
+        "intro": "Ambas construcciones pueden expresar futuro. La elección depende del sentido y del contexto.",
+        "rules": [
+          [
+            "Intención: ir a + infinitivo",
+            "Voy a estudiar mañana. Se conjuga ir: voy, vas, va, vamos, vais, van."
+          ],
+          [
+            "Predicción: futuro simple",
+            "Mañana lloverá. En los verbos regulares añadimos al infinitivo é, ás, á, emos, éis, án."
+          ],
+          [
+            "Raíces irregulares",
+            "Tener → tendré; hacer → haré; salir → saldré. Cambia la raíz, pero las terminaciones son las mismas."
+          ],
+          [
+            "El contexto importa",
+            "Ambas formas pueden ser posibles: Mañana voy a viajar / Mañana viajaré. Ninguna es automáticamente incorrecta."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Mañana voy a estudiar.",
+        "translations": {
+          "ru": "Завтра я собираюсь заниматься.",
+          "uk": "Завтра я збираюся навчатися.",
+          "en": "Tomorrow I am going to study.",
+          "es": "Un plan o intención."
+        }
+      },
+      {
+        "word": "Mañana lloverá.",
+        "translations": {
+          "ru": "Завтра будет дождь.",
+          "uk": "Завтра буде дощ.",
+          "en": "It will rain tomorrow.",
+          "es": "Una predicción."
+        }
+      },
+      {
+        "word": "El año que viene viajaré a Sevilla.",
+        "translations": {
+          "ru": "В следующем году я поеду в Севилью.",
+          "uk": "Наступного року я поїду до Севільї.",
+          "en": "Next year I will travel to Seville.",
+          "es": "Un acontecimiento futuro."
+        }
+      },
+      {
+        "word": "Nosotros vamos a preparar la cena.",
+        "translations": {
+          "ru": "Мы собираемся приготовить ужин.",
+          "uk": "Ми збираємося приготувати вечерю.",
+          "en": "We are going to prepare dinner.",
+          "es": "Una intención compartida."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-04-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana yo ___ a estudiar. (ir)",
+          "uk": "Mañana yo ___ a estudiar. (ir)",
+          "en": "Mañana yo ___ a estudiar. (ir)",
+          "es": "Mañana yo ___ a estudiar. (ir)"
+        },
+        "answer": "voy",
+        "options": [
+          "voy",
+          "vas",
+          "van"
+        ]
+      },
+      {
+        "id": "b1-04-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado tú ___ a visitar a Ana. (ir)",
+          "uk": "El sábado tú ___ a visitar a Ana. (ir)",
+          "en": "El sábado tú ___ a visitar a Ana. (ir)",
+          "es": "El sábado tú ___ a visitar a Ana. (ir)"
+        },
+        "answer": "vas",
+        "options": [
+          "vas",
+          "voy",
+          "vamos"
+        ]
+      },
+      {
+        "id": "b1-04-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana Marta ___ a trabajar desde casa. (ir)",
+          "uk": "Mañana Marta ___ a trabajar desde casa. (ir)",
+          "en": "Mañana Marta ___ a trabajar desde casa. (ir)",
+          "es": "Mañana Marta ___ a trabajar desde casa. (ir)"
+        },
+        "answer": "va",
+        "options": [
+          "va",
+          "vais",
+          "vamos"
+        ]
+      },
+      {
+        "id": "b1-04-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El viernes nosotros ___ a cocinar juntos. (ir)",
+          "uk": "El viernes nosotros ___ a cocinar juntos. (ir)",
+          "en": "El viernes nosotros ___ a cocinar juntos. (ir)",
+          "es": "El viernes nosotros ___ a cocinar juntos. (ir)"
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "van",
+          "vas"
+        ]
+      },
+      {
+        "id": "b1-04-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana vosotros ___ a salir temprano. (ir)",
+          "uk": "Mañana vosotros ___ a salir temprano. (ir)",
+          "en": "Mañana vosotros ___ a salir temprano. (ir)",
+          "es": "Mañana vosotros ___ a salir temprano. (ir)"
+        },
+        "answer": "vais",
+        "options": [
+          "vais",
+          "voy",
+          "va"
+        ]
+      },
+      {
+        "id": "b1-04-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana que viene ellos ___ a viajar. (ir)",
+          "uk": "La semana que viene ellos ___ a viajar. (ir)",
+          "en": "La semana que viene ellos ___ a viajar. (ir)",
+          "es": "La semana que viene ellos ___ a viajar. (ir)"
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "voy",
+          "vas"
+        ]
+      },
+      {
+        "id": "b1-04-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
+          "uk": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
+          "en": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
+          "es": "El año que viene yo ___ en Alicante. (vivir: futuro simple)"
+        },
+        "answer": "viviré",
+        "options": [
+          "viviré",
+          "vivirás",
+          "vivirán"
+        ]
+      },
+      {
+        "id": "b1-04-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
+          "uk": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
+          "en": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
+          "es": "Mañana tú ___ a tu profesora. (llamar: futuro simple)"
+        },
+        "answer": "llamarás",
+        "options": [
+          "llamarás",
+          "llamaré",
+          "llamará"
+        ]
+      },
+      {
+        "id": "b1-04-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La próxima semana María ___ un curso. (empezar: futuro simple)",
+          "uk": "La próxima semana María ___ un curso. (empezar: futuro simple)",
+          "en": "La próxima semana María ___ un curso. (empezar: futuro simple)",
+          "es": "La próxima semana María ___ un curso. (empezar: futuro simple)"
+        },
+        "answer": "empezará",
+        "options": [
+          "empezará",
+          "empezaremos",
+          "empezarás"
+        ]
+      },
+      {
+        "id": "b1-04-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
+          "uk": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
+          "en": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
+          "es": "El próximo año nosotros ___ juntos. (viajar: futuro simple)"
+        },
+        "answer": "viajaremos",
+        "options": [
+          "viajaremos",
+          "viajaré",
+          "viajarán"
+        ]
+      },
+      {
+        "id": "b1-04-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
+          "uk": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
+          "en": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
+          "es": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)"
+        },
+        "answer": "recibiréis",
+        "options": [
+          "recibiréis",
+          "recibirán",
+          "recibirá"
+        ]
+      },
+      {
+        "id": "b1-04-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
+          "uk": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
+          "en": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
+          "es": "Más tarde ellos ___ la cena. (preparar: futuro simple)"
+        },
+        "answer": "prepararán",
+        "options": [
+          "prepararán",
+          "prepararás",
+          "prepararé"
+        ]
+      },
+      {
+        "id": "b1-04-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana yo ___ más tiempo. (tener: futuro simple)",
+          "uk": "Mañana yo ___ más tiempo. (tener: futuro simple)",
+          "en": "Mañana yo ___ más tiempo. (tener: futuro simple)",
+          "es": "Mañana yo ___ más tiempo. (tener: futuro simple)"
+        },
+        "answer": "tendré",
+        "options": [
+          "tendré",
+          "teneré",
+          "tendrá"
+        ]
+      },
+      {
+        "id": "b1-04-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado tú ___ la compra. (hacer: futuro simple)",
+          "uk": "El sábado tú ___ la compra. (hacer: futuro simple)",
+          "en": "El sábado tú ___ la compra. (hacer: futuro simple)",
+          "es": "El sábado tú ___ la compra. (hacer: futuro simple)"
+        },
+        "answer": "harás",
+        "options": [
+          "harás",
+          "hacerás",
+          "haré"
+        ]
+      },
+      {
+        "id": "b1-04-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana él ___ temprano. (salir: futuro simple)",
+          "uk": "Mañana él ___ temprano. (salir: futuro simple)",
+          "en": "Mañana él ___ temprano. (salir: futuro simple)",
+          "es": "Mañana él ___ temprano. (salir: futuro simple)"
+        },
+        "answer": "saldrá",
+        "options": [
+          "saldrá",
+          "salirá",
+          "saldré"
+        ]
+      },
+      {
+        "id": "b1-04-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
+          "uk": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
+          "en": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
+          "es": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)"
+        },
+        "answer": "diremos",
+        "options": [
+          "diremos",
+          "deciremos",
+          "diréis"
+        ]
+      },
+      {
+        "id": "b1-04-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El año que viene ellas ___ venir. (poder: futuro simple)",
+          "uk": "El año que viene ellas ___ venir. (poder: futuro simple)",
+          "en": "El año que viene ellas ___ venir. (poder: futuro simple)",
+          "es": "El año que viene ellas ___ venir. (poder: futuro simple)"
+        },
+        "answer": "podrán",
+        "options": [
+          "podrán",
+          "poderán",
+          "podré"
+        ]
+      },
+      {
+        "id": "b1-04-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
+          "uk": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
+          "en": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
+          "es": "Pronto yo ___ a mi hermana. (ver: futuro simple)"
+        },
+        "answer": "veré",
+        "options": [
+          "veré",
+          "verás",
+          "verán"
+        ]
+      },
+      {
+        "id": "b1-04-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
+          "uk": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
+          "en": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
+          "es": "El lunes yo no ___ trabajar. (ir a + infinitivo)"
+        },
+        "answer": "voy a",
+        "options": [
+          "voy a",
+          "voy",
+          "a voy"
+        ]
+      },
+      {
+        "id": "b1-04-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
+          "uk": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
+          "en": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
+          "es": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)"
+        },
+        "answer": "va a",
+        "options": [
+          "va a",
+          "va",
+          "a va"
+        ]
+      },
+      {
+        "id": "b1-04-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
+          "uk": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
+          "en": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
+          "es": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)"
+        },
+        "answer": "van a",
+        "options": [
+          "van a",
+          "van",
+          "a van"
+        ]
+      },
+      {
+        "id": "b1-04-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
+          "uk": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
+          "en": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
+          "es": "La próxima semana nosotros ___ una película. (ver: futuro simple)"
+        },
+        "answer": "veremos",
+        "options": [
+          "veremos",
+          "verán",
+          "veré"
+        ]
+      },
+      {
+        "id": "b1-04-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
+          "uk": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
+          "en": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
+          "es": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)"
+        },
+        "answer": "vas a",
+        "options": [
+          "vas a",
+          "vas",
+          "a vas"
+        ]
+      },
+      {
+        "id": "b1-04-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
+          "uk": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
+          "en": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
+          "es": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)"
+        },
+        "answer": "estará",
+        "options": [
+          "estará",
+          "estaré",
+          "estarán"
+        ]
+      },
+      {
+        "id": "b1-04-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
+          "uk": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
+          "en": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
+          "es": "Dentro de dos días yo ___ a María. (escribir: futuro simple)"
+        },
+        "answer": "escribiré",
+        "options": [
+          "escribiré",
+          "escribirás",
+          "escribirán"
+        ]
+      },
+      {
+        "id": "b1-04-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
+          "uk": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
+          "en": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
+          "es": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)"
+        },
+        "answer": "vendréis",
+        "options": [
+          "vendréis",
+          "veniréis",
+          "vendremos"
+        ]
+      },
+      {
+        "id": "b1-04-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana ellos ___ una casa. (comprar: futuro simple)",
+          "uk": "Mañana ellos ___ una casa. (comprar: futuro simple)",
+          "en": "Mañana ellos ___ una casa. (comprar: futuro simple)",
+          "es": "Mañana ellos ___ una casa. (comprar: futuro simple)"
+        },
+        "answer": "comprarán",
+        "options": [
+          "comprarán",
+          "comprarás",
+          "compraré"
+        ]
+      },
+      {
+        "id": "b1-04-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta noche nosotros ___ a salir. (ir)",
+          "uk": "Esta noche nosotros ___ a salir. (ir)",
+          "en": "Esta noche nosotros ___ a salir. (ir)",
+          "es": "Esta noche nosotros ___ a salir. (ir)"
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "voy",
+          "va"
+        ]
+      },
+      {
+        "id": "b1-04-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pronto tú ___ la respuesta. (saber: futuro simple)",
+          "uk": "Pronto tú ___ la respuesta. (saber: futuro simple)",
+          "en": "Pronto tú ___ la respuesta. (saber: futuro simple)",
+          "es": "Pronto tú ___ la respuesta. (saber: futuro simple)"
+        },
+        "answer": "sabrás",
+        "options": [
+          "sabrás",
+          "saberás",
+          "sabré"
+        ]
+      },
+      {
+        "id": "b1-04-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
+          "uk": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
+          "en": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
+          "es": "La semana próxima yo ___ una presentación. (hacer: futuro simple)"
+        },
+        "answer": "haré",
+        "options": [
+          "haré",
+          "haceré",
+          "harán"
+        ]
+      }
+    ],
+    "listening": {
+      "words": [
+        "Mañana voy a estudiar.",
+        "Mañana lloverá.",
+        "Nosotros vamos a preparar la cena."
+      ],
+      "notes": {
+        "ru": [
+          "Завтра я собираюсь заниматься.",
+          "Завтра будет дождь.",
+          "Мы собираемся приготовить ужин."
+        ],
+        "uk": [
+          "Завтра я збираюся навчатися.",
+          "Завтра буде дощ.",
+          "Ми збираємося приготувати вечерю."
+        ],
+        "en": [
+          "Tomorrow I am going to study.",
+          "It will rain tomorrow.",
+          "We are going to prepare dinner."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-26-alicante.webp",
+      "alt": {
+        "ru": "Alicante",
+        "uk": "Alicante",
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "caption": {
+        "ru": "ALICANTE",
+        "uk": "ALICANTE",
+        "en": "ALICANTE",
+        "es": "ALICANTE"
+      }
+    }
+  }
+}
