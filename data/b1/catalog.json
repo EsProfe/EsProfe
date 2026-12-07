@@ -34,6 +34,31 @@
         "Repasamos las bases de A2",
         "Repasar los tiempos principales, los conectores y la comprensión de un mensaje breve antes de B1."
       ]
+    },
+    "b1-02": {
+      "file": "data/b1/lessons/b1-02.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ALICANTE",
+      "latitude": 38.3452,
+      "longitude": -0.481,
+      "image": "a2/assets/a2-26-alicante.webp",
+      "ru": [
+        "Недавний опыт и завершённые события",
+        "Рассказать об опыте и событиях, выбирая pretérito perfecto или indefinido по контексту."
+      ],
+      "uk": [
+        "Нещодавній досвід і завершені події",
+        "Розповісти про досвід і події, обираючи pretérito perfecto або indefinido за контекстом."
+      ],
+      "en": [
+        "Recent experience and completed events",
+        "Talk about experiences and events using pretérito perfecto or indefinido in context."
+      ],
+      "es": [
+        "Experiencias recientes y hechos terminados",
+        "Hablar de experiencias y acontecimientos con pretérito perfecto o indefinido según el contexto."
+      ]
     }
   }
 }
