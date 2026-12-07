@@ -332,40 +332,12 @@
           "en": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?",
           "es": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?"
         },
-        "answer": "Sí",
+        "answer": "Sí, Ana llega antes de que salga el tren.",
         "options": [
-          "Sí",
-          "No",
-          "No se sabe"
-        ],
-        "optionsByLang": {
-          "ru": [
-            "Да",
-            "Нет",
-            "Неизвестно"
-          ],
-          "uk": [
-            "Так",
-            "Ні",
-            "Невідомо"
-          ],
-          "en": [
-            "Yes",
-            "No",
-            "Not stated"
-          ],
-          "es": [
-            "Yes",
-            "No",
-            "Not stated"
-          ]
-        },
-        "answers": {
-          "ru": "Да",
-          "uk": "Так",
-          "en": "Yes",
-          "es": "Yes"
-        }
+          "Sí, Ana llega antes de que salga el tren.",
+          "No, Ana llega después de que salga el tren.",
+          "Ana llega a la misma hora que sale el tren."
+        ]
       },
       {
         "id": "b1-01-q12",
