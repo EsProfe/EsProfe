@@ -1,0 +1,527 @@
+{
+  "b1-03": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Событие и фон в прошлом",
+        "goal": "Описывать ситуацию в прошлом и рассказывать, что произошло на её фоне.",
+        "intro": "Сравните действие в процессе или описание с завершённым событием.",
+        "rules": [
+          [
+            "Фон: imperfecto",
+            "Estaba en casa y llovía. — Я был(а) дома, и шёл дождь. Описание ситуации."
+          ],
+          [
+            "Событие: indefinido",
+            "Sonó el teléfono. — Зазвонил телефон. Отдельное завершённое событие."
+          ],
+          [
+            "Вместе в рассказе",
+            "Leía cuando sonó el teléfono. — Я читал(а), когда зазвонил телефон. Действие в процессе и событие."
+          ],
+          [
+            "Привычки в прошлом",
+            "De pequeña, iba al parque cada domingo. — В детстве она ходила в парк каждое воскресенье."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Подія і тло в минулому",
+        "goal": "Описувати ситуацію в минулому й розповідати, що сталося на її тлі.",
+        "intro": "Порівняйте дію в процесі або опис із завершеною подією.",
+        "rules": [
+          [
+            "Тло: imperfecto",
+            "Estaba en casa y llovía. — Я був / була вдома, і йшов дощ. Опис ситуації."
+          ],
+          [
+            "Подія: indefinido",
+            "Sonó el teléfono. — Задзвонив телефон. Окрема завершена подія."
+          ],
+          [
+            "Разом у розповіді",
+            "Leía cuando sonó el teléfono. — Я читав / читала, коли задзвонив телефон. Дія в процесі та подія."
+          ],
+          [
+            "Звички в минулому",
+            "De pequeña, iba al parque cada domingo. — У дитинстві вона ходила до парку щонеділі."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Events and background in the past",
+        "goal": "Describe a past situation and an event that happened during it.",
+        "intro": "Compare an ongoing action or description with a completed event.",
+        "rules": [
+          [
+            "Background: imperfecto",
+            "Estaba en casa y llovía. — I was at home and it was raining. This describes the situation."
+          ],
+          [
+            "Event: indefinido",
+            "Sonó el teléfono. — The phone rang. A separate completed event."
+          ],
+          [
+            "Together in a story",
+            "Leía cuando sonó el teléfono. — I was reading when the phone rang. An ongoing action and an event."
+          ],
+          [
+            "Past habits",
+            "De pequeña, iba al parque cada domingo. — As a child, she went to the park every Sunday."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Acontecimientos y contexto en el pasado",
+        "goal": "Describir una situación pasada y un hecho que ocurrió durante ella.",
+        "intro": "Compara una acción en desarrollo o una descripción con un hecho terminado.",
+        "rules": [
+          [
+            "Contexto: imperfecto",
+            "Estaba en casa y llovía. Describe la situación de fondo."
+          ],
+          [
+            "Hecho: indefinido",
+            "Sonó el teléfono. Presenta un acontecimiento terminado."
+          ],
+          [
+            "Juntos en una historia",
+            "Leía cuando sonó el teléfono. Una acción en desarrollo y un acontecimiento."
+          ],
+          [
+            "Costumbres del pasado",
+            "De pequeña, iba al parque cada domingo. Una acción habitual."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Leía cuando sonó el teléfono.",
+        "translations": {
+          "ru": "Я читал(а), когда зазвонил телефон.",
+          "uk": "Я читав / читала, коли задзвонив телефон.",
+          "en": "I was reading when the phone rang.",
+          "es": "Una acción en desarrollo y un hecho."
+        }
+      },
+      {
+        "word": "Llovía cuando salimos de casa.",
+        "translations": {
+          "ru": "Когда мы вышли из дома, шёл дождь.",
+          "uk": "Коли ми вийшли з дому, йшов дощ.",
+          "en": "It was raining when we left home.",
+          "es": "La lluvia era el contexto al salir."
+        }
+      },
+      {
+        "word": "Antes iba al parque cada domingo.",
+        "translations": {
+          "ru": "Раньше я ходил(а) в парк каждое воскресенье.",
+          "uk": "Раніше я ходив / ходила до парку щонеділі.",
+          "en": "I used to go to the park every Sunday.",
+          "es": "Una costumbre anterior."
+        }
+      },
+      {
+        "word": "Ayer cerré la ventana.",
+        "translations": {
+          "ru": "Вчера я закрыл(а) окно.",
+          "uk": "Учора я зачинив / зачинила вікно.",
+          "en": "Yesterday I closed the window.",
+          "es": "Un hecho terminado ayer."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-03-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "uk": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "en": "Cuando sonó el teléfono, yo ___ un libro. (leer)",
+          "es": "Cuando sonó el teléfono, yo ___ un libro. (leer)"
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leeré",
+          "leo"
+        ]
+      },
+      {
+        "id": "b1-03-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "uk": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "en": "Mientras Ana caminaba, el teléfono ___. (sonar)",
+          "es": "Mientras Ana caminaba, el teléfono ___. (sonar)"
+        },
+        "answer": "sonó",
+        "options": [
+          "sonó",
+          "sonará",
+          "suena mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "uk": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "en": "De pequeño, Pablo ___ al parque todos los domingos. (ir)",
+          "es": "De pequeño, Pablo ___ al parque todos los domingos. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "irá mañana",
+          "va mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer María ___ la puerta y entró. (abrir)",
+          "uk": "Ayer María ___ la puerta y entró. (abrir)",
+          "en": "Ayer María ___ la puerta y entró. (abrir)",
+          "es": "Ayer María ___ la puerta y entró. (abrir)"
+        },
+        "answer": "abrió",
+        "options": [
+          "abrió",
+          "abrirá mañana",
+          "abre mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "uk": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "en": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)",
+          "es": "A las ocho, mientras la lluvia caía, nosotros ___ en casa. (estar)"
+        },
+        "answer": "estábamos",
+        "options": [
+          "estábamos",
+          "estaremos mañana",
+          "estamos mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "uk": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "en": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)",
+          "es": "Mientras yo estudiaba, mi hermano ___ a casa. (llegar)"
+        },
+        "answer": "llegó",
+        "options": [
+          "llegó",
+          "llegará mañana",
+          "llega mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "uk": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "en": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)",
+          "es": "Cuando era estudiante, Laura ___ en bicicleta cada mañana. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "irá mañana",
+          "va mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "uk": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "en": "Ayer por la tarde tú ___ el informe. (terminar)",
+          "es": "Ayer por la tarde tú ___ el informe. (terminar)"
+        },
+        "answer": "terminaste",
+        "options": [
+          "terminaste",
+          "terminarás mañana",
+          "terminas mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "uk": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "en": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)",
+          "es": "De niños, nosotros ___ cerca del mar todos los veranos. (vivir)"
+        },
+        "answer": "vivíamos",
+        "options": [
+          "vivíamos",
+          "viviremos mañana",
+          "vivimos mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "uk": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "en": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)",
+          "es": "Mientras Carlos dormía, los vecinos ___ a la puerta. (llamar)"
+        },
+        "answer": "llamaron",
+        "options": [
+          "llamaron",
+          "llamarán mañana",
+          "llaman mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "uk": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "en": "Ayer, a las seis, Inés ___ la ventana. (cerrar)",
+          "es": "Ayer, a las seis, Inés ___ la ventana. (cerrar)"
+        },
+        "answer": "cerró",
+        "options": [
+          "cerró",
+          "cerrará mañana",
+          "cierra mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "uk": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "en": "Antes, mis abuelos ___ café todas las mañanas. (tomar)",
+          "es": "Antes, mis abuelos ___ café todas las mañanas. (tomar)"
+        },
+        "answer": "tomaban",
+        "options": [
+          "tomaban",
+          "tomarán mañana",
+          "toman mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando empezó la reunión, yo ___ en el autobús. (estar)",
+          "uk": "Cuando empezó la reunión, yo ___ en el autobús. (estar)",
+          "en": "Cuando empezó la reunión, yo ___ en el autobús. (estar)",
+          "es": "Cuando empezó la reunión, yo ___ en el autobús. (estar)"
+        },
+        "answer": "estaba",
+        "options": [
+          "estaba",
+          "estaré mañana",
+          "estoy mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Marta cocinaba, su amiga ___ el postre. (preparar)",
+          "uk": "Mientras Marta cocinaba, su amiga ___ el postre. (preparar)",
+          "en": "Mientras Marta cocinaba, su amiga ___ el postre. (preparar)",
+          "es": "Mientras Marta cocinaba, su amiga ___ el postre. (preparar)"
+        },
+        "answer": "preparaba",
+        "options": [
+          "preparaba",
+          "preparará mañana",
+          "prepara mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En aquel momento nosotros ___ una película. (ver)",
+          "uk": "En aquel momento nosotros ___ una película. (ver)",
+          "en": "En aquel momento nosotros ___ una película. (ver)",
+          "es": "En aquel momento nosotros ___ una película. (ver)"
+        },
+        "answer": "veíamos",
+        "options": [
+          "veíamos",
+          "veremos mañana",
+          "vemos mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer por la noche ellos ___ al cine. (ir)",
+          "uk": "Ayer por la noche ellos ___ al cine. (ir)",
+          "en": "Ayer por la noche ellos ___ al cine. (ir)",
+          "es": "Ayer por la noche ellos ___ al cine. (ir)"
+        },
+        "answer": "fueron",
+        "options": [
+          "fueron",
+          "irán mañana",
+          "van mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De niña, Julia ___ mucho en la biblioteca. (leer)",
+          "uk": "De niña, Julia ___ mucho en la biblioteca. (leer)",
+          "en": "De niña, Julia ___ mucho en la biblioteca. (leer)",
+          "es": "De niña, Julia ___ mucho en la biblioteca. (leer)"
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leerá mañana",
+          "lee mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al salir de casa, yo ___ las llaves. (encontrar)",
+          "uk": "Al salir de casa, yo ___ las llaves. (encontrar)",
+          "en": "Al salir de casa, yo ___ las llaves. (encontrar)",
+          "es": "Al salir de casa, yo ___ las llaves. (encontrar)"
+        },
+        "answer": "encontré",
+        "options": [
+          "encontré",
+          "encontraré mañana",
+          "encuentro mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegaste, tú ___ un abrigo azul. (llevar)",
+          "uk": "Cuando llegaste, tú ___ un abrigo azul. (llevar)",
+          "en": "Cuando llegaste, tú ___ un abrigo azul. (llevar)",
+          "es": "Cuando llegaste, tú ___ un abrigo azul. (llevar)"
+        },
+        "answer": "llevabas",
+        "options": [
+          "llevabas",
+          "llevarás mañana",
+          "llevas mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer nosotros ___ a una amiga en el mercado. (ver)",
+          "uk": "Ayer nosotros ___ a una amiga en el mercado. (ver)",
+          "en": "Ayer nosotros ___ a una amiga en el mercado. (ver)",
+          "es": "Ayer nosotros ___ a una amiga en el mercado. (ver)"
+        },
+        "answer": "vimos",
+        "options": [
+          "vimos",
+          "veremos mañana",
+          "vemos mañana"
+        ]
+      }
+    ],
+    "listening": {
+      "words": [
+        "Leía cuando sonó el teléfono.",
+        "Llovía cuando salimos de casa.",
+        "Antes iba al parque cada domingo."
+      ],
+      "notes": {
+        "ru": [
+          "Я читал(а), когда зазвонил телефон.",
+          "Когда мы вышли из дома, шёл дождь.",
+          "Раньше я ходил(а) в парк каждое воскресенье."
+        ],
+        "uk": [
+          "Я читав / читала, коли задзвонив телефон.",
+          "Коли ми вийшли з дому, йшов дощ.",
+          "Раніше я ходив / ходила до парку щонеділі."
+        ],
+        "en": [
+          "I was reading when the phone rang.",
+          "It was raining when we left home.",
+          "I used to go to the park every Sunday."
+        ]
+      }
+    },
+    "illustration": {
+      "src": "a2/assets/a2-26-alicante.webp",
+      "alt": {
+        "ru": "Alicante",
+        "uk": "Alicante",
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "caption": {
+        "ru": "ALICANTE",
+        "uk": "ALICANTE",
+        "en": "ALICANTE",
+        "es": "ALICANTE"
+      }
+    }
+  }
+}
