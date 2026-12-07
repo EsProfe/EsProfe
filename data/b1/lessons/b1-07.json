@@ -1,0 +1,654 @@
+{
+  "b1-07": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Действие в процессе и событие",
+        "goal": "Рассказать, что происходило в тот момент, когда случилось другое событие.",
+        "intro": "Представьте ситуацию и событие, которое произошло во время неё.",
+        "rules": [
+          [
+            "Действие в процессе",
+            "Leía un libro. — Я читал(а) книгу: действие происходило в тот момент."
+          ],
+          [
+            "Отдельное событие",
+            "Sonó el teléfono. — Зазвонил телефон: событие произошло."
+          ],
+          [
+            "Объединяем",
+            "Leía un libro cuando sonó el teléfono. — Я читал(а) книгу, когда зазвонил телефон."
+          ],
+          [
+            "Другой способ описать процесс",
+            "Estaba leyendo. — Я находился / находилась в процессе чтения. Estaba + герундий подчёркивает процесс."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Дія в процесі та подія",
+        "goal": "Розповісти, що відбувалося в той момент, коли сталася інша подія.",
+        "intro": "Уявіть ситуацію та подію, що сталася під час неї.",
+        "rules": [
+          [
+            "Дія в процесі",
+            "Leía un libro. — Я читав / читала книжку: дія тривала в той момент."
+          ],
+          [
+            "Окрема подія",
+            "Sonó el teléfono. — Задзвонив телефон: подія сталася."
+          ],
+          [
+            "Поєднуємо",
+            "Leía un libro cuando sonó el teléfono. — Я читав / читала книжку, коли задзвонив телефон."
+          ],
+          [
+            "Інший спосіб описати процес",
+            "Estaba leyendo. — Я був / була в процесі читання. Estaba + герундій підкреслює процес."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "An action in progress and an event",
+        "goal": "Describe what was happening when another event occurred.",
+        "intro": "Picture a situation and an event that occurred during it.",
+        "rules": [
+          [
+            "An action in progress",
+            "Leía un libro. — I was reading a book: the action was in progress."
+          ],
+          [
+            "A separate event",
+            "Sonó el teléfono. — The phone rang: an event occurred."
+          ],
+          [
+            "Put them together",
+            "Leía un libro cuando sonó el teléfono. — I was reading a book when the phone rang."
+          ],
+          [
+            "Another way to describe an ongoing action",
+            "Estaba leyendo. — I was reading. Estaba + gerund highlights the ongoing action."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Una acción en curso y un acontecimiento",
+        "goal": "Contar qué estaba pasando cuando ocurrió otro acontecimiento.",
+        "intro": "Imagina una situación y un hecho que ocurrió mientras transcurría.",
+        "rules": [
+          [
+            "Una acción en curso",
+            "Leía un libro. Presenta una acción que estaba en desarrollo."
+          ],
+          [
+            "Un acontecimiento",
+            "Sonó el teléfono. Presenta un hecho que ocurrió."
+          ],
+          [
+            "Juntos",
+            "Leía un libro cuando sonó el teléfono. Una acción en curso y un acontecimiento."
+          ],
+          [
+            "Otra forma de expresar el desarrollo",
+            "Estaba leyendo. Estaba + gerundio destaca la acción en curso."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Leía un libro cuando sonó el teléfono.",
+        "translations": {
+          "ru": "Я читал(а) книгу, когда зазвонил телефон.",
+          "uk": "Я читав / читала книжку, коли задзвонив телефон.",
+          "en": "I was reading a book when the phone rang.",
+          "es": "Una lectura en curso y un hecho puntual."
+        }
+      },
+      {
+        "word": "Estaba cocinando cuando llegó Ana.",
+        "translations": {
+          "ru": "Я готовил(а), когда пришла Ана.",
+          "uk": "Я готував / готувала, коли прийшла Ана.",
+          "en": "I was cooking when Ana arrived.",
+          "es": "Una acción en desarrollo y una llegada."
+        }
+      },
+      {
+        "word": "Llovía cuando salimos de casa.",
+        "translations": {
+          "ru": "Шёл дождь, когда мы вышли из дома.",
+          "uk": "Йшов дощ, коли ми вийшли з дому.",
+          "en": "It was raining when we left home.",
+          "es": "La lluvia era el contexto al salir."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-07-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я читал(а) книгу, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я читав / читала книжку, коли задзвонив телефон.",
+          "en": "Choose the translation: I was reading a book when the phone rang.",
+          "es": "Elige la frase: la acción «leer un libro» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo leía un libro cuando sonó el teléfono.",
+        "options": [
+          "Yo leía un libro cuando sonó el teléfono.",
+          "Yo leí un libro cuando sonaba el teléfono.",
+          "Yo leía un libro cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я готовил(а) ужин, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я готував / готувала вечерю, коли прийшла Ана.",
+          "en": "Choose the translation: I was preparing dinner when Ana arrived.",
+          "es": "Elige la frase: la acción «preparar la cena» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo preparaba la cena cuando llegó Ana.",
+        "options": [
+          "Yo preparaba la cena cuando llegó Ana.",
+          "Yo preparé la cena cuando llegaba Ana.",
+          "Yo preparaba la cena cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я писал(а) письмо, когда выключился свет.",
+          "uk": "Оберіть переклад: Я писав / писала листа, коли згасло світло.",
+          "en": "Choose the translation: I was writing an email when the power went out.",
+          "es": "Elige la frase: la acción «escribir un correo» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo escribía un correo cuando se fue la luz.",
+        "options": [
+          "Yo escribía un correo cuando se fue la luz.",
+          "Yo escribí un correo cuando se iba la luz.",
+          "Yo escribía un correo cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я изучал(а) испанский, когда начался дождь.",
+          "uk": "Оберіть переклад: Я вивчав / вивчала іспанську, коли почався дощ.",
+          "en": "Choose the translation: I was studying Spanish when it started raining.",
+          "es": "Elige la frase: la acción «estudiar español» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo estudiaba español cuando empezó a llover.",
+        "options": [
+          "Yo estudiaba español cuando empezó a llover.",
+          "Yo estudié español cuando empezaba a llover.",
+          "Yo estudiaba español cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я слушал(а) музыку, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я слухав / слухала музику, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was listening to music when someone knocked on the door.",
+          "es": "Elige la frase: la acción «escuchar música» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo escuchaba música cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo escuchaba música cuando alguien llamó a la puerta.",
+          "Yo escuché música cuando alguien llamaba a la puerta.",
+          "Yo escuchaba música cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-07-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я мыл(а) посуду, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я мив / мила посуд, коли задзвонив телефон.",
+          "en": "Choose the translation: I was washing the dishes when the phone rang.",
+          "es": "Elige la frase: la acción «lavar los platos» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo lavaba los platos cuando sonó el teléfono.",
+        "options": [
+          "Yo lavaba los platos cuando sonó el teléfono.",
+          "Yo lavé los platos cuando sonaba el teléfono.",
+          "Yo lavaba los platos cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я делал(а) покупки, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я робив / робила покупки, коли прийшла Ана.",
+          "en": "Choose the translation: I was shopping when Ana arrived.",
+          "es": "Elige la frase: la acción «hacer la compra» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo hacía la compra cuando llegó Ana.",
+        "options": [
+          "Yo hacía la compra cuando llegó Ana.",
+          "Yo hice la compra cuando llegaba Ana.",
+          "Yo hacía la compra cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я смотрел(а) фильм, когда выключился свет.",
+          "uk": "Оберіть переклад: Я дивився / дивилася фільм, коли згасло світло.",
+          "en": "Choose the translation: I was watching a film when the power went out.",
+          "es": "Elige la frase: la acción «ver una película» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo veía una película cuando se fue la luz.",
+        "options": [
+          "Yo veía una película cuando se fue la luz.",
+          "Yo vi una película cuando se iba la luz.",
+          "Yo veía una película cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я искал(а) ключи, когда начался дождь.",
+          "uk": "Оберіть переклад: Я шукав / шукала ключі, коли почався дощ.",
+          "en": "Choose the translation: I was looking for the keys when it started raining.",
+          "es": "Elige la frase: la acción «buscar las llaves» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo buscaba las llaves cuando empezó a llover.",
+        "options": [
+          "Yo buscaba las llaves cuando empezó a llover.",
+          "Yo busqué las llaves cuando empezaba a llover.",
+          "Yo buscaba las llaves cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я убирал(а) комнату, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я прибирав / прибирала кімнату, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was tidying the room when someone knocked on the door.",
+          "es": "Elige la frase: la acción «ordenar la habitación» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo ordenaba la habitación cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo ordenaba la habitación cuando alguien llamó a la puerta.",
+          "Yo ordené la habitación cuando alguien llamaba a la puerta.",
+          "Yo ordenaba la habitación cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-07-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я ждал(а) автобус, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я чекав / чекала на автобус, коли задзвонив телефон.",
+          "en": "Choose the translation: I was waiting for the bus when the phone rang.",
+          "es": "Elige la frase: la acción «esperar el autobús» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo esperaba el autobús cuando sonó el teléfono.",
+        "options": [
+          "Yo esperaba el autobús cuando sonó el teléfono.",
+          "Yo esperé el autobús cuando sonaba el teléfono.",
+          "Yo esperaba el autobús cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я разговаривал(а) с братом, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я розмовляв / розмовляла з братом, коли прийшла Ана.",
+          "en": "Choose the translation: I was talking to my brother when Ana arrived.",
+          "es": "Elige la frase: la acción «hablar con mi hermano» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo hablaba con mi hermano cuando llegó Ana.",
+        "options": [
+          "Yo hablaba con mi hermano cuando llegó Ana.",
+          "Yo hablé con mi hermano cuando llegaba Ana.",
+          "Yo hablaba con mi hermano cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я поливал(а) растения, когда выключился свет.",
+          "uk": "Оберіть переклад: Я поливав / поливала рослини, коли згасло світло.",
+          "en": "Choose the translation: I was watering the plants when the power went out.",
+          "es": "Elige la frase: la acción «regar las plantas» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo regaba las plantas cuando se fue la luz.",
+        "options": [
+          "Yo regaba las plantas cuando se fue la luz.",
+          "Yo regué las plantas cuando se iba la luz.",
+          "Yo regaba las plantas cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я писал(а) сообщение, когда начался дождь.",
+          "uk": "Оберіть переклад: Я писав / писала повідомлення, коли почався дощ.",
+          "en": "Choose the translation: I was writing a message when it started raining.",
+          "es": "Elige la frase: la acción «escribir un mensaje» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo escribía un mensaje cuando empezó a llover.",
+        "options": [
+          "Yo escribía un mensaje cuando empezó a llover.",
+          "Yo escribí un mensaje cuando empezaba a llover.",
+          "Yo escribía un mensaje cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я открывал(а) магазин, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я відкривав / відкривала магазин, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was opening the shop when someone knocked on the door.",
+          "es": "Elige la frase: la acción «abrir la tienda» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo abría la tienda cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo abría la tienda cuando alguien llamó a la puerta.",
+          "Yo abrí la tienda cuando alguien llamaba a la puerta.",
+          "Yo abría la tienda cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-07-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я шёл / шла к рынку, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я йшов / йшла до ринку, коли задзвонив телефон.",
+          "en": "Choose the translation: I was walking to the market when the phone rang.",
+          "es": "Elige la frase: la acción «caminar hacia el mercado» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo caminaba hacia el mercado cuando sonó el teléfono.",
+        "options": [
+          "Yo caminaba hacia el mercado cuando sonó el teléfono.",
+          "Yo caminé hacia el mercado cuando sonaba el teléfono.",
+          "Yo caminaba hacia el mercado cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я готовил(а) отчёт, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я готував / готувала звіт, коли прийшла Ана.",
+          "en": "Choose the translation: I was preparing a report when Ana arrived.",
+          "es": "Elige la frase: la acción «preparar un informe» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo preparaba un informe cuando llegó Ana.",
+        "options": [
+          "Yo preparaba un informe cuando llegó Ana.",
+          "Yo preparé un informe cuando llegaba Ana.",
+          "Yo preparaba un informe cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я красил(а) стену, когда выключился свет.",
+          "uk": "Оберіть переклад: Я фарбував / фарбувала стіну, коли згасло світло.",
+          "en": "Choose the translation: I was painting a wall when the power went out.",
+          "es": "Elige la frase: la acción «pintar una pared» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo pintaba una pared cuando se fue la luz.",
+        "options": [
+          "Yo pintaba una pared cuando se fue la luz.",
+          "Yo pinté una pared cuando se iba la luz.",
+          "Yo pintaba una pared cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я убирал(а) кухню, когда начался дождь.",
+          "uk": "Оберіть переклад: Я прибирав / прибирала кухню, коли почався дощ.",
+          "en": "Choose the translation: I was cleaning the kitchen when it started raining.",
+          "es": "Elige la frase: la acción «limpiar la cocina» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo limpiaba la cocina cuando empezó a llover.",
+        "options": [
+          "Yo limpiaba la cocina cuando empezó a llover.",
+          "Yo limpié la cocina cuando empezaba a llover.",
+          "Yo limpiaba la cocina cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я слушал(а) подкаст, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я слухав / слухала подкаст, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was listening to a podcast when someone knocked on the door.",
+          "es": "Elige la frase: la acción «escuchar un pódcast» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo escuchaba un pódcast cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo escuchaba un pódcast cuando alguien llamó a la puerta.",
+          "Yo escuché un pódcast cuando alguien llamaba a la puerta.",
+          "Yo escuchaba un pódcast cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-07-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я читал(а) газету, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я читав / читала газету, коли задзвонив телефон.",
+          "en": "Choose the translation: I was reading the newspaper when the phone rang.",
+          "es": "Elige la frase: la acción «leer el periódico» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo leía el periódico cuando sonó el teléfono.",
+        "options": [
+          "Yo leía el periódico cuando sonó el teléfono.",
+          "Yo leí el periódico cuando sonaba el teléfono.",
+          "Yo leía el periódico cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я ждал(а) друга, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я чекав / чекала на друга, коли прийшла Ана.",
+          "en": "Choose the translation: I was waiting for a friend when Ana arrived.",
+          "es": "Elige la frase: la acción «esperar a un amigo» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo esperaba a un amigo cuando llegó Ana.",
+        "options": [
+          "Yo esperaba a un amigo cuando llegó Ana.",
+          "Yo esperé a un amigo cuando llegaba Ana.",
+          "Yo esperaba a un amigo cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я искал(а) документ, когда выключился свет.",
+          "uk": "Оберіть переклад: Я шукав / шукала документ, коли згасло світло.",
+          "en": "Choose the translation: I was looking for a document when the power went out.",
+          "es": "Elige la frase: la acción «buscar un documento» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo buscaba un documento cuando se fue la luz.",
+        "options": [
+          "Yo buscaba un documento cuando se fue la luz.",
+          "Yo busqué un documento cuando se iba la luz.",
+          "Yo buscaba un documento cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я готовил(а) завтрак, когда начался дождь.",
+          "uk": "Оберіть переклад: Я готував / готувала сніданок, коли почався дощ.",
+          "en": "Choose the translation: I was preparing breakfast when it started raining.",
+          "es": "Elige la frase: la acción «preparar el desayuno» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo preparaba el desayuno cuando empezó a llover.",
+        "options": [
+          "Yo preparaba el desayuno cuando empezó a llover.",
+          "Yo preparé el desayuno cuando empezaba a llover.",
+          "Yo preparaba el desayuno cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я разбирал(а) бумаги, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я розкладав / розкладала папери, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was sorting the papers when someone knocked on the door.",
+          "es": "Elige la frase: la acción «ordenar los papeles» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo ordenaba los papeles cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo ordenaba los papeles cuando alguien llamó a la puerta.",
+          "Yo ordené los papeles cuando alguien llamaba a la puerta.",
+          "Yo ordenaba los papeles cuando alguien llamaba a la puerta."
+        ]
+      },
+      {
+        "id": "b1-07-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я слушал(а) радио, когда зазвонил телефон.",
+          "uk": "Оберіть переклад: Я слухав / слухала радіо, коли задзвонив телефон.",
+          "en": "Choose the translation: I was listening to the radio when the phone rang.",
+          "es": "Elige la frase: la acción «escuchar la radio» estaba en curso cuando ocurrió «sonar el teléfono»."
+        },
+        "answer": "Yo escuchaba la radio cuando sonó el teléfono.",
+        "options": [
+          "Yo escuchaba la radio cuando sonó el teléfono.",
+          "Yo escuché la radio cuando sonaba el teléfono.",
+          "Yo escuchaba la radio cuando sonaba el teléfono."
+        ]
+      },
+      {
+        "id": "b1-07-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я гулял(а) по парку, когда пришла Ана.",
+          "uk": "Оберіть переклад: Я гуляв / гуляла парком, коли прийшла Ана.",
+          "en": "Choose the translation: I was walking through the park when Ana arrived.",
+          "es": "Elige la frase: la acción «caminar por el parque» estaba en curso cuando ocurrió «llegar Ana»."
+        },
+        "answer": "Yo caminaba por el parque cuando llegó Ana.",
+        "options": [
+          "Yo caminaba por el parque cuando llegó Ana.",
+          "Yo caminé por el parque cuando llegaba Ana.",
+          "Yo caminaba por el parque cuando llegaba Ana."
+        ]
+      },
+      {
+        "id": "b1-07-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я писал(а) письмо, когда выключился свет.",
+          "uk": "Оберіть переклад: Я писав / писала листа, коли згасло світло.",
+          "en": "Choose the translation: I was writing a letter when the power went out.",
+          "es": "Elige la frase: la acción «escribir una carta» estaba en curso cuando ocurrió «irse la luz»."
+        },
+        "answer": "Yo escribía una carta cuando se fue la luz.",
+        "options": [
+          "Yo escribía una carta cuando se fue la luz.",
+          "Yo escribí una carta cuando se iba la luz.",
+          "Yo escribía una carta cuando se iba la luz."
+        ]
+      },
+      {
+        "id": "b1-07-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я читал(а) новость, когда начался дождь.",
+          "uk": "Оберіть переклад: Я читав / читала новину, коли почався дощ.",
+          "en": "Choose the translation: I was reading a news story when it started raining.",
+          "es": "Elige la frase: la acción «leer una noticia» estaba en curso cuando ocurrió «empezar a llover»."
+        },
+        "answer": "Yo leía una noticia cuando empezó a llover.",
+        "options": [
+          "Yo leía una noticia cuando empezó a llover.",
+          "Yo leí una noticia cuando empezaba a llover.",
+          "Yo leía una noticia cuando empezaba a llover."
+        ]
+      },
+      {
+        "id": "b1-07-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я собирал(а) чемодан, когда кто-то постучал в дверь.",
+          "uk": "Оберіть переклад: Я збирав / збирала валізу, коли хтось постукав у двері.",
+          "en": "Choose the translation: I was packing a suitcase when someone knocked on the door.",
+          "es": "Elige la frase: la acción «preparar una maleta» estaba en curso cuando ocurrió «llamar alguien a la puerta»."
+        },
+        "answer": "Yo preparaba una maleta cuando alguien llamó a la puerta.",
+        "options": [
+          "Yo preparaba una maleta cuando alguien llamó a la puerta.",
+          "Yo preparé una maleta cuando alguien llamaba a la puerta.",
+          "Yo preparaba una maleta cuando alguien llamaba a la puerta."
+        ]
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-27-elche.webp",
+      "alt": {
+        "ru": "Elche",
+        "uk": "Elche",
+        "en": "Elche",
+        "es": "Elche"
+      },
+      "caption": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      }
+    }
+  }
+}
