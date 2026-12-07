@@ -594,6 +594,166 @@
           "en": "Three",
           "es": "Three"
         }
+      },
+      {
+        "id": "b1-02-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este año yo ___ escrito a mi amiga. (haber)",
+          "uk": "Este año yo ___ escrito a mi amiga. (haber)",
+          "en": "Este año yo ___ escrito a mi amiga. (haber)",
+          "es": "Este año yo ___ escrito a mi amiga. (haber)"
+        },
+        "answer": "he",
+        "options": [
+          "he",
+          "ha",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-02-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "uk": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "en": "¿Tú ___ visto alguna vez una ballena? (haber)",
+          "es": "¿Tú ___ visto alguna vez una ballena? (haber)"
+        },
+        "answer": "has",
+        "options": [
+          "has",
+          "hemos",
+          "ha"
+        ]
+      },
+      {
+        "id": "b1-02-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La semana pasada nosotros ___ un partido. (ver)",
+          "uk": "La semana pasada nosotros ___ un partido. (ver)",
+          "en": "La semana pasada nosotros ___ un partido. (ver)",
+          "es": "La semana pasada nosotros ___ un partido. (ver)"
+        },
+        "answer": "vimos",
+        "options": [
+          "vimos",
+          "veremos mañana",
+          "vemos mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Marta ___ tarde a casa. (llegar)",
+          "uk": "Ayer Marta ___ tarde a casa. (llegar)",
+          "en": "Ayer Marta ___ tarde a casa. (llegar)",
+          "es": "Ayer Marta ___ tarde a casa. (llegar)"
+        },
+        "answer": "llegó",
+        "options": [
+          "llegó",
+          "llegará mañana",
+          "llega mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "uk": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "en": "Este mes ellas ___ aprendido nuevas palabras. (haber)",
+          "es": "Este mes ellas ___ aprendido nuevas palabras. (haber)"
+        },
+        "answer": "han",
+        "options": [
+          "han",
+          "he",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-02-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En 2019 tú ___ en Bilbao. (vivir)",
+          "uk": "En 2019 tú ___ en Bilbao. (vivir)",
+          "en": "En 2019 tú ___ en Bilbao. (vivir)",
+          "es": "En 2019 tú ___ en Bilbao. (vivir)"
+        },
+        "answer": "viviste",
+        "options": [
+          "viviste",
+          "vivirás mañana",
+          "vives mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "uk": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "en": "¿Vosotros ___ hecho ya la reserva? (haber)",
+          "es": "¿Vosotros ___ hecho ya la reserva? (haber)"
+        },
+        "answer": "habéis",
+        "options": [
+          "habéis",
+          "ha",
+          "he"
+        ]
+      },
+      {
+        "id": "b1-02-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "uk": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "en": "El año pasado yo ___ un curso de cocina. (hacer)",
+          "es": "El año pasado yo ___ un curso de cocina. (hacer)"
+        },
+        "answer": "hice",
+        "options": [
+          "hice",
+          "haré mañana",
+          "hago mañana"
+        ]
+      },
+      {
+        "id": "b1-02-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "uk": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "en": "Esta semana Laura ___ llamado a su hermana. (haber)",
+          "es": "Esta semana Laura ___ llamado a su hermana. (haber)"
+        },
+        "answer": "ha",
+        "options": [
+          "ha",
+          "has",
+          "han"
+        ]
+      },
+      {
+        "id": "b1-02-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "uk": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "en": "El sábado pasado nosotros ___ al teatro. (ir)",
+          "es": "El sábado pasado nosotros ___ al teatro. (ir)"
+        },
+        "answer": "fuimos",
+        "options": [
+          "fuimos",
+          "iremos mañana",
+          "vamos mañana"
+        ]
       }
     ],
     "listening": {
