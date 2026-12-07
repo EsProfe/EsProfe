@@ -307,6 +307,30 @@
         "Dejar, terminar y volver a hacer algo",
         "Distinguir entre dejar, terminar y volver a hacer una acción."
       ]
+    },
+    "b1-13": {
+      "file": "data/b1/lessons/b1-13.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "Murcia",
+      "latitude": 37.9922,
+      "longitude": -1.1307,
+      "ru": [
+        "Как долго продолжается действие",
+        "Сказать, как долго продолжается действие, используя llevar + герундий и desde hace."
+      ],
+      "uk": [
+        "Як довго триває дія",
+        "Сказати, як довго триває дія, використовуючи llevar + герундій і desde hace."
+      ],
+      "en": [
+        "How long an action has continued",
+        "Say how long an action has continued using llevar + gerund and desde hace."
+      ],
+      "es": [
+        "Cuánto tiempo lleva una acción",
+        "Decir cuánto tiempo continúa una acción con llevar + gerundio y desde hace."
+      ]
     }
   }
 }
