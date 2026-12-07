@@ -167,330 +167,330 @@
         "id": "b1-04-q01",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana yo ___ a estudiar. (ir)",
-          "uk": "Mañana yo ___ a estudiar. (ir)",
-          "en": "Mañana yo ___ a estudiar. (ir)",
-          "es": "Mañana yo ___ a estudiar. (ir)"
+          "ru": "Выберите испанскую фразу: Завтра я буду заниматься дома.",
+          "uk": "Оберіть іспанську фразу: Завтра я навчатимуся вдома.",
+          "en": "Choose the Spanish sentence: Tomorrow I will study at home.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante estudiará en casa al día siguiente."
         },
-        "answer": "voy",
+        "answer": "Mañana estudiaré en casa.",
         "options": [
-          "voy",
-          "vas",
-          "van"
+          "Mañana estudiaré en casa.",
+          "Ayer estudié en casa.",
+          "Mañana estudiarás en casa."
         ]
       },
       {
         "id": "b1-04-q02",
         "tag": "topic",
         "prompt": {
-          "ru": "El sábado tú ___ a visitar a Ana. (ir)",
-          "uk": "El sábado tú ___ a visitar a Ana. (ir)",
-          "en": "El sábado tú ___ a visitar a Ana. (ir)",
-          "es": "El sábado tú ___ a visitar a Ana. (ir)"
+          "ru": "Выберите испанскую фразу: В следующем месяце мы поедем в Севилью.",
+          "uk": "Оберіть іспанську фразу: Наступного місяця ми поїдемо до Севільї.",
+          "en": "Choose the Spanish sentence: Next month we will travel to Seville.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes viajarán a Sevilla el próximo mes."
         },
-        "answer": "vas",
+        "answer": "El mes que viene viajaremos a Sevilla.",
         "options": [
-          "vas",
-          "voy",
-          "vamos"
+          "El mes que viene viajaremos a Sevilla.",
+          "El mes pasado viajamos a Sevilla.",
+          "El mes que viene viajarán a Sevilla."
         ]
       },
       {
         "id": "b1-04-q03",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana Marta ___ a trabajar desde casa. (ir)",
-          "uk": "Mañana Marta ___ a trabajar desde casa. (ir)",
-          "en": "Mañana Marta ___ a trabajar desde casa. (ir)",
-          "es": "Mañana Marta ___ a trabajar desde casa. (ir)"
+          "ru": "Выберите испанскую фразу: Завтра я собираюсь позвонить врачу.",
+          "uk": "Оберіть іспанську фразу: Завтра я збираюся зателефонувати лікарю.",
+          "en": "Choose the Spanish sentence: Tomorrow I am going to call the doctor.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante tiene previsto llamar al médico al día siguiente."
         },
-        "answer": "va",
+        "answer": "Mañana voy a llamar al médico.",
         "options": [
-          "va",
-          "vais",
-          "vamos"
+          "Mañana voy a llamar al médico.",
+          "Ayer llamé al médico.",
+          "Mañana vas a llamar al médico."
         ]
       },
       {
         "id": "b1-04-q04",
         "tag": "topic",
         "prompt": {
-          "ru": "El viernes nosotros ___ a cocinar juntos. (ir)",
-          "uk": "El viernes nosotros ___ a cocinar juntos. (ir)",
-          "en": "El viernes nosotros ___ a cocinar juntos. (ir)",
-          "es": "El viernes nosotros ___ a cocinar juntos. (ir)"
+          "ru": "Выберите испанскую фразу: Сегодня вечером мы собираемся приготовить ужин.",
+          "uk": "Оберіть іспанську фразу: Сьогодні ввечері ми збираємося приготувати вечерю.",
+          "en": "Choose the Spanish sentence: Tonight we are going to prepare dinner.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes tienen previsto preparar la cena esta noche."
         },
-        "answer": "vamos",
+        "answer": "Esta noche vamos a preparar la cena.",
         "options": [
-          "vamos",
-          "van",
-          "vas"
+          "Esta noche vamos a preparar la cena.",
+          "Anoche preparamos la cena.",
+          "Esta noche van a preparar la cena."
         ]
       },
       {
         "id": "b1-04-q05",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana vosotros ___ a salir temprano. (ir)",
-          "uk": "Mañana vosotros ___ a salir temprano. (ir)",
-          "en": "Mañana vosotros ___ a salir temprano. (ir)",
-          "es": "Mañana vosotros ___ a salir temprano. (ir)"
+          "ru": "Выберите испанскую фразу: В понедельник Ана начнёт курс.",
+          "uk": "Оберіть іспанську фразу: У понеділок Ана почне курс.",
+          "en": "Choose the Spanish sentence: On Monday Ana will start a course.",
+          "es": "Elige la frase que expresa lo siguiente: Ana empezará un curso el próximo lunes."
         },
-        "answer": "vais",
+        "answer": "El lunes Ana empezará un curso.",
         "options": [
-          "vais",
-          "voy",
-          "va"
+          "El lunes Ana empezará un curso.",
+          "El lunes pasado Ana empezó un curso.",
+          "El lunes nosotros empezaremos un curso."
         ]
       },
       {
         "id": "b1-04-q06",
         "tag": "topic",
         "prompt": {
-          "ru": "La semana que viene ellos ___ a viajar. (ir)",
-          "uk": "La semana que viene ellos ___ a viajar. (ir)",
-          "en": "La semana que viene ellos ___ a viajar. (ir)",
-          "es": "La semana que viene ellos ___ a viajar. (ir)"
+          "ru": "Выберите испанскую фразу: Завтра у нас будет больше времени.",
+          "uk": "Оберіть іспанську фразу: Завтра у нас буде більше часу.",
+          "en": "Choose the Spanish sentence: Tomorrow we will have more time.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes dispondrán de más tiempo mañana."
         },
-        "answer": "van",
+        "answer": "Mañana tendremos más tiempo.",
         "options": [
-          "van",
-          "voy",
-          "vas"
+          "Mañana tendremos más tiempo.",
+          "Ayer tuvimos más tiempo.",
+          "Mañana tendrán más tiempo."
         ]
       },
       {
         "id": "b1-04-q07",
         "tag": "topic",
         "prompt": {
-          "ru": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
-          "uk": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
-          "en": "El año que viene yo ___ en Alicante. (vivir: futuro simple)",
-          "es": "El año que viene yo ___ en Alicante. (vivir: futuro simple)"
+          "ru": "Выберите испанскую фразу: Завтра я собираюсь купить хлеб.",
+          "uk": "Оберіть іспанську фразу: Завтра я збираюся купити хліб.",
+          "en": "Choose the Spanish sentence: Tomorrow I am going to buy bread.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante tiene previsto comprar pan al día siguiente."
         },
-        "answer": "viviré",
+        "answer": "Mañana voy a comprar pan.",
         "options": [
-          "viviré",
-          "vivirás",
-          "vivirán"
+          "Mañana voy a comprar pan.",
+          "Ayer compré pan.",
+          "Mañana voy a comprar leche."
         ]
       },
       {
         "id": "b1-04-q08",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
-          "uk": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
-          "en": "Mañana tú ___ a tu profesora. (llamar: futuro simple)",
-          "es": "Mañana tú ___ a tu profesora. (llamar: futuro simple)"
+          "ru": "Выберите испанскую фразу: В субботу Педро пойдёт на рынок.",
+          "uk": "Оберіть іспанську фразу: У суботу Педро піде на ринок.",
+          "en": "Choose the Spanish sentence: On Saturday Pedro will go to the market.",
+          "es": "Elige la frase que expresa lo siguiente: Pedro irá al mercado el próximo sábado."
         },
-        "answer": "llamarás",
+        "answer": "El sábado Pedro irá al mercado.",
         "options": [
-          "llamarás",
-          "llamaré",
-          "llamará"
+          "El sábado Pedro irá al mercado.",
+          "El sábado pasado Pedro fue al mercado.",
+          "El sábado Pedro irá al cine."
         ]
       },
       {
         "id": "b1-04-q09",
         "tag": "topic",
         "prompt": {
-          "ru": "La próxima semana María ___ un curso. (empezar: futuro simple)",
-          "uk": "La próxima semana María ___ un curso. (empezar: futuro simple)",
-          "en": "La próxima semana María ___ un curso. (empezar: futuro simple)",
-          "es": "La próxima semana María ___ un curso. (empezar: futuro simple)"
+          "ru": "Выберите испанскую фразу: В следующем году я буду жить в Аликанте.",
+          "uk": "Оберіть іспанську фразу: Наступного року я житиму в Аліканте.",
+          "en": "Choose the Spanish sentence: Next year I will live in Alicante.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante residirá en Alicante el próximo año."
         },
-        "answer": "empezará",
+        "answer": "El próximo año viviré en Alicante.",
         "options": [
-          "empezará",
-          "empezaremos",
-          "empezarás"
+          "El próximo año viviré en Alicante.",
+          "El año pasado viví en Alicante.",
+          "El próximo año vivirás en Alicante."
         ]
       },
       {
         "id": "b1-04-q10",
         "tag": "topic",
         "prompt": {
-          "ru": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
-          "uk": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
-          "en": "El próximo año nosotros ___ juntos. (viajar: futuro simple)",
-          "es": "El próximo año nosotros ___ juntos. (viajar: futuro simple)"
+          "ru": "Выберите испанскую фразу: После обеда мы сделаем покупки.",
+          "uk": "Оберіть іспанську фразу: Після обіду ми зробимо покупки.",
+          "en": "Choose the Spanish sentence: After lunch we will do the shopping.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes harán la compra tras comer."
         },
-        "answer": "viajaremos",
+        "answer": "Después de comer haremos la compra.",
         "options": [
-          "viajaremos",
-          "viajaré",
-          "viajarán"
+          "Después de comer haremos la compra.",
+          "Antes de comer hicimos la compra.",
+          "Después de comer harán la compra."
         ]
       },
       {
         "id": "b1-04-q11",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
-          "uk": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
-          "en": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)",
-          "es": "Mañana vosotros ___ la respuesta. (recibir: futuro simple)"
+          "ru": "Выберите испанскую фразу: В пятницу она собирается навестить бабушку.",
+          "uk": "Оберіть іспанську фразу: У п’ятницю вона збирається відвідати бабусю.",
+          "en": "Choose the Spanish sentence: On Friday she is going to visit her grandmother.",
+          "es": "Elige la frase que expresa lo siguiente: Ella tiene previsto visitar a su abuela el próximo viernes."
         },
-        "answer": "recibiréis",
+        "answer": "El viernes ella va a visitar a su abuela.",
         "options": [
-          "recibiréis",
-          "recibirán",
-          "recibirá"
+          "El viernes ella va a visitar a su abuela.",
+          "El viernes pasado visitó a su abuela.",
+          "El viernes ella va a visitar a su hermana."
         ]
       },
       {
         "id": "b1-04-q12",
         "tag": "topic",
         "prompt": {
-          "ru": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
-          "uk": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
-          "en": "Más tarde ellos ___ la cena. (preparar: futuro simple)",
-          "es": "Más tarde ellos ___ la cena. (preparar: futuro simple)"
+          "ru": "Выберите испанскую фразу: Завтра ты выйдешь рано.",
+          "uk": "Оберіть іспанську фразу: Завтра ти вийдеш рано.",
+          "en": "Choose the Spanish sentence: Tomorrow you will leave early.",
+          "es": "Elige la frase que expresa lo siguiente: Se dice a una persona que saldrá temprano mañana."
         },
-        "answer": "prepararán",
+        "answer": "Mañana saldrás temprano.",
         "options": [
-          "prepararán",
-          "prepararás",
-          "prepararé"
+          "Mañana saldrás temprano.",
+          "Ayer saliste temprano.",
+          "Mañana saldrá temprano."
         ]
       },
       {
         "id": "b1-04-q13",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana yo ___ más tiempo. (tener: futuro simple)",
-          "uk": "Mañana yo ___ más tiempo. (tener: futuro simple)",
-          "en": "Mañana yo ___ más tiempo. (tener: futuro simple)",
-          "es": "Mañana yo ___ más tiempo. (tener: futuro simple)"
+          "ru": "Выберите испанскую фразу: В следующее воскресенье мы увидим Марту.",
+          "uk": "Оберіть іспанську фразу: Наступної неділі ми побачимо Марту.",
+          "en": "Choose the Spanish sentence: Next Sunday we will see Marta.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes verán a Marta el próximo domingo."
         },
-        "answer": "tendré",
+        "answer": "El próximo domingo veremos a Marta.",
         "options": [
-          "tendré",
-          "teneré",
-          "tendrá"
+          "El próximo domingo veremos a Marta.",
+          "El domingo pasado vimos a Marta.",
+          "El próximo domingo verán a Marta."
         ]
       },
       {
         "id": "b1-04-q14",
         "tag": "topic",
         "prompt": {
-          "ru": "El sábado tú ___ la compra. (hacer: futuro simple)",
-          "uk": "El sábado tú ___ la compra. (hacer: futuro simple)",
-          "en": "El sábado tú ___ la compra. (hacer: futuro simple)",
-          "es": "El sábado tú ___ la compra. (hacer: futuro simple)"
+          "ru": "Выберите испанскую фразу: Завтра будет холодно.",
+          "uk": "Оберіть іспанську фразу: Завтра буде холодно.",
+          "en": "Choose the Spanish sentence: It will be cold tomorrow.",
+          "es": "Elige la frase que expresa lo siguiente: La previsión es de frío para mañana."
         },
-        "answer": "harás",
+        "answer": "Mañana hará frío.",
         "options": [
-          "harás",
-          "hacerás",
-          "haré"
+          "Mañana hará frío.",
+          "Ayer hizo frío.",
+          "Mañana hará calor."
         ]
       },
       {
         "id": "b1-04-q15",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana él ___ temprano. (salir: futuro simple)",
-          "uk": "Mañana él ___ temprano. (salir: futuro simple)",
-          "en": "Mañana él ___ temprano. (salir: futuro simple)",
-          "es": "Mañana él ___ temprano. (salir: futuro simple)"
+          "ru": "Выберите испанскую фразу: В четверг я собираюсь отправить отчёт.",
+          "uk": "Оберіть іспанську фразу: У четвер я збираюся надіслати звіт.",
+          "en": "Choose the Spanish sentence: On Thursday I am going to send the report.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante tiene previsto enviar el informe el próximo jueves."
         },
-        "answer": "saldrá",
+        "answer": "El jueves voy a enviar el informe.",
         "options": [
-          "saldrá",
-          "salirá",
-          "saldré"
+          "El jueves voy a enviar el informe.",
+          "El jueves pasado envié el informe.",
+          "El jueves voy a enviar la factura."
         ]
       },
       {
         "id": "b1-04-q16",
         "tag": "topic",
         "prompt": {
-          "ru": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
-          "uk": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
-          "en": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)",
-          "es": "La semana que viene nosotros ___ la verdad. (decir: futuro simple)"
+          "ru": "Выберите испанскую фразу: На следующей неделе они будут работать из дома.",
+          "uk": "Оберіть іспанську фразу: Наступного тижня вони працюватимуть з дому.",
+          "en": "Choose the Spanish sentence: Next week they will work from home.",
+          "es": "Elige la frase que expresa lo siguiente: Ellos trabajarán desde casa la próxima semana."
         },
-        "answer": "diremos",
+        "answer": "La semana que viene ellos trabajarán desde casa.",
         "options": [
-          "diremos",
-          "deciremos",
-          "diréis"
+          "La semana que viene ellos trabajarán desde casa.",
+          "La semana pasada trabajaron desde casa.",
+          "La semana que viene trabajarán en la oficina."
         ]
       },
       {
         "id": "b1-04-q17",
         "tag": "topic",
         "prompt": {
-          "ru": "El año que viene ellas ___ venir. (poder: futuro simple)",
-          "uk": "El año que viene ellas ___ venir. (poder: futuro simple)",
-          "en": "El año que viene ellas ___ venir. (poder: futuro simple)",
-          "es": "El año que viene ellas ___ venir. (poder: futuro simple)"
+          "ru": "Выберите испанскую фразу: Завтра ты сможешь поговорить с ней.",
+          "uk": "Оберіть іспанську фразу: Завтра ти зможеш поговорити з нею.",
+          "en": "Choose the Spanish sentence: Tomorrow you will be able to speak to her.",
+          "es": "Elige la frase que expresa lo siguiente: Se dice a una persona que tendrá la posibilidad de hablar con ella mañana."
         },
-        "answer": "podrán",
+        "answer": "Mañana podrás hablar con ella.",
         "options": [
-          "podrán",
-          "poderán",
-          "podré"
+          "Mañana podrás hablar con ella.",
+          "Ayer pudiste hablar con ella.",
+          "Mañana podré hablar con ella."
         ]
       },
       {
         "id": "b1-04-q18",
         "tag": "topic",
         "prompt": {
-          "ru": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
-          "uk": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
-          "en": "Pronto yo ___ a mi hermana. (ver: futuro simple)",
-          "es": "Pronto yo ___ a mi hermana. (ver: futuro simple)"
+          "ru": "Выберите испанскую фразу: В понедельник мы собираемся открыть магазин.",
+          "uk": "Оберіть іспанську фразу: У понеділок ми збираємося відкрити магазин.",
+          "en": "Choose the Spanish sentence: On Monday we are going to open the shop.",
+          "es": "Elige la frase que expresa lo siguiente: El hablante y sus acompañantes tienen previsto abrir la tienda el próximo lunes."
         },
-        "answer": "veré",
+        "answer": "El lunes vamos a abrir la tienda.",
         "options": [
-          "veré",
-          "verás",
-          "verán"
+          "El lunes vamos a abrir la tienda.",
+          "El lunes pasado abrimos la tienda.",
+          "El lunes vamos a cerrar la tienda."
         ]
       },
       {
         "id": "b1-04-q19",
         "tag": "topic",
         "prompt": {
-          "ru": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
-          "uk": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
-          "en": "El lunes yo no ___ trabajar. (ir a + infinitivo)",
-          "es": "El lunes yo no ___ trabajar. (ir a + infinitivo)"
+          "ru": "Выберите испанскую фразу: Завтра Мария прочитает сообщение.",
+          "uk": "Оберіть іспанську фразу: Завтра Марія прочитає повідомлення.",
+          "en": "Choose the Spanish sentence: Tomorrow María will read the message.",
+          "es": "Elige la frase que expresa lo siguiente: María leerá el mensaje al día siguiente."
         },
-        "answer": "voy a",
+        "answer": "Mañana María leerá el mensaje.",
         "options": [
-          "voy a",
-          "voy",
-          "a voy"
+          "Mañana María leerá el mensaje.",
+          "Ayer María leyó el mensaje.",
+          "Mañana María escribirá el mensaje."
         ]
       },
       {
         "id": "b1-04-q20",
         "tag": "topic",
         "prompt": {
-          "ru": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
-          "uk": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
-          "en": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)",
-          "es": "El sábado Pedro ___ ir al médico. (ir a + infinitivo)"
+          "ru": "Выберите испанскую фразу: В следующем месяце вы приедете в Мадрид.",
+          "uk": "Оберіть іспанську фразу: Наступного місяця ви приїдете до Мадрида.",
+          "en": "Choose the Spanish sentence: Next month you will come to Madrid.",
+          "es": "Elige la frase que expresa lo siguiente: Se anuncia a varias personas que vendrán a Madrid el próximo mes."
         },
-        "answer": "va a",
+        "answer": "El próximo mes vendréis a Madrid.",
         "options": [
-          "va a",
-          "va",
-          "a va"
+          "El próximo mes vendréis a Madrid.",
+          "El mes pasado vinisteis a Madrid.",
+          "El próximo mes vendremos a Madrid."
         ]
       },
       {
         "id": "b1-04-q21",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
-          "uk": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
-          "en": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)",
-          "es": "Mañana mis amigos ___ estudiar juntos. (ir a + infinitivo)"
+          "ru": "Mañana mis amigos ___ estudiar juntos. (ir)",
+          "uk": "Mañana mis amigos ___ estudiar juntos. (ir)",
+          "en": "Mañana mis amigos ___ estudiar juntos. (ir)",
+          "es": "Mañana mis amigos ___ estudiar juntos. (ir)"
         },
         "answer": "van a",
         "options": [
@@ -503,10 +503,10 @@
         "id": "b1-04-q22",
         "tag": "topic",
         "prompt": {
-          "ru": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
-          "uk": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
-          "en": "La próxima semana nosotros ___ una película. (ver: futuro simple)",
-          "es": "La próxima semana nosotros ___ una película. (ver: futuro simple)"
+          "ru": "La próxima semana nosotros ___ una película. (ver)",
+          "uk": "La próxima semana nosotros ___ una película. (ver)",
+          "en": "La próxima semana nosotros ___ una película. (ver)",
+          "es": "La próxima semana nosotros ___ una película. (ver)"
         },
         "answer": "veremos",
         "options": [
@@ -519,10 +519,10 @@
         "id": "b1-04-q23",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
-          "uk": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
-          "en": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)",
-          "es": "Mañana tú ___ hacer una llamada. (ir a + infinitivo)"
+          "ru": "Mañana tú ___ hacer una llamada. (ir)",
+          "uk": "Mañana tú ___ hacer una llamada. (ir)",
+          "en": "Mañana tú ___ hacer una llamada. (ir)",
+          "es": "Mañana tú ___ hacer una llamada. (ir)"
         },
         "answer": "vas a",
         "options": [
@@ -535,10 +535,10 @@
         "id": "b1-04-q24",
         "tag": "topic",
         "prompt": {
-          "ru": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
-          "uk": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
-          "en": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)",
-          "es": "El próximo mes Ana ___ en Madrid. (estar: futuro simple)"
+          "ru": "El próximo mes Ana ___ en Madrid. (estar)",
+          "uk": "El próximo mes Ana ___ en Madrid. (estar)",
+          "en": "El próximo mes Ana ___ en Madrid. (estar)",
+          "es": "El próximo mes Ana ___ en Madrid. (estar)"
         },
         "answer": "estará",
         "options": [
@@ -551,10 +551,10 @@
         "id": "b1-04-q25",
         "tag": "topic",
         "prompt": {
-          "ru": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
-          "uk": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
-          "en": "Dentro de dos días yo ___ a María. (escribir: futuro simple)",
-          "es": "Dentro de dos días yo ___ a María. (escribir: futuro simple)"
+          "ru": "Dentro de dos días yo ___ a María. (escribir)",
+          "uk": "Dentro de dos días yo ___ a María. (escribir)",
+          "en": "Dentro de dos días yo ___ a María. (escribir)",
+          "es": "Dentro de dos días yo ___ a María. (escribir)"
         },
         "answer": "escribiré",
         "options": [
@@ -567,10 +567,10 @@
         "id": "b1-04-q26",
         "tag": "topic",
         "prompt": {
-          "ru": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
-          "uk": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
-          "en": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)",
-          "es": "El próximo viernes vosotros ___ a la reunión. (venir: futuro simple)"
+          "ru": "El próximo viernes vosotros ___ a la reunión. (venir)",
+          "uk": "El próximo viernes vosotros ___ a la reunión. (venir)",
+          "en": "El próximo viernes vosotros ___ a la reunión. (venir)",
+          "es": "El próximo viernes vosotros ___ a la reunión. (venir)"
         },
         "answer": "vendréis",
         "options": [
@@ -583,10 +583,10 @@
         "id": "b1-04-q27",
         "tag": "topic",
         "prompt": {
-          "ru": "Mañana ellos ___ una casa. (comprar: futuro simple)",
-          "uk": "Mañana ellos ___ una casa. (comprar: futuro simple)",
-          "en": "Mañana ellos ___ una casa. (comprar: futuro simple)",
-          "es": "Mañana ellos ___ una casa. (comprar: futuro simple)"
+          "ru": "Mañana ellos ___ una casa. (comprar)",
+          "uk": "Mañana ellos ___ una casa. (comprar)",
+          "en": "Mañana ellos ___ una casa. (comprar)",
+          "es": "Mañana ellos ___ una casa. (comprar)"
         },
         "answer": "comprarán",
         "options": [
@@ -615,10 +615,10 @@
         "id": "b1-04-q29",
         "tag": "topic",
         "prompt": {
-          "ru": "Pronto tú ___ la respuesta. (saber: futuro simple)",
-          "uk": "Pronto tú ___ la respuesta. (saber: futuro simple)",
-          "en": "Pronto tú ___ la respuesta. (saber: futuro simple)",
-          "es": "Pronto tú ___ la respuesta. (saber: futuro simple)"
+          "ru": "Pronto tú ___ la respuesta. (saber)",
+          "uk": "Pronto tú ___ la respuesta. (saber)",
+          "en": "Pronto tú ___ la respuesta. (saber)",
+          "es": "Pronto tú ___ la respuesta. (saber)"
         },
         "answer": "sabrás",
         "options": [
@@ -631,10 +631,10 @@
         "id": "b1-04-q30",
         "tag": "topic",
         "prompt": {
-          "ru": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
-          "uk": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
-          "en": "La semana próxima yo ___ una presentación. (hacer: futuro simple)",
-          "es": "La semana próxima yo ___ una presentación. (hacer: futuro simple)"
+          "ru": "La semana próxima yo ___ una presentación. (hacer)",
+          "uk": "La semana próxima yo ___ una presentación. (hacer)",
+          "en": "La semana próxima yo ___ una presentación. (hacer)",
+          "es": "La semana próxima yo ___ una presentación. (hacer)"
         },
         "answer": "haré",
         "options": [
