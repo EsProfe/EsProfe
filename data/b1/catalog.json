@@ -209,6 +209,56 @@
         "Qué ocurrió antes: pluscuamperfecto",
         "Contar una acción que ya había sucedido antes de otro hecho pasado."
       ]
+    },
+    "b1-09": {
+      "file": "data/b1/lessons/b1-09.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ELCHE",
+      "latitude": 38.2699,
+      "longitude": -0.7126,
+      "image": "a2/assets/a2-27-elche.webp",
+      "ru": [
+        "Ранее в прошлом: причины и последствия",
+        "Объяснить, как предыдущее действие связано с последующим событием."
+      ],
+      "uk": [
+        "Раніше в минулому: причини та наслідки",
+        "Пояснити, як попередня дія пов’язана з подальшою подією."
+      ],
+      "en": [
+        "Earlier in the past: causes and consequences",
+        "Explain how an earlier action relates to a later event."
+      ],
+      "es": [
+        "El pasado anterior: causas y consecuencias",
+        "Explicar cómo una acción anterior se relaciona con un hecho posterior."
+      ]
+    },
+    "b1-10": {
+      "file": "data/b1/lessons/b1-10.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ELCHE",
+      "latitude": 38.2699,
+      "longitude": -0.7126,
+      "image": "a2/assets/a2-27-elche.webp",
+      "ru": [
+        "Практика рассказа о прошлом",
+        "Повторить последовательность событий, фон и предшествующие действия в коротких ситуациях."
+      ],
+      "uk": [
+        "Практика розповіді про минуле",
+        "Повторити послідовність подій, тло та попередні дії в коротких ситуаціях."
+      ],
+      "en": [
+        "Practising a story about the past",
+        "Review event sequence, background and earlier actions in short situations."
+      ],
+      "es": [
+        "Practicar un relato sobre el pasado",
+        "Repasar el orden de los hechos, el contexto y las acciones anteriores en situaciones breves."
+      ]
     }
   }
 }
