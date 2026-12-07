@@ -159,6 +159,56 @@
         "Contamos una historia: orden de los hechos",
         "Entender y contar qué ocurrió primero, después y al final."
       ]
+    },
+    "b1-07": {
+      "file": "data/b1/lessons/b1-07.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ELCHE",
+      "latitude": 38.2699,
+      "longitude": -0.7126,
+      "image": "a2/assets/a2-27-elche.webp",
+      "ru": [
+        "Действие в процессе и событие",
+        "Рассказать, что происходило в тот момент, когда случилось другое событие."
+      ],
+      "uk": [
+        "Дія в процесі та подія",
+        "Розповісти, що відбувалося в той момент, коли сталася інша подія."
+      ],
+      "en": [
+        "An action in progress and an event",
+        "Describe what was happening when another event occurred."
+      ],
+      "es": [
+        "Una acción en curso y un acontecimiento",
+        "Contar qué estaba pasando cuando ocurrió otro acontecimiento."
+      ]
+    },
+    "b1-08": {
+      "file": "data/b1/lessons/b1-08.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ELCHE",
+      "latitude": 38.2699,
+      "longitude": -0.7126,
+      "image": "a2/assets/a2-27-elche.webp",
+      "ru": [
+        "Что произошло раньше: pluscuamperfecto",
+        "Рассказать о действии, которое уже произошло до другого события в прошлом."
+      ],
+      "uk": [
+        "Що сталося раніше: pluscuamperfecto",
+        "Розповісти про дію, яка вже сталася до іншої події в минулому."
+      ],
+      "en": [
+        "What happened earlier: pluscuamperfecto",
+        "Describe an action that had already happened before another past event."
+      ],
+      "es": [
+        "Qué ocurrió antes: pluscuamperfecto",
+        "Contar una acción que ya había sucedido antes de otro hecho pasado."
+      ]
     }
   }
 }
