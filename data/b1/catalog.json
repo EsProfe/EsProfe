@@ -259,6 +259,54 @@
         "Practicar un relato sobre el pasado",
         "Repasar el orden de los hechos, el contexto y las acciones anteriores en situaciones breves."
       ]
+    },
+    "b1-11": {
+      "file": "data/b1/lessons/b1-11.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "Murcia",
+      "latitude": 37.9922,
+      "longitude": -1.1307,
+      "ru": [
+        "Начало и продолжение действия",
+        "Сказать, что действие начинается или продолжается."
+      ],
+      "uk": [
+        "Початок і продовження дії",
+        "Сказати, що дія починається або триває."
+      ],
+      "en": [
+        "Starting and continuing an action",
+        "Say that an action starts or continues."
+      ],
+      "es": [
+        "Empezar y continuar una acción",
+        "Decir que una acción empieza o continúa."
+      ]
+    },
+    "b1-12": {
+      "file": "data/b1/lessons/b1-12.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "Murcia",
+      "latitude": 37.9922,
+      "longitude": -1.1307,
+      "ru": [
+        "Прекратить, закончить и сделать снова",
+        "Различать прекращение, завершение и повторение действия."
+      ],
+      "uk": [
+        "Припинити, закінчити й зробити знову",
+        "Розрізняти припинення, завершення та повторення дії."
+      ],
+      "en": [
+        "Stop, finish and do something again",
+        "Distinguish stopping, finishing and doing an action again."
+      ],
+      "es": [
+        "Dejar, terminar y volver a hacer algo",
+        "Distinguir entre dejar, terminar y volver a hacer una acción."
+      ]
     }
   }
 }
