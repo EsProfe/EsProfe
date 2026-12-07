@@ -26,7 +26,7 @@ function fixture(vocabulary = false) {
   };
 }
 
-async function environment(vocabulary = false) {
+async function environment(vocabulary = false, level = "A1") {
   const listeners = new Map(), timers = new Map(), saved = [], resolved = [], answers = [];
   let nextTimer = 0;
   const language = { value: 'ru' }, nodes = [];
@@ -61,6 +61,7 @@ async function environment(vocabulary = false) {
     setTimeout: (fn, delay) => { const id = ++nextTimer; timers.set(id, { fn, delay }); return id; },
     clearTimeout: id => timers.delete(id),
     EsProfeA1Catalog: { lesson: async () => lesson },
+    EsProfeCourseCatalogs: { A2: { lesson: async () => lesson }, B1: { lesson: async () => lesson } },
     EsProfeLearningProgress: {
       recordLessonResult: (_, __, result) => saved.push(result),
       clearWeakSpot: (_, __, tag) => resolved.push(tag), recordPracticeAnswer: ok => answers.push(ok)
@@ -70,7 +71,8 @@ async function environment(vocabulary = false) {
   });
   c.window = c; vm.runInContext(source, c);
   const dispatch = (type, detail) => document.dispatchEvent({ type, detail });
-  await c.openA1Lesson(lesson.id);
+  if (level === "A1") await c.openA1Lesson(lesson.id);
+  else await c.openCourseLesson(level, lesson.id);
   const clickId = id => { const n = document.getElementById(id); assert.ok(n?.onclick, id); n.onclick(); };
   function advance() {
     const entry = [...timers].sort((a, b) => a[1].delay - b[1].delay)[0];
@@ -160,4 +162,56 @@ test('a vocabulary mistake returns later, retains its first-attempt score and tr
   for (let i = 0; i < 18; i++) { e.answer(); e.advance(); }
   assert.equal(e.saved.length, 1); assert.equal(e.saved[0].practice, 29);
   assert.equal(e.saved[0].weakSpots.vocabulary, 1); assert.match(e.root.html, /29\/30/);
+});
+
+for (const level of ['A1', 'A2', 'B1']) test(`${level}: every wrong answer returns after other questions and scores the first attempt`, async () => {
+  const e = await environment(false, level); e.clickId('a1Examples'); e.clickId('a1Start');
+  for (let i=0; i<6; i++) { e.answer(); e.advance(); }
+  assert.match(e.root.html, /trainer-ru/);
+  const shown = [], wrong = [];
+  for (let i=0; i<10; i++) {
+    const id = /prompt-(\d+)-ru/.exec(e.root.html)?.[1]; assert.ok(id); shown.push(id);
+    if (i<2) { wrong.push(id); e.answer(false); } else e.answer();
+    if (i===1) { e.change('uk'); e.change('ru'); }
+    e.advance();
+  }
+  assert.equal(new Set(wrong).size, 2);
+  for (const id of wrong) {
+    const first = shown.indexOf(id), second = shown.indexOf(id, first+1);
+    assert.ok(second >= first+2, `retry ${id} follows at least one other question`);
+  }
+  assert.equal(shown.length,10); assert.match(e.root.html, /assessment-ru/);
+  for (let i=0; i<10; i++) { e.answer(); e.advance(); }
+  assert.equal(e.saved.length, 1); assert.equal(e.saved[0].trainer, 6);
+  assert.equal(e.saved[0].assessment, 10); assert.equal(e.saved[0].percent,100);
+  assert.equal(Object.keys(e.saved[0].weakSpots).length,0);
+});
+
+test('a repeated wrong answer is retried until corrected; assessment uses the original denominator', async () => {
+  const e=await environment(false,'B1'); e.clickId('a1Examples');e.clickId('a1Start');
+  for(let i=0;i<14;i++){e.answer();e.advance();}
+  assert.match(e.root.html,/assessment-ru/);
+  const wrong=/prompt-(\d+)-ru/.exec(e.root.html)[1]; e.answer(false);e.advance();
+  let retries=0, shown=1;
+  while(!e.saved.length && shown<20){
+    const id=/prompt-(\d+)-ru/.exec(e.root.html)?.[1];assert.ok(id);
+    if(id===wrong && retries++===0)e.answer(false);else e.answer();
+    e.advance();shown++;
+  }
+  assert.equal(retries,2);assert.equal(shown,12);
+  assert.equal(e.saved[0].assessment,9);assert.equal(e.saved[0].percent,90);
+  assert.equal(Object.keys(e.saved[0].weakSpots).length,0);
+});
+
+test('five distinct mistakes sharing a topic are all repeated, not collapsed to one', async () => {
+  const e=await environment(false,'B1'); e.clickId('a1Examples');e.clickId('a1Start');
+  const failed=new Set(),retried=new Set();let shown=0;
+  while(!e.root.html.includes('trainer-ru') && shown<20){
+    const id=/prompt-(\d+)-ru/.exec(e.root.html)?.[1];assert.ok(id);
+    if(!failed.has(id) && failed.size<5){failed.add(id);e.answer(false);}
+    else {if(failed.has(id))retried.add(id);e.answer();}
+    e.advance();shown++;
+  }
+  assert.equal(failed.size,5);assert.deepEqual([...retried].sort(),[...failed].sort());
+  assert.equal(shown,11);assert.match(e.root.html,/trainer-ru/);
 });
