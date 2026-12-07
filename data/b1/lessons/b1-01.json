@@ -566,6 +566,166 @@
           "fuiste",
           "has"
         ]
+      },
+      {
+        "id": "b1-01-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Todos los domingos, cuando era niña, Marta ___ a su abuela. (visitar)",
+          "uk": "Todos los domingos, cuando era niña, Marta ___ a su abuela. (visitar)",
+          "en": "Todos los domingos, cuando era niña, Marta ___ a su abuela. (visitar)",
+          "es": "Todos los domingos, cuando era niña, Marta ___ a su abuela. (visitar)"
+        },
+        "answer": "visitaba",
+        "options": [
+          "visitaba",
+          "visitará mañana",
+          "visita mañana"
+        ]
+      },
+      {
+        "id": "b1-01-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer, a las ocho, yo ___ la puerta. (abrir)",
+          "uk": "Ayer, a las ocho, yo ___ la puerta. (abrir)",
+          "en": "Ayer, a las ocho, yo ___ la puerta. (abrir)",
+          "es": "Ayer, a las ocho, yo ___ la puerta. (abrir)"
+        },
+        "answer": "abrí",
+        "options": [
+          "abrí",
+          "abriré mañana",
+          "abro mañana"
+        ]
+      },
+      {
+        "id": "b1-01-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana nosotros ___ preparado la presentación. (haber)",
+          "uk": "Esta semana nosotros ___ preparado la presentación. (haber)",
+          "en": "Esta semana nosotros ___ preparado la presentación. (haber)",
+          "es": "Esta semana nosotros ___ preparado la presentación. (haber)"
+        },
+        "answer": "hemos",
+        "options": [
+          "hemos",
+          "ha",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-01-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando sonó la alarma, él ___ en el autobús. (estar)",
+          "uk": "Cuando sonó la alarma, él ___ en el autobús. (estar)",
+          "en": "Cuando sonó la alarma, él ___ en el autobús. (estar)",
+          "es": "Cuando sonó la alarma, él ___ en el autobús. (estar)"
+        },
+        "answer": "estaba",
+        "options": [
+          "estaba",
+          "estará mañana",
+          "está mañana"
+        ]
+      },
+      {
+        "id": "b1-01-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mañana, tú ___ a llamar al médico. (ir)",
+          "uk": "Mañana, tú ___ a llamar al médico. (ir)",
+          "en": "Mañana, tú ___ a llamar al médico. (ir)",
+          "es": "Mañana, tú ___ a llamar al médico. (ir)"
+        },
+        "answer": "vas",
+        "options": [
+          "vas",
+          "fuiste",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-01-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Necesito descansar ___ estoy cansado.",
+          "uk": "Necesito descansar ___ estoy cansado.",
+          "en": "Necesito descansar ___ estoy cansado.",
+          "es": "Necesito descansar ___ estoy cansado."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "pero",
+          "mañana"
+        ]
+      },
+      {
+        "id": "b1-01-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tengo una cita ahora, ___ no puedo quedarme.",
+          "uk": "Tengo una cita ahora, ___ no puedo quedarme.",
+          "en": "Tengo una cita ahora, ___ no puedo quedarme.",
+          "es": "Tengo una cita ahora, ___ no puedo quedarme."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-01-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El mes pasado, ella ___ a Valencia. (viajar)",
+          "uk": "El mes pasado, ella ___ a Valencia. (viajar)",
+          "en": "El mes pasado, ella ___ a Valencia. (viajar)",
+          "es": "El mes pasado, ella ___ a Valencia. (viajar)"
+        },
+        "answer": "viajó",
+        "options": [
+          "viajó",
+          "viajará mañana",
+          "viaja mañana"
+        ]
+      },
+      {
+        "id": "b1-01-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta mañana, ellos ___ terminado el trabajo. (haber)",
+          "uk": "Esta mañana, ellos ___ terminado el trabajo. (haber)",
+          "en": "Esta mañana, ellos ___ terminado el trabajo. (haber)",
+          "es": "Esta mañana, ellos ___ terminado el trabajo. (haber)"
+        },
+        "answer": "han",
+        "options": [
+          "han",
+          "he",
+          "has"
+        ]
+      },
+      {
+        "id": "b1-01-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes, nosotros ___ juntos cada sábado. (comer)",
+          "uk": "Antes, nosotros ___ juntos cada sábado. (comer)",
+          "en": "Antes, nosotros ___ juntos cada sábado. (comer)",
+          "es": "Antes, nosotros ___ juntos cada sábado. (comer)"
+        },
+        "answer": "comíamos",
+        "options": [
+          "comíamos",
+          "comeremos mañana",
+          "comemos mañana"
+        ]
       }
     ],
     "illustration": {
