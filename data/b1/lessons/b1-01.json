@@ -332,11 +332,11 @@
           "en": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?",
           "es": "El tren sale a las diez; Ana llega a las nueve y media. ¿Llega antes de que salga el tren?"
         },
-        "answer": "Sí, Ana llega antes de que salga el tren.",
+        "answer": "Sí",
         "options": [
-          "Sí, Ana llega antes de que salga el tren.",
-          "No, Ana llega después de que salga el tren.",
-          "Ana llega a la misma hora que sale el tren."
+          "Sí",
+          "No",
+          "No se sabe"
         ]
       },
       {
