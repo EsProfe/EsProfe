@@ -59,6 +59,31 @@
         "Experiencias recientes y hechos terminados",
         "Hablar de experiencias y acontecimientos con pretérito perfecto o indefinido según el contexto."
       ]
+    },
+    "b1-03": {
+      "file": "data/b1/lessons/b1-03.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ALICANTE",
+      "latitude": 38.3452,
+      "longitude": -0.481,
+      "image": "a2/assets/a2-26-alicante.webp",
+      "ru": [
+        "Событие и фон в прошлом",
+        "Описывать ситуацию в прошлом и рассказывать, что произошло на её фоне."
+      ],
+      "uk": [
+        "Подія і тло в минулому",
+        "Описувати ситуацію в минулому й розповідати, що сталося на її тлі."
+      ],
+      "en": [
+        "Events and background in the past",
+        "Describe a past situation and an event that happened during it."
+      ],
+      "es": [
+        "Acontecimientos y contexto en el pasado",
+        "Describir una situación pasada y un hecho que ocurrió durante ella."
+      ]
     }
   }
 }
