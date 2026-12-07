@@ -84,6 +84,56 @@
         "Acontecimientos y contexto en el pasado",
         "Describir una situación pasada y un hecho que ocurrió durante ella."
       ]
+    },
+    "b1-04": {
+      "file": "data/b1/lessons/b1-04.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ALICANTE",
+      "latitude": 38.3452,
+      "longitude": -0.481,
+      "image": "a2/assets/a2-26-alicante.webp",
+      "ru": [
+        "Планы и прогнозы",
+        "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple."
+      ],
+      "uk": [
+        "Плани та прогнози",
+        "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple."
+      ],
+      "en": [
+        "Plans and predictions",
+        "Talk about intentions and predictions using ir a + infinitive and futuro simple."
+      ],
+      "es": [
+        "Planes y predicciones",
+        "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple."
+      ]
+    },
+    "b1-05": {
+      "file": "data/b1/lessons/b1-05.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "ALICANTE",
+      "latitude": 38.3452,
+      "longitude": -0.481,
+      "image": "a2/assets/a2-26-alicante.webp",
+      "ru": [
+        "Повторение: переход к B1",
+        "Проверить основные времена, связки и понимание перед следующими темами B1."
+      ],
+      "uk": [
+        "Повторення: перехід до B1",
+        "Перевірити основні часи, зв’язки та розуміння перед наступними темами B1."
+      ],
+      "en": [
+        "Review: moving on to B1",
+        "Check key tenses, connectors and comprehension before the next B1 topics."
+      ],
+      "es": [
+        "Repaso: paso a B1",
+        "Comprobar tiempos principales, conectores y comprensión antes de los siguientes temas de B1."
+      ]
     }
   }
 }
