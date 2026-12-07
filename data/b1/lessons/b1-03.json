@@ -482,6 +482,278 @@
           "veremos mañana",
           "vemos mañana"
         ]
+      },
+      {
+        "id": "b1-03-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Lucía escuchaba música, su madre ___ por teléfono. (llamar)",
+          "uk": "Mientras Lucía escuchaba música, su madre ___ por teléfono. (llamar)",
+          "en": "Mientras Lucía escuchaba música, su madre ___ por teléfono. (llamar)",
+          "es": "Mientras Lucía escuchaba música, su madre ___ por teléfono. (llamar)"
+        },
+        "answer": "llamó",
+        "options": [
+          "llamó",
+          "llamará",
+          "llama mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En mi infancia, yo ___ en casa de mis abuelos cada verano. (quedarse)",
+          "uk": "En mi infancia, yo ___ en casa de mis abuelos cada verano. (quedarse)",
+          "en": "En mi infancia, yo ___ en casa de mis abuelos cada verano. (quedarse)",
+          "es": "En mi infancia, yo ___ en casa de mis abuelos cada verano. (quedarse)"
+        },
+        "answer": "me quedaba",
+        "options": [
+          "me quedaba",
+          "me quedaré mañana",
+          "me quedo mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer, al salir del trabajo, ella ___ el autobús. (perder)",
+          "uk": "Ayer, al salir del trabajo, ella ___ el autobús. (perder)",
+          "en": "Ayer, al salir del trabajo, ella ___ el autobús. (perder)",
+          "es": "Ayer, al salir del trabajo, ella ___ el autobús. (perder)"
+        },
+        "answer": "perdió",
+        "options": [
+          "perdió",
+          "perderá mañana",
+          "pierde mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando se fue la luz, nosotros ___ la cena. (preparar)",
+          "uk": "Cuando se fue la luz, nosotros ___ la cena. (preparar)",
+          "en": "Cuando se fue la luz, nosotros ___ la cena. (preparar)",
+          "es": "Cuando se fue la luz, nosotros ___ la cena. (preparar)"
+        },
+        "answer": "preparábamos",
+        "options": [
+          "preparábamos",
+          "prepararemos mañana",
+          "preparamos mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras yo buscaba mis gafas, mi compañero las ___ debajo del sofá. (encontrar)",
+          "uk": "Mientras yo buscaba mis gafas, mi compañero las ___ debajo del sofá. (encontrar)",
+          "en": "Mientras yo buscaba mis gafas, mi compañero las ___ debajo del sofá. (encontrar)",
+          "es": "Mientras yo buscaba mis gafas, mi compañero las ___ debajo del sofá. (encontrar)"
+        },
+        "answer": "encontró",
+        "options": [
+          "encontró",
+          "encontrará mañana",
+          "encuentra mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes, vosotros ___ al trabajo a pie todos los días. (ir)",
+          "uk": "Antes, vosotros ___ al trabajo a pie todos los días. (ir)",
+          "en": "Antes, vosotros ___ al trabajo a pie todos los días. (ir)",
+          "es": "Antes, vosotros ___ al trabajo a pie todos los días. (ir)"
+        },
+        "answer": "ibais",
+        "options": [
+          "ibais",
+          "iréis mañana",
+          "vais mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El lunes pasado, tú ___ un mensaje a tu profesora. (enviar)",
+          "uk": "El lunes pasado, tú ___ un mensaje a tu profesora. (enviar)",
+          "en": "El lunes pasado, tú ___ un mensaje a tu profesora. (enviar)",
+          "es": "El lunes pasado, tú ___ un mensaje a tu profesora. (enviar)"
+        },
+        "answer": "enviaste",
+        "options": [
+          "enviaste",
+          "enviarás mañana",
+          "envías mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras mis amigos hablaban, yo ___ la mesa. (poner)",
+          "uk": "Mientras mis amigos hablaban, yo ___ la mesa. (poner)",
+          "en": "Mientras mis amigos hablaban, yo ___ la mesa. (poner)",
+          "es": "Mientras mis amigos hablaban, yo ___ la mesa. (poner)"
+        },
+        "answer": "ponía",
+        "options": [
+          "ponía",
+          "pondré mañana",
+          "pongo mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De niña, ella ___ cuentos antes de dormir todas las noches. (escuchar)",
+          "uk": "De niña, ella ___ cuentos antes de dormir todas las noches. (escuchar)",
+          "en": "De niña, ella ___ cuentos antes de dormir todas las noches. (escuchar)",
+          "es": "De niña, ella ___ cuentos antes de dormir todas las noches. (escuchar)"
+        },
+        "answer": "escuchaba",
+        "options": [
+          "escuchaba",
+          "escuchará mañana",
+          "escucha mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer, de repente, el perro ___ por la puerta. (salir)",
+          "uk": "Ayer, de repente, el perro ___ por la puerta. (salir)",
+          "en": "Ayer, de repente, el perro ___ por la puerta. (salir)",
+          "es": "Ayer, de repente, el perro ___ por la puerta. (salir)"
+        },
+        "answer": "salió",
+        "options": [
+          "salió",
+          "saldrá mañana",
+          "sale mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q31",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando empezó la película, tú ___ en la última fila. (estar)",
+          "uk": "Cuando empezó la película, tú ___ en la última fila. (estar)",
+          "en": "Cuando empezó la película, tú ___ en la última fila. (estar)",
+          "es": "Cuando empezó la película, tú ___ en la última fila. (estar)"
+        },
+        "answer": "estabas",
+        "options": [
+          "estabas",
+          "estarás mañana",
+          "estás mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q32",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Sofía paseaba, ella ___ a su vecina. (saludar)",
+          "uk": "Mientras Sofía paseaba, ella ___ a su vecina. (saludar)",
+          "en": "Mientras Sofía paseaba, ella ___ a su vecina. (saludar)",
+          "es": "Mientras Sofía paseaba, ella ___ a su vecina. (saludar)"
+        },
+        "answer": "saludó",
+        "options": [
+          "saludó",
+          "saludará mañana",
+          "saluda mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q33",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hace años, nosotros ___ cerca de esa plaza. (vivir)",
+          "uk": "Hace años, nosotros ___ cerca de esa plaza. (vivir)",
+          "en": "Hace años, nosotros ___ cerca de esa plaza. (vivir)",
+          "es": "Hace años, nosotros ___ cerca de esa plaza. (vivir)"
+        },
+        "answer": "vivíamos",
+        "options": [
+          "vivíamos",
+          "viviremos mañana",
+          "vivimos mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q34",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer por la mañana, los alumnos ___ el examen. (empezar)",
+          "uk": "Ayer por la mañana, los alumnos ___ el examen. (empezar)",
+          "en": "Ayer por la mañana, los alumnos ___ el examen. (empezar)",
+          "es": "Ayer por la mañana, los alumnos ___ el examen. (empezar)"
+        },
+        "answer": "empezaron",
+        "options": [
+          "empezaron",
+          "empezarán mañana",
+          "empiezan mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q35",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llamaron a la puerta, yo ___ con mi hermano. (hablar)",
+          "uk": "Cuando llamaron a la puerta, yo ___ con mi hermano. (hablar)",
+          "en": "Cuando llamaron a la puerta, yo ___ con mi hermano. (hablar)",
+          "es": "Cuando llamaron a la puerta, yo ___ con mi hermano. (hablar)"
+        },
+        "answer": "hablaba",
+        "options": [
+          "hablaba",
+          "hablaré mañana",
+          "hablo mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q36",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En aquella época, tú ___ a tus primos cada fin de semana. (visitar)",
+          "uk": "En aquella época, tú ___ a tus primos cada fin de semana. (visitar)",
+          "en": "En aquella época, tú ___ a tus primos cada fin de semana. (visitar)",
+          "es": "En aquella época, tú ___ a tus primos cada fin de semana. (visitar)"
+        },
+        "answer": "visitabas",
+        "options": [
+          "visitabas",
+          "visitarás mañana",
+          "visitas mañana"
+        ]
+      },
+      {
+        "id": "b1-03-q37",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El domingo pasado, Teresa ___ un pastel para su familia. (hacer)",
+          "uk": "El domingo pasado, Teresa ___ un pastel para su familia. (hacer)",
+          "en": "El domingo pasado, Teresa ___ un pastel para su familia. (hacer)",
+          "es": "El domingo pasado, Teresa ___ un pastel para su familia. (hacer)"
+        },
+        "answer": "hizo",
+        "options": [
+          "hizo",
+          "hará mañana",
+          "hace mañana"
+        ]
       }
     ],
     "listening": {
