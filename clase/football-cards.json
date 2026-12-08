@@ -269,16 +269,28 @@
       "красная карточка"
     ],
     [
-      "recibir / recibe",
-      "отримувати / отримує",
-      "to receive / receives",
-      "получать / получает"
+      "recibir",
+      "отримувати",
+      "to receive",
+      "получать"
     ],
     [
-      "expulsado / expulsada",
-      "вилучений / вилучена з поля",
-      "sent off (male / female)",
-      "удалён / удалена с поля"
+      "recibe",
+      "отримує",
+      "receives",
+      "получает"
+    ],
+    [
+      "expulsado",
+      "вилучений з поля",
+      "sent off (male)",
+      "удалён с поля"
+    ],
+    [
+      "expulsada",
+      "вилучена з поля",
+      "sent off (female)",
+      "удалена с поля"
     ]
   ],
   "football": [
@@ -295,16 +307,28 @@
       "красная карточка"
     ],
     [
-      "recibir / recibe",
-      "отримувати / отримує",
-      "to receive / receives",
-      "получать / получает"
+      "recibir",
+      "отримувати",
+      "to receive",
+      "получать"
     ],
     [
-      "expulsado / expulsada",
-      "вилучений / вилучена з поля",
-      "sent off (male / female)",
-      "удалён / удалена с поля"
+      "recibe",
+      "отримує",
+      "receives",
+      "получает"
+    ],
+    [
+      "expulsado",
+      "вилучений з поля",
+      "sent off (male)",
+      "удалён с поля"
+    ],
+    [
+      "expulsada",
+      "вилучена з поля",
+      "sent off (female)",
+      "удалена с поля"
     ]
   ],
   "groups": {
@@ -802,6 +826,19 @@
     },
     {
       "card": {
+        "color": "yellow",
+        "player": "male"
+      }
+    },
+    {
+      "card": {
+        "color": "red",
+        "player": "male",
+        "sentOff": true
+      }
+    },
+    {
+      "card": {
         "color": "red",
         "player": "female",
         "sentOff": true
@@ -812,7 +849,9 @@
     "cards-v0",
     "cards-v1",
     "cards-v2",
-    "cards-v3"
+    "cards-recibe",
+    "cards-v3",
+    "cards-expulsada"
   ],
   "completion": {
     "ru": {
@@ -832,8 +871,10 @@
   "startWords": [
     "la tarjeta amarilla",
     "la tarjeta roja",
-    "recibir / recibe",
-    "expulsado / expulsada"
+    "recibir",
+    "recibe",
+    "expulsado",
+    "expulsada"
   ],
   "scenes": {},
   "ruleExamples": [
