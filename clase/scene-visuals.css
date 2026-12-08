@@ -42,3 +42,10 @@
 #esprofe-football .vp-place-thumb{display:flex;align-items:center;justify-content:center;background:#d5eadc;border-radius:8px;color:#286442;width:66px;height:58px;flex:none;padding:4px;box-sizing:border-box}
 #esprofe-football .vp-place-thumb svg{width:100%;height:100%}
 @media(max-width:650px),(max-height:650px){#esprofe-football .vp-place-thumb{width:42px;height:42px}}
+
+/* Keep the rule examples compact alongside the written explanation. */
+#esprofe-football.photo-rule .scene-rule-examples{flex:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;margin:4px 0}
+#esprofe-football.photo-rule .scene-rule-examples>div{min-width:0}
+@media(max-width:650px){
+ #esprofe-football.photo-rule .scene-rule-examples{grid-template-columns:1fr;gap:4px}
+}
