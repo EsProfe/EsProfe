@@ -34,7 +34,7 @@
       "why": "Проверь, кто действует: один или несколько. Затем проверь форму и смысл.",
       "read": "Прочитай предложение вслух.",
       "words": "Сначала новые слова с переводом. На табло слева синие, справа красные. Затем карточки или пары.",
-      "rule": "Ganar — выигрывать: él/ella gana — он/она выигрывает. Perder — проигрывать: él/ella pierde — он/она проигрывает. Empatar — играть вничью: él/ella empata. Для él и ella форма одинакова.",
+      "rule": "Ganar — выигрывать: él/ella gana — он/она выигрывает. Perder — проигрывать: él/ella pierde — он/она проигрывает. Empatar — играть вничью: él/ella empata. Для él и ella форма одинакова. ¿Qué hace? — Что делает? Например: ¿Qué hace el equipo azul? — Что делает синяя команда?",
       "one": "Один",
       "many": "Несколько",
       "masc": "Мужской род",
@@ -118,7 +118,7 @@
       "why": "Перевір, хто діє: один чи кілька. Потім перевір форму та зміст.",
       "read": "Прочитай речення вголос.",
       "words": "Спочатку нові слова з перекладом. На табло ліворуч сині, праворуч червоні. Потім картки або пари.",
-      "rule": "Ganar — вигравати: él/ella gana — він/вона виграє. Perder — програвати: él/ella pierde — він/вона програє. Empatar — грати внічию: él/ella empata. Для él та ella форма однакова.",
+      "rule": "Ganar — вигравати: él/ella gana — він/вона виграє. Perder — програвати: él/ella pierde — він/вона програє. Empatar — грати внічию: él/ella empata. Для él та ella форма однакова. ¿Qué hace? — Що робить? Наприклад: ¿Qué hace el equipo azul? — Що робить синя команда?",
       "one": "Один",
       "many": "Кілька",
       "masc": "Чоловічий рід",
@@ -202,7 +202,7 @@
       "why": "Check who acts: one or more. Then check the form and meaning.",
       "read": "Read the sentence aloud.",
       "words": "Learn the new words first. Blue is on the left of the scoreboard; red is on the right. Then try flashcards or pairs.",
-      "rule": "Ganar means to win: él/ella gana — he/she wins. Perder means to lose: él/ella pierde — he/she loses. Empatar means to draw: él/ella empata. Él and ella use the same verb form.",
+      "rule": "Ganar means to win: él/ella gana — he/she wins. Perder means to lose: él/ella pierde — he/she loses. Empatar means to draw: él/ella empata. Él and ella use the same verb form. ¿Qué hace? — What does he/she do? For example: ¿Qué hace el equipo azul? — What does the blue team do?",
       "one": "One",
       "many": "More than one",
       "masc": "Masculine",
@@ -263,28 +263,52 @@
       "матч"
     ],
     [
-      "ganar / gana",
-      "вигравати / виграє",
-      "to win / wins",
-      "выигрывать / выигрывает"
+      "ganar",
+      "вигравати",
+      "to win",
+      "выигрывать"
     ],
     [
-      "perder / pierde",
-      "програвати / програє",
-      "to lose / loses",
-      "проигрывать / проигрывает"
+      "gana",
+      "виграє",
+      "wins",
+      "выигрывает"
     ],
     [
-      "empatar / empata",
-      "грати внічию / грає внічию",
-      "to draw / draws",
-      "играть вничью / играет вничью"
+      "perder",
+      "програвати",
+      "to lose",
+      "проигрывать"
+    ],
+    [
+      "pierde",
+      "програє",
+      "loses",
+      "проигрывает"
+    ],
+    [
+      "empatar",
+      "грати внічию",
+      "to draw",
+      "играть вничью"
+    ],
+    [
+      "empata",
+      "грає внічию",
+      "draws",
+      "играет вничью"
     ],
     [
       "el empate",
       "нічия",
       "a draw",
       "ничья"
+    ],
+    [
+      "¿Qué hace?",
+      "Що робить?",
+      "What does he/she do?",
+      "Что делает?"
     ]
   ],
   "football": [
@@ -295,28 +319,52 @@
       "матч"
     ],
     [
-      "ganar / gana",
-      "вигравати / виграє",
-      "to win / wins",
-      "выигрывать / выигрывает"
+      "ganar",
+      "вигравати",
+      "to win",
+      "выигрывать"
     ],
     [
-      "perder / pierde",
-      "програвати / програє",
-      "to lose / loses",
-      "проигрывать / проигрывает"
+      "gana",
+      "виграє",
+      "wins",
+      "выигрывает"
     ],
     [
-      "empatar / empata",
-      "грати внічию / грає внічию",
-      "to draw / draws",
-      "играть вничью / играет вничью"
+      "perder",
+      "програвати",
+      "to lose",
+      "проигрывать"
+    ],
+    [
+      "pierde",
+      "програє",
+      "loses",
+      "проигрывает"
+    ],
+    [
+      "empatar",
+      "грати внічию",
+      "to draw",
+      "играть вничью"
+    ],
+    [
+      "empata",
+      "грає внічию",
+      "draws",
+      "играет вничью"
     ],
     [
       "el empate",
       "нічия",
       "a draw",
       "ничья"
+    ],
+    [
+      "¿Qué hace?",
+      "Що робить?",
+      "What does he/she do?",
+      "Что делает?"
     ]
   ],
   "groups": {
@@ -816,8 +864,26 @@
     },
     {
       "match": {
+        "blue": 2,
+        "red": 1
+      }
+    },
+    {
+      "match": {
         "blue": 0,
         "red": 2
+      }
+    },
+    {
+      "match": {
+        "blue": 0,
+        "red": 2
+      }
+    },
+    {
+      "match": {
+        "blue": 1,
+        "red": 1
       }
     },
     {
@@ -831,14 +897,24 @@
         "blue": 2,
         "red": 2
       }
+    },
+    {
+      "match": {
+        "blue": 0,
+        "red": 0
+      }
     }
   ],
   "vocabIds": [
     "results-v0",
     "results-v1",
+    "results-gana",
     "results-v2",
+    "results-pierde",
     "results-v3",
-    "results-v4"
+    "results-empata",
+    "results-v4",
+    "results-que-hace"
   ],
   "completion": {
     "ru": {
@@ -857,10 +933,14 @@
   "layout": "visual",
   "startWords": [
     "el partido",
-    "ganar / gana",
-    "perder / pierde",
-    "empatar / empata",
-    "el empate"
+    "ganar",
+    "gana",
+    "perder",
+    "pierde",
+    "empatar",
+    "empata",
+    "el empate",
+    "¿Qué hace?"
   ],
   "scenes": {},
   "ruleExamples": [
