@@ -1109,6 +1109,108 @@
           }
         }
       }
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a1-alphabet-hw-01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите букву, которая не произносится в слове «hola».",
+          "uk": "Оберіть літеру, яка не вимовляється у слові «hola».",
+          "en": "Choose the silent letter in «hola».",
+          "es": "Elige la letra que no se pronuncia en «hola»."
+        },
+        "answer": "h",
+        "options": [
+          "h",
+          "l",
+          "a"
+        ]
+      },
+      {
+        "id": "a1-alphabet-hw-02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Дополните слово: ___eso — сыр.",
+          "uk": "Доповніть слово: ___eso — сир.",
+          "en": "Complete the word: ___eso — cheese.",
+          "es": "Completa la palabra: ___eso."
+        },
+        "answer": "qu",
+        "options": [
+          "qu",
+          "c",
+          "g"
+        ]
+      },
+      {
+        "id": "a1-alphabet-hw-03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Дополните слово: ___asa — дом.",
+          "uk": "Доповніть слово: ___asa — будинок.",
+          "en": "Complete the word: ___asa — house.",
+          "es": "Completa la palabra: ___asa."
+        },
+        "answer": "c",
+        "options": [
+          "c",
+          "qu",
+          "z"
+        ]
+      },
+      {
+        "id": "a1-alphabet-hw-04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите правильное написание: песня.",
+          "uk": "Оберіть правильне написання: пісня.",
+          "en": "Choose the correct spelling: song.",
+          "es": "Elige la escritura correcta."
+        },
+        "answer": "canción",
+        "options": [
+          "canción",
+          "cancion",
+          "cansión"
+        ]
+      },
+      {
+        "id": "a1-alphabet-hw-05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Как пишется звук /k/ перед e в слове «queso»?",
+          "uk": "Як пишеться звук /k/ перед e у слові «queso»?",
+          "en": "How is the /k/ sound spelled before e in «queso»?",
+          "es": "¿Cómo se escribe el sonido /k/ ante e en «queso»?"
+        },
+        "answer": "qu",
+        "options": [
+          "qu",
+          "c",
+          "gu"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el queso",
+        "translations": {
+          "ru": "сыр",
+          "uk": "сир",
+          "en": "cheese",
+          "es": "alimento hecho con leche"
+        }
+      },
+      {
+        "word": "la canción",
+        "translations": {
+          "ru": "песня",
+          "uk": "пісня",
+          "en": "song",
+          "es": "composición para cantar"
+        }
+      }
+    ]
   }
 }
