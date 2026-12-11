@@ -1246,8 +1246,8 @@
       weakTags = Object.entries(weak).sort((a, b) => b[1] - a[1]),
       passed = percent >= PASS(),
       msg = passed ? (weakTags.length ? U().almost : U().mastered) : U().again;
-    if (save && currentLevel() === "B1" && document.documentElement.dataset.learningMode === "free" && passed && weakTags.length === 0) {
-      window.EsProfeSessionProgress?.markB1Cleared?.(lesson.id);
+    if (save && document.documentElement.dataset.learningMode === "free" && passed && weakTags.length === 0) {
+      window.EsProfeSessionProgress?.markCleared?.(currentLevel(), lesson.id);
     }
     if (save) window.EsProfeLearningProgress?.recordLessonResult?.(currentLevel(), lesson.id, {
       percent,
@@ -1261,19 +1261,21 @@
     const mistakes = currentLevel() === "B1" ? [...lessonMistakes.values()] : [];
     const mistakeSummary = mistakes.length ? `<section class="b1-mistake-summary"><h3>${esc(mistakeLabels[0])} · ${mistakes.length}</h3><div class="b1-mistake-items">${mistakes.map(({question:q})=>`<div><span>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</span><small>${esc(mistakeLabels[1])}: ${esc(correctAnswer(q))}</small></div>`).join("")}</div></section>` : "";
     r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div>${mistakeSummary}<div class="a1-result-actions">${currentLevel() === "B1" && (lesson.homework?.items?.length || lesson.questionBank?.length) ? `<button class="grammar-primary" id="b1Homework">${esc(({ru:"Домашняя работа",uk:"Домашнє завдання",en:"Homework",es:"Tarea"})[lang()] || "Homework")}</button>` : ""}${mistakes.length ? `<button class="grammar-primary" id="b1ReviewMistakes">${esc(mistakeLabels[2])}</button>` : weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div></div></div>`;
-    if (currentLevel() === "B1" && window.EsProfeJourneyMap && window.EsProfeCourseCatalogs?.B1) {
+    const resultLevel = currentLevel();
+    const resultCatalog = resultLevel === "A1" ? window.EsProfeA1Catalog : resultLevel === "A2" ? window.EsProfeA2Catalog : window.EsProfeCourseCatalogs?.B1;
+    if (window.EsProfeJourneyMap && resultCatalog) {
       const resultNode = r.querySelector(".a1-result");
       const mapNode = document.createElement("div");
       mapNode.className = "b1-result-map";
       resultNode?.appendChild(mapNode);
       const resultLessonId = lesson.id;
       const mode = document.documentElement.dataset.learningMode || "free";
-      window.EsProfeCourseCatalogs.B1.catalog().then(data => {
+      resultCatalog.catalog().then(data => {
         if (!mapNode.isConnected || lesson?.id !== resultLessonId || stage !== "result") return;
         mapNode.innerHTML = window.EsProfeJourneyMap.render(Object.entries(data.lessons || {}), {
-          level: "B1", mode, lang: lang(), progress: window.getProgressData?.()
+          level: resultLevel, mode, lang: lang(), progress: window.getProgressData?.()
         });
-      }).catch(error => console.error("Unable to load B1 result map", error));
+      }).catch(error => console.error("Unable to load result map", error));
     }
     document.getElementById("b1Homework")?.addEventListener("click", () => renderHomework(total));
     document.getElementById("b1ReviewMistakes")?.addEventListener("click", () => runFinalReview(total, true));

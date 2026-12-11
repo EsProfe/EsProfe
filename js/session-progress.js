@@ -27,7 +27,11 @@ function completedB1(){let local=[],session=[];try{local=readB1(localStorage)}ca
 function markB1Cleared(id){if(!/^b1-\d+$/.test(id))return;const ids=new Set(completedB1());ids.add(id);const value=JSON.stringify([...ids]);try{localStorage.setItem(B1_MAP_KEY,value)}catch(_){}try{sessionStorage.setItem(B1_MAP_KEY,value)}catch(_){}}
 // Preserve markers from an existing tab even before the next lesson is completed.
 try{const ids=completedB1();if(ids.length)localStorage.setItem(B1_MAP_KEY,JSON.stringify(ids))}catch(_){}
-window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedB1().includes(id)};
+function levelKey(level){return ['A1','A2'].includes(level)?`esprofe_${level.toLowerCase()}_free_cities_v1`:null}
+function completedLevel(level){const key=levelKey(level);if(!key)return [];let ids=[];for(const storage of [localStorage,sessionStorage]){try{const data=JSON.parse(storage.getItem(key)||'[]');if(Array.isArray(data))ids.push(...data.filter(id=>typeof id==='string'&&/^[a-z0-9][a-z0-9-]*$/.test(id)))}catch(_){}}return [...new Set(ids)]}
+function markCleared(level,id){if(level==='B1'){markB1Cleared(id);return}const key=levelKey(level);if(!key||typeof id!=='string'||!/^[a-z0-9][a-z0-9-]*$/.test(id))return;const value=JSON.stringify([...new Set([...completedLevel(level),id])]);try{localStorage.setItem(key,value)}catch(_){}try{sessionStorage.setItem(key,value)}catch(_){}}
+function hasCleared(level,id){return level==='B1'?completedB1().includes(id):completedLevel(level).includes(id)}
+window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedB1().includes(id),markCleared,hasCleared};
 document.addEventListener("esprofe:languageChanged",render);
 document.addEventListener("DOMContentLoaded",render);
 })();
