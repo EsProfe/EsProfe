@@ -311,9 +311,9 @@
   function stepper(active) {
     const labels = STEP_LABELS[lang()] || STEP_LABELS.ru,
       current = STEPS.indexOf(active);
-    const city = currentLevel() === "A1" ? window.getA1LessonCity?.(lesson?.id) : lesson?.illustration?.caption?.[lang()];
-    const cityImage = currentLevel() === "A1" ? window.getA1LessonCityImage?.(lesson?.id) : lesson?.illustration?.src;
-    if (currentLevel() === "A1" && city && !cityImage) Promise.resolve().then(() => { const r = root(); if (r?.isConnected) window.EsProfeCityImages?.apply(r, lang()); });
+    const city = lesson?.routeCity || (currentLevel() === "A1" ? window.getA1LessonCity?.(lesson?.id) : lesson?.illustration?.caption?.[lang()]);
+    const cityImage = lesson?.routeCity ? lesson.routeCityImage : (currentLevel() === "A1" ? window.getA1LessonCityImage?.(lesson?.id) : lesson?.illustration?.src);
+    if (city && !cityImage) Promise.resolve().then(() => { const r = root(); if (r?.isConnected) window.EsProfeCityImages?.apply(r, lang()); });
     return `<div class="a1-lesson-navigation"><button type="button" class="a1-previous" data-a1-go-back ${stageTrail.length ? "" : "disabled"}>${esc(U().previous)}</button><button type="button" class="a1-route-link" data-a1-go-route>${esc(U().back.replace("A1", currentLevel()))}</button>${city ? `<span class="course-current-city">${cityImage ? `<img class="course-city-thumb" src="${esc(cityImage)}" alt="" decoding="async">` : `<span class="course-city-photo-fallback" data-city-photo="${esc(city)}" data-city-photo-header>📍</span>`}${esc(city)}</span>` : ""}</div><div class="a1-stepper a1-stepper-seven">${STEPS.map((s, i) => `<button type="button" class="${s === active ? "active" : ""}" data-a1-step="${s}" title="${esc(labels[i])}" aria-label="${esc(labels[i])}" ${i > current || s === "result" || s === "review" ? "disabled" : ""}>${esc(labels[i])}</button>`).join("")}</div>`;
   }
   function openStage(next) {
@@ -857,6 +857,32 @@
     if (!t) return;
     const homeworkLabel = ({ru:'Домашняя работа',uk:'Домашнє завдання',en:'Homework',es:'Tarea'})[lang()] || 'Homework';
     const homeworkShortcut = currentLevel() === 'B1' && lesson.questionBank?.length ? `<button type="button" class="grammar-primary b1-homework-shortcut" id="b1HomeworkStart">${esc(homeworkLabel)}</button>` : '';
+    if (lesson.id === "alphabet-pronunciation" && lesson.supplements) {
+      const k = lesson.supplements.kSound?.i18n?.[lang()] || lesson.supplements.kSound?.i18n?.ru;
+      const st = lesson.supplements.stress?.i18n?.[lang()] || lesson.supplements.stress?.i18n?.ru;
+      if (k && st) {
+        const l = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
+        const cards = rules => `<div class="a1-rule-grid">${rules.map(([h,p])=>`<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>`;
+        const syllables = items => `<div class="a1-syllables a1-syllables-inline">${items.map(x=>`<button type="button" data-speak="${esc(x)}"><b>${esc(x)}</b><small>🔊</small></button>`).join("")}</div>`;
+        const kCards = (start,end) => `<div class="a1-rule-grid">${k.rules.slice(start,end).map(([h,p],i)=>{const index=i+start, sound=index===1?["que","qui"]:index===2?["ce","ci"]:[];return `<article><h3>${esc(h)}</h3><p>${esc(p)}</p>${sound.length?syllables(sound):""}</article>`}).join("")}</div>`;
+        const pages = [
+          `<div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${cards((t.rules||[]).slice(0,4))}`,
+          `${cards((t.rules||[]).slice(4))}`,
+          `<section class="a1-special a1-k-sound"><h2>${esc(k.title)}</h2><div class="a1-memory"><strong>${esc(k.memoryTitle)}</strong><p>${esc(k.memoryText)}</p>${syllables(["ca","co","cu"])}</div>${kCards(0,2)}</section>`,
+          `<section class="a1-special a1-k-sound"><h2>${esc(k.title)}</h2>${kCards(2,4)}</section>`,
+          `<section class="a1-special a1-k-sound"><h2>${esc(k.exerciseTitle)}</h2><p>${esc(k.exerciseText)}</p><div id="kExercise"></div></section>`,
+          `<section class="a1-special a1-stress"><h2>${esc(st.title)}</h2><p>${esc(st.intro)}</p><div class="a1-stress-rules">${st.rules.map(([h,p])=>`<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div></section>`,
+          `<section class="a1-special a1-stress"><div class="a1-tilde-warning"><h3>⚠️ ${esc(st.warningTitle)}</h3><p>${esc(st.warning)}</p><div class="a1-pairs">${st.pairs.map(p=>`<article><div><b>${esc(p[0])}</b><small>${esc(p[1])}</small></div><span>↔</span><div><b>${esc(p[2])}</b><small>${esc(p[3])}</small></div></article>`).join("")}</div></div></section>`
+        ];
+        explanationPageIndex=Math.max(0,Math.min(explanationPageIndex,pages.length-1));
+        r.innerHTML=`<div class="a1-lesson a1-explanation-font-trial">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2>${pages[explanationPageIndex]}<div class="a1-result-actions"><button type="button" id="alphabetPrev" ${explanationPageIndex===0?'disabled':''}>${esc(l[0])}</button><span>${explanationPageIndex+1} / ${pages.length}</span><button type="button" class="grammar-primary" id="alphabetNext">${esc(explanationPageIndex+1<pages.length?l[1]:l[2])}</button>${homeworkShortcut}</div></div>`;
+        document.getElementById('alphabetPrev').onclick=()=>{if(explanationPageIndex>0){explanationPageIndex--;renderExplanation()}};
+        document.getElementById('alphabetNext').onclick=()=>{if(explanationPageIndex+1<pages.length){explanationPageIndex++;renderExplanation()}else renderExamples()};
+        document.getElementById('b1HomeworkStart')?.addEventListener('click',()=>renderHomework(0,true));
+        initSupplements();
+        return;
+      }
+    }
     const pages = lesson.explanationPages?.[lang()] || lesson.explanationPages?.ru;
     if (Array.isArray(pages) && pages.length) {
       explanationPageIndex = Math.min(explanationPageIndex, pages.length - 1);
@@ -1393,10 +1419,10 @@
     try {
       const catalog = level === "A1" ? window.EsProfeA1Catalog : window.EsProfeCourseCatalogs?.[level];
       if (!catalog?.lesson) throw new Error(`Catalog not available: ${level}`);
-      const x = await catalog.lesson(id);
+      const [x, meta] = await Promise.all([catalog.lesson(id), catalog.entry?.(id) || Promise.resolve(null)]);
       if (lastOpen !== token) return;
       if (!x || (x.level && x.level !== level)) throw new Error(`Lesson not found: ${level}/${id}`);
-      lesson = { ...x, level };
+      lesson = { ...x, level, routeCity: meta?.city || "", routeCityImage: meta?.cityImage || meta?.image || "" };
       if (typeof CustomEvent === "function") document.dispatchEvent(new CustomEvent("esprofe:lessonOpened", { detail: { level, id } }));
       explanationPageIndex = 0;
       listeningState = null;
