@@ -56,12 +56,13 @@ async function environment(vocabulary = false, level = "A1") {
     addEventListener(name, fn) { if (!listeners.has(name)) listeners.set(name, []); listeners.get(name).push(fn); },
     dispatchEvent(event) { for (const fn of listeners.get(event.type) || []) fn(event); }
   };
-  const lesson = fixture(vocabulary);
+  const lesson = vocabulary === 'alphabet' ? JSON.parse(await readFile(new URL('../data/a1-lessons.json', import.meta.url),'utf8'))['alphabet-pronunciation'] : fixture(vocabulary);
+  if(vocabulary === 'alphabet') lesson.id='alphabet-pronunciation';
   const c = vm.createContext({ document, console,
     setTimeout: (fn, delay) => { const id = ++nextTimer; timers.set(id, { fn, delay }); return id; },
     clearTimeout: id => timers.delete(id),
     EsProfeA1Catalog: { lesson: async () => lesson },
-    EsProfeCourseCatalogs: { A2: { lesson: async () => lesson }, B1: { lesson: async () => lesson } },
+    EsProfeCourseCatalogs: { A2: { lesson: async () => lesson }, B1: { lesson: async () => lesson, entry: async () => ({ city: 'Vigo' }) } },
     EsProfeLearningProgress: {
       recordLessonResult: (_, __, result) => saved.push(result),
       clearWeakSpot: (_, __, tag) => resolved.push(tag), recordPracticeAnswer: ok => answers.push(ok)
@@ -256,4 +257,16 @@ test('B1 homework opens at the start and returns to the lesson without saving a 
   e.clickId('homeworkResult');
   assert.match(e.root.html, /title-ru/);
   assert.equal(e.saved.length, 0);
+});
+
+
+test('alphabet explanation preserves all seven pages and reaches examples', async () => {
+ const e=await environment('alphabet','A1');
+ for(let page=1;page<=7;page++){assert.match(e.root.html,new RegExp(page+' / 7'));e.clickId('alphabetNext')}
+ assert.match(e.root.html,/Примеры|примеры/);
+});
+
+
+test('B1 header gets its city from the catalog without lesson illustration', async () => {
+ const e=await environment(false,'B1');assert.match(e.root.html,/Vigo/);
 });
