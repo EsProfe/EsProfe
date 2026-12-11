@@ -52,11 +52,11 @@ async function environment(vocabulary = false, level = "A1") {
   const document = {
     documentElement: { dataset: { learningMode: 'course' } },
     getElementById: id => id === 'language' ? language : id === 'grammarSection' ? root : nodes.find(x => x.attrs.id === id) || null,
-    querySelector: selector => selector === '.a1-lesson' && root.html.includes('class="a1-lesson"') ? root : null,
+    querySelector: selector => selector === '.a1-lesson' && root.html.includes('class="a1-lesson') ? root : null,
     addEventListener(name, fn) { if (!listeners.has(name)) listeners.set(name, []); listeners.get(name).push(fn); },
     dispatchEvent(event) { for (const fn of listeners.get(event.type) || []) fn(event); }
   };
-  const lesson = vocabulary === 'alphabet' ? JSON.parse(await readFile(new URL('../data/a1-lessons.json', import.meta.url),'utf8'))['alphabet-pronunciation'] : fixture(vocabulary);
+  const lesson = typeof vocabulary === 'object' && vocabulary !== null ? vocabulary : vocabulary === 'alphabet' ? JSON.parse(await readFile(new URL('../data/a1-lessons.json', import.meta.url),'utf8'))['alphabet-pronunciation'] : fixture(vocabulary);
   if(vocabulary === 'alphabet') lesson.id='alphabet-pronunciation';
   const c = vm.createContext({ document, console,
     setTimeout: (fn, delay) => { const id = ++nextTimer; timers.set(id, { fn, delay }); return id; },
@@ -127,7 +127,7 @@ test('leaving a question cancels its delayed transition and does not overwrite t
 });
 
 test('all vocabulary cards run in both directions; language preserves the current card and totals', async () => {
-  const e = await environment(true); e.clickId('a1Examples'); e.clickId('a1Start');
+  const e = await environment(true); while(e.root.html.includes('id="compactNext"')) e.clickId('compactNext'); e.clickId('a1Examples'); e.clickId('a1Start');
   assert.match(e.root.html, /1 \/ 30/);
   const seen = new Set();
   for (let i = 0; i < 30; i++) {
@@ -154,7 +154,7 @@ test('review retains its question across translations and resolves the tag once'
 });
 
 test('a vocabulary mistake returns later, retains its first-attempt score and translates feedback', async () => {
-  const e = await environment(true); e.clickId('a1Examples'); e.clickId('a1Start');
+  const e = await environment(true); while(e.root.html.includes('id="compactNext"')) e.clickId('compactNext'); e.clickId('a1Examples'); e.clickId('a1Start');
   e.answer(false); e.change('uk');
   assert.match(e.root.html, /Повторимо це слово/);
   assert.ok(e.nodes.filter(x => 'data-vocab' in x.attrs).every(x => x.disabled));
@@ -269,4 +269,36 @@ test('alphabet explanation preserves all seven pages and reaches examples', asyn
 
 test('B1 header gets its city from the catalog without lesson illustration', async () => {
  const e=await environment(false,'B1');assert.match(e.root.html,/Vigo/);
+});
+
+
+test('all 14 long A1 explanations retain their content and navigation in all languages', async () => {
+ const catalog=JSON.parse(await readFile(new URL('../data/a1-catalog.json',import.meta.url),'utf8'));
+ const ids=['greetings-farewells','introductions-personal-data','numbers','date-time','countries-nationalities','prepositions-basic','city-places','jobs','free-time','speaking','mixed-review','grammar-check','vocabulary-check','tambien-tampoco-nunca'];
+ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){const data=JSON.parse(await readFile(new URL('../'+catalog.lessons[id].file,import.meta.url),'utf8'));const item=data[id];item.id=id;
+  for(const lang of languages){const e=await environment(structuredClone(item),'A1');if(lang!=='ru')e.change(lang);let html='',seen=new Set(),pages=0;
+   while(true){pages++;assert.ok(pages<20,`${id} finite pages`);html+=e.root.html;for(const m of e.root.html.matchAll(/data-card-index="(\d+)"/g))seen.add(Number(m[1]));
+    if(e.root.html.includes('id="a1Examples"'))break;e.clickId('compactNext');}
+   for(const [i,rule] of (item.i18n[lang].rules||[]).entries())assert.ok(html.includes(esc(rule[0]))&&html.includes(esc(rule[1])),`${id} ${lang} retains rule ${i}`);
+   if(item.flashcards){assert.equal(seen.size,item.flashcards.length,`${id} ${lang} cards`);for(let i=0;i<item.flashcards.length;i++)assert.ok(seen.has(i));}
+   if(item.reference)assert.ok(html.includes('countryReferenceSlot'));
+   if(id==='numbers')for(const rows of Object.values(item.i18n[lang].numberTables))for(const row of rows)assert.ok(html.includes(esc(row[0]))&&html.includes(esc(row[1])),`${id} ${lang} number`);
+   e.clickId('a1Examples');assert.ok(!e.root.html.includes('compactNext'),`${id} reaches examples`);
+  }
+ }
+});
+
+test('all A1 lessons render and paginated lessons reach examples in four languages', async () => {
+ const catalog=JSON.parse(await readFile(new URL('../data/a1-catalog.json',import.meta.url),'utf8'));
+ for(const [id,entry] of Object.entries(catalog.lessons)){
+  const data=JSON.parse(await readFile(new URL('../'+entry.file,import.meta.url),'utf8'));const item=data[id];item.id=id;
+  if(id==='alphabet-pronunciation'||item.explanationPages)continue;
+  for(const lang of languages){const e=await environment(structuredClone(item),'A1');if(lang!=='ru')e.change(lang);let pages=0;const cards=new Set();
+   while(true){assert.ok(++pages<40,`${id} ${lang}: finite pages`);for(const m of e.root.html.matchAll(/data-card-index="(\d+)"/g))cards.add(+m[1]);
+    if(e.root.html.includes('id="a1Examples"'))break;assert.ok(e.root.html.includes('id="compactNext"'),`${id} ${lang}: next button`);e.clickId('compactNext');}
+   if(Array.isArray(item.flashcards)){assert.equal(cards.size,item.flashcards.length,`${id} ${lang}: every flashcard`);}
+   e.clickId('a1Examples');assert.ok(!e.root.html.includes('id="compactNext"'),`${id} ${lang}: examples`);
+  }
+ }
 });

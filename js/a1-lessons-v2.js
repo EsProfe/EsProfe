@@ -488,7 +488,7 @@
       ];
     return `<section class="a1-image-visual"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="a1-distance-visual">${cells.map(([place, meaning, model, icon]) => `<article><strong>${esc(place)}</strong><small>${esc(meaning)}</small><b>${esc(model)}</b><span>${icon}</span></article>`).join("")}</div></section>`;
   }
-  function tenerExpressionVisualHTML() {
+  function tenerExpressionVisualHTML(part = 'all', start = 0, end = 0) {
     if (lesson?.id !== "tener") return "";
     const t = {
       ru: ["TENER: ощущения и возраст", "В испанском с tener говорят о голоде, жажде, сне, жаре, холоде и возрасте.", "быть голодным", "хотеть пить", "хотеть спать", "испытывать жару", "испытывать холод", "быть в возрасте … лет"],
@@ -511,6 +511,8 @@
       en: [["🩹", "tener dolor de + body part", "feel pain"], ["🤧", "tener gripe", "have the flu"], ["📌", "tener necesidad de + noun / infinitive", "need something"], ["🧘", "tener paciencia", "be patient"], ["😨", "tener miedo de + infinitive / a + noun", "be afraid of"], ["⏱️", "tener prisa", "be in a hurry"], ["💚", "tener celos de", "be jealous of"], ["🤝", "tener confianza en", "trust"], ["😳", "tener vergüenza de", "be ashamed of"], ["✅", "tener razón", "be right"], ["⚖️", "tener derecho a", "have the right to"], ["⚠️", "tener cuidado con", "be careful with"], ["🏆", "tener éxito", "be successful"], ["🙋", "tener la culpa", "be to blame"], ["🍀", "tener suerte", "be lucky"], ["📝", "tener en cuenta", "take into account"], ["📍", "tener lugar", "take place"]],
       es: [["🩹", "tener dolor de + parte del cuerpo", "sentir dolor"], ["🤧", "tener gripe", "estar enfermo de gripe"], ["📌", "tener necesidad de + nombre / infinitivo", "necesitar algo"], ["🧘", "tener paciencia", "ser paciente"], ["😨", "tener miedo de + infinitivo / a + nombre", "sentir miedo"], ["⏱️", "tener prisa", "ir con prisa"], ["💚", "tener celos de", "estar celoso"], ["🤝", "tener confianza en", "confiar"], ["😳", "tener vergüenza de", "avergonzarse"], ["✅", "tener razón", "estar en lo cierto"], ["⚖️", "tener derecho a", "tener derecho"], ["⚠️", "tener cuidado con", "ir con cuidado"], ["🏆", "tener éxito", "triunfar"], ["🙋", "tener la culpa", "ser culpable"], ["🍀", "tener suerte", "ser afortunado"], ["📝", "tener en cuenta", "considerar"], ["📍", "tener lugar", "suceder"]],
     }[lang()] || [];
+    if (part === 'pictures') return `<section class="a1-tener-visual" aria-label="${esc(t[0])}"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="a1-tener-pictures">${cards.map(([, phrase, meaning], index) => `<figure><div class="a1-tener-picture a1-tener-picture-${index}" role="img" aria-label="${esc(phrase)}"><img src="data/images/tener-expresiones.png" alt="" loading="lazy" decoding="async"></div>${lang() === "es" ? "" : `<figcaption>${esc(meaning)}</figcaption>`}</figure>`).join("")}</div></section>`;
+    if (part === 'extra') return `<section class="a1-tener-visual"><h3>${esc(moreTitle)}</h3><div class="a1-tener-extra">${[extra.slice(start,Math.min(start+4,end)),extra.slice(Math.min(start+4,end),end)].map(group=>`<section>${group.map(([icon,phrase,meaning])=>`<div><span aria-hidden="true">${icon}</span><b>${esc(phrase)}</b><small>${esc(meaning)}</small></div>`).join("")}</section>`).join("")}</div></section>`;
     return `<section class="a1-tener-visual" aria-label="${esc(t[0])}"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><div class="a1-tener-pictures">${cards.map(([, phrase, meaning], index) => `<figure><div class="a1-tener-picture a1-tener-picture-${index}" role="img" aria-label="${esc(phrase)}"><img src="data/images/tener-expresiones.png" alt="" loading="lazy" decoding="async"></div>${lang() === "es" ? "" : `<figcaption>${esc(meaning)}</figcaption>`}</figure>`).join("")}</div><h4>${esc(moreTitle)}</h4><div class="a1-tener-extra">${[extra.slice(0, 9), extra.slice(9)].map((group) => `<section>${group.map(([icon, phrase, meaning]) => `<div><span aria-hidden="true">${icon}</span><b>${esc(phrase)}</b><small>${esc(meaning)}</small></div>`).join("")}</section>`).join("")}</div></section>`;
   }
 
@@ -656,9 +658,9 @@
   }
   function familyTreeHTML() {
     const t={ru:["Семейное дерево","дедушка","бабушка","отец","мать","дядя","тётя","брат","сестра","я","племянница","племянник","сын","дочь"],uk:["Родинне дерево","дідусь","бабуся","батько","мати","дядько","тітка","брат","сестра","я","племінниця","племінник","син","донька"],en:["Family tree","grandfather","grandmother","father","mother","uncle","aunt","brother","sister","I","niece","nephew","son","daughter"],es:["Árbol familiar","abuelo","abuela","padre","madre","tío","tía","hermano","hermana","yo","sobrina","sobrino","hijo","hija"]}[lang()]||[];const items=[[1,"👴","el abuelo",1,1],[2,"👵","la abuela",1,2],[1,"👴","el abuelo",1,4],[2,"👵","la abuela",1,5],[3,"👨","el padre",2,1],[4,"👩","la madre",2,3],[5,"👨‍🦱","el tío",2,4],[6,"👩","la tía",2,5],[7,"👦","el hermano",3,1],[8,"👧","la hermana",3,2],[9,"🙂","yo",3,3],[10,"👧","la sobrina",3,4],[11,"👦","el sobrino",3,5],[12,"👦","el hijo",4,3],[13,"👧","la hija",4,4]];return `<section class="a1-family-tree-visual"><h3>${esc(t[0])}</h3><div class="a1-family-layout">${items.map(([i,icon,word,row,col])=>`<article style="grid-row:${row};grid-column:${col}"><span>${icon}</span><b>${word}</b><small>${esc(t[i])}</small></article>`).join("")}</div></section>`}
-  function cityVisualHTML() {
+  function cityVisualHTML(start = 0, end = Infinity) {
     if (lesson?.id === "family") return familyTreeHTML();
-    if (lesson?.flashcards) { const cards=lesson.flashcards||[], n={ru:1,uk:2,en:3,es:4}[lang()]||1,active=lesson.activeRecall,stair='<svg width="30" height="30" viewBox="0 0 48 48" aria-label="stairs"><path d="M5 40h10V30h10V20h10V10h8" fill="none" stroke="#1b55c9" stroke-width="5"/></svg>',pass='<svg width="32" height="30" viewBox="0 0 48 48" aria-label="travel pass"><rect x="6" y="10" width="36" height="28" rx="4" fill="#e7f0ff" stroke="#1b55c9" stroke-width="2"/><path d="M11 19h26M11 25h16M11 31h11" stroke="#1b55c9" stroke-width="2"/><circle cx="35" cy="29" r="4" fill="#4ba86c"/></svg>',coins='<svg width="30" height="30" viewBox="0 0 48 48" aria-label="coins"><ellipse cx="23" cy="33" rx="15" ry="7" fill="#f6c344" stroke="#b77a05" stroke-width="2"/><path d="M8 27v6c0 4 30 5 30 0v-6" fill="#ffd968" stroke="#b77a05" stroke-width="2"/><ellipse cx="23" cy="27" rx="15" ry="7" fill="#ffe388" stroke="#b77a05" stroke-width="2"/><path d="M23 23v8m-3-5h6" stroke="#b77a05" stroke-width="2" stroke-linecap="round"/></svg>',title=active?({ru:"Слова для активного запоминания",uk:"Слова для активного запам’ятовування",en:"Words for active recall",es:"Palabras para el recuerdo activo"}[lang()]||""):({ru:"Карточки: нажми и вспомни перевод",uk:"Картки: натисни й згадай переклад",en:"Flashcards: tap and recall the translation",es:"Tarjetas: pulsa y recuerda la traducción"})[lang()]; return `<section class="a1-vocab-cards"><h3>🧠 ${esc(title||"")}</h3><div>${cards.map(([word,...rest])=>`<button type="button" class="a1-vocab-card" data-card><span>${word==="la escalera"?stair:word==="el cambio"?coins:word==="el abono de transporte"?pass:rest[4]}</span><b>${esc(word)}</b><small>${active?"🔊":esc(rest[n-1])}</small></button>`).join("")}</div></section>`; }
+    if (lesson?.flashcards) { const cards=(lesson.flashcards||[]).slice(start,end), n={ru:1,uk:2,en:3,es:4}[lang()]||1,active=lesson.activeRecall,stair='<svg width="30" height="30" viewBox="0 0 48 48" aria-label="stairs"><path d="M5 40h10V30h10V20h10V10h8" fill="none" stroke="#1b55c9" stroke-width="5"/></svg>',pass='<svg width="32" height="30" viewBox="0 0 48 48" aria-label="travel pass"><rect x="6" y="10" width="36" height="28" rx="4" fill="#e7f0ff" stroke="#1b55c9" stroke-width="2"/><path d="M11 19h26M11 25h16M11 31h11" stroke="#1b55c9" stroke-width="2"/><circle cx="35" cy="29" r="4" fill="#4ba86c"/></svg>',coins='<svg width="30" height="30" viewBox="0 0 48 48" aria-label="coins"><ellipse cx="23" cy="33" rx="15" ry="7" fill="#f6c344" stroke="#b77a05" stroke-width="2"/><path d="M8 27v6c0 4 30 5 30 0v-6" fill="#ffd968" stroke="#b77a05" stroke-width="2"/><ellipse cx="23" cy="27" rx="15" ry="7" fill="#ffe388" stroke="#b77a05" stroke-width="2"/><path d="M23 23v8m-3-5h6" stroke="#b77a05" stroke-width="2" stroke-linecap="round"/></svg>',title=active?({ru:"Слова для активного запоминания",uk:"Слова для активного запам’ятовування",en:"Words for active recall",es:"Palabras para el recuerdo activo"}[lang()]||""):({ru:"Карточки: нажми и вспомни перевод",uk:"Картки: натисни й згадай переклад",en:"Flashcards: tap and recall the translation",es:"Tarjetas: pulsa y recuerda la traducción"})[lang()]; return `<section class="a1-vocab-cards"><h3>🧠 ${esc(title||"")}</h3><div>${cards.map(([word,...rest],index)=>`<button type="button" class="a1-vocab-card" data-card data-card-index="${start+index}"><span>${word==="la escalera"?stair:word==="el cambio"?coins:word==="el abono de transporte"?pass:rest[4]}</span><b>${esc(word)}</b><small>${active?"🔊":esc(rest[n-1])}</small></button>`).join("")}</div></section>`; }
     if (lesson?.id !== "city-directions") return "";
     const t = {
       ru: [
@@ -883,6 +885,47 @@
         return;
       }
     }
+    const compactLessons = new Set(["greetings-farewells","introductions-personal-data","numbers","date-time","countries-nationalities","prepositions-basic","city-places","jobs","free-time","speaking","mixed-review","grammar-check","vocabulary-check","tambien-tampoco-nunca"]);
+    const explanationVisuals = currentLevel() === "A1" ? [reflexiveVisualHTML(), possessiveFormsHTML(), possessiveVisualHTML(), demonstrativeVisualHTML(), prepositionVisualHTML(), locationVisualHTML(), bootDiagramHTML()].filter(Boolean) : [];
+    const leadingVisuals = currentLevel() === "A1" ? [questionWordsVisualHTML(t), pronounTableHTML(t)].filter(Boolean) : [];
+    const needsCompact = compactLessons.has(lesson.id) || Array.isArray(lesson.flashcards) || !!lesson.reference || !!lesson.stemDiagram || lesson.id === 'tener' || lesson.id === 'family' || lesson.id === 'city-directions' || explanationVisuals.length || leadingVisuals.length || Object.values(lesson.i18n || {}).some(v => ((v.intro || '').length + (v.rules || []).reduce((n,r)=>n+String(r?.[0]||'').length+String(r?.[1]||'').length,0)>900));
+    if (currentLevel() === "A1" && needsCompact && !lesson.explanationPages?.[lang()] && !lesson.explanationPages?.ru) {
+      const labels = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
+      const groups = [];
+      const intro = `<div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>`;
+      const ruleGrid = list => `<div class="a1-rule-grid">${list.map(([h,p])=>`<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>`;
+      const rules = t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_,index)=>index!==0&&index!==2) : (t.rules || []);
+      if (t.numberTables) {
+        const table = (title,rows) => `<article class="a1-numbers-table"><h3>${esc(title)}</h3><div>${rows.map(([left,right])=>`<p><b>${esc(left)}</b><span>${esc(right)}</span></p>`).join("")}</div></article>`;
+        const a=t.numberTables.zero20||[],b=t.numberTables.tens||[],c=t.numberTables.hundreds||[];
+        groups.push({html:intro+`<div class="a1-numbers-grid">${table(t.rules?.[0]?.[0]||"",a.slice(0,11))}${table(t.rules?.[0]?.[0]||"",a.slice(11))}</div>`});
+        groups.push({html:`<div class="a1-numbers-grid">${table(t.rules?.[1]?.[0]||"",b)}${table(t.rules?.[2]?.[0]||"",c)}</div>`});
+        groups.push({html:ruleGrid((t.rules || []).slice(0,3))});
+      } else if (leadingVisuals.length) {
+        groups.push({html:intro});
+        for (const html of leadingVisuals) groups.push({html});
+      } else {
+        groups.push({html:intro+ruleGrid(rules.slice(0,2))});
+      }
+      for(let i=(t.numberTables||leadingVisuals.length)?0:2;i<rules.length;i+=3) groups.push({html:ruleGrid(rules.slice(i,i+3))});
+      for (const html of explanationVisuals) groups.push({html});
+      if (lesson.id === 'tener') {groups.push({html:tenerExpressionVisualHTML('pictures')});for(let i=0;i<17;i+=8)groups.push({html:tenerExpressionVisualHTML('extra',i,Math.min(i+8,17))})}
+      if(Array.isArray(lesson.flashcards)) for(let i=0;i<lesson.flashcards.length;i+=6) groups.push({html:cityVisualHTML(i,i+6)});
+      else {const html=cityVisualHTML();if(html)groups.push({html})}
+      if(lesson.reference) groups.push({html:'',reference:true});
+      explanationPageIndex=Math.max(0,Math.min(explanationPageIndex,groups.length-1));
+      const current=groups[explanationPageIndex],last=explanationPageIndex===groups.length-1;
+      r.innerHTML=`<div class="a1-lesson a1-explanation-font-trial">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2>${current.html}${current.reference?'<div id="countryReferenceSlot"></div>':''}<div class="a1-result-actions"><button type="button" id="compactPrev" ${explanationPageIndex===0?'disabled':''}>${esc(labels[0])}</button><span>${explanationPageIndex+1} / ${groups.length}</span><button type="button" class="grammar-primary" id="${last?'a1Examples':'compactNext'}">${esc(last?labels[2]:labels[1])}</button>${homeworkShortcut}</div></div>`;
+      document.getElementById('compactPrev').onclick=()=>{if(explanationPageIndex>0){explanationPageIndex--;renderExplanation()}};
+      const advance=()=>{if(!last){explanationPageIndex++;renderExplanation()}else renderExamples()};
+      document.getElementById(last?'a1Examples':'compactNext').onclick=advance;
+      document.getElementById('b1HomeworkStart')?.addEventListener('click',()=>renderHomework(0,true));
+      const cards=[...r.querySelectorAll('.a1-vocab-card')];
+      if(lesson.activeRecall){const n={ru:1,uk:2,en:3,es:4}[lang()]||1;const title=r.querySelector('.a1-vocab-cards h3');const titleText={ru:'Знакомство с лексикой: слово · перевод · аудио',uk:'Знайомство з лексикою: слово · переклад · аудіо',en:'Vocabulary preview: word · translation · audio',es:'Presentación del vocabulario: palabra · traducción · audio'}[lang()];if(title)title.textContent=`🧠 ${titleText}`;cards.forEach(card=>{const translation=lesson.flashcards?.[Number(card.dataset.cardIndex)]?.[n]||'';card.classList.add('is-study');const small=card.querySelector('small');if(small)small.textContent=`${translation} · 🔊`})}
+      cards.forEach(card=>card.onclick=()=>{if(!lesson.activeRecall)card.classList.toggle('is-flipped');speak(card.querySelector('b')?.textContent||'')});
+      if(current.reference) window.EsProfeA1CountryReference?.render?.(lesson,r);
+      return;
+    }
     const pages = lesson.explanationPages?.[lang()] || lesson.explanationPages?.ru;
     if (Array.isArray(pages) && pages.length) {
       explanationPageIndex = Math.min(explanationPageIndex, pages.length - 1);
@@ -924,7 +967,7 @@
       const title=r.querySelector(".a1-vocab-cards h3");
       const titleText={ru:"Знакомство с лексикой: слово · перевод · аудио",uk:"Знайомство з лексикою: слово · переклад · аудіо",en:"Vocabulary preview: word · translation · audio",es:"Presentación del vocabulario: palabra · traducción · audio"}[lang()];
       if(title)title.textContent=`🧠 ${titleText}`;
-      vocabCards.forEach((card,index)=>{const translation=lesson.flashcards?.[index]?.[n]||"";card.classList.add("is-study");const small=card.querySelector("small");if(small)small.textContent=`${translation} · 🔊`});
+      vocabCards.forEach((card,index)=>{const translation=lesson.flashcards?.[Number(card.dataset.cardIndex ?? index)]?.[n]||"";card.classList.add("is-study");const small=card.querySelector("small");if(small)small.textContent=`${translation} · 🔊`});
     }
     vocabCards.forEach((card)=>card.onclick=()=>{if(!lesson.activeRecall)card.classList.toggle("is-flipped");speak(card.querySelector("b")?.textContent||"")});
     if (currentLevel() === "A1") window.EsProfeA1CountryReference?.render?.(lesson, r);

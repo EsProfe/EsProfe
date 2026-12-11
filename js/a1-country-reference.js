@@ -104,7 +104,7 @@
 
   function render(lesson, root) {
     const reference = lesson?.reference;
-    const target = root?.querySelector("#a1Examples");
+    const target = root?.querySelector("#countryReferenceSlot") || root?.querySelector("#a1Examples");
     if (!reference || !target) return;
     const code = LANGUAGES.includes(language()) ? language() : "ru";
     const copy = reference.i18n?.[code] || reference.i18n?.ru;
