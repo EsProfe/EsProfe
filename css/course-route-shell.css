@@ -529,3 +529,5 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson .b1-homework .b1-hw-vocabulary { font-size: 12.5px; line-height: 1.25; }
 .a1-lesson .b1-homework .b1-hw-vocabulary div { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 2px 8px; }
 .a1-lesson .b1-homework .b1-hw-vocabulary span { display: block; }
+
+.home-question-trainer{display:flex;flex-wrap:wrap;gap:8px}
