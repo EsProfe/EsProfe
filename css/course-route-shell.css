@@ -531,3 +531,5 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .a1-lesson .b1-homework .b1-hw-vocabulary span { display: block; }
 
 .home-question-trainer{display:flex;flex-wrap:wrap;gap:8px}
+
+.course-current-city:has(.course-city-photo-fallback a){display:inline-flex;align-items:center;gap:7px;padding:3px 8px 3px 3px}.course-city-photo-fallback a{display:block;line-height:0}

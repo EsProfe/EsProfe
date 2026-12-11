@@ -265,6 +265,7 @@ window.ESPROFE_LESSON_PASS_PERCENT = ESPROFE_LESSON_PASS_PERCENT;
 window.A1_LESSON_ORDER = A1_LESSON_ORDER;
 window.setA1LessonCatalog = setA1LessonCatalog;
 window.getA1LessonCity = id => catalogLessonNames[id]?.city || "";
+window.getA1LessonCityImage = id => catalogLessonNames[id]?.cityImage || "";
 window.getProgressData = getProgressData;
 window.getLegacyProgressData = getLegacyProgressData;
 window.replaceProgressData = replaceProgressData;
