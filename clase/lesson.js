@@ -301,6 +301,7 @@ function loadLocal(){
 }
 loadLocal();
 if(photoLesson&&window.EsProfeVocabularyPractice)vocabularyPractice=window.EsProfeVocabularyPractice.create({
+ pairsPerPage:data.vocabularyPractice?.pairsPerPage,
  entries:vocab.map((w,i)=>({id:data.vocabIds[i],word:w[0],uk:w[1],en:w[2],ru:w[3],visual:data.vocabVisuals[i]})),
  storage:localStorage,key:()=>saveKey+':vocabulary-v1',language:()=>lang,picture:(v,conceal)=>conceal&&v?.photo?`<figure class="kit-picture kit-photo"><img src="images/${esc(v.photo)}.webp" alt="" decoding="async"><figcaption><a href="photo-credits.html#${esc(v.photo)}" target="_blank" rel="noopener" aria-label="Photo credits">©</a></figcaption></figure>`:picture(v,conceal),speak:speakSpanish,change:render,
  overview:()=>{vocabularyPractice.setMode('overview')},rule:()=>go(2)

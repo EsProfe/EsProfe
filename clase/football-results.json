@@ -557,7 +557,10 @@
           "uk": "Вона виграє матч.",
           "en": "She wins the match."
         },
-        "sentence": "Ella gana el partido."
+        "sentence": "Ella gana el partido.",
+        "visual": {
+          "illustration": "result-girl-wins"
+        }
       },
       {
         "id": "fr1-m5",
@@ -573,7 +576,10 @@
           "uk": "Він програє матч.",
           "en": "He loses the match."
         },
-        "sentence": "Él pierde el partido."
+        "sentence": "Él pierde el partido.",
+        "visual": {
+          "illustration": "result-boy-loses"
+        }
       }
     ],
     "5": [
@@ -949,6 +955,26 @@
     "El equipo azul gana.",
     "Los equipos empatan."
   ],
-  "illustrations": {},
-  "vocabularyOverview": {}
+  "illustrations": {
+    "result-girl-wins": {
+      "file": "result-girl-wins.webp",
+      "alt": {
+        "ru": "Радующаяся девушка в синей форме на переднем плане, расстроенный парень в красной форме позади.",
+        "uk": "Дівчина в синій формі радіє на передньому плані, засмучений хлопець у червоній формі позаду.",
+        "en": "A celebrating woman in blue in the foreground, with a disappointed man in red behind her."
+      }
+    },
+    "result-boy-loses": {
+      "file": "result-boy-loses.webp",
+      "alt": {
+        "ru": "Расстроенный парень в красной форме на переднем плане, девушка в синей форме радуется вдали.",
+        "uk": "Засмучений хлопець у червоній формі на передньому плані, дівчина в синій формі радіє вдалині.",
+        "en": "A disappointed man in red in the foreground, with a celebrating woman in blue in the distance."
+      }
+    }
+  },
+  "vocabularyOverview": {},
+  "vocabularyPractice": {
+    "pairsPerPage": 9
+  }
 }

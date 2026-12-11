@@ -45,3 +45,12 @@
 @media(max-width:650px){#esprofe-football .lesson-trophy{font-size:44px}#esprofe-football .lesson-celebration{padding:10px;gap:10px}#esprofe-football .lesson-celebration h2{font-size:20px}}
 /* Integer line height avoids a rounding-only scrollbar on a fitted card. */
 #esprofe-football .vp-status{line-height:20px}
+
+/* Larger lesson dictionaries may explicitly show every pair together. */
+#esprofe-football .vp-pairs.vp-pairs-compact{max-height:none;gap:8px;flex:1;min-height:0}
+#esprofe-football .vp-pairs-compact>div{gap:4px;grid-auto-rows:minmax(34px,1fr)}
+#esprofe-football .vp-pairs-compact button{font-size:16px;line-height:1.15;min-height:34px;padding:4px 8px}
+@media(max-width:650px){
+ #esprofe-football .vp-pairs.vp-pairs-compact{gap:5px}
+ #esprofe-football .vp-pairs-compact button{font-size:14px;padding:3px 5px}
+}

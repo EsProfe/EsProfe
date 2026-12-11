@@ -2,11 +2,11 @@ const test=require('node:test'),assert=require('node:assert/strict'),vm=require(
 const context={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../clase/vocabulary-practice.js'),'utf8'),context);
 const api=context.window.EsProfeVocabularyPractice;
 const entries=Array.from({length:10},(_,i)=>({id:'v'+i,word:'el ejemplo '+i,ru:'пример '+i,uk:'приклад '+i,en:'example '+i,visual:{photo:'photo'+i}}));
-function setup(practiceEntries=entries){
+function setup(practiceEntries=entries,options={}){
  const store=new Map();let user='guest',lang='ru',html='',nodes=[];
  const host={querySelector:s=>nodes.find(x=>x.id===s.slice(1))||null,querySelectorAll:s=>{const name=s.slice(1,-1).replace(/^data-/, '').replace(/-([a-z])/g,(_,c)=>c.toUpperCase());return nodes.filter(n=>name in n.dataset)}};
  function draw(){html=practice.render();nodes=[];for(const tag of html.matchAll(/<(button|select)\b([^>]*)>/g)){const attrs=tag[2],dataset={};for(const a of attrs.matchAll(/data-([a-z-]+)="([^"]*)"/g))dataset[a[1].replace(/-([a-z])/g,(_,c)=>c.toUpperCase())]=a[2];nodes.push({id:attrs.match(/\bid="([^"]*)"/)?.[1],dataset,disabled:/\bdisabled\b/.test(attrs),focus(){}})}practice.bind(host)}
- const practice=api.create({entries:practiceEntries,storage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)},key:()=>user,language:()=>lang,picture:(_,conceal)=>conceal?'<figure>Neutral photo caption</figure>':'<figure>Photo</figure>',thumbnail:()=>'<img alt="">',speak(){},change:draw,overview:()=>practice.setMode('overview'),rule(){},rng:()=>.99});
+ const practice=api.create({...options,entries:practiceEntries,storage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)},key:()=>user,language:()=>lang,picture:(_,conceal)=>conceal?'<figure>Neutral photo caption</figure>':'<figure>Photo</figure>',thumbnail:()=>'<img alt="">',speak(){},change:draw,overview:()=>practice.setMode('overview'),rule(){},rng:()=>.99});
  return {practice,store,host,draw,html:()=>html,node:(key,value)=>nodes.find(n=>n.dataset[key]===value),session:()=>JSON.parse(store.get(user)).sessions,switchUser(value){user=value;practice.reset();draw()},language(value){lang=value;draw()}};
 }
 test('failed cards return after three intervening cards and cannot create an endless round',()=>{
@@ -46,4 +46,13 @@ test('all five pairs stay on one page, including the last pair, in every interfa
  for(const lang of ['ru','uk','en']){s.language(lang);assert.equal((s.html().match(/data-vp-word=/g)||[]).length,5);assert.equal((s.html().match(/data-vp-target=/g)||[]).length,5);assert(s.node('vpWord','v4'));assert(s.node('vpTarget','v4'));assert(!s.host.querySelector('#vp-next-pairs'));assert(!s.html().includes('<img'));}
  for(const id of ['v0','v1','v2','v3','v4']){s.node('vpWord',id).onclick();s.node('vpTarget',id).onclick();assert(s.node('vpWord',id).disabled);}
  assert(s.html().includes('Round complete!'));assert(s.html().includes('Matched: 5 / 5'));assert(!s.host.querySelector('#vp-next-pairs'));
+});
+
+test('Football 9 shows all nine shuffled pairs together in every lesson language and completes without another page',()=>{
+ const d=require('../clase/football-results.json');const words=d.vocab.map((w,i)=>({id:d.vocabIds[i],word:w[0],uk:w[1],en:w[2],ru:w[3]}));
+ assert.equal(words.length,9);const s=setup(words,d.vocabularyPractice);s.practice.setMode('pairs');
+ for(const lang of ['ru','uk','en']){s.language(lang);for(const w of words){assert(s.node('vpWord',w.id));assert(s.node('vpTarget',w.id));assert(s.html().includes(w[lang]));}assert(!s.host.querySelector('#vp-next-pairs'));}
+ s.node('vpWord',words[0].id).onclick();s.node('vpTarget',words[1].id).onclick();assert(!s.node('vpWord',words[0].id).disabled);
+ for(const w of words){s.node('vpWord',w.id).onclick();s.node('vpTarget',w.id).onclick();assert(s.node('vpWord',w.id).disabled);}
+ assert(s.html().includes('9 / 9'));assert(!s.host.querySelector('#vp-next-pairs'));assert(s.html().includes('Round complete!'));
 });
