@@ -1,0 +1,812 @@
+{
+  "b1-14": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "ruleTags": {
+      "topic": 0
+    },
+    "nextLessonId": "b1-15",
+    "i18n": {
+      "ru": {
+        "title": "Вежливые просьбы и советы: condicional",
+        "goal": "Использовать condicional simple для вежливой просьбы, желания и совета.",
+        "intro": "Condicional simple помогает смягчить просьбу, выразить желание или дать совет.",
+        "rules": [
+          [
+            "Образование",
+            "К инфинитиву добавляем окончания: -ía, -ías, -ía, -íamos, -íais, -ían."
+          ],
+          [
+            "Просьба",
+            "¿Podrías ayudarme? — Не мог(ла) бы ты мне помочь?"
+          ],
+          [
+            "Желание",
+            "Me gustaría descansar. — Я хотел(а) бы отдохнуть."
+          ],
+          [
+            "Совет",
+            "En tu lugar, hablaría con ella. — На твоём месте я бы поговорил(а) с ней."
+          ],
+          [
+            "Неправильные основы",
+            "poder → podr- → podría — я мог(ла) бы\nquerer → querr- → querría — я хотел(а) бы\nsaber → sabr- → sabría — я знал(а) бы\ncaber → cabr- → cabría — поместился / поместилась бы\nhaber → habr- → habría — было бы; также вспомогательный глагол\nhacer → har- → haría — я сделал(а) бы\ndecir → dir- → diría — я сказал(а) бы\ntener → tendr- → tendría — я имел(а) бы\nvenir → vendr- → vendría — я пришёл / пришла бы\nponer → pondr- → pondría — я положил(а) бы\nsalir → saldr- → saldría — я вышел / вышла бы\nvaler → valdr- → valdría — стоил(а) бы\nОснова + окончания: -ía, -ías, -ía, -íamos, -íais, -ían. Показаны формы на -ía."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Ввічливі прохання й поради: condicional",
+        "goal": "Використовувати condicional simple для ввічливого прохання, бажання та поради.",
+        "intro": "Condicional simple допомагає пом’якшити прохання, висловити бажання або дати пораду.",
+        "rules": [
+          [
+            "Утворення",
+            "До інфінітива додаємо закінчення: -ía, -ías, -ía, -íamos, -íais, -ían."
+          ],
+          [
+            "Прохання",
+            "¿Podrías ayudarme? — Чи міг / могла б ти мені допомогти?"
+          ],
+          [
+            "Бажання",
+            "Me gustaría descansar. — Я хотів / хотіла б відпочити."
+          ],
+          [
+            "Порада",
+            "En tu lugar, hablaría con ella. — На твоєму місці я б поговорив / поговорила з нею."
+          ],
+          [
+            "Неправильні основи",
+            "poder → podr- → podría — я міг / могла б\nquerer → querr- → querría — я хотів / хотіла б\nsaber → sabr- → sabría — я знав / знала б\ncaber → cabr- → cabría — помістився / помістилася б\nhaber → habr- → habría — було б; також допоміжне дієслово\nhacer → har- → haría — я зробив / зробила б\ndecir → dir- → diría — я сказав / сказала б\ntener → tendr- → tendría — я мав / мала б\nvenir → vendr- → vendría — я прийшов / прийшла б\nponer → pondr- → pondría — я поклав / поклала б\nsalir → saldr- → saldría — я вийшов / вийшла б\nvaler → valdr- → valdría — коштував / коштувала б\nОснова + закінчення: -ía, -ías, -ía, -íamos, -íais, -ían. Показано форми на -ía."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Polite requests and advice: conditional",
+        "goal": "Use the simple conditional to make polite requests, express wishes and give advice.",
+        "intro": "The simple conditional can soften a request, express a wish or give advice.",
+        "rules": [
+          [
+            "Form",
+            "Add these endings to the infinitive: -ía, -ías, -ía, -íamos, -íais, -ían."
+          ],
+          [
+            "Request",
+            "¿Podrías ayudarme? — Could you help me?"
+          ],
+          [
+            "Wish",
+            "Me gustaría descansar. — I would like to rest."
+          ],
+          [
+            "Advice",
+            "En tu lugar, hablaría con ella. — In your place, I would talk to her."
+          ],
+          [
+            "Irregular stems",
+            "poder → podr- → podría — I could\nquerer → querr- → querría — I would like\nsaber → sabr- → sabría — I would know\ncaber → cabr- → cabría — would fit\nhaber → habr- → habría — there would be; also auxiliary\nhacer → har- → haría — I would do\ndecir → dir- → diría — I would say\ntener → tendr- → tendría — I would have\nvenir → vendr- → vendría — I would come\nponer → pondr- → pondría — I would put\nsalir → saldr- → saldría — I would leave\nvaler → valdr- → valdría — would be worth\nStem + endings: -ía, -ías, -ía, -íamos, -íais, -ían. The examples show the -ía form."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Peticiones y consejos: condicional",
+        "goal": "Usar el condicional simple para pedir con cortesía, expresar deseos y aconsejar.",
+        "intro": "El condicional simple permite suavizar una petición, expresar un deseo o dar un consejo.",
+        "rules": [
+          [
+            "Formación",
+            "Añadimos al infinitivo las terminaciones: -ía, -ías, -ía, -íamos, -íais, -ían."
+          ],
+          [
+            "Petición",
+            "¿Podrías ayudarme? expresa una petición cortés."
+          ],
+          [
+            "Deseo",
+            "Me gustaría descansar expresa un deseo."
+          ],
+          [
+            "Consejo",
+            "En tu lugar, hablaría con ella: hablo de lo que haría en tu situación."
+          ],
+          [
+            "Raíces irregulares",
+            "poder → podr- → podría — posibilidad\nquerer → querr- → querría — deseo\nsaber → sabr- → sabría — conocimiento\ncaber → cabr- → cabría — posibilidad de entrar\nhaber → habr- → habría — existencia; también auxiliar\nhacer → har- → haría — acción\ndecir → dir- → diría — decir algo\ntener → tendr- → tendría — posesión\nvenir → vendr- → vendría — venir\nponer → pondr- → pondría — colocar\nsalir → saldr- → saldría — salir\nvaler → valdr- → valdría — tener valor\nRaíz + terminaciones: -ía, -ías, -ía, -íamos, -íais, -ían. Se muestra la forma en -ía."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "¿Podrías ayudarme?",
+        "translations": {
+          "ru": "Не мог(ла) бы ты мне помочь?",
+          "uk": "Чи міг / могла б ти мені допомогти?",
+          "en": "Could you help me?",
+          "es": "Una petición cortés."
+        }
+      },
+      {
+        "word": "Me gustaría descansar.",
+        "translations": {
+          "ru": "Я хотел(а) бы отдохнуть.",
+          "uk": "Я хотів / хотіла б відпочити.",
+          "en": "I would like to rest.",
+          "es": "Un deseo."
+        }
+      },
+      {
+        "word": "En tu lugar, hablaría con ella.",
+        "translations": {
+          "ru": "На твоём месте я бы поговорил(а) с ней.",
+          "uk": "На твоєму місці я б поговорив / поговорила з нею.",
+          "en": "In your place, I would talk to her.",
+          "es": "Un consejo."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-14-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ ayudarme, por favor? (tú, poder)",
+          "uk": "¿___ ayudarme, por favor? (tú, poder)",
+          "en": "¿___ ayudarme, por favor? (tú, poder)",
+          "es": "¿___ ayudarme, por favor? (tú, poder)"
+        },
+        "answer": "podrías",
+        "options": [
+          "podrías",
+          "pudiste",
+          "poder"
+        ]
+      },
+      {
+        "id": "b1-14-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Me ___ reservar una mesa. (yo, gustar)",
+          "uk": "Me ___ reservar una mesa. (yo, gustar)",
+          "en": "Me ___ reservar una mesa. (yo, gustar)",
+          "es": "Me ___ reservar una mesa. (yo, gustar)"
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustan",
+          "gustaste"
+        ]
+      },
+      {
+        "id": "b1-14-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En tu lugar, ___ con el médico. (yo, hablar)",
+          "uk": "En tu lugar, ___ con el médico. (yo, hablar)",
+          "en": "En tu lugar, ___ con el médico. (yo, hablar)",
+          "es": "En tu lugar, ___ con el médico. (yo, hablar)"
+        },
+        "answer": "hablaría",
+        "options": [
+          "hablaría",
+          "hablaron",
+          "hablaré"
+        ]
+      },
+      {
+        "id": "b1-14-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ decirme dónde está la estación? (usted, poder)",
+          "uk": "¿___ decirme dónde está la estación? (usted, poder)",
+          "en": "¿___ decirme dónde está la estación? (usted, poder)",
+          "es": "¿___ decirme dónde está la estación? (usted, poder)"
+        },
+        "answer": "podría",
+        "options": [
+          "podría",
+          "podrías",
+          "pudimos"
+        ]
+      },
+      {
+        "id": "b1-14-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Con más tiempo, nosotros ___ el museo. (nosotros, visitar)",
+          "uk": "Con más tiempo, nosotros ___ el museo. (nosotros, visitar)",
+          "en": "Con más tiempo, nosotros ___ el museo. (nosotros, visitar)",
+          "es": "Con más tiempo, nosotros ___ el museo. (nosotros, visitar)"
+        },
+        "answer": "visitaríamos",
+        "options": [
+          "visitaríamos",
+          "visitaríais",
+          "visitaste"
+        ]
+      },
+      {
+        "id": "b1-14-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En tu situación, yo no lo ___. (yo, hacer)",
+          "uk": "En tu situación, yo no lo ___. (yo, hacer)",
+          "en": "En tu situación, yo no lo ___. (yo, hacer)",
+          "es": "En tu situación, yo no lo ___. (yo, hacer)"
+        },
+        "answer": "haría",
+        "options": [
+          "haría",
+          "hacía",
+          "haces"
+        ]
+      },
+      {
+        "id": "b1-14-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ hacer una pregunta? (yo, poder)",
+          "uk": "¿___ hacer una pregunta? (yo, poder)",
+          "en": "¿___ hacer una pregunta? (yo, poder)",
+          "es": "¿___ hacer una pregunta? (yo, poder)"
+        },
+        "answer": "podría",
+        "options": [
+          "podría",
+          "podemos",
+          "pudieron"
+        ]
+      },
+      {
+        "id": "b1-14-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "A Ana le ___ vivir cerca del mar. (ella, gustar)",
+          "uk": "A Ana le ___ vivir cerca del mar. (ella, gustar)",
+          "en": "A Ana le ___ vivir cerca del mar. (ella, gustar)",
+          "es": "A Ana le ___ vivir cerca del mar. (ella, gustar)"
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustaron",
+          "gustamos"
+        ]
+      },
+      {
+        "id": "b1-14-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Qué ___ vosotros en mi lugar? (vosotros, hacer)",
+          "uk": "¿Qué ___ vosotros en mi lugar? (vosotros, hacer)",
+          "en": "¿Qué ___ vosotros en mi lugar? (vosotros, hacer)",
+          "es": "¿Qué ___ vosotros en mi lugar? (vosotros, hacer)"
+        },
+        "answer": "haríais",
+        "options": [
+          "haríais",
+          "haríamos",
+          "hicisteis"
+        ]
+      },
+      {
+        "id": "b1-14-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En tu lugar, le ___ la verdad. (yo, decir)",
+          "uk": "En tu lugar, le ___ la verdad. (yo, decir)",
+          "en": "En tu lugar, le ___ la verdad. (yo, decir)",
+          "es": "En tu lugar, le ___ la verdad. (yo, decir)"
+        },
+        "answer": "diría",
+        "options": [
+          "diría",
+          "decía",
+          "dije"
+        ]
+      },
+      {
+        "id": "b1-14-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Con una casa más grande, nosotros ___ más espacio. (nosotros, tener)",
+          "uk": "Con una casa más grande, nosotros ___ más espacio. (nosotros, tener)",
+          "en": "Con una casa más grande, nosotros ___ más espacio. (nosotros, tener)",
+          "es": "Con una casa más grande, nosotros ___ más espacio. (nosotros, tener)"
+        },
+        "answer": "tendríamos",
+        "options": [
+          "tendríamos",
+          "tendríais",
+          "tenemos"
+        ]
+      },
+      {
+        "id": "b1-14-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ abrir la ventana, por favor? (tú, poder)",
+          "uk": "¿___ abrir la ventana, por favor? (tú, poder)",
+          "en": "¿___ abrir la ventana, por favor? (tú, poder)",
+          "es": "¿___ abrir la ventana, por favor? (tú, poder)"
+        },
+        "answer": "podrías",
+        "options": [
+          "podrías",
+          "podría",
+          "podemos"
+        ]
+      },
+      {
+        "id": "b1-14-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "A mis amigos les ___ viajar a Salamanca. (ellos, gustar)",
+          "uk": "A mis amigos les ___ viajar a Salamanca. (ellos, gustar)",
+          "en": "A mis amigos les ___ viajar a Salamanca. (ellos, gustar)",
+          "es": "A mis amigos les ___ viajar a Salamanca. (ellos, gustar)"
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustarían",
+          "gustan"
+        ]
+      },
+      {
+        "id": "b1-14-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En vuestro lugar, ___ un descanso. (yo, hacer)",
+          "uk": "En vuestro lugar, ___ un descanso. (yo, hacer)",
+          "en": "En vuestro lugar, ___ un descanso. (yo, hacer)",
+          "es": "En vuestro lugar, ___ un descanso. (yo, hacer)"
+        },
+        "answer": "haría",
+        "options": [
+          "haría",
+          "hacen",
+          "hicimos"
+        ]
+      },
+      {
+        "id": "b1-14-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Nosotros ___ hablar con la directora. (nosotros, querer)",
+          "uk": "Nosotros ___ hablar con la directora. (nosotros, querer)",
+          "en": "Nosotros ___ hablar con la directora. (nosotros, querer)",
+          "es": "Nosotros ___ hablar con la directora. (nosotros, querer)"
+        },
+        "answer": "querríamos",
+        "options": [
+          "querríamos",
+          "queremos",
+          "quisimos"
+        ]
+      },
+      {
+        "id": "b1-14-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ traer la cuenta, por favor? (usted, poder)",
+          "uk": "¿___ traer la cuenta, por favor? (usted, poder)",
+          "en": "¿___ traer la cuenta, por favor? (usted, poder)",
+          "es": "¿___ traer la cuenta, por favor? (usted, poder)"
+        },
+        "answer": "podría",
+        "options": [
+          "podría",
+          "podrías",
+          "pudieron"
+        ]
+      },
+      {
+        "id": "b1-14-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Не мог(ла) бы ты мне помочь?",
+          "uk": "Чи міг / могла б ти мені допомогти?",
+          "en": "Could you help me?",
+          "es": "Pide ayuda a una persona con cortesía: ¿___ ayudarme?"
+        },
+        "answer": "podrías",
+        "options": [
+          "podrías",
+          "puedes",
+          "podrían"
+        ]
+      },
+      {
+        "id": "b1-14-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я хотел(а) бы отдохнуть. Me ___ descansar.",
+          "uk": "Я хотів / хотіла б відпочити. Me ___ descansar.",
+          "en": "I would like to rest. Me ___ descansar.",
+          "es": "Expresa un deseo: Me ___ descansar."
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustan",
+          "gustaste"
+        ]
+      },
+      {
+        "id": "b1-14-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "На твоём месте я бы поговорил(а) с ней. En tu lugar, ___ con ella.",
+          "uk": "На твоєму місці я б поговорив / поговорила з нею. En tu lugar, ___ con ella.",
+          "en": "In your place, I would talk to her. En tu lugar, ___ con ella.",
+          "es": "Aconseja: En tu lugar, ___ con ella. (yo, hablar)"
+        },
+        "answer": "hablaría",
+        "options": [
+          "hablaría",
+          "hablarías",
+          "hablamos"
+        ]
+      },
+      {
+        "id": "b1-14-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Не могли бы вы повторить? ¿___ repetir? (usted)",
+          "uk": "Чи могли б ви повторити? ¿___ repetir? (usted)",
+          "en": "Could you repeat? ¿___ repetir? (usted)",
+          "es": "Pide a alguien que repita con cortesía: ¿___ repetir? (usted, poder)"
+        },
+        "answer": "podría",
+        "options": [
+          "podría",
+          "podrías",
+          "pudiste"
+        ]
+      },
+      {
+        "id": "b1-14-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "На твоём месте я бы сказал(а) правду. Yo ___ la verdad.",
+          "uk": "На твоєму місці я б сказав / сказала правду. Yo ___ la verdad.",
+          "en": "In your place, I would tell the truth. Yo ___ la verdad.",
+          "es": "Da un consejo: Yo ___ la verdad. (decir)"
+        },
+        "answer": "diría",
+        "options": [
+          "diría",
+          "dirías",
+          "dijo"
+        ]
+      },
+      {
+        "id": "b1-14-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Мы хотели бы поговорить с директором. Nosotros ___ hablar con el director.",
+          "uk": "Ми хотіли б поговорити з директором. Nosotros ___ hablar con el director.",
+          "en": "We would like to talk to the director. Nosotros ___ hablar con el director.",
+          "es": "Expresa un deseo: Nosotros ___ hablar con el director. (querer)"
+        },
+        "answer": "querríamos",
+        "options": [
+          "querríamos",
+          "querríais",
+          "queremos"
+        ]
+      },
+      {
+        "id": "b1-14-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Yo ___ más cuidado con esa caja. (yo, tener)",
+          "uk": "Yo ___ más cuidado con esa caja. (yo, tener)",
+          "en": "Yo ___ más cuidado con esa caja. (yo, tener)",
+          "es": "Yo ___ más cuidado con esa caja. (yo, tener)"
+        },
+        "answer": "tendría",
+        "options": [
+          "tendría",
+          "tendrías",
+          "tenemos"
+        ]
+      },
+      {
+        "id": "b1-14-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Con más tiempo, nosotros ___ la comida en casa. (nosotros, preparar)",
+          "uk": "Con más tiempo, nosotros ___ la comida en casa. (nosotros, preparar)",
+          "en": "Con más tiempo, nosotros ___ la comida en casa. (nosotros, preparar)",
+          "es": "Con más tiempo, nosotros ___ la comida en casa. (nosotros, preparar)"
+        },
+        "answer": "prepararíamos",
+        "options": [
+          "prepararíamos",
+          "prepararíais",
+          "preparasteis"
+        ]
+      },
+      {
+        "id": "b1-14-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En tu situación, ___ una lista. (yo, hacer)",
+          "uk": "En tu situación, ___ una lista. (yo, hacer)",
+          "en": "En tu situación, ___ una lista. (yo, hacer)",
+          "es": "En tu situación, ___ una lista. (yo, hacer)"
+        },
+        "answer": "haría",
+        "options": [
+          "haría",
+          "hacía",
+          "hacéis"
+        ]
+      },
+      {
+        "id": "b1-14-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ enviarme los documentos? (tú, poder)",
+          "uk": "¿___ enviarme los documentos? (tú, poder)",
+          "en": "¿___ enviarme los documentos? (tú, poder)",
+          "es": "¿___ enviarme los documentos? (tú, poder)"
+        },
+        "answer": "podrías",
+        "options": [
+          "podrías",
+          "podría",
+          "pudieron"
+        ]
+      },
+      {
+        "id": "b1-14-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En vuestro lugar, ___ una explicación. (yo, pedir)",
+          "uk": "En vuestro lugar, ___ una explicación. (yo, pedir)",
+          "en": "En vuestro lugar, ___ una explicación. (yo, pedir)",
+          "es": "En vuestro lugar, ___ una explicación. (yo, pedir)"
+        },
+        "answer": "pediría",
+        "options": [
+          "pediría",
+          "pidieron",
+          "pides"
+        ]
+      },
+      {
+        "id": "b1-14-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "A Lucía le ___ aprender portugués. (gustar)",
+          "uk": "A Lucía le ___ aprender portugués. (gustar)",
+          "en": "A Lucía le ___ aprender portugués. (gustar)",
+          "es": "A Lucía le ___ aprender portugués. (gustar)"
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustarían",
+          "gustamos"
+        ]
+      },
+      {
+        "id": "b1-14-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Con más práctica, vosotros ___ con más confianza. (vosotros, hablar)",
+          "uk": "Con más práctica, vosotros ___ con más confianza. (vosotros, hablar)",
+          "en": "Con más práctica, vosotros ___ con más confianza. (vosotros, hablar)",
+          "es": "Con más práctica, vosotros ___ con más confianza. (vosotros, hablar)"
+        },
+        "answer": "hablaríais",
+        "options": [
+          "hablaríais",
+          "hablaríamos",
+          "hablaron"
+        ]
+      },
+      {
+        "id": "b1-14-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Qué ___ usted en esta situación? (usted, hacer)",
+          "uk": "¿Qué ___ usted en esta situación? (usted, hacer)",
+          "en": "¿Qué ___ usted en esta situación? (usted, hacer)",
+          "es": "¿Qué ___ usted en esta situación? (usted, hacer)"
+        },
+        "answer": "haría",
+        "options": [
+          "haría",
+          "harías",
+          "hicieron"
+        ]
+      }
+    ],
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Образование</b><p>К инфинитиву добавляем окончания: -ía, -ías, -ía, -íamos, -íais, -ían.</p></div><div class=\"rule\"><b>Просьба</b><p>¿Podrías ayudarme? — Не мог(ла) бы ты мне помочь?</p></div><div class=\"rule\"><b>Желание</b><p>Me gustaría descansar. — Я хотел(а) бы отдохнуть.</p></div><div class=\"rule\"><b>Совет</b><p>En tu lugar, hablaría con ella. — На твоём месте я бы поговорил(а) с ней.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Неправильные основы · 1/2</b><p>poder → podr- → podría — я мог(ла) бы<br>querer → querr- → querría — я хотел(а) бы<br>saber → sabr- → sabría — я знал(а) бы<br>caber → cabr- → cabría — поместился / поместилась бы<br>haber → habr- → habría — было бы; также вспомогательный глагол<br>hacer → har- → haría — я сделал(а) бы</p></div><div class=\"rule\"><b>Неправильные основы · 2/2</b><p>decir → dir- → diría — я сказал(а) бы<br>tener → tendr- → tendría — я имел(а) бы<br>venir → vendr- → vendría — я пришёл / пришла бы<br>poner → pondr- → pondría — я положил(а) бы<br>salir → saldr- → saldría — я вышел / вышла бы<br>valer → valdr- → valdría — стоил(а) бы</p></div><div class=\"rule\"><b>Окончания</b><p>Основа + окончания: -ía, -ías, -ía, -íamos, -íais, -ían. Показаны формы на -ía.</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Утворення</b><p>До інфінітива додаємо закінчення: -ía, -ías, -ía, -íamos, -íais, -ían.</p></div><div class=\"rule\"><b>Прохання</b><p>¿Podrías ayudarme? — Чи міг / могла б ти мені допомогти?</p></div><div class=\"rule\"><b>Бажання</b><p>Me gustaría descansar. — Я хотів / хотіла б відпочити.</p></div><div class=\"rule\"><b>Порада</b><p>En tu lugar, hablaría con ella. — На твоєму місці я б поговорив / поговорила з нею.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Неправильні основи · 1/2</b><p>poder → podr- → podría — я міг / могла б<br>querer → querr- → querría — я хотів / хотіла б<br>saber → sabr- → sabría — я знав / знала б<br>caber → cabr- → cabría — помістився / помістилася б<br>haber → habr- → habría — було б; також допоміжне дієслово<br>hacer → har- → haría — я зробив / зробила б</p></div><div class=\"rule\"><b>Неправильні основи · 2/2</b><p>decir → dir- → diría — я сказав / сказала б<br>tener → tendr- → tendría — я мав / мала б<br>venir → vendr- → vendría — я прийшов / прийшла б<br>poner → pondr- → pondría — я поклав / поклала б<br>salir → saldr- → saldría — я вийшов / вийшла б<br>valer → valdr- → valdría — коштував / коштувала б</p></div><div class=\"rule\"><b>Закінчення</b><p>Основа + закінчення: -ía, -ías, -ía, -íamos, -íais, -ían. Показано форми на -ía.</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Form</b><p>Add these endings to the infinitive: -ía, -ías, -ía, -íamos, -íais, -ían.</p></div><div class=\"rule\"><b>Request</b><p>¿Podrías ayudarme? — Could you help me?</p></div><div class=\"rule\"><b>Wish</b><p>Me gustaría descansar. — I would like to rest.</p></div><div class=\"rule\"><b>Advice</b><p>En tu lugar, hablaría con ella. — In your place, I would talk to her.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Irregular stems · 1/2</b><p>poder → podr- → podría — I could<br>querer → querr- → querría — I would like<br>saber → sabr- → sabría — I would know<br>caber → cabr- → cabría — would fit<br>haber → habr- → habría — there would be; also auxiliary<br>hacer → har- → haría — I would do</p></div><div class=\"rule\"><b>Irregular stems · 2/2</b><p>decir → dir- → diría — I would say<br>tener → tendr- → tendría — I would have<br>venir → vendr- → vendría — I would come<br>poner → pondr- → pondría — I would put<br>salir → saldr- → saldría — I would leave<br>valer → valdr- → valdría — would be worth</p></div><div class=\"rule\"><b>Endings</b><p>Stem + endings: -ía, -ías, -ía, -íamos, -íais, -ían. The examples show the -ía form.</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Formación</b><p>Añadimos al infinitivo las terminaciones: -ía, -ías, -ía, -íamos, -íais, -ían.</p></div><div class=\"rule\"><b>Petición</b><p>¿Podrías ayudarme? expresa una petición cortés.</p></div><div class=\"rule\"><b>Deseo</b><p>Me gustaría descansar expresa un deseo.</p></div><div class=\"rule\"><b>Consejo</b><p>En tu lugar, hablaría con ella: hablo de lo que haría en tu situación.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Raíces irregulares · 1/2</b><p>poder → podr- → podría — posibilidad<br>querer → querr- → querría — deseo<br>saber → sabr- → sabría — conocimiento<br>caber → cabr- → cabría — posibilidad de entrar<br>haber → habr- → habría — existencia; también auxiliar<br>hacer → har- → haría — acción</p></div><div class=\"rule\"><b>Raíces irregulares · 2/2</b><p>decir → dir- → diría — decir algo<br>tener → tendr- → tendría — posesión<br>venir → vendr- → vendría — venir<br>poner → pondr- → pondría — colocar<br>salir → saldr- → saldría — salir<br>valer → valdr- → valdría — tener valor</p></div><div class=\"rule\"><b>Terminaciones</b><p>Raíz + terminaciones: -ía, -ías, -ía, -íamos, -íais, -ían. Se muestra la forma en -ía.</p></div></div></div>"
+      ]
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-14-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ indicarme dónde está la biblioteca? (usted, poder)",
+          "uk": "¿___ indicarme dónde está la biblioteca? (usted, poder)",
+          "en": "¿___ indicarme dónde está la biblioteca? (usted, poder)",
+          "es": "¿___ indicarme dónde está la biblioteca? (usted, poder)"
+        },
+        "answer": "Podría",
+        "options": [
+          "Podría",
+          "Podríamos",
+          "Podrían"
+        ]
+      },
+      {
+        "id": "b1-14-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En tu lugar, yo ___ con el médico. (hablar)",
+          "uk": "En tu lugar, yo ___ con el médico. (hablar)",
+          "en": "En tu lugar, yo ___ con el médico. (hablar)",
+          "es": "En tu lugar, yo ___ con el médico. (hablar)"
+        },
+        "answer": "hablaría",
+        "options": [
+          "hablaría",
+          "hablarías",
+          "hablaríamos"
+        ]
+      },
+      {
+        "id": "b1-14-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Nosotros ___ participar en el taller, por favor. (querer)",
+          "uk": "Nosotros ___ participar en el taller, por favor. (querer)",
+          "en": "Nosotros ___ participar en el taller, por favor. (querer)",
+          "es": "Nosotros ___ participar en el taller, por favor. (querer)"
+        },
+        "answer": "querríamos",
+        "options": [
+          "querríamos",
+          "querría",
+          "querríais"
+        ]
+      },
+      {
+        "id": "b1-14-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Usted ___ tiempo para revisar el documento? (tener)",
+          "uk": "¿Usted ___ tiempo para revisar el documento? (tener)",
+          "en": "¿Usted ___ tiempo para revisar el documento? (tener)",
+          "es": "¿Usted ___ tiempo para revisar el documento? (tener)"
+        },
+        "answer": "tendría",
+        "options": [
+          "tendría",
+          "tendríamos",
+          "tendrían"
+        ]
+      },
+      {
+        "id": "b1-14-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Me ___ aprender más sobre plantas. (gustar)",
+          "uk": "Me ___ aprender más sobre plantas. (gustar)",
+          "en": "Me ___ aprender más sobre plantas. (gustar)",
+          "es": "Me ___ aprender más sobre plantas. (gustar)"
+        },
+        "answer": "gustaría",
+        "options": [
+          "gustaría",
+          "gustarían",
+          "gustaríais"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-13-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже два года изучаю испанский и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже два роки вивчаю іспанську і продовжую це робити.",
+          "en": "Choose the translation: I have been studying Spanish for two years and I am still doing it.",
+          "es": "Elige la frase: empecé a estudiar español hace dos años y continúo haciéndolo."
+        },
+        "answer": "Llevo dos años estudiando español.",
+        "options": [
+          "Llevo dos años estudiando español.",
+          "Llevo tres meses estudiando español.",
+          "Dejé de estudiar español hace dos años."
+        ]
+      },
+      {
+        "id": "b1-13-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Я уже три месяца работаю в магазине и продолжаю это делать.",
+          "uk": "Оберіть переклад: Я вже три місяці працюю в магазині і продовжую це робити.",
+          "en": "Choose the translation: I have been working in a shop for three months and I am still doing it.",
+          "es": "Elige la frase: empecé a trabajar en una tienda hace tres meses y continúo haciéndolo."
+        },
+        "answer": "Llevo tres meses trabajando en una tienda.",
+        "options": [
+          "Llevo tres meses trabajando en una tienda.",
+          "Llevo dos años trabajando en una tienda.",
+          "Dejé de trabajar en una tienda hace tres meses."
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "indicar",
+        "translations": {
+          "ru": "указывать",
+          "uk": "вказувати",
+          "en": "to indicate",
+          "es": "señalar o explicar"
+        }
+      },
+      {
+        "word": "el documento",
+        "translations": {
+          "ru": "документ",
+          "uk": "документ",
+          "en": "document",
+          "es": "texto o archivo con información"
+        }
+      }
+    ],
+    "homeworkExcludedIds": [
+      "b1-14-q03"
+    ]
+  }
+}

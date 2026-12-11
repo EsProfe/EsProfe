@@ -9,6 +9,8 @@
     trainerScore = 0,
     assessmentScore = 0,
     weak = {},
+    finalReviewItems = new Map(),
+    lessonMistakes = new Map(),
     usedQuestionIds = new Set(),
     lastOpen = "",
     explanationPageIndex = 0,
@@ -850,18 +852,42 @@
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
     if (!t) return;
+    const homeworkLabel = ({ru:'Домашняя работа',uk:'Домашнє завдання',en:'Homework',es:'Tarea'})[lang()] || 'Homework';
+    const homeworkShortcut = currentLevel() === 'B1' && lesson.questionBank?.length ? `<button type="button" class="grammar-primary b1-homework-shortcut" id="b1HomeworkStart">${esc(homeworkLabel)}</button>` : '';
     const pages = lesson.explanationPages?.[lang()] || lesson.explanationPages?.ru;
     if (Array.isArray(pages) && pages.length) {
       explanationPageIndex = Math.min(explanationPageIndex, pages.length - 1);
       const labels = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
-      r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<h2 class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><div class="a2-source-explanation" id="courseExplanation"></div><div class="a1-result-actions"><button type="button" id="courseExplanationPrev" ${explanationPageIndex === 0 ? 'disabled' : ''}>${esc(labels[0])}</button><span>${explanationPageIndex + 1} / ${pages.length}</span><button type="button" class="grammar-primary" id="courseExplanationNext">${esc(explanationPageIndex + 1 < pages.length ? labels[1] : labels[2])}</button></div></div>`;
+      r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<h2 class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><div class="a2-source-explanation" id="courseExplanation"></div><div class="a1-result-actions"><button type="button" id="courseExplanationPrev" ${explanationPageIndex === 0 ? 'disabled' : ''}>${esc(labels[0])}</button><span>${explanationPageIndex + 1} / ${pages.length}</span><button type="button" class="grammar-primary" id="courseExplanationNext">${esc(explanationPageIndex + 1 < pages.length ? labels[1] : labels[2])}</button>${homeworkShortcut}</div></div>`;
       document.getElementById('courseExplanation').appendChild(sanitizeExplanationMarkup(pages[explanationPageIndex]));
+      if (currentLevel() === "B1" && lesson.storyAudio?.pageIndex === explanationPageIndex && lesson.storyAudio.text) {
+        const box = document.getElementById('courseExplanation');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'grammar-primary b1-story-listen';
+        button.textContent = ({ru:'🔊 Слушать историю',uk:'🔊 Слухати історію',en:'🔊 Listen to the story',es:'🔊 Escuchar la historia'})[lang()] || '🔊 Listen to the story';
+        button.addEventListener('click', () => speak(lesson.storyAudio.text));
+        box.prepend(button);
+      }
+
+
+      if (currentLevel() === 'B1' && lesson.toastAudio?.pageIndex === explanationPageIndex && lesson.toastAudio.text) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'grammar-primary b1-story-listen';
+        button.textContent = ({ru:'🔊 Слушать тост',uk:'🔊 Слухати тост',en:'🔊 Listen to the toast',es:'🔊 Escuchar el brindis'})[lang()] || '🔊 Listen to the toast';
+        button.addEventListener('click', () => speak(lesson.toastAudio.text));
+        document.getElementById('courseExplanation').appendChild(button);
+      }
+
+      document.getElementById('b1HomeworkStart')?.addEventListener('click', () => renderHomework(0, true));
       document.getElementById('courseExplanationPrev').onclick = () => { if (explanationPageIndex > 0) { explanationPageIndex--; renderExplanation(); } };
       document.getElementById('courseExplanationNext').onclick = () => { if (explanationPageIndex + 1 < pages.length) { explanationPageIndex++; renderExplanation(); } else renderExamples(); };
       return;
     }
-    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : currentLevel() === "B1" ? "b1-compact-explanation" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button>${homeworkShortcut}</div>`;
     document.getElementById("a1Examples").onclick = renderExamples;
+    document.getElementById("b1HomeworkStart")?.addEventListener("click", () => renderHomework(0, true));
     initSupplements();
     const vocabCards=[...r.querySelectorAll(".a1-vocab-card")];
     if(lesson.activeRecall){
@@ -879,7 +905,7 @@
     currentView = renderExamples;
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid">${(lesson.examples || []).map((x) => `<button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(x.translations?.[lang()] || x.translations?.ru || "")}${x.translations?.[lang()] || x.translations?.ru ? " · " : ""}${esc(U().listen)}</small></button>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid ${lesson.examplesLayout === "six" ? "b1-six-examples" : lesson.examplesLayout === "vocabulary" ? "b1-vocabulary-examples" : ""}">${(lesson.examples || []).map((x) => `<button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(x.translations?.[lang()] || x.translations?.ru || "")}${x.translations?.[lang()] || x.translations?.ru ? " · " : ""}${esc(U().listen)}</small></button>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
     r.querySelectorAll("[data-word]").forEach(
       (b) => (b.onclick = () => speak(b.dataset.word)),
     );
@@ -983,7 +1009,7 @@
   function orderingMarkup(state, answered) {
     const labels = {ru:['Соберите предложение','Очистить'],uk:['Складіть речення','Очистити'],en:['Build the sentence','Clear'],es:['Ordena la frase','Borrar']}[lang()] || ['Build the sentence','Clear'];
     const selected = state.selected.map(i => state.choices[i]).join(' ');
-    return `<p class="a1-task-hint">${esc(labels[0])}</p><p class="a1-order-answer" aria-live="polite">${esc(selected || '…')}</p><div class="a1-options">${state.choices.map((word, i) => `<button type="button" class="a1-option" data-order-index="${i}" ${answered !== null || state.selected.includes(i) ? 'disabled' : ''}>${esc(word)}</button>`).join('')}</div><button type="button" data-order-clear ${answered !== null || !state.selected.length ? 'disabled' : ''}>${esc(labels[1])}</button>`;
+    return `<p class="a1-task-hint">${esc(labels[0])}</p><p class="a1-order-answer" aria-live="polite">${esc(selected || '…')}</p><div class="a1-options a1-ordering-words">${state.choices.map((word, i) => `<button type="button" class="a1-option" data-order-index="${i}" ${answered !== null || state.selected.includes(i) ? 'disabled' : ''}>${esc(word)}</button>`).join('')}</div><button type="button" data-order-clear ${answered !== null || !state.selected.length ? 'disabled' : ''}>${esc(labels[1])}</button>`;
   }
   function bindOrdering(rootNode, state, show, onAnswer) {
     rootNode.querySelectorAll('[data-order-index]').forEach(button => {
@@ -998,18 +1024,34 @@
     const clear = rootNode.querySelector('[data-order-clear]');
     if (clear) clear.onclick = () => { state.selected = []; show(); };
   }
+  function spreadPracticeKinds(items) {
+    if (!items.some(q => q.practiceKind)) return items;
+    const groups = new Map();
+    for (const q of items) {
+      const key = q.practiceKind || "other";
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(q);
+    }
+    const mixed = [];
+    while (mixed.length < items.length) {
+      for (const group of groups.values()) if (group.length) mixed.push(group.shift());
+    }
+    return mixed;
+  }
   function runStage(kind, count) {
     remember(kind);
     const r = root(),
       bank = shuffle(lesson.questionBank || []),
       fresh = bank.filter((q) => !usedQuestionIds.has(q.id)),
-      items = [...fresh, ...bank.filter((q) => usedQuestionIds.has(q.id))].slice(
+      items = [...spreadPracticeKinds(fresh), ...spreadPracticeKinds(bank.filter((q) => usedQuestionIds.has(q.id)))].slice(
         0,
         Math.min(count, bank.length),
       );
     items.forEach((q) => usedQuestionIds.add(q.id));
-    if (kind === "practice") practiceTotal = items.length;
-    if (kind === "trainer") trainerTotal = items.length;
+    const firstAttemptTotal = items.length;
+    const seenAttempts = new Set(), pendingRetries = new Set();
+    if (kind === "practice") practiceTotal = firstAttemptTotal;
+    if (kind === "trainer") trainerTotal = firstAttemptTotal;
     let i = 0, score = 0, answered = null, ordered = null;
     function show() {
       currentView = show;
@@ -1026,7 +1068,8 @@
           return runStage("assessment", 10);
         }
         assessmentScore = score;
-        return renderResult(items.length);
+        if (currentLevel() === "B1" && finalReviewItems.size) return runFinalReview(firstAttemptTotal);
+        return renderResult(firstAttemptTotal);
       }
       const q = items[i],
         opts = shuffle(localizedOptions(q));
@@ -1055,9 +1098,29 @@
     function check(q, value) {
       if (answered !== null) return;
       const ok = value === correctAnswer(q);
+      const firstAttempt = !seenAttempts.has(q.id);
+      seenAttempts.add(q.id);
       answered = ok;
-      if (ok) score++;
-      else weak[q.tag] = (weak[q.tag] || 0) + 1;
+      if (ok && firstAttempt) score++;
+      if (!ok) {
+        if (!pendingRetries.has(q.id)) {
+          pendingRetries.add(q.id);
+          if (currentLevel() !== "B1" || !finalReviewItems.has(q.id)) {
+            weak[q.tag] = (weak[q.tag] || 0) + 1;
+            if (currentLevel() === "B1") {
+              const entry = { question: q, wrongAnswer: value };
+              finalReviewItems.set(q.id, entry);
+              if (!lessonMistakes.has(q.id)) lessonMistakes.set(q.id, entry);
+            }
+          }
+        }
+        // Retry this exact question after one or two other questions where possible.
+        const gap = 1 + Math.floor(Math.random() * 2);
+        items.splice(Math.min(i + 1 + gap, items.length), 0, q);
+      } else if (pendingRetries.delete(q.id) && currentLevel() !== "B1") {
+        weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
+        if (!weak[q.tag]) delete weak[q.tag];
+      }
       window.EsProfeLearningProgress?.recordPracticeAnswer?.(ok);
       show();
       schedule(() => { i++; answered = null; show(); }, kind === "assessment" ? 350 : 650);
@@ -1078,6 +1141,102 @@
     }
     show();
   }
+  function runFinalReview(assessmentTotal, optional = false) {
+    remember("review");
+    const r = root(), questions = [...(optional ? lessonMistakes : finalReviewItems).values()], total = questions.length;
+    let index = 0, answered = null, ordered = null;
+    function next() {
+      index++; answered = null; ordered = null;
+      if (index >= total) return renderResult(assessmentTotal, !optional);
+      show();
+    }
+    function finish(q, value) {
+      if (answered !== null) return;
+      answered = value === correctAnswer(q);
+      if (answered) {
+        if (!optional) {
+          finalReviewItems.delete(q.id);
+          weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
+          if (!weak[q.tag]) delete weak[q.tag];
+        }
+        show();
+        schedule(next, 800);
+      } else {
+        show();
+        schedule(() => { answered = null; ordered = null; show(); }, 1200);
+      }
+    }
+    function show() {
+      currentView = show;
+      const entry = questions[index], q = entry.question, opts = shuffle(localizedOptions(q));
+      const labels = ({ru:['Повторение ошибок','Пройдите ошибочные задания ещё раз.','Ваш прежний ответ'],uk:['Повторення помилок','Пройдіть помилкові завдання ще раз.','Ваша попередня відповідь'],en:['Review mistakes','Try each missed task once more.','Your previous answer'],es:['Repaso de errores','Resuelve de nuevo las actividades con errores.','Tu respuesta anterior']})[lang()] || ['Review mistakes','Try each missed task once more.','Your previous answer'];
+      const audio = q.audio ? `<button type="button" class="a1-audio" id="a1Listen">🔊 ${esc(U().listen)}</button>` : "";
+      if (q.type === "ordering" && !ordered) ordered = orderingState(q);
+      const options = ordered ? orderingMarkup(ordered, answered) : `<div class="a1-options">${opts.map((o, n) => `<button type="button" class="a1-option" data-final-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>`;
+      r.innerHTML = `<div class="a1-lesson">${stepper("review")}<div class="a1-kicker">${esc(currentLevel())} · ${esc(labels[0])}</div><div class="a1-question-card"><div class="a1-counter">${index + 1} / ${total}</div><p>${esc(labels[1])}</p>${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><p>${esc(labels[2])}: ${esc(entry.wrongAnswer)}</p>${options}<p id="a1Feedback">${answered === null ? "" : answered ? `✅ ${esc(U().correct)}` : `❌ ${esc(U().wrong)}: ${esc(correctAnswer(q))}`}</p></div></div>`;
+      document.getElementById("a1Listen")?.addEventListener("click", () => speak(q.audio));
+      if (ordered) { if (answered === null) bindOrdering(r, ordered, show, value => finish(q, value)); }
+      else r.querySelectorAll("[data-final-index]").forEach(button => button.onclick = () => finish(q, opts[+button.dataset.finalIndex]));
+    }
+    show();
+  }
+  function renderHomework(total, returnToExplanation = false) {
+    remember('homework');
+    const r = root();
+    // Prefer original homework questions, then fill remaining places from the lesson bank.
+    const newQuestions = spreadPracticeKinds(shuffle(lesson.homeworkBank || [])).slice(0, 10);
+    const review = shuffle(lesson.homeworkReview || []).slice(0, Math.min(2, Math.max(0, 10 - newQuestions.length))).map(q => ({...q, homeworkReview: true}));
+    const excluded = new Set(lesson.homeworkExcludedIds || []);
+    const remaining = spreadPracticeKinds(shuffle((lesson.questionBank || []).filter(q => !excluded.has(q.id)))).slice(0, Math.max(0, 10 - newQuestions.length - review.length));
+    const questions = [...newQuestions, ...review, ...remaining].map(q => {
+      const count = (q.options || q.optionsByLang?.ru || []).length;
+      return { q, order: shuffle(Array.from({length: count}, (_, i) => i)), selected: [], choice: null };
+    });
+    if (!questions.length) return renderResult(total, false);
+    let checked = false, revealed = false;
+    const local = value => typeof value === 'object' && value !== null ? (value[lang()] ?? value.ru ?? '') : (value ?? '');
+    const selectedText = item => {
+      const options = localizedOptions(item.q);
+      return item.q.type === 'ordering' ? item.selected.map(i => options[i]).join(' ') : item.choice === null ? '' : (options[item.choice] ?? '');
+    };
+    function show() {
+      currentView = show;
+      const L = ({
+        ru:{title:'Домашняя работа',intro:'Выберите ответы и соберите предложения. В конце проверьте результат.',choose:'Выберите ответ',clear:'Очистить',back:'Назад',next:'Далее',check:'Проверить',result:'К результату урока',show:'Показать правильные ответы',hide:'Скрыть правильные ответы',retry:'Пройти заново',correct:'Верно',wrong:'Ошибка',empty:'Нет ответа',answer:'Правильный ответ',score:'Результат',correctCount:'Правильно',wrongCount:'Неправильно',emptyCount:'Без ответа',picked:'Ваш ответ'},
+        uk:{title:'Домашнє завдання',intro:'Оберіть відповіді та складіть речення. Наприкінці перевірте результат.',choose:'Оберіть відповідь',clear:'Очистити',back:'Назад',next:'Далі',check:'Перевірити',result:'До результату уроку',show:'Показати правильні відповіді',hide:'Приховати правильні відповіді',retry:'Пройти заново',correct:'Правильно',wrong:'Помилка',empty:'Немає відповіді',answer:'Правильна відповідь',score:'Результат',correctCount:'Правильно',wrongCount:'Неправильно',emptyCount:'Без відповіді',picked:'Ваша відповідь'},
+        en:{title:'Homework',intro:'Choose answers and build the sentences. Check your result at the end.',choose:'Choose an answer',clear:'Clear',back:'Back',next:'Next',check:'Check answers',result:'Lesson result',show:'Show correct answers',hide:'Hide correct answers',retry:'Try again',correct:'Correct',wrong:'Incorrect',empty:'No answer',answer:'Correct answer',score:'Result',correctCount:'Correct',wrongCount:'Incorrect',emptyCount:'Unanswered',picked:'Your answer'},
+        es:{title:'Tarea',intro:'Elige las respuestas y ordena las frases. Comprueba el resultado al final.',choose:'Elige una respuesta',clear:'Borrar',back:'Atrás',next:'Siguiente',check:'Comprobar',result:'Resultado de la lección',show:'Mostrar respuestas correctas',hide:'Ocultar respuestas correctas',retry:'Volver a empezar',correct:'Correcto',wrong:'Incorrecto',empty:'Sin respuesta',answer:'Respuesta correcta',score:'Resultado',correctCount:'Correctas',wrongCount:'Incorrectas',emptyCount:'Sin responder',picked:'Tu respuesta'}
+      })[lang()] || {};
+      const score = questions.filter(item => selectedText(item) !== '' && selectedText(item) === local(correctAnswer(item.q))).length;
+      const empty = questions.filter(item => !selectedText(item)).length;
+      const wrong = questions.length - score - empty;
+      const rows = questions.map((item, index) => {
+        const q = item.q, opts = localizedOptions(q), value = selectedText(item), answer = local(correctAnswer(q));
+        const state = !checked ? '' : !value ? 'empty' : value === answer ? 'correct' : 'wrong';
+        const status = checked ? `<span class="b1-hw-status">${esc(L[state])}</span>` : '';
+        let input;
+        if (q.type === 'ordering') {
+          input = `<div><div class="b1-hw-selected" aria-live="polite">${esc(value || '…')}</div>${checked ? '' : `<div class="b1-hw-words">${item.order.map(i => `<button type="button" data-hw-word="${index}" data-hw-index="${i}" ${item.selected.includes(i) ? 'disabled' : ''}>${esc(opts[i])}</button>`).join('')}<button type="button" data-hw-clear="${index}">${esc(L.clear)}</button></div>`}</div>`;
+        } else {
+          input = checked ? `<div class="b1-hw-selected">${esc(value || L.empty)}</div>` : `<select data-hw-choice="${index}" aria-label="${esc(L.choose)}"><option value="">${esc(L.choose)}</option>${item.order.map(i => `<option value="${i}" ${item.choice === i ? 'selected' : ''}>${esc(opts[i])}</option>`).join('')}</select>`;
+        }
+        const reviewLabel = q.homeworkReview ? ({ru:'Повторение',uk:'Повторення',en:'Review',es:'Repaso'})[lang()] : '';
+        return `<li class="b1-hw-item ${state}"><div class="b1-hw-row"><div>${reviewLabel ? `<span class="b1-hw-review">${esc(reviewLabel)} · </span>` : ''}<strong>${esc(local(q.question || q.prompt))}</strong> ${status}</div>${input}</div>${checked && revealed ? `<p class="b1-hw-answer">${esc(L.answer)}: <strong>${esc(answer)}</strong></p>` : ''}</li>`;
+      }).join('');
+      const vocabularyTitle = ({ru:'Новые слова',uk:'Нові слова',en:'New words',es:'Vocabulario'})[lang()] || 'New words';
+      const vocabulary = (lesson.homeworkVocabulary || []).map(x => `<span><b>${esc(x.word)}</b> — ${esc(local(x.translations))}</span>`).join('');
+      const returnLabel = returnToExplanation ? ({ru:'К уроку',uk:'До уроку',en:'Back to lesson',es:'Volver a la lección'})[lang()] : L.result;
+      r.innerHTML = `<div class="a1-lesson"><div class="a1-result b1-homework"><h2>${esc(L.title)}</h2><p class="b1-hw-summary" aria-live="polite">${esc(checked ? `${L.score}: ${score} / ${questions.length} · ${L.correctCount}: ${score} · ${L.wrongCount}: ${wrong} · ${L.emptyCount}: ${empty}` : L.intro)}</p>${vocabulary ? `<div class="b1-hw-vocabulary"><strong>${esc(vocabularyTitle)}:</strong><div>${vocabulary}</div></div>` : ""}<ol>${rows}</ol><div class="a1-result-actions">${!checked ? `<button type="button" class="grammar-primary" id="homeworkCheck">${esc(L.check)}</button>` : ''}${checked ? `<button type="button" class="grammar-primary" id="homeworkReveal">${esc(revealed ? L.hide : L.show)}</button><button type="button" id="homeworkRetry">${esc(L.retry)}</button>` : ''}<button type="button" id="homeworkResult">${esc(returnLabel)}</button></div></div></div>`;
+      r.querySelectorAll('[data-hw-choice]').forEach(el => { el.onchange = () => { questions[Number(el.dataset.hwChoice)].choice = el.value === '' ? null : Number(el.value); }; });
+      r.querySelectorAll('[data-hw-word]').forEach(el => { el.onclick = () => { questions[Number(el.dataset.hwWord)].selected.push(Number(el.dataset.hwIndex)); show(); }; });
+      r.querySelectorAll('[data-hw-clear]').forEach(el => { el.onclick = () => { questions[Number(el.dataset.hwClear)].selected = []; show(); }; });
+      document.getElementById('homeworkCheck')?.addEventListener('click', () => { checked = true; show(); });
+      document.getElementById('homeworkReveal')?.addEventListener('click', () => { revealed = !revealed; show(); });
+      document.getElementById('homeworkRetry')?.addEventListener('click', () => { for (const item of questions) { item.choice = null; item.selected = []; } checked = false; revealed = false; show(); });
+      document.getElementById('homeworkResult').onclick = () => returnToExplanation ? renderExplanation() : renderResult(total, false);
+    }
+    show();
+  }
   function renderResult(total, save = true) {
     remember("result");
     currentView = () => renderResult(total, false);
@@ -1087,6 +1246,9 @@
       weakTags = Object.entries(weak).sort((a, b) => b[1] - a[1]),
       passed = percent >= PASS(),
       msg = passed ? (weakTags.length ? U().almost : U().mastered) : U().again;
+    if (save && currentLevel() === "B1" && document.documentElement.dataset.learningMode === "free" && passed && weakTags.length === 0) {
+      window.EsProfeSessionProgress?.markB1Cleared?.(lesson.id);
+    }
     if (save) window.EsProfeLearningProgress?.recordLessonResult?.(currentLevel(), lesson.id, {
       percent,
       practice: practiceScore,
@@ -1095,13 +1257,34 @@
       weakSpots: Object.fromEntries(weakTags),
       nextLessonId: lesson.nextLessonId,
     });
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div><div class="a1-result-actions">${weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div></div></div>`;
+    const mistakeLabels = ({ru:['Задания с ошибками','Правильный ответ','Повторить ошибки'],uk:['Завдання з помилками','Правильна відповідь','Повторити помилки'],en:['Questions missed','Correct answer','Review mistakes'],es:['Actividades con errores','Respuesta correcta','Repasar errores']})[lang()] || ['Questions missed','Correct answer','Review mistakes'];
+    const mistakes = currentLevel() === "B1" ? [...lessonMistakes.values()] : [];
+    const mistakeSummary = mistakes.length ? `<section class="b1-mistake-summary"><h3>${esc(mistakeLabels[0])} · ${mistakes.length}</h3><div class="b1-mistake-items">${mistakes.map(({question:q})=>`<div><span>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</span><small>${esc(mistakeLabels[1])}: ${esc(correctAnswer(q))}</small></div>`).join("")}</div></section>` : "";
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div>${mistakeSummary}<div class="a1-result-actions">${currentLevel() === "B1" && (lesson.homework?.items?.length || lesson.questionBank?.length) ? `<button class="grammar-primary" id="b1Homework">${esc(({ru:"Домашняя работа",uk:"Домашнє завдання",en:"Homework",es:"Tarea"})[lang()] || "Homework")}</button>` : ""}${mistakes.length ? `<button class="grammar-primary" id="b1ReviewMistakes">${esc(mistakeLabels[2])}</button>` : weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div></div></div>`;
+    if (currentLevel() === "B1" && window.EsProfeJourneyMap && window.EsProfeCourseCatalogs?.B1) {
+      const resultNode = r.querySelector(".a1-result");
+      const mapNode = document.createElement("div");
+      mapNode.className = "b1-result-map";
+      resultNode?.appendChild(mapNode);
+      const resultLessonId = lesson.id;
+      const mode = document.documentElement.dataset.learningMode || "free";
+      window.EsProfeCourseCatalogs.B1.catalog().then(data => {
+        if (!mapNode.isConnected || lesson?.id !== resultLessonId || stage !== "result") return;
+        mapNode.innerHTML = window.EsProfeJourneyMap.render(Object.entries(data.lessons || {}), {
+          level: "B1", mode, lang: lang(), progress: window.getProgressData?.()
+        });
+      }).catch(error => console.error("Unable to load B1 result map", error));
+    }
+    document.getElementById("b1Homework")?.addEventListener("click", () => renderHomework(total));
+    document.getElementById("b1ReviewMistakes")?.addEventListener("click", () => runFinalReview(total, true));
     document
       .getElementById("a1Review")
       ?.addEventListener("click", renderReview);
     document.getElementById("a1Repeat").onclick = () => {
       practiceScore = trainerScore = assessmentScore = 0;
       weak = {};
+      finalReviewItems = new Map();
+      lessonMistakes = new Map();
       usedQuestionIds = new Set();
       stageTrail = [];
       stage = "";
@@ -1224,6 +1407,8 @@
       trainerTotal = 8;
       usedQuestionIds = new Set();
       weak = {};
+      finalReviewItems = new Map();
+      lessonMistakes = new Map();
       if (reviewTag) {
         setView();
         const saved = window.getProgressData?.();

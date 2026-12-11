@@ -1,0 +1,1089 @@
+{
+  "b1-18": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-19",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Мнение и сомнение: creo / no creo",
+        "goal": "Выразить мнение или сомнение и выбрать форму глагола по смыслу.",
+        "intro": "Сравним утверждение мнения и сомнение.",
+        "rules": [
+          [
+            "Мнение",
+            "Creo que Ana tiene razón. — Я думаю, что Ана права. После утвердительного creo que обычно используется indicativo."
+          ],
+          [
+            "Сомнение",
+            "No creo que Ana tenga razón. — Я не думаю, что Ана права. После no creo que обычно используется subjuntivo."
+          ],
+          [
+            "Формы",
+            "tener: tiene → tenga; estar: está → esté; llegar: llega → llegue. Subjuntivo здесь выражает сомнение говорящего."
+          ],
+          [
+            "Полезно различать",
+            "Creo que no viene. — Думаю, он / она не придёт. No creo que venga. — Не думаю, что он / она придёт. Отрицание стоит в разных частях."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Думка і сумнів: creo / no creo",
+        "goal": "Висловити думку або сумнів і обрати форму дієслова за змістом.",
+        "intro": "Порівняймо ствердження думки та сумнів.",
+        "rules": [
+          [
+            "Думка",
+            "Creo que Ana tiene razón. — Я думаю, що Ана має рацію. Після стверджувального creo que зазвичай вживаємо indicativo."
+          ],
+          [
+            "Сумнів",
+            "No creo que Ana tenga razón. — Я не думаю, що Ана має рацію. Після no creo que зазвичай вживаємо subjuntivo."
+          ],
+          [
+            "Форми",
+            "tener: tiene → tenga; estar: está → esté; llegar: llega → llegue. Тут subjuntivo виражає сумнів мовця."
+          ],
+          [
+            "Важлива різниця",
+            "Creo que no viene. — Думаю, він / вона не прийде. No creo que venga. — Не думаю, що він / вона прийде. Заперечення стоїть у різних частинах."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Opinions and doubt: creo / no creo",
+        "goal": "Express an opinion or doubt and choose the verb form by meaning.",
+        "intro": "Compare an affirmative opinion with doubt.",
+        "rules": [
+          [
+            "Opinion",
+            "Creo que Ana tiene razón. — I think Ana is right. Affirmative creo que is normally followed by the indicative."
+          ],
+          [
+            "Doubt",
+            "No creo que Ana tenga razón. — I do not think Ana is right. No creo que is normally followed by the subjunctive."
+          ],
+          [
+            "Forms",
+            "tener: tiene → tenga; estar: está → esté; llegar: llega → llegue. Here the subjunctive expresses the speaker’s doubt."
+          ],
+          [
+            "Notice the difference",
+            "Creo que no viene. — I think he / she is not coming. No creo que venga. — I do not think he / she is coming. The negative is in a different clause."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Opinión y duda: creo / no creo",
+        "goal": "Expresar una opinión o duda y elegir la forma verbal según el sentido.",
+        "intro": "Comparamos una opinión afirmativa y una duda.",
+        "rules": [
+          [
+            "Opinión",
+            "Creo que Ana tiene razón. Después de creo que afirmativo se usa normalmente el indicativo."
+          ],
+          [
+            "Duda",
+            "No creo que Ana tenga razón. Después de no creo que se usa normalmente el subjuntivo."
+          ],
+          [
+            "Formas",
+            "tener: tiene → tenga; estar: está → esté; llegar: llega → llegue. Aquí el subjuntivo expresa la duda del hablante."
+          ],
+          [
+            "Una diferencia útil",
+            "Creo que no viene: la negación afecta a venir. No creo que venga: la negación afecta a creer."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Мнение</b><p>Creo que Ana tiene razón. — Я думаю, что Ана права. <b>Creo que + indicativo</b>: говорящий представляет это как своё мнение или убеждение.</p></div><div class=\"rule\"><b>Сомнение</b><p>No creo que Ana tenga razón. — Я не думаю, что Ана права. <b>No creo que + subjuntivo</b>: говорящий не утверждает эту мысль и выражает сомнение. Это основное правило для таких предложений.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Формы</b><p>tener: tiene → tenga<br>estar: está → esté<br>llegar: llega → llegue. Subjuntivo здесь выражает сомнение говорящего.</p></div><div class=\"rule\"><b>Полезно различать</b><p>Creo que no viene. — Думаю, он / она не придёт. No creo que venga. — Не думаю, что он / она придёт. Отрицание стоит в разных частях.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario.</p></div><div class=\"rule\"><b>Перевод и слова</b><p>Лусия думает, что музей сегодня открыт. Марио не думает, что он открыт. Перед выходом они проверяют расписание.</p><p>consultar el horario — проверить расписание<br>antes de salir — перед выходом</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Думка</b><p>Creo que Ana tiene razón. — Я думаю, що Ана має рацію. <b>Creo que + indicativo</b>: мовець висловлює свою думку або переконання.</p></div><div class=\"rule\"><b>Сумнів</b><p>No creo que Ana tenga razón. — Я не думаю, що Ана має рацію. <b>No creo que + subjuntivo</b>: мовець не стверджує цю думку й висловлює сумнів. Це основне правило для таких речень.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Форми</b><p>tener: tiene → tenga<br>estar: está → esté<br>llegar: llega → llegue. Тут subjuntivo виражає сумнів мовця.</p></div><div class=\"rule\"><b>Важлива різниця</b><p>Creo que no viene. — Думаю, він / вона не прийде. No creo que venga. — Не думаю, що він / вона прийде. Заперечення стоїть у різних частинах.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario.</p></div><div class=\"rule\"><b>Переклад і слова</b><p>Лусія думає, що музей сьогодні відчинений. Маріо не думає, що він відчинений. Перед виходом вони перевіряють розклад.</p><p>consultar el horario — перевірити розклад<br>antes de salir — перед виходом</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Opinion</b><p>Creo que Ana tiene razón. — I think Ana is right. <b>Creo que + indicative</b> presents the statement as the speaker’s opinion or belief.</p></div><div class=\"rule\"><b>Doubt</b><p>No creo que Ana tenga razón. — I do not think Ana is right. <b>No creo que + subjunctive</b> does not assert the proposition and expresses doubt. This is the basic pattern for such sentences.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Forms</b><p>tener: tiene → tenga<br>estar: está → esté<br>llegar: llega → llegue. Here the subjunctive expresses the speaker’s doubt.</p></div><div class=\"rule\"><b>Notice the difference</b><p>Creo que no viene. — I think he / she is not coming. No creo que venga. — I do not think he / she is coming. The negative is in a different clause.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Short story</b><p>Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario.</p></div><div class=\"rule\"><b>Meaning and words</b><p>Lucía thinks the museum opens today. Mario does not think it is open. Before leaving, they check the opening times.</p><p>consultar el horario — check the opening times<br>antes de salir — before leaving</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Opinión</b><p>Creo que Ana tiene razón. <b>Creo que + indicativo</b>: el hablante presenta el contenido como opinión o creencia.</p></div><div class=\"rule\"><b>Duda</b><p>No creo que Ana tenga razón. <b>No creo que + subjuntivo</b>: el hablante no afirma el contenido y expresa duda. Es la pauta básica en estas oraciones.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Formas</b><p>tener: tiene → tenga<br>estar: está → esté<br>llegar: llega → llegue. Aquí el subjuntivo expresa la duda del hablante.</p></div><div class=\"rule\"><b>Una diferencia útil</b><p>Creo que no viene: la negación afecta a venir. No creo que venga: la negación afecta a creer.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario.</p></div><div class=\"rule\"><b>Sentido y palabras</b><p>Lucía expresa una opinión y Mario muestra una duda. Después consultan el horario.</p><p>consultar el horario — comprobar las horas de apertura<br>antes de salir — antes de irse</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "Creo que Ana tiene razón.",
+        "translations": {
+          "ru": "Я думаю, что Ана права.",
+          "uk": "Я думаю, що Ана має рацію.",
+          "en": "I think Ana is right.",
+          "es": "Una opinión afirmativa."
+        }
+      },
+      {
+        "word": "No creo que Ana tenga razón.",
+        "translations": {
+          "ru": "Я не думаю, что Ана права.",
+          "uk": "Я не думаю, що Ана має рацію.",
+          "en": "I do not think Ana is right.",
+          "es": "Una duda."
+        }
+      },
+      {
+        "word": "Creo que no viene.",
+        "translations": {
+          "ru": "Думаю, он / она не придёт.",
+          "uk": "Думаю, він / вона не прийде.",
+          "en": "I think he / she is not coming.",
+          "es": "La negación afecta a venir."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-18-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Creo que ella ___ en casa. (estar)",
+          "uk": "Creo que ella ___ en casa. (estar)",
+          "en": "Creo que ella ___ en casa. (estar)",
+          "es": "Creo que ella ___ en casa. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estés"
+        ]
+      },
+      {
+        "id": "b1-18-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No creo que ellos ___ tiempo. (tener)",
+          "uk": "No creo que ellos ___ tiempo. (tener)",
+          "en": "No creo que ellos ___ tiempo. (tener)",
+          "es": "No creo que ellos ___ tiempo. (tener)"
+        },
+        "answer": "tengan",
+        "options": [
+          "tengan",
+          "tienen",
+          "tengas"
+        ]
+      },
+      {
+        "id": "b1-18-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Pienso que tú ___ razón. (tener)",
+          "uk": "Pienso que tú ___ razón. (tener)",
+          "en": "Pienso que tú ___ razón. (tener)",
+          "es": "Pienso que tú ___ razón. (tener)"
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tengas",
+          "tenga"
+        ]
+      },
+      {
+        "id": "b1-18-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No pienso que Ana ___ tarde. (llegar)",
+          "uk": "No pienso que Ana ___ tarde. (llegar)",
+          "en": "No pienso que Ana ___ tarde. (llegar)",
+          "es": "No pienso que Ana ___ tarde. (llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegues"
+        ]
+      },
+      {
+        "id": "b1-18-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Creo que nosotros ___ mañana. (salir)",
+          "uk": "Creo que nosotros ___ mañana. (salir)",
+          "en": "Creo que nosotros ___ mañana. (salir)",
+          "es": "Creo que nosotros ___ mañana. (salir)"
+        },
+        "answer": "salimos",
+        "options": [
+          "salimos",
+          "salgamos",
+          "salgáis"
+        ]
+      },
+      {
+        "id": "b1-18-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No creo que tú ___ preocupado. (estar)",
+          "uk": "No creo que tú ___ preocupado. (estar)",
+          "en": "No creo que tú ___ preocupado. (estar)",
+          "es": "No creo que tú ___ preocupado. (estar)"
+        },
+        "answer": "estés",
+        "options": [
+          "estés",
+          "estás",
+          "esté"
+        ]
+      },
+      {
+        "id": "b1-18-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Creo que la tienda ___ abierta. (estar)",
+          "uk": "Creo que la tienda ___ abierta. (estar)",
+          "en": "Creo que la tienda ___ abierta. (estar)",
+          "es": "Creo que la tienda ___ abierta. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estés"
+        ]
+      },
+      {
+        "id": "b1-18-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No creo que el tren ___ hoy. (salir)",
+          "uk": "No creo que el tren ___ hoy. (salir)",
+          "en": "No creo que el tren ___ hoy. (salir)",
+          "es": "No creo que el tren ___ hoy. (salir)"
+        },
+        "answer": "salga",
+        "options": [
+          "salga",
+          "sale",
+          "salgas"
+        ]
+      },
+      {
+        "id": "b1-18-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Pienso que ellos ___ la respuesta. (saber)",
+          "uk": "Pienso que ellos ___ la respuesta. (saber)",
+          "en": "Pienso que ellos ___ la respuesta. (saber)",
+          "es": "Pienso que ellos ___ la respuesta. (saber)"
+        },
+        "answer": "saben",
+        "options": [
+          "saben",
+          "sepan",
+          "sepáis"
+        ]
+      },
+      {
+        "id": "b1-18-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No pienso que María ___ francés. (hablar)",
+          "uk": "No pienso que María ___ francés. (hablar)",
+          "en": "No pienso que María ___ francés. (hablar)",
+          "es": "No pienso que María ___ francés. (hablar)"
+        },
+        "answer": "hable",
+        "options": [
+          "hable",
+          "habla",
+          "hables"
+        ]
+      },
+      {
+        "id": "b1-18-q11",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Думаю, что она дома. Creo que ella ___.",
+          "uk": "Думаю, що вона вдома. Creo que ella ___.",
+          "en": "I think she is at home. Creo que ella ___.",
+          "es": "Expresa una opinión afirmativa: creo que ella ___ en casa."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estás"
+        ]
+      },
+      {
+        "id": "b1-18-q12",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Не думаю, что они готовы. No creo que ellos ___.",
+          "uk": "Не думаю, що вони готові. No creo que ellos ___.",
+          "en": "I do not think they are ready. No creo que ellos ___.",
+          "es": "Expresa duda: no creo que ellos ___ preparados."
+        },
+        "answer": "estén",
+        "options": [
+          "estén",
+          "están",
+          "estés"
+        ]
+      },
+      {
+        "id": "b1-18-q13",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Думаю, что ты прав(а). Creo que tú ___ razón.",
+          "uk": "Думаю, що ти маєш рацію. Creo que tú ___ razón.",
+          "en": "I think you are right. Creo que tú ___ razón.",
+          "es": "Expresa una opinión afirmativa: creo que tú ___ razón."
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tengas",
+          "tenga"
+        ]
+      },
+      {
+        "id": "b1-18-q14",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Не думаю, что он придёт. No creo que él ___.",
+          "uk": "Не думаю, що він прийде. No creo que él ___.",
+          "en": "I do not think he will come. No creo que él ___.",
+          "es": "Expresa duda sobre su llegada: no creo que él ___."
+        },
+        "answer": "venga",
+        "options": [
+          "venga",
+          "viene",
+          "vengas"
+        ]
+      },
+      {
+        "id": "b1-18-q15",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Думаю, что магазин открыт. Creo que la tienda ___.",
+          "uk": "Думаю, що магазин відкритий. Creo que la tienda ___.",
+          "en": "I think the shop is open. Creo que la tienda ___.",
+          "es": "Da una opinión afirmativa: creo que la tienda ___ abierta."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estén"
+        ]
+      },
+      {
+        "id": "b1-18-q16",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Не думаю, что ты знаешь. No creo que tú ___.",
+          "uk": "Не думаю, що ти знаєш. No creo que tú ___.",
+          "en": "I do not think you know. No creo que tú ___.",
+          "es": "Expresa duda sobre lo que sabes: no creo que tú ___ la respuesta."
+        },
+        "answer": "sepas",
+        "options": [
+          "sepas",
+          "sabes",
+          "sepa"
+        ]
+      },
+      {
+        "id": "b1-18-q17",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Думаю, что они живут здесь. Creo que ellos ___ aquí.",
+          "uk": "Думаю, що вони живуть тут. Creo que ellos ___ aquí.",
+          "en": "I think they live here. Creo que ellos ___ aquí.",
+          "es": "Da una opinión afirmativa sobre su residencia: creo que ellos ___ aquí."
+        },
+        "answer": "viven",
+        "options": [
+          "viven",
+          "vivan",
+          "vivas"
+        ]
+      },
+      {
+        "id": "b1-18-q18",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Не думаю, что у неё есть ключ. No creo que ella ___ la llave.",
+          "uk": "Не думаю, що вона має ключ. No creo que ella ___ la llave.",
+          "en": "I do not think she has the key. No creo que ella ___ la llave.",
+          "es": "Expresa duda sobre si tiene la llave: no creo que ella ___ la llave."
+        },
+        "answer": "tenga",
+        "options": [
+          "tenga",
+          "tiene",
+          "tengas"
+        ]
+      },
+      {
+        "id": "b1-18-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Думаю, что мы успеем. Creo que nosotros ___ a tiempo.",
+          "uk": "Думаю, що ми встигнемо. Creo que nosotros ___ a tiempo.",
+          "en": "I think we will arrive on time. Creo que nosotros ___ a tiempo.",
+          "es": "Da una opinión afirmativa sobre el plan: creo que nosotros ___ a tiempo."
+        },
+        "answer": "llegamos",
+        "options": [
+          "llegamos",
+          "lleguemos",
+          "lleguen"
+        ]
+      },
+      {
+        "id": "b1-18-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Не думаю, что она придёт завтра. No creo que ella ___ mañana.",
+          "uk": "Не думаю, що вона прийде завтра. No creo que ella ___ mañana.",
+          "en": "I do not think she will come tomorrow. No creo que ella ___ mañana.",
+          "es": "Expresa duda sobre la llegada de ella: no creo que ella ___ mañana."
+        },
+        "answer": "venga",
+        "options": [
+          "venga",
+          "viene",
+          "vengas"
+        ]
+      },
+      {
+        "id": "b1-18-q21",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: No creo que Ana esté en casa.",
+          "uk": "Що означає: No creo que Ana esté en casa.",
+          "en": "What does this mean: No creo que Ana esté en casa.",
+          "es": "¿Qué expresa: No creo que Ana esté en casa."
+        },
+        "answer": "Я сомневаюсь, что Ана дома.",
+        "answers": {
+          "ru": "Я сомневаюсь, что Ана дома.",
+          "uk": "Я сумніваюся, що Ана вдома.",
+          "en": "I doubt Ana is at home.",
+          "es": "Dudo de que Ana esté en casa."
+        },
+        "options": [
+          "Я сомневаюсь, что Ана дома.",
+          "Я уверен, что Ана дома.",
+          "Ана уже ушла вчера."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Я сомневаюсь, что Ана дома.",
+            "Я уверен, что Ана дома.",
+            "Ана уже ушла вчера."
+          ],
+          "uk": [
+            "Я сумніваюся, що Ана вдома.",
+            "Я впевнений, що Ана вдома.",
+            "Ана вже пішла вчора."
+          ],
+          "en": [
+            "I doubt Ana is at home.",
+            "I am sure Ana is at home.",
+            "Ana left yesterday."
+          ],
+          "es": [
+            "Dudo de que Ana esté en casa.",
+            "Estoy seguro de que Ana está en casa.",
+            "Ana se fue ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-18-q22",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Creo que no viene.",
+          "uk": "Що означає: Creo que no viene.",
+          "en": "What does this mean: Creo que no viene.",
+          "es": "¿Qué expresa: Creo que no viene."
+        },
+        "answer": "Думаю, он или она не придёт.",
+        "answers": {
+          "ru": "Думаю, он или она не придёт.",
+          "uk": "Думаю, він або вона не прийде.",
+          "en": "I think he or she is not coming.",
+          "es": "Pienso que esa persona no viene."
+        },
+        "options": [
+          "Думаю, он или она не придёт.",
+          "Думаю, он или она придёт.",
+          "Мне нужен билет."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Думаю, он или она не придёт.",
+            "Думаю, он или она придёт.",
+            "Мне нужен билет."
+          ],
+          "uk": [
+            "Думаю, він або вона не прийде.",
+            "Думаю, він або вона прийде.",
+            "Мені потрібен квиток."
+          ],
+          "en": [
+            "I think he or she is not coming.",
+            "I think he or she is coming.",
+            "I need a ticket."
+          ],
+          "es": [
+            "Pienso que esa persona no viene.",
+            "Pienso que esa persona viene.",
+            "Necesito un billete."
+          ]
+        }
+      },
+      {
+        "id": "b1-18-q23",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: No creo que el tren salga hoy.",
+          "uk": "Що означає: No creo que el tren salga hoy.",
+          "en": "What does this mean: No creo que el tren salga hoy.",
+          "es": "¿Qué expresa: No creo que el tren salga hoy."
+        },
+        "answer": "Я сомневаюсь, что поезд сегодня отправится.",
+        "answers": {
+          "ru": "Я сомневаюсь, что поезд сегодня отправится.",
+          "uk": "Я сумніваюся, що потяг сьогодні вирушить.",
+          "en": "I doubt the train will leave today.",
+          "es": "Dudo de la salida de hoy."
+        },
+        "options": [
+          "Я сомневаюсь, что поезд сегодня отправится.",
+          "Я уверен, что поезд отправится сегодня.",
+          "Поезд прибыл вчера."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Я сомневаюсь, что поезд сегодня отправится.",
+            "Я уверен, что поезд отправится сегодня.",
+            "Поезд прибыл вчера."
+          ],
+          "uk": [
+            "Я сумніваюся, що потяг сьогодні вирушить.",
+            "Я впевнений, що потяг вирушить сьогодні.",
+            "Потяг прибув учора."
+          ],
+          "en": [
+            "I doubt the train will leave today.",
+            "I am sure the train leaves today.",
+            "The train arrived yesterday."
+          ],
+          "es": [
+            "Dudo de la salida de hoy.",
+            "Estoy seguro de la salida de hoy.",
+            "El tren llegó ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-18-q24",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Pienso que ellos saben la respuesta.",
+          "uk": "Що означає: Pienso que ellos saben la respuesta.",
+          "en": "What does this mean: Pienso que ellos saben la respuesta.",
+          "es": "¿Qué expresa: Pienso que ellos saben la respuesta."
+        },
+        "answer": "Думаю, они знают ответ.",
+        "answers": {
+          "ru": "Думаю, они знают ответ.",
+          "uk": "Думаю, вони знають відповідь.",
+          "en": "I think they know the answer.",
+          "es": "Creo que ellos conocen la respuesta."
+        },
+        "options": [
+          "Думаю, они знают ответ.",
+          "Не думаю, что они знают ответ.",
+          "Они задают вопрос."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Думаю, они знают ответ.",
+            "Не думаю, что они знают ответ.",
+            "Они задают вопрос."
+          ],
+          "uk": [
+            "Думаю, вони знають відповідь.",
+            "Не думаю, що вони знають відповідь.",
+            "Вони ставлять запитання."
+          ],
+          "en": [
+            "I think they know the answer.",
+            "I do not think they know the answer.",
+            "They are asking a question."
+          ],
+          "es": [
+            "Creo que ellos conocen la respuesta.",
+            "No creo que sepan la respuesta.",
+            "Hacen una pregunta."
+          ]
+        }
+      },
+      {
+        "id": "b1-18-q25",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: No creo que tengas razón.",
+          "uk": "Що означає: No creo que tengas razón.",
+          "en": "What does this mean: No creo que tengas razón.",
+          "es": "¿Qué expresa: No creo que tengas razón."
+        },
+        "answer": "Я не думаю, что ты прав(а).",
+        "answers": {
+          "ru": "Я не думаю, что ты прав(а).",
+          "uk": "Я не думаю, що ти маєш рацію.",
+          "en": "I do not think you are right.",
+          "es": "Dudo de que tengas razón."
+        },
+        "options": [
+          "Я не думаю, что ты прав(а).",
+          "Я думаю, что ты прав(а).",
+          "Я не знаю твоего имени."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Я не думаю, что ты прав(а).",
+            "Я думаю, что ты прав(а).",
+            "Я не знаю твоего имени."
+          ],
+          "uk": [
+            "Я не думаю, що ти маєш рацію.",
+            "Я думаю, що ти маєш рацію.",
+            "Я не знаю твого імені."
+          ],
+          "en": [
+            "I do not think you are right.",
+            "I think you are right.",
+            "I do not know your name."
+          ],
+          "es": [
+            "Dudo de que tengas razón.",
+            "Creo que tienes razón.",
+            "No sé cómo te llamas."
+          ]
+        }
+      },
+      {
+        "id": "b1-18-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Creo: Думаю, что Ана права.",
+          "uk": "Складіть, починаючи з Creo: Думаю, що Ана має рацію.",
+          "en": "Build starting with Creo: I think Ana is right.",
+          "es": "Ordena empezando por Creo: expresa una opinión afirmativa sobre Ana."
+        },
+        "answer": "Creo que Ana tiene razón.",
+        "options": [
+          "Creo",
+          "que",
+          "Ana",
+          "tiene",
+          "razón."
+        ]
+      },
+      {
+        "id": "b1-18-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с No: Не думаю, что Ана права.",
+          "uk": "Складіть, починаючи з No: Не думаю, що Ана має рацію.",
+          "en": "Build starting with No: I do not think Ana is right.",
+          "es": "Ordena empezando por No: expresa duda sobre Ana."
+        },
+        "answer": "No creo que Ana tenga razón.",
+        "options": [
+          "No",
+          "creo",
+          "que",
+          "Ana",
+          "tenga",
+          "razón."
+        ]
+      },
+      {
+        "id": "b1-18-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Creo: Думаю, что он не придёт.",
+          "uk": "Складіть, починаючи з Creo: Думаю, що він не прийде.",
+          "en": "Build starting with Creo: I think he is not coming.",
+          "es": "Ordena empezando por Creo: afirma una opinión y niega la llegada."
+        },
+        "answer": "Creo que él no viene.",
+        "options": [
+          "Creo",
+          "que",
+          "él",
+          "no",
+          "viene."
+        ]
+      },
+      {
+        "id": "b1-18-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с No: Не думаю, что она дома.",
+          "uk": "Складіть, починаючи з No: Не думаю, що вона вдома.",
+          "en": "Build starting with No: I do not think she is at home.",
+          "es": "Ordena empezando por No: expresa duda sobre su presencia en casa."
+        },
+        "answer": "No creo que ella esté en casa.",
+        "options": [
+          "No",
+          "creo",
+          "que",
+          "ella",
+          "esté",
+          "en",
+          "casa."
+        ]
+      },
+      {
+        "id": "b1-18-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Pienso: Думаю, что мы готовы.",
+          "uk": "Складіть, починаючи з Pienso: Думаю, що ми готові.",
+          "en": "Build starting with Pienso: I think we are ready.",
+          "es": "Ordena empezando por Pienso: afirma que estamos preparados."
+        },
+        "answer": "Pienso que estamos preparados.",
+        "options": [
+          "Pienso",
+          "que",
+          "estamos",
+          "preparados."
+        ]
+      },
+      {
+        "id": "b1-18-q31",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué cree Lucía?",
+          "uk": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué cree Lucía?",
+          "en": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué cree Lucía?",
+          "es": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué cree Lucía?"
+        },
+        "answer": "Que el museo abre hoy",
+        "options": [
+          "Que el museo abre hoy",
+          "Que el museo cerró ayer",
+          "Que no hay museo"
+        ]
+      },
+      {
+        "id": "b1-18-q32",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué expresa Mario?",
+          "uk": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué expresa Mario?",
+          "en": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué expresa Mario?",
+          "es": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué expresa Mario?"
+        },
+        "answer": "Duda sobre si está abierto",
+        "options": [
+          "Duda sobre si está abierto",
+          "Seguridad de que está abierto",
+          "Un plan para vender entradas"
+        ]
+      },
+      {
+        "id": "b1-18-q33",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué hacen antes de salir?",
+          "uk": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué hacen antes de salir?",
+          "en": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué hacen antes de salir?",
+          "es": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario. ¿Qué hacen antes de salir?"
+        },
+        "answer": "Consultan el horario",
+        "options": [
+          "Consultan el horario",
+          "Compran un coche",
+          "Cierran el museo"
+        ]
+      }
+    ],
+    "homework": {
+      "instructions": {
+        "ru": "Вставьте форму глагола в скобках. В каждом примере речь идёт о настоящем времени. Выполните задания, затем при желании откройте ответы.",
+        "uk": "Вставте форму дієслова в дужках. У кожному прикладі йдеться про теперішній час. Виконайте завдання, а потім за бажанням відкрийте відповіді.",
+        "en": "Fill in the verb in brackets. Each sentence refers to the present. Complete the tasks, then reveal the answers if you wish.",
+        "es": "Completa con la forma del verbo entre paréntesis. En todos los casos se habla del presente. Después puedes mostrar las respuestas."
+      },
+      "items": [
+        {
+          "question": "Creo que Ana ___ razón. (tener)",
+          "answer": "Creo que Ana tiene razón."
+        },
+        {
+          "question": "No creo que Ana ___ razón. (tener)",
+          "answer": "No creo que Ana tenga razón."
+        },
+        {
+          "question": "Pienso que Luis ___ en casa. (estar)",
+          "answer": "Pienso que Luis está en casa."
+        },
+        {
+          "question": "No creo que Luis ___ en casa. (estar)",
+          "answer": "No creo que Luis esté en casa."
+        },
+        {
+          "question": "Creo que ellos ___ español. (hablar)",
+          "answer": "Creo que ellos hablan español."
+        },
+        {
+          "question": "No creo que ellos ___ español. (hablar)",
+          "answer": "No creo que ellos hablen español."
+        },
+        {
+          "question": "Creo que tú ___ la respuesta. (saber)",
+          "answer": "Creo que tú sabes la respuesta."
+        },
+        {
+          "question": "No creo que tú ___ la respuesta. (saber)",
+          "answer": "No creo que tú sepas la respuesta."
+        },
+        {
+          "question": "Pienso que Marta ___ cerca de aquí. (vivir)",
+          "answer": "Pienso que Marta vive cerca de aquí."
+        },
+        {
+          "question": "No creo que Marta ___ cerca de aquí. (vivir)",
+          "answer": "No creo que Marta viva cerca de aquí."
+        }
+      ]
+    },
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Lucía cree que el museo abre hoy. Mario no cree que esté abierto. Antes de salir, consultan el horario."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-18-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Creo que la biblioteca ___ abierta hoy. (estar)",
+          "uk": "Creo que la biblioteca ___ abierta hoy. (estar)",
+          "en": "Creo que la biblioteca ___ abierta hoy. (estar)",
+          "es": "Creo que la biblioteca ___ abierta hoy. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estuviera"
+        ]
+      },
+      {
+        "id": "b1-18-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No creo que el autobús ___ a tiempo. (llegar)",
+          "uk": "No creo que el autobús ___ a tiempo. (llegar)",
+          "en": "No creo que el autobús ___ a tiempo. (llegar)",
+          "es": "No creo que el autobús ___ a tiempo. (llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegó"
+        ]
+      },
+      {
+        "id": "b1-18-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pienso que tú ___ una buena idea. (tener)",
+          "uk": "Pienso que tú ___ una buena idea. (tener)",
+          "en": "Pienso que tú ___ una buena idea. (tener)",
+          "es": "Pienso que tú ___ una buena idea. (tener)"
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tengas",
+          "tuviste mañana"
+        ]
+      },
+      {
+        "id": "b1-18-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No pienso que ellos ___ la respuesta. (saber)",
+          "uk": "No pienso que ellos ___ la respuesta. (saber)",
+          "en": "No pienso que ellos ___ la respuesta. (saber)",
+          "es": "No pienso que ellos ___ la respuesta. (saber)"
+        },
+        "answer": "sepan",
+        "options": [
+          "sepan",
+          "saben",
+          "sabían"
+        ]
+      },
+      {
+        "id": "b1-18-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Creo que nosotros ___ el mapa. (necesitar)",
+          "uk": "Creo que nosotros ___ el mapa. (necesitar)",
+          "en": "Creo que nosotros ___ el mapa. (necesitar)",
+          "es": "Creo que nosotros ___ el mapa. (necesitar)"
+        },
+        "answer": "necesitamos",
+        "options": [
+          "necesitamos",
+          "necesitemos",
+          "necesitamos ayer"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-17-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ con Ana. (hablar)",
+          "uk": "Quiero que tú ___ con Ana. (hablar)",
+          "en": "Quiero que tú ___ con Ana. (hablar)",
+          "es": "Quiero que tú ___ con Ana. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "hablar"
+        ]
+      },
+      {
+        "id": "b1-17-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que ellos ___ temprano. (llegar)",
+          "uk": "Quiero que ellos ___ temprano. (llegar)",
+          "en": "Quiero que ellos ___ temprano. (llegar)",
+          "es": "Quiero que ellos ___ temprano. (llegar)"
+        },
+        "answer": "lleguen",
+        "options": [
+          "lleguen",
+          "llegan",
+          "llegar"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "abierto",
+        "translations": {
+          "ru": "открытый",
+          "uk": "відкритий",
+          "en": "open",
+          "es": "que no está cerrado"
+        }
+      },
+      {
+        "word": "el mapa",
+        "translations": {
+          "ru": "карта",
+          "uk": "мапа",
+          "en": "map",
+          "es": "representación de un territorio"
+        }
+      }
+    ]
+  }
+}

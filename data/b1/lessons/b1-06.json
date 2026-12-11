@@ -1,0 +1,1630 @@
+{
+  "b1-06": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Рассказываем историю: порядок событий",
+        "goal": "Понять и рассказать, что произошло сначала, затем и в конце.",
+        "intro": "Связки помогают расположить события в понятном порядке.",
+        "rules": [
+          [
+            "Первое событие",
+            "Primero salí de casa. — Сначала я вышел / вышла из дома."
+          ],
+          [
+            "Следующий шаг",
+            "Después tomé el autobús. — Затем я сел / села на автобус."
+          ],
+          [
+            "Завершение",
+            "Al final llegué al trabajo. — В конце я добрался / добралась до работы."
+          ],
+          [
+            "До и после действия",
+            "Antes de salir cerré la puerta. Después de comer llamé a Ana. — Перед выходом я закрыл(а) дверь. После еды позвонил(а) Ане."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Розповідаємо історію: порядок подій",
+        "goal": "Зрозуміти й розповісти, що сталося спочатку, потім і наприкінці.",
+        "intro": "Сполучники допомагають розташувати події в зрозумілому порядку.",
+        "rules": [
+          [
+            "Перша подія",
+            "Primero salí de casa. — Спочатку я вийшов / вийшла з дому."
+          ],
+          [
+            "Наступний крок",
+            "Después tomé el autobús. — Потім я сів / сіла на автобус."
+          ],
+          [
+            "Завершення",
+            "Al final llegué al trabajo. — Наприкінці я дістався / дісталася роботи."
+          ],
+          [
+            "До та після дії",
+            "Antes de salir cerré la puerta. Después de comer llamé a Ana. — Перед виходом я зачинив / зачинила двері. Після їжі зателефонував / зателефонувала Ані."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Telling a story: order of events",
+        "goal": "Understand and explain what happened first, next and finally.",
+        "intro": "Connectors help put events in a clear order.",
+        "rules": [
+          [
+            "First event",
+            "Primero salí de casa. — First I left home."
+          ],
+          [
+            "Next step",
+            "Después tomé el autobús. — Then I took the bus."
+          ],
+          [
+            "Ending",
+            "Al final llegué al trabajo. — Finally I arrived at work."
+          ],
+          [
+            "Before and after an action",
+            "Antes de salir cerré la puerta. Después de comer llamé a Ana. — Before leaving I closed the door. After eating I called Ana."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Contamos una historia: orden de los hechos",
+        "goal": "Entender y contar qué ocurrió primero, después y al final.",
+        "intro": "Los conectores ayudan a ordenar los acontecimientos.",
+        "rules": [
+          [
+            "Primer hecho",
+            "Primero salí de casa. Presenta el comienzo de la secuencia."
+          ],
+          [
+            "Paso siguiente",
+            "Después tomé el autobús. Añade el siguiente acontecimiento."
+          ],
+          [
+            "Final",
+            "Al final llegué al trabajo. Presenta el resultado o último paso."
+          ],
+          [
+            "Antes y después de una acción",
+            "Antes de salir cerré la puerta. Después de comer llamé a Ana. Antes de y después de van seguidos de infinitivo."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Primero salí de casa.",
+        "translations": {
+          "ru": "Сначала я вышел / вышла из дома.",
+          "uk": "Спочатку я вийшов / вийшла з дому.",
+          "en": "First I left home.",
+          "es": "El comienzo de una secuencia."
+        }
+      },
+      {
+        "word": "Después tomé el autobús.",
+        "translations": {
+          "ru": "Затем я сел / села на автобус.",
+          "uk": "Потім я сів / сіла на автобус.",
+          "en": "Then I took the bus.",
+          "es": "El siguiente paso."
+        }
+      },
+      {
+        "word": "Al final llegué al trabajo.",
+        "translations": {
+          "ru": "В конце я добрался / добралась до работы.",
+          "uk": "Наприкінці я дістався / дісталася роботи.",
+          "en": "Finally I arrived at work.",
+          "es": "El último paso."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-06-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "uk": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "en": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "es": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She left home",
+          "She read the message",
+          "She found the keys"
+        ],
+        "answer": "She left home",
+        "optionsByLang": {
+          "ru": [
+            "Вышла из дома",
+            "Прочитала сообщение",
+            "Нашла ключи"
+          ],
+          "uk": [
+            "Вийшла з дому",
+            "Прочитала повідомлення",
+            "Знайшла ключі"
+          ],
+          "en": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ],
+          "es": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из дома",
+          "uk": "Вийшла з дому",
+          "en": "She left home",
+          "es": "She left home"
+        }
+      },
+      {
+        "id": "b1-06-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "uk": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "en": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?",
+          "es": "Primero Laura tomó el autobús; después escribió un correo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She took the bus",
+          "She wrote an email",
+          "She spoke to the teacher"
+        ],
+        "answer": "She wrote an email",
+        "optionsByLang": {
+          "ru": [
+            "Села на автобус",
+            "Написала письмо",
+            "Поговорила с преподавателем"
+          ],
+          "uk": [
+            "Сіла на автобус",
+            "Написала листа",
+            "Поговорила з викладачем"
+          ],
+          "en": [
+            "She took the bus",
+            "She wrote an email",
+            "She spoke to the teacher"
+          ],
+          "es": [
+            "She took the bus",
+            "She wrote an email",
+            "She spoke to the teacher"
+          ]
+        },
+        "answers": {
+          "ru": "Написала письмо",
+          "uk": "Написала листа",
+          "en": "She wrote an email",
+          "es": "She wrote an email"
+        }
+      },
+      {
+        "id": "b1-06-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "uk": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "en": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?",
+          "es": "Primero Laura compró pan; después abrió la tienda. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She bought bread",
+          "She opened the shop",
+          "She started the course"
+        ],
+        "answer": "She bought bread",
+        "optionsByLang": {
+          "ru": [
+            "Купила хлеб",
+            "Открыла магазин",
+            "Начала курс"
+          ],
+          "uk": [
+            "Купила хліб",
+            "Відкрила магазин",
+            "Почала курс"
+          ],
+          "en": [
+            "She bought bread",
+            "She opened the shop",
+            "She started the course"
+          ],
+          "es": [
+            "She bought bread",
+            "She opened the shop",
+            "She started the course"
+          ]
+        },
+        "answers": {
+          "ru": "Купила хлеб",
+          "uk": "Купила хліб",
+          "en": "She bought bread",
+          "es": "She bought bread"
+        }
+      },
+      {
+        "id": "b1-06-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "uk": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "en": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "es": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She called her sister",
+          "She visited the museum",
+          "She paid the bill"
+        ],
+        "answer": "She visited the museum",
+        "optionsByLang": {
+          "ru": [
+            "Позвонила сестре",
+            "Посетила музей",
+            "Оплатила счёт"
+          ],
+          "uk": [
+            "Зателефонувала сестрі",
+            "Відвідала музей",
+            "Сплатила рахунок"
+          ],
+          "en": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ],
+          "es": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ]
+        },
+        "answers": {
+          "ru": "Посетила музей",
+          "uk": "Відвідала музей",
+          "en": "She visited the museum",
+          "es": "She visited the museum"
+        }
+      },
+      {
+        "id": "b1-06-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "uk": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "en": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?",
+          "es": "Primero Laura terminó el trabajo; después reservó una cita. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She finished work",
+          "She booked an appointment",
+          "She received the parcel"
+        ],
+        "answer": "She finished work",
+        "optionsByLang": {
+          "ru": [
+            "Закончила работу",
+            "Записалась на приём",
+            "Получила посылку"
+          ],
+          "uk": [
+            "Закінчила роботу",
+            "Записалася на прийом",
+            "Отримала посилку"
+          ],
+          "en": [
+            "She finished work",
+            "She booked an appointment",
+            "She received the parcel"
+          ],
+          "es": [
+            "She finished work",
+            "She booked an appointment",
+            "She received the parcel"
+          ]
+        },
+        "answers": {
+          "ru": "Закончила работу",
+          "uk": "Закінчила роботу",
+          "en": "She finished work",
+          "es": "She finished work"
+        }
+      },
+      {
+        "id": "b1-06-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "uk": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "en": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?",
+          "es": "Primero Laura preparó la cena; después perdió las llaves. ¿Qué hizo después?"
+        },
+        "options": [
+          "She prepared dinner",
+          "She lost the keys",
+          "She bought a ticket"
+        ],
+        "answer": "She lost the keys",
+        "optionsByLang": {
+          "ru": [
+            "Приготовила ужин",
+            "Потеряла ключи",
+            "Купила билет"
+          ],
+          "uk": [
+            "Приготувала вечерю",
+            "Загубила ключі",
+            "Купила квиток"
+          ],
+          "en": [
+            "She prepared dinner",
+            "She lost the keys",
+            "She bought a ticket"
+          ],
+          "es": [
+            "She prepared dinner",
+            "She lost the keys",
+            "She bought a ticket"
+          ]
+        },
+        "answers": {
+          "ru": "Потеряла ключи",
+          "uk": "Загубила ключі",
+          "en": "She lost the keys",
+          "es": "She lost the keys"
+        }
+      },
+      {
+        "id": "b1-06-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "uk": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "en": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?",
+          "es": "Primero Laura cerró la ventana; después encontró las llaves. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She closed the window",
+          "She found the keys",
+          "She arrived at the station"
+        ],
+        "answer": "She closed the window",
+        "optionsByLang": {
+          "ru": [
+            "Закрыла окно",
+            "Нашла ключи",
+            "Прибыла на вокзал"
+          ],
+          "uk": [
+            "Зачинила вікно",
+            "Знайшла ключі",
+            "Прибула на вокзал"
+          ],
+          "en": [
+            "She closed the window",
+            "She found the keys",
+            "She arrived at the station"
+          ],
+          "es": [
+            "She closed the window",
+            "She found the keys",
+            "She arrived at the station"
+          ]
+        },
+        "answers": {
+          "ru": "Закрыла окно",
+          "uk": "Зачинила вікно",
+          "en": "She closed the window",
+          "es": "She closed the window"
+        }
+      },
+      {
+        "id": "b1-06-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "uk": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "en": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?",
+          "es": "Primero Laura leyó el mensaje; después habló con el profesor. ¿Qué hizo después?"
+        },
+        "options": [
+          "She read the message",
+          "She spoke to the teacher",
+          "She washed the dishes"
+        ],
+        "answer": "She spoke to the teacher",
+        "optionsByLang": {
+          "ru": [
+            "Прочитала сообщение",
+            "Поговорила с преподавателем",
+            "Помыла посуду"
+          ],
+          "uk": [
+            "Прочитала повідомлення",
+            "Поговорила з викладачем",
+            "Помила посуд"
+          ],
+          "en": [
+            "She read the message",
+            "She spoke to the teacher",
+            "She washed the dishes"
+          ],
+          "es": [
+            "She read the message",
+            "She spoke to the teacher",
+            "She washed the dishes"
+          ]
+        },
+        "answers": {
+          "ru": "Поговорила с преподавателем",
+          "uk": "Поговорила з викладачем",
+          "en": "She spoke to the teacher",
+          "es": "She spoke to the teacher"
+        }
+      },
+      {
+        "id": "b1-06-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura escribió un correo; después empezó el curso. ¿Qué hizo primero?",
+          "uk": "Primero Laura escribió un correo; después empezó el curso. ¿Qué hizo primero?",
+          "en": "Primero Laura escribió un correo; después empezó el curso. ¿Qué hizo primero?",
+          "es": "Primero Laura escribió un correo; después empezó el curso. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She wrote an email",
+          "She started the course",
+          "She watered the plants"
+        ],
+        "answer": "She wrote an email",
+        "optionsByLang": {
+          "ru": [
+            "Написала письмо",
+            "Начала курс",
+            "Полила растения"
+          ],
+          "uk": [
+            "Написала листа",
+            "Почала курс",
+            "Полила рослини"
+          ],
+          "en": [
+            "She wrote an email",
+            "She started the course",
+            "She watered the plants"
+          ],
+          "es": [
+            "She wrote an email",
+            "She started the course",
+            "She watered the plants"
+          ]
+        },
+        "answers": {
+          "ru": "Написала письмо",
+          "uk": "Написала листа",
+          "en": "She wrote an email",
+          "es": "She wrote an email"
+        }
+      },
+      {
+        "id": "b1-06-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura abrió la tienda; después pagó la factura. ¿Qué hizo después?",
+          "uk": "Primero Laura abrió la tienda; después pagó la factura. ¿Qué hizo después?",
+          "en": "Primero Laura abrió la tienda; después pagó la factura. ¿Qué hizo después?",
+          "es": "Primero Laura abrió la tienda; después pagó la factura. ¿Qué hizo después?"
+        },
+        "options": [
+          "She opened the shop",
+          "She paid the bill",
+          "She left the office"
+        ],
+        "answer": "She paid the bill",
+        "optionsByLang": {
+          "ru": [
+            "Открыла магазин",
+            "Оплатила счёт",
+            "Вышла из офиса"
+          ],
+          "uk": [
+            "Відкрила магазин",
+            "Сплатила рахунок",
+            "Вийшла з офісу"
+          ],
+          "en": [
+            "She opened the shop",
+            "She paid the bill",
+            "She left the office"
+          ],
+          "es": [
+            "She opened the shop",
+            "She paid the bill",
+            "She left the office"
+          ]
+        },
+        "answers": {
+          "ru": "Оплатила счёт",
+          "uk": "Сплатила рахунок",
+          "en": "She paid the bill",
+          "es": "She paid the bill"
+        }
+      },
+      {
+        "id": "b1-06-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura visitó el museo; después recibió el paquete. ¿Qué hizo primero?",
+          "uk": "Primero Laura visitó el museo; después recibió el paquete. ¿Qué hizo primero?",
+          "en": "Primero Laura visitó el museo; después recibió el paquete. ¿Qué hizo primero?",
+          "es": "Primero Laura visitó el museo; después recibió el paquete. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She visited the museum",
+          "She received the parcel",
+          "She entered the library"
+        ],
+        "answer": "She visited the museum",
+        "optionsByLang": {
+          "ru": [
+            "Посетила музей",
+            "Получила посылку",
+            "Вошла в библиотеку"
+          ],
+          "uk": [
+            "Відвідала музей",
+            "Отримала посилку",
+            "Увійшла до бібліотеки"
+          ],
+          "en": [
+            "She visited the museum",
+            "She received the parcel",
+            "She entered the library"
+          ],
+          "es": [
+            "She visited the museum",
+            "She received the parcel",
+            "She entered the library"
+          ]
+        },
+        "answers": {
+          "ru": "Посетила музей",
+          "uk": "Відвідала музей",
+          "en": "She visited the museum",
+          "es": "She visited the museum"
+        }
+      },
+      {
+        "id": "b1-06-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura reservó una cita; después compró un billete. ¿Qué hizo después?",
+          "uk": "Primero Laura reservó una cita; después compró un billete. ¿Qué hizo después?",
+          "en": "Primero Laura reservó una cita; después compró un billete. ¿Qué hizo después?",
+          "es": "Primero Laura reservó una cita; después compró un billete. ¿Qué hizo después?"
+        },
+        "options": [
+          "She booked an appointment",
+          "She bought a ticket",
+          "She watched a film"
+        ],
+        "answer": "She bought a ticket",
+        "optionsByLang": {
+          "ru": [
+            "Записалась на приём",
+            "Купила билет",
+            "Посмотрела фильм"
+          ],
+          "uk": [
+            "Записалася на прийом",
+            "Купила квиток",
+            "Переглянула фільм"
+          ],
+          "en": [
+            "She booked an appointment",
+            "She bought a ticket",
+            "She watched a film"
+          ],
+          "es": [
+            "She booked an appointment",
+            "She bought a ticket",
+            "She watched a film"
+          ]
+        },
+        "answers": {
+          "ru": "Купила билет",
+          "uk": "Купила квиток",
+          "en": "She bought a ticket",
+          "es": "She bought a ticket"
+        }
+      },
+      {
+        "id": "b1-06-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura perdió las llaves; después llegó a la estación. ¿Qué hizo primero?",
+          "uk": "Primero Laura perdió las llaves; después llegó a la estación. ¿Qué hizo primero?",
+          "en": "Primero Laura perdió las llaves; después llegó a la estación. ¿Qué hizo primero?",
+          "es": "Primero Laura perdió las llaves; después llegó a la estación. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She lost the keys",
+          "She arrived at the station",
+          "She heard the news"
+        ],
+        "answer": "She lost the keys",
+        "optionsByLang": {
+          "ru": [
+            "Потеряла ключи",
+            "Прибыла на вокзал",
+            "Услышала новость"
+          ],
+          "uk": [
+            "Загубила ключі",
+            "Прибула на вокзал",
+            "Почула новину"
+          ],
+          "en": [
+            "She lost the keys",
+            "She arrived at the station",
+            "She heard the news"
+          ],
+          "es": [
+            "She lost the keys",
+            "She arrived at the station",
+            "She heard the news"
+          ]
+        },
+        "answers": {
+          "ru": "Потеряла ключи",
+          "uk": "Загубила ключі",
+          "en": "She lost the keys",
+          "es": "She lost the keys"
+        }
+      },
+      {
+        "id": "b1-06-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura encontró las llaves; después lavó los platos. ¿Qué hizo después?",
+          "uk": "Primero Laura encontró las llaves; después lavó los platos. ¿Qué hizo después?",
+          "en": "Primero Laura encontró las llaves; después lavó los platos. ¿Qué hizo después?",
+          "es": "Primero Laura encontró las llaves; después lavó los platos. ¿Qué hizo después?"
+        },
+        "options": [
+          "She found the keys",
+          "She washed the dishes",
+          "She ordered coffee"
+        ],
+        "answer": "She washed the dishes",
+        "optionsByLang": {
+          "ru": [
+            "Нашла ключи",
+            "Помыла посуду",
+            "Заказала кофе"
+          ],
+          "uk": [
+            "Знайшла ключі",
+            "Помила посуд",
+            "Замовила каву"
+          ],
+          "en": [
+            "She found the keys",
+            "She washed the dishes",
+            "She ordered coffee"
+          ],
+          "es": [
+            "She found the keys",
+            "She washed the dishes",
+            "She ordered coffee"
+          ]
+        },
+        "answers": {
+          "ru": "Помыла посуду",
+          "uk": "Помила посуд",
+          "en": "She washed the dishes",
+          "es": "She washed the dishes"
+        }
+      },
+      {
+        "id": "b1-06-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura habló con el profesor; después regó las plantas. ¿Qué hizo primero?",
+          "uk": "Primero Laura habló con el profesor; después regó las plantas. ¿Qué hizo primero?",
+          "en": "Primero Laura habló con el profesor; después regó las plantas. ¿Qué hizo primero?",
+          "es": "Primero Laura habló con el profesor; después regó las plantas. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She spoke to the teacher",
+          "She watered the plants",
+          "She picked up her son"
+        ],
+        "answer": "She spoke to the teacher",
+        "optionsByLang": {
+          "ru": [
+            "Поговорила с преподавателем",
+            "Полила растения",
+            "Забрала сына"
+          ],
+          "uk": [
+            "Поговорила з викладачем",
+            "Полила рослини",
+            "Забрала сина"
+          ],
+          "en": [
+            "She spoke to the teacher",
+            "She watered the plants",
+            "She picked up her son"
+          ],
+          "es": [
+            "She spoke to the teacher",
+            "She watered the plants",
+            "She picked up her son"
+          ]
+        },
+        "answers": {
+          "ru": "Поговорила с преподавателем",
+          "uk": "Поговорила з викладачем",
+          "en": "She spoke to the teacher",
+          "es": "She spoke to the teacher"
+        }
+      },
+      {
+        "id": "b1-06-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura empezó el curso; después salió de la oficina. ¿Qué hizo después?",
+          "uk": "Primero Laura empezó el curso; después salió de la oficina. ¿Qué hizo después?",
+          "en": "Primero Laura empezó el curso; después salió de la oficina. ¿Qué hizo después?",
+          "es": "Primero Laura empezó el curso; después salió de la oficina. ¿Qué hizo después?"
+        },
+        "options": [
+          "She started the course",
+          "She left the office",
+          "She wrote to her neighbour"
+        ],
+        "answer": "She left the office",
+        "optionsByLang": {
+          "ru": [
+            "Начала курс",
+            "Вышла из офиса",
+            "Написала соседке"
+          ],
+          "uk": [
+            "Почала курс",
+            "Вийшла з офісу",
+            "Написала сусідці"
+          ],
+          "en": [
+            "She started the course",
+            "She left the office",
+            "She wrote to her neighbour"
+          ],
+          "es": [
+            "She started the course",
+            "She left the office",
+            "She wrote to her neighbour"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из офиса",
+          "uk": "Вийшла з офісу",
+          "en": "She left the office",
+          "es": "She left the office"
+        }
+      },
+      {
+        "id": "b1-06-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura pagó la factura; después entró en la biblioteca. ¿Qué hizo primero?",
+          "uk": "Primero Laura pagó la factura; después entró en la biblioteca. ¿Qué hizo primero?",
+          "en": "Primero Laura pagó la factura; después entró en la biblioteca. ¿Qué hizo primero?",
+          "es": "Primero Laura pagó la factura; después entró en la biblioteca. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She paid the bill",
+          "She entered the library",
+          "She returned the book"
+        ],
+        "answer": "She paid the bill",
+        "optionsByLang": {
+          "ru": [
+            "Оплатила счёт",
+            "Вошла в библиотеку",
+            "Вернула книгу"
+          ],
+          "uk": [
+            "Сплатила рахунок",
+            "Увійшла до бібліотеки",
+            "Повернула книжку"
+          ],
+          "en": [
+            "She paid the bill",
+            "She entered the library",
+            "She returned the book"
+          ],
+          "es": [
+            "She paid the bill",
+            "She entered the library",
+            "She returned the book"
+          ]
+        },
+        "answers": {
+          "ru": "Оплатила счёт",
+          "uk": "Сплатила рахунок",
+          "en": "She paid the bill",
+          "es": "She paid the bill"
+        }
+      },
+      {
+        "id": "b1-06-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura recibió el paquete; después vio una película. ¿Qué hizo después?",
+          "uk": "Primero Laura recibió el paquete; después vio una película. ¿Qué hizo después?",
+          "en": "Primero Laura recibió el paquete; después vio una película. ¿Qué hizo después?",
+          "es": "Primero Laura recibió el paquete; después vio una película. ¿Qué hizo después?"
+        },
+        "options": [
+          "She received the parcel",
+          "She watched a film",
+          "She left home"
+        ],
+        "answer": "She watched a film",
+        "optionsByLang": {
+          "ru": [
+            "Получила посылку",
+            "Посмотрела фильм",
+            "Вышла из дома"
+          ],
+          "uk": [
+            "Отримала посилку",
+            "Переглянула фільм",
+            "Вийшла з дому"
+          ],
+          "en": [
+            "She received the parcel",
+            "She watched a film",
+            "She left home"
+          ],
+          "es": [
+            "She received the parcel",
+            "She watched a film",
+            "She left home"
+          ]
+        },
+        "answers": {
+          "ru": "Посмотрела фильм",
+          "uk": "Переглянула фільм",
+          "en": "She watched a film",
+          "es": "She watched a film"
+        }
+      },
+      {
+        "id": "b1-06-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura compró un billete; después escuchó la noticia. ¿Qué hizo primero?",
+          "uk": "Primero Laura compró un billete; después escuchó la noticia. ¿Qué hizo primero?",
+          "en": "Primero Laura compró un billete; después escuchó la noticia. ¿Qué hizo primero?",
+          "es": "Primero Laura compró un billete; después escuchó la noticia. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She bought a ticket",
+          "She heard the news",
+          "She took the bus"
+        ],
+        "answer": "She bought a ticket",
+        "optionsByLang": {
+          "ru": [
+            "Купила билет",
+            "Услышала новость",
+            "Села на автобус"
+          ],
+          "uk": [
+            "Купила квиток",
+            "Почула новину",
+            "Сіла на автобус"
+          ],
+          "en": [
+            "She bought a ticket",
+            "She heard the news",
+            "She took the bus"
+          ],
+          "es": [
+            "She bought a ticket",
+            "She heard the news",
+            "She took the bus"
+          ]
+        },
+        "answers": {
+          "ru": "Купила билет",
+          "uk": "Купила квиток",
+          "en": "She bought a ticket",
+          "es": "She bought a ticket"
+        }
+      },
+      {
+        "id": "b1-06-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura llegó a la estación; después pidió un café. ¿Qué hizo después?",
+          "uk": "Primero Laura llegó a la estación; después pidió un café. ¿Qué hizo después?",
+          "en": "Primero Laura llegó a la estación; después pidió un café. ¿Qué hizo después?",
+          "es": "Primero Laura llegó a la estación; después pidió un café. ¿Qué hizo después?"
+        },
+        "options": [
+          "She arrived at the station",
+          "She ordered coffee",
+          "She bought bread"
+        ],
+        "answer": "She ordered coffee",
+        "optionsByLang": {
+          "ru": [
+            "Прибыла на вокзал",
+            "Заказала кофе",
+            "Купила хлеб"
+          ],
+          "uk": [
+            "Прибула на вокзал",
+            "Замовила каву",
+            "Купила хліб"
+          ],
+          "en": [
+            "She arrived at the station",
+            "She ordered coffee",
+            "She bought bread"
+          ],
+          "es": [
+            "She arrived at the station",
+            "She ordered coffee",
+            "She bought bread"
+          ]
+        },
+        "answers": {
+          "ru": "Заказала кофе",
+          "uk": "Замовила каву",
+          "en": "She ordered coffee",
+          "es": "She ordered coffee"
+        }
+      },
+      {
+        "id": "b1-06-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura lavó los platos; después recogió a su hijo. ¿Qué hizo primero?",
+          "uk": "Primero Laura lavó los platos; después recogió a su hijo. ¿Qué hizo primero?",
+          "en": "Primero Laura lavó los platos; después recogió a su hijo. ¿Qué hizo primero?",
+          "es": "Primero Laura lavó los platos; después recogió a su hijo. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She washed the dishes",
+          "She picked up her son",
+          "She called her sister"
+        ],
+        "answer": "She washed the dishes",
+        "optionsByLang": {
+          "ru": [
+            "Помыла посуду",
+            "Забрала сына",
+            "Позвонила сестре"
+          ],
+          "uk": [
+            "Помила посуд",
+            "Забрала сина",
+            "Зателефонувала сестрі"
+          ],
+          "en": [
+            "She washed the dishes",
+            "She picked up her son",
+            "She called her sister"
+          ],
+          "es": [
+            "She washed the dishes",
+            "She picked up her son",
+            "She called her sister"
+          ]
+        },
+        "answers": {
+          "ru": "Помыла посуду",
+          "uk": "Помила посуд",
+          "en": "She washed the dishes",
+          "es": "She washed the dishes"
+        }
+      },
+      {
+        "id": "b1-06-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura regó las plantas; después escribió a su vecina. ¿Qué hizo después?",
+          "uk": "Primero Laura regó las plantas; después escribió a su vecina. ¿Qué hizo después?",
+          "en": "Primero Laura regó las plantas; después escribió a su vecina. ¿Qué hizo después?",
+          "es": "Primero Laura regó las plantas; después escribió a su vecina. ¿Qué hizo después?"
+        },
+        "options": [
+          "She watered the plants",
+          "She wrote to her neighbour",
+          "She finished work"
+        ],
+        "answer": "She wrote to her neighbour",
+        "optionsByLang": {
+          "ru": [
+            "Полила растения",
+            "Написала соседке",
+            "Закончила работу"
+          ],
+          "uk": [
+            "Полила рослини",
+            "Написала сусідці",
+            "Закінчила роботу"
+          ],
+          "en": [
+            "She watered the plants",
+            "She wrote to her neighbour",
+            "She finished work"
+          ],
+          "es": [
+            "She watered the plants",
+            "She wrote to her neighbour",
+            "She finished work"
+          ]
+        },
+        "answers": {
+          "ru": "Написала соседке",
+          "uk": "Написала сусідці",
+          "en": "She wrote to her neighbour",
+          "es": "She wrote to her neighbour"
+        }
+      },
+      {
+        "id": "b1-06-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura salió de la oficina; después devolvió el libro. ¿Qué hizo primero?",
+          "uk": "Primero Laura salió de la oficina; después devolvió el libro. ¿Qué hizo primero?",
+          "en": "Primero Laura salió de la oficina; después devolvió el libro. ¿Qué hizo primero?",
+          "es": "Primero Laura salió de la oficina; después devolvió el libro. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She left the office",
+          "She returned the book",
+          "She prepared dinner"
+        ],
+        "answer": "She left the office",
+        "optionsByLang": {
+          "ru": [
+            "Вышла из офиса",
+            "Вернула книгу",
+            "Приготовила ужин"
+          ],
+          "uk": [
+            "Вийшла з офісу",
+            "Повернула книжку",
+            "Приготувала вечерю"
+          ],
+          "en": [
+            "She left the office",
+            "She returned the book",
+            "She prepared dinner"
+          ],
+          "es": [
+            "She left the office",
+            "She returned the book",
+            "She prepared dinner"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из офиса",
+          "uk": "Вийшла з офісу",
+          "en": "She left the office",
+          "es": "She left the office"
+        }
+      },
+      {
+        "id": "b1-06-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura entró en la biblioteca; después salió de casa. ¿Qué hizo después?",
+          "uk": "Primero Laura entró en la biblioteca; después salió de casa. ¿Qué hizo después?",
+          "en": "Primero Laura entró en la biblioteca; después salió de casa. ¿Qué hizo después?",
+          "es": "Primero Laura entró en la biblioteca; después salió de casa. ¿Qué hizo después?"
+        },
+        "options": [
+          "She entered the library",
+          "She left home",
+          "She closed the window"
+        ],
+        "answer": "She left home",
+        "optionsByLang": {
+          "ru": [
+            "Вошла в библиотеку",
+            "Вышла из дома",
+            "Закрыла окно"
+          ],
+          "uk": [
+            "Увійшла до бібліотеки",
+            "Вийшла з дому",
+            "Зачинила вікно"
+          ],
+          "en": [
+            "She entered the library",
+            "She left home",
+            "She closed the window"
+          ],
+          "es": [
+            "She entered the library",
+            "She left home",
+            "She closed the window"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из дома",
+          "uk": "Вийшла з дому",
+          "en": "She left home",
+          "es": "She left home"
+        }
+      },
+      {
+        "id": "b1-06-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura vio una película; después tomó el autobús. ¿Qué hizo primero?",
+          "uk": "Primero Laura vio una película; después tomó el autobús. ¿Qué hizo primero?",
+          "en": "Primero Laura vio una película; después tomó el autobús. ¿Qué hizo primero?",
+          "es": "Primero Laura vio una película; después tomó el autobús. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She watched a film",
+          "She took the bus",
+          "She read the message"
+        ],
+        "answer": "She watched a film",
+        "optionsByLang": {
+          "ru": [
+            "Посмотрела фильм",
+            "Села на автобус",
+            "Прочитала сообщение"
+          ],
+          "uk": [
+            "Переглянула фільм",
+            "Сіла на автобус",
+            "Прочитала повідомлення"
+          ],
+          "en": [
+            "She watched a film",
+            "She took the bus",
+            "She read the message"
+          ],
+          "es": [
+            "She watched a film",
+            "She took the bus",
+            "She read the message"
+          ]
+        },
+        "answers": {
+          "ru": "Посмотрела фильм",
+          "uk": "Переглянула фільм",
+          "en": "She watched a film",
+          "es": "She watched a film"
+        }
+      },
+      {
+        "id": "b1-06-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura escuchó la noticia; después compró pan. ¿Qué hizo después?",
+          "uk": "Primero Laura escuchó la noticia; después compró pan. ¿Qué hizo después?",
+          "en": "Primero Laura escuchó la noticia; después compró pan. ¿Qué hizo después?",
+          "es": "Primero Laura escuchó la noticia; después compró pan. ¿Qué hizo después?"
+        },
+        "options": [
+          "She heard the news",
+          "She bought bread",
+          "She wrote an email"
+        ],
+        "answer": "She bought bread",
+        "optionsByLang": {
+          "ru": [
+            "Услышала новость",
+            "Купила хлеб",
+            "Написала письмо"
+          ],
+          "uk": [
+            "Почула новину",
+            "Купила хліб",
+            "Написала листа"
+          ],
+          "en": [
+            "She heard the news",
+            "She bought bread",
+            "She wrote an email"
+          ],
+          "es": [
+            "She heard the news",
+            "She bought bread",
+            "She wrote an email"
+          ]
+        },
+        "answers": {
+          "ru": "Купила хлеб",
+          "uk": "Купила хліб",
+          "en": "She bought bread",
+          "es": "She bought bread"
+        }
+      },
+      {
+        "id": "b1-06-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura pidió un café; después llamó a su hermana. ¿Qué hizo primero?",
+          "uk": "Primero Laura pidió un café; después llamó a su hermana. ¿Qué hizo primero?",
+          "en": "Primero Laura pidió un café; después llamó a su hermana. ¿Qué hizo primero?",
+          "es": "Primero Laura pidió un café; después llamó a su hermana. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She ordered coffee",
+          "She called her sister",
+          "She opened the shop"
+        ],
+        "answer": "She ordered coffee",
+        "optionsByLang": {
+          "ru": [
+            "Заказала кофе",
+            "Позвонила сестре",
+            "Открыла магазин"
+          ],
+          "uk": [
+            "Замовила каву",
+            "Зателефонувала сестрі",
+            "Відкрила магазин"
+          ],
+          "en": [
+            "She ordered coffee",
+            "She called her sister",
+            "She opened the shop"
+          ],
+          "es": [
+            "She ordered coffee",
+            "She called her sister",
+            "She opened the shop"
+          ]
+        },
+        "answers": {
+          "ru": "Заказала кофе",
+          "uk": "Замовила каву",
+          "en": "She ordered coffee",
+          "es": "She ordered coffee"
+        }
+      },
+      {
+        "id": "b1-06-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura recogió a su hijo; después terminó el trabajo. ¿Qué hizo después?",
+          "uk": "Primero Laura recogió a su hijo; después terminó el trabajo. ¿Qué hizo después?",
+          "en": "Primero Laura recogió a su hijo; después terminó el trabajo. ¿Qué hizo después?",
+          "es": "Primero Laura recogió a su hijo; después terminó el trabajo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She picked up her son",
+          "She finished work",
+          "She visited the museum"
+        ],
+        "answer": "She finished work",
+        "optionsByLang": {
+          "ru": [
+            "Забрала сына",
+            "Закончила работу",
+            "Посетила музей"
+          ],
+          "uk": [
+            "Забрала сина",
+            "Закінчила роботу",
+            "Відвідала музей"
+          ],
+          "en": [
+            "She picked up her son",
+            "She finished work",
+            "She visited the museum"
+          ],
+          "es": [
+            "She picked up her son",
+            "She finished work",
+            "She visited the museum"
+          ]
+        },
+        "answers": {
+          "ru": "Закончила работу",
+          "uk": "Закінчила роботу",
+          "en": "She finished work",
+          "es": "She finished work"
+        }
+      },
+      {
+        "id": "b1-06-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura escribió a su vecina; después preparó la cena. ¿Qué hizo primero?",
+          "uk": "Primero Laura escribió a su vecina; después preparó la cena. ¿Qué hizo primero?",
+          "en": "Primero Laura escribió a su vecina; después preparó la cena. ¿Qué hizo primero?",
+          "es": "Primero Laura escribió a su vecina; después preparó la cena. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She wrote to her neighbour",
+          "She prepared dinner",
+          "She booked an appointment"
+        ],
+        "answer": "She wrote to her neighbour",
+        "optionsByLang": {
+          "ru": [
+            "Написала соседке",
+            "Приготовила ужин",
+            "Записалась на приём"
+          ],
+          "uk": [
+            "Написала сусідці",
+            "Приготувала вечерю",
+            "Записалася на прийом"
+          ],
+          "en": [
+            "She wrote to her neighbour",
+            "She prepared dinner",
+            "She booked an appointment"
+          ],
+          "es": [
+            "She wrote to her neighbour",
+            "She prepared dinner",
+            "She booked an appointment"
+          ]
+        },
+        "answers": {
+          "ru": "Написала соседке",
+          "uk": "Написала сусідці",
+          "en": "She wrote to her neighbour",
+          "es": "She wrote to her neighbour"
+        }
+      },
+      {
+        "id": "b1-06-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura devolvió el libro; después cerró la ventana. ¿Qué hizo después?",
+          "uk": "Primero Laura devolvió el libro; después cerró la ventana. ¿Qué hizo después?",
+          "en": "Primero Laura devolvió el libro; después cerró la ventana. ¿Qué hizo después?",
+          "es": "Primero Laura devolvió el libro; después cerró la ventana. ¿Qué hizo después?"
+        },
+        "options": [
+          "She returned the book",
+          "She closed the window",
+          "She lost the keys"
+        ],
+        "answer": "She closed the window",
+        "optionsByLang": {
+          "ru": [
+            "Вернула книгу",
+            "Закрыла окно",
+            "Потеряла ключи"
+          ],
+          "uk": [
+            "Повернула книжку",
+            "Зачинила вікно",
+            "Загубила ключі"
+          ],
+          "en": [
+            "She returned the book",
+            "She closed the window",
+            "She lost the keys"
+          ],
+          "es": [
+            "She returned the book",
+            "She closed the window",
+            "She lost the keys"
+          ]
+        },
+        "answers": {
+          "ru": "Закрыла окно",
+          "uk": "Зачинила вікно",
+          "en": "She closed the window",
+          "es": "She closed the window"
+        }
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-27-elche.webp",
+      "alt": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      },
+      "caption": {
+        "ru": "ELCHE",
+        "uk": "ELCHE",
+        "en": "ELCHE",
+        "es": "ELCHE"
+      }
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-06-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero lavamos las verduras y ___ las cortamos.",
+          "uk": "Primero lavamos las verduras y ___ las cortamos.",
+          "en": "Primero lavamos las verduras y ___ las cortamos.",
+          "es": "Primero lavamos las verduras y ___ las cortamos."
+        },
+        "answer": "después",
+        "options": [
+          "después",
+          "antes",
+          "ayer"
+        ]
+      },
+      {
+        "id": "b1-06-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al final del taller, los participantes ___ sus dibujos.",
+          "uk": "Al final del taller, los participantes ___ sus dibujos.",
+          "en": "Al final del taller, los participantes ___ sus dibujos.",
+          "es": "Al final del taller, los participantes ___ sus dibujos."
+        },
+        "answer": "mostraron",
+        "options": [
+          "mostraron",
+          "mostrarán mañana",
+          "muestran mañana"
+        ]
+      },
+      {
+        "id": "b1-06-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de salir de excursión, Sara ___ la mochila.",
+          "uk": "Antes de salir de excursión, Sara ___ la mochila.",
+          "en": "Antes de salir de excursión, Sara ___ la mochila.",
+          "es": "Antes de salir de excursión, Sara ___ la mochila."
+        },
+        "answer": "preparó",
+        "options": [
+          "preparó",
+          "preparará mañana",
+          "prepara mañana"
+        ]
+      },
+      {
+        "id": "b1-06-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer encontramos un perro y, ___, llamamos a su familia.",
+          "uk": "Ayer encontramos un perro y, ___, llamamos a su familia.",
+          "en": "Ayer encontramos un perro y, ___, llamamos a su familia.",
+          "es": "Ayer encontramos un perro y, ___, llamamos a su familia."
+        },
+        "answer": "luego",
+        "options": [
+          "luego",
+          "antes",
+          "mañana"
+        ]
+      },
+      {
+        "id": "b1-06-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero llegamos al museo; ___ compramos las entradas.",
+          "uk": "Primero llegamos al museo; ___ compramos las entradas.",
+          "en": "Primero llegamos al museo; ___ compramos las entradas.",
+          "es": "Primero llegamos al museo; ___ compramos las entradas."
+        },
+        "answer": "después",
+        "options": [
+          "después",
+          "antes",
+          "ayer"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-05-q01",
+        "tag": "base",
+        "prompt": {
+          "ru": "Hoy yo ___ español durante una hora. (estudiar)",
+          "uk": "Hoy yo ___ español durante una hora. (estudiar)",
+          "en": "Hoy yo ___ español durante una hora. (estudiar)",
+          "es": "Hoy yo ___ español durante una hora. (estudiar)"
+        },
+        "answer": "he estudiado",
+        "options": [
+          "he estudiado",
+          "estudié ayer",
+          "estudiaré mañana"
+        ]
+      },
+      {
+        "id": "b1-05-q04",
+        "tag": "base",
+        "prompt": {
+          "ru": "Cuando empezó a llover, yo ___ un libro. (leer)",
+          "uk": "Cuando empezó a llover, yo ___ un libro. (leer)",
+          "en": "Cuando empezó a llover, yo ___ un libro. (leer)",
+          "es": "Cuando empezó a llover, yo ___ un libro. (leer)"
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leeré",
+          "leo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la mochila",
+        "translations": {
+          "ru": "рюкзак",
+          "uk": "рюкзак",
+          "en": "backpack",
+          "es": "bolsa que se lleva a la espalda"
+        }
+      },
+      {
+        "word": "la excursión",
+        "translations": {
+          "ru": "экскурсия",
+          "uk": "екскурсія",
+          "en": "outing",
+          "es": "salida para visitar un lugar"
+        }
+      }
+    ]
+  }
+}

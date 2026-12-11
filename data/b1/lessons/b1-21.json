@@ -1,0 +1,842 @@
+{
+  "b1-21": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-22",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Просьбы: местоимения с повелительным наклонением",
+        "goal": "Попросить о действии и правильно поставить местоимение.",
+        "intro": "",
+        "rules": [
+          [
+            "Утвердительная просьба",
+            "Dime la verdad. — Скажи мне правду. В утвердительном повелительном наклонении местоимение пишется после глагола слитно."
+          ],
+          [
+            "Отрицательная просьба",
+            "No me digas la verdad. — Не говори мне правду. В отрицательной просьбе местоимение стоит перед глаголом, после no."
+          ],
+          [
+            "Два местоимения",
+            "Dámelo. — Дай мне это. Сначала me, te или se, затем lo, la, los или las. Le и les перед lo / la / los / las заменяются на se."
+          ],
+          [
+            "Ударение",
+            "Dame → dámelo; explica → explícalo. При добавлении местоимений знак ударения может быть необходим."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Прохання: займенники з наказовим способом",
+        "goal": "Попросити про дію та правильно поставити займенник.",
+        "intro": "",
+        "rules": [
+          [
+            "Стверджувальне прохання",
+            "Dime la verdad. — Скажи мені правду. У стверджувальному наказовому способі займенник пишемо разом після дієслова."
+          ],
+          [
+            "Заперечне прохання",
+            "No me digas la verdad. — Не кажи мені правду. У заперечному проханні займенник стоїть перед дієсловом після no."
+          ],
+          [
+            "Два займенники",
+            "Dámelo. — Дай мені це. Спочатку me, te або se, потім lo, la, los чи las. Le та les перед lo / la / los / las замінюємо на se."
+          ],
+          [
+            "Наголос",
+            "Dame → dámelo; explica → explícalo. При додаванні займенників може знадобитися знак наголосу."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Requests: pronouns with the imperative",
+        "goal": "Make a request and place object pronouns correctly.",
+        "intro": "",
+        "rules": [
+          [
+            "Positive requests",
+            "Dime la verdad. — Tell me the truth. In an affirmative imperative, attach the pronoun to the verb."
+          ],
+          [
+            "Negative requests",
+            "No me digas la verdad. — Do not tell me the truth. In a negative request, put the pronoun before the verb, after no."
+          ],
+          [
+            "Two pronouns",
+            "Dámelo. — Give it to me. Me, te or se comes before lo, la, los or las. Le and les become se before lo / la / los / las."
+          ],
+          [
+            "Stress",
+            "Dame → dámelo; explica → explícalo. An accent mark may be required when attaching pronouns."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Peticiones: pronombres con imperativo",
+        "goal": "Pedir una acción y colocar correctamente los pronombres.",
+        "intro": "",
+        "rules": [
+          [
+            "Peticiones afirmativas",
+            "Dime la verdad. En el imperativo afirmativo, el pronombre se escribe unido al verbo."
+          ],
+          [
+            "Peticiones negativas",
+            "No me digas la verdad. En la petición negativa, el pronombre va antes del verbo y después de no."
+          ],
+          [
+            "Dos pronombres",
+            "Dámelo. Primero van me, te o se; después, lo, la, los o las. Le y les cambian a se delante de lo / la / los / las."
+          ],
+          [
+            "La tilde",
+            "Dame → dámelo; explica → explícalo. Al añadir pronombres puede ser necesaria una tilde."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Утвердительная просьба</b><p>Dime la verdad. — Скажи мне правду. В утвердительном повелительном наклонении местоимение пишется после глагола слитно.</p></div><div class=\"rule\"><b>Отрицательная просьба</b><p>No me digas la verdad. — Не говори мне правду. В отрицательной просьбе местоимение стоит перед глаголом, после no.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Два местоимения</b><p>Dámelo. — Дай мне это. Сначала me, te или se, затем lo, la, los или las. Le и les перед lo / la / los / las заменяются на se.</p></div><div class=\"rule\"><b>Ударение</b><p>Dame → dámelo; explica → explícalo. При добавлении местоимений знак ударения может быть необходим.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>История</b><p>En el hotel, Ana le entrega un mapa a Luis: «Toma el mapa y guárdalo». Más tarde, Luis busca su teléfono. Ana le dice: «No lo olvides en la habitación».<br>В отеле Ана даёт Луису карту: «Возьми карту и сохрани её». Позже Луис ищет телефон. Ана говорит: «Не забудь его в номере».</p></div><div class=\"rule\"><b>Слова</b><p>entregar — вручать<br>guardar — сохранять, убирать<br>olvidar — забывать<br>habitación — номер, комната</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Стверджувальне прохання</b><p>Dime la verdad. — Скажи мені правду. У стверджувальному наказовому способі займенник пишемо разом після дієслова.</p></div><div class=\"rule\"><b>Заперечне прохання</b><p>No me digas la verdad. — Не кажи мені правду. У заперечному проханні займенник стоїть перед дієсловом після no.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Два займенники</b><p>Dámelo. — Дай мені це. Спочатку me, te або se, потім lo, la, los чи las. Le та les перед lo / la / los / las замінюємо на se.</p></div><div class=\"rule\"><b>Наголос</b><p>Dame → dámelo; explica → explícalo. При додаванні займенників може знадобитися знак наголосу.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Історія</b><p>En el hotel, Ana le entrega un mapa a Luis: «Toma el mapa y guárdalo». Más tarde, Luis busca su teléfono. Ana le dice: «No lo olvides en la habitación».<br>У готелі Ана дає Луїсу мапу: «Візьми мапу і збережи її». Пізніше Луїс шукає телефон. Ана каже: «Не забудь його в номері».</p></div><div class=\"rule\"><b>Слова</b><p>entregar — вручати<br>guardar — зберігати, прибирати<br>olvidar — забувати<br>habitación — номер, кімната</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Positive requests</b><p>Dime la verdad. — Tell me the truth. In an affirmative imperative, attach the pronoun to the verb.</p></div><div class=\"rule\"><b>Negative requests</b><p>No me digas la verdad. — Do not tell me the truth. In a negative request, put the pronoun before the verb, after no.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Two pronouns</b><p>Dámelo. — Give it to me. Me, te or se comes before lo, la, los or las. Le and les become se before lo / la / los / las.</p></div><div class=\"rule\"><b>Stress</b><p>Dame → dámelo; explica → explícalo. An accent mark may be required when attaching pronouns.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>A short story</b><p>En el hotel, Ana le entrega un mapa a Luis: «Toma el mapa y guárdalo». Más tarde, Luis busca su teléfono. Ana le dice: «No lo olvides en la habitación».<br>At the hotel Ana gives Luis a map: “Take the map and put it away.” Later Luis looks for his phone. Ana says: “Do not leave it in the room.”</p></div><div class=\"rule\"><b>Words</b><p>entregar — give, hand over<br>guardar — put away, keep<br>olvidar — forget, leave behind<br>habitación — room</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Peticiones afirmativas</b><p>Dime la verdad. En el imperativo afirmativo, el pronombre se escribe unido al verbo.</p></div><div class=\"rule\"><b>Peticiones negativas</b><p>No me digas la verdad. En la petición negativa, el pronombre va antes del verbo y después de no.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Dos pronombres</b><p>Dámelo. Primero van me, te o se; después, lo, la, los o las. Le y les cambian a se delante de lo / la / los / las.</p></div><div class=\"rule\"><b>La tilde</b><p>Dame → dámelo; explica → explícalo. Al añadir pronombres puede ser necesaria una tilde.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>En el hotel, Ana le entrega un mapa a Luis: «Toma el mapa y guárdalo». Más tarde, Luis busca su teléfono. Ana le dice: «No lo olvides en la habitación».<br>Ana entrega un mapa a Luis y después le recuerda que no olvide el teléfono.</p></div><div class=\"rule\"><b>Palabras</b><p>entregar — dar a alguien<br>guardar — poner algo en un lugar seguro<br>olvidar — dejar algo por descuido<br>habitación — cuarto de un hotel</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "Cierra la ventana, por favor. Ciérrala.",
+        "translations": {
+          "ru": "Закрой окно, пожалуйста. Закрой его.",
+          "uk": "Зачини вікно, будь ласка. Зачини його.",
+          "en": "Close the window, please. Close it.",
+          "es": "El pronombre la sustituye a la ventana."
+        }
+      },
+      {
+        "word": "No lo olvides en la habitación.",
+        "translations": {
+          "ru": "Не забудь его в комнате.",
+          "uk": "Не забудь його в кімнаті.",
+          "en": "Do not leave it in the room.",
+          "es": "El pronombre va antes del imperativo negativo."
+        }
+      },
+      {
+        "word": "Dale el mapa a Luis. Dáselo.",
+        "translations": {
+          "ru": "Дай карту Луису. Дай ему её.",
+          "uk": "Дай мапу Луїсу. Дай йому її.",
+          "en": "Give Luis the map. Give it to him.",
+          "es": "Le cambia a se delante de lo, la, los y las."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-21-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Cierra la puerta. → ___, por favor.",
+          "uk": "Tú: Cierra la puerta. → ___, por favor.",
+          "en": "Tú: Cierra la puerta. → ___, por favor.",
+          "es": "Tú: Cierra la puerta. → ___, por favor."
+        },
+        "answer": "Ciérrala",
+        "options": [
+          "Ciérrala",
+          "La cierra",
+          "No la cierres"
+        ]
+      },
+      {
+        "id": "b1-21-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No abras la puerta. → ___, por favor.",
+          "uk": "Tú: No abras la puerta. → ___, por favor.",
+          "en": "Tú: No abras la puerta. → ___, por favor.",
+          "es": "Tú: No abras la puerta. → ___, por favor."
+        },
+        "answer": "No la abras",
+        "options": [
+          "No la abras",
+          "Ábrela",
+          "No ábrela"
+        ]
+      },
+      {
+        "id": "b1-21-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Guarda el mapa. → ___ en la mochila.",
+          "uk": "Tú: Guarda el mapa. → ___ en la mochila.",
+          "en": "Tú: Guarda el mapa. → ___ en la mochila.",
+          "es": "Tú: Guarda el mapa. → ___ en la mochila."
+        },
+        "answer": "Guárdalo",
+        "options": [
+          "Guárdalo",
+          "Lo guarda",
+          "No lo guardes"
+        ]
+      },
+      {
+        "id": "b1-21-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "uk": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "en": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "es": "Tú: No olvides el móvil. → ___ en el hotel."
+        },
+        "answer": "No lo olvides",
+        "options": [
+          "No lo olvides",
+          "Olvídalo",
+          "No olvídalo"
+        ]
+      },
+      {
+        "id": "b1-21-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Dame el libro. → ___ ahora.",
+          "uk": "Tú: Dame el libro. → ___ ahora.",
+          "en": "Tú: Dame el libro. → ___ ahora.",
+          "es": "Tú: Dame el libro. → ___ ahora."
+        },
+        "answer": "Dámelo",
+        "options": [
+          "Dámelo",
+          "Me lo da",
+          "No me lo des"
+        ]
+      },
+      {
+        "id": "b1-21-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No me des el libro. → ___ ahora.",
+          "uk": "Tú: No me des el libro. → ___ ahora.",
+          "en": "Tú: No me des el libro. → ___ ahora.",
+          "es": "Tú: No me des el libro. → ___ ahora."
+        },
+        "answer": "No me lo des",
+        "options": [
+          "No me lo des",
+          "Dámelo",
+          "No dámelo"
+        ]
+      },
+      {
+        "id": "b1-21-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Explica la regla a Ana. → ___ con calma.",
+          "uk": "Tú: Explica la regla a Ana. → ___ con calma.",
+          "en": "Tú: Explica la regla a Ana. → ___ con calma.",
+          "es": "Tú: Explica la regla a Ana. → ___ con calma."
+        },
+        "answer": "Explícasela",
+        "options": [
+          "Explícasela",
+          "Explícale la",
+          "No se la expliques"
+        ]
+      },
+      {
+        "id": "b1-21-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No expliques la regla a Ana. → ___ todavía.",
+          "uk": "Tú: No expliques la regla a Ana. → ___ todavía.",
+          "en": "Tú: No expliques la regla a Ana. → ___ todavía.",
+          "es": "Tú: No expliques la regla a Ana. → ___ todavía."
+        },
+        "answer": "No se la expliques",
+        "options": [
+          "No se la expliques",
+          "Explícasela",
+          "No explícasela"
+        ]
+      },
+      {
+        "id": "b1-21-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Trae las llaves. → ___, por favor.",
+          "uk": "Tú: Trae las llaves. → ___, por favor.",
+          "en": "Tú: Trae las llaves. → ___, por favor.",
+          "es": "Tú: Trae las llaves. → ___, por favor."
+        },
+        "answer": "Tráelas",
+        "options": [
+          "Tráelas",
+          "Las trae",
+          "No las traigas"
+        ]
+      },
+      {
+        "id": "b1-21-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No traigas las llaves. → ___ ahora.",
+          "uk": "Tú: No traigas las llaves. → ___ ahora.",
+          "en": "Tú: No traigas las llaves. → ___ ahora.",
+          "es": "Tú: No traigas las llaves. → ___ ahora."
+        },
+        "answer": "No las traigas",
+        "options": [
+          "No las traigas",
+          "Tráelas",
+          "No tráelas"
+        ]
+      },
+      {
+        "id": "b1-21-q11",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Envíame el correo. → ___ hoy.",
+          "uk": "Tú: Envíame el correo. → ___ hoy.",
+          "en": "Tú: Envíame el correo. → ___ hoy.",
+          "es": "Tú: Envíame el correo. → ___ hoy."
+        },
+        "answer": "Envíamelo",
+        "options": [
+          "Envíamelo",
+          "Me lo envías",
+          "No me lo envíes"
+        ]
+      },
+      {
+        "id": "b1-21-q12",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No me envíes el correo. → ___ todavía.",
+          "uk": "Tú: No me envíes el correo. → ___ todavía.",
+          "en": "Tú: No me envíes el correo. → ___ todavía.",
+          "es": "Tú: No me envíes el correo. → ___ todavía."
+        },
+        "answer": "No me lo envíes",
+        "options": [
+          "No me lo envíes",
+          "Envíamelo",
+          "No envíamelo"
+        ]
+      },
+      {
+        "id": "b1-21-q13",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Usted: Espere aquí. → ___ aquí, por favor.",
+          "uk": "Usted: Espere aquí. → ___ aquí, por favor.",
+          "en": "Usted: Espere aquí. → ___ aquí, por favor.",
+          "es": "Usted: Espere aquí. → ___ aquí, por favor."
+        },
+        "answer": "Espere",
+        "options": [
+          "Espere",
+          "Espera",
+          "No espere"
+        ]
+      },
+      {
+        "id": "b1-21-q14",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Escucha la canción. → ___ otra vez.",
+          "uk": "Tú: Escucha la canción. → ___ otra vez.",
+          "en": "Tú: Escucha la canción. → ___ otra vez.",
+          "es": "Tú: Escucha la canción. → ___ otra vez."
+        },
+        "answer": "Escúchala",
+        "options": [
+          "Escúchala",
+          "No la escuches",
+          "La escuchas"
+        ]
+      },
+      {
+        "id": "b1-21-q15",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No leas el mensaje. → ___ todavía.",
+          "uk": "Tú: No leas el mensaje. → ___ todavía.",
+          "en": "Tú: No leas el mensaje. → ___ todavía.",
+          "es": "Tú: No leas el mensaje. → ___ todavía."
+        },
+        "answer": "No lo leas",
+        "options": [
+          "No lo leas",
+          "Léelo",
+          "No léelo"
+        ]
+      },
+      {
+        "id": "b1-21-q16",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Compra los billetes. → ___ hoy.",
+          "uk": "Tú: Compra los billetes. → ___ hoy.",
+          "en": "Tú: Compra los billetes. → ___ hoy.",
+          "es": "Tú: Compra los billetes. → ___ hoy."
+        },
+        "answer": "Cómpralos",
+        "options": [
+          "Cómpralos",
+          "No los compres",
+          "Los compras"
+        ]
+      },
+      {
+        "id": "b1-21-q17",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Cuenta la noticia a tus amigos. → ___ hoy.",
+          "uk": "Tú: Cuenta la noticia a tus amigos. → ___ hoy.",
+          "en": "Tú: Cuenta la noticia a tus amigos. → ___ hoy.",
+          "es": "Tú: Cuenta la noticia a tus amigos. → ___ hoy."
+        },
+        "answer": "Cuéntasela",
+        "options": [
+          "Cuéntasela",
+          "Cuéntale la",
+          "No se la cuentes"
+        ]
+      },
+      {
+        "id": "b1-21-q18",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No me digas el resultado. → ___ todavía.",
+          "uk": "Tú: No me digas el resultado. → ___ todavía.",
+          "en": "Tú: No me digas el resultado. → ___ todavía.",
+          "es": "Tú: No me digas el resultado. → ___ todavía."
+        },
+        "answer": "No me lo digas",
+        "options": [
+          "No me lo digas",
+          "Dímelo",
+          "No dímelo"
+        ]
+      },
+      {
+        "id": "b1-21-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Открой её. (la puerta; tú)",
+          "uk": "Оберіть переклад: Відчини її. (la puerta; tú)",
+          "en": "Choose the translation: Open it. (la puerta; tú)",
+          "es": "Elige la petición afirmativa con el pronombre de «la puerta» (tú)."
+        },
+        "answer": "Ábrela.",
+        "options": [
+          "Ábrela.",
+          "No la abras.",
+          "La abres."
+        ]
+      },
+      {
+        "id": "b1-21-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Не закрывай его. (el libro; tú)",
+          "uk": "Оберіть переклад: Не закривай його. (el libro; tú)",
+          "en": "Choose the translation: Do not close it. (el libro; tú)",
+          "es": "Elige la petición negativa con el pronombre de «el libro» (tú)."
+        },
+        "answer": "No lo cierres.",
+        "options": [
+          "No lo cierres.",
+          "Ciérralo.",
+          "No ciérralo."
+        ]
+      },
+      {
+        "id": "b1-21-q21",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Дай мне их. (los billetes; tú)",
+          "uk": "Оберіть переклад: Дай мені їх. (los billetes; tú)",
+          "en": "Choose the translation: Give them to me. (los billetes; tú)",
+          "es": "Elige: entregar «los billetes» a mí, petición afirmativa (tú)."
+        },
+        "answer": "Dámelos.",
+        "options": [
+          "Dámelos.",
+          "Dámelas.",
+          "No me los des."
+        ]
+      },
+      {
+        "id": "b1-21-q22",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Не отправляй мне его. (el correo; tú)",
+          "uk": "Оберіть переклад: Не надсилай мені його. (el correo; tú)",
+          "en": "Choose the translation: Do not send it to me. (el correo; tú)",
+          "es": "Elige: petición negativa de enviar «el correo» a mí (tú)."
+        },
+        "answer": "No me lo envíes.",
+        "options": [
+          "No me lo envíes.",
+          "Envíamelo.",
+          "No envíamelo."
+        ]
+      },
+      {
+        "id": "b1-21-q23",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Объясни ей это. (el problema; tú)",
+          "uk": "Оберіть переклад: Поясни їй це. (el problema; tú)",
+          "en": "Choose the translation: Explain it to her. (el problema; tú)",
+          "es": "Elige: explicar «el problema» a ella, petición afirmativa (tú)."
+        },
+        "answer": "Explícaselo.",
+        "options": [
+          "Explícaselo.",
+          "Explícale lo.",
+          "No se lo expliques."
+        ]
+      },
+      {
+        "id": "b1-21-q24",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Не показывай им её. (la foto; tú)",
+          "uk": "Оберіть переклад: Не показуй їм її. (la foto; tú)",
+          "en": "Choose the translation: Do not show it to them. (la foto; tú)",
+          "es": "Elige: petición negativa de mostrar «la foto» a ellos (tú)."
+        },
+        "answer": "No se la muestres.",
+        "options": [
+          "No se la muestres.",
+          "Muéstrasela.",
+          "No les la muestres."
+        ]
+      },
+      {
+        "id": "b1-21-q25",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с No: Не забудь его.",
+          "uk": "Складіть фразу, починаючи з No: Не забудь його.",
+          "en": "Build starting with No: Do not forget it.",
+          "es": "Ordena empezando con No: petición negativa de olvidar el móvil."
+        },
+        "answer": "No lo olvides.",
+        "options": [
+          "No",
+          "lo",
+          "olvides."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-21-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Dame: Дай мне карту.",
+          "uk": "Складіть фразу, починаючи з Dame: Дай мені мапу.",
+          "en": "Build starting with Dame: Give me the map.",
+          "es": "Ordena empezando con Dame: petición afirmativa del mapa."
+        },
+        "answer": "Dame el mapa.",
+        "options": [
+          "Dame",
+          "el",
+          "mapa."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-21-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с No: Не объясняй мне это.",
+          "uk": "Складіть фразу, починаючи з No: Не пояснюй мені це.",
+          "en": "Build starting with No: Do not explain it to me.",
+          "es": "Ordena empezando con No: petición negativa de explicarlo a mí."
+        },
+        "answer": "No me lo expliques.",
+        "options": [
+          "No",
+          "me",
+          "lo",
+          "expliques."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-21-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Guárdalo: Убери его в сумку.",
+          "uk": "Складіть фразу, починаючи з Guárdalo: Поклади його в сумку.",
+          "en": "Build starting with Guárdalo: Put it in the bag.",
+          "es": "Ordena empezando con Guárdalo: en la bolsa."
+        },
+        "answer": "Guárdalo en la bolsa.",
+        "options": [
+          "Guárdalo",
+          "en",
+          "la",
+          "bolsa."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-21-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с No: Не давай ей карту.",
+          "uk": "Складіть фразу, починаючи з No: Не давай їй мапу.",
+          "en": "Build starting with No: Do not give her the map.",
+          "es": "Ordena empezando con No: petición negativa de dar el mapa a ella."
+        },
+        "answer": "No le des el mapa.",
+        "options": [
+          "No",
+          "le",
+          "des",
+          "el",
+          "mapa."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-21-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Tráelos: Принеси их сегодня.",
+          "uk": "Складіть фразу, починаючи з Tráelos: Принеси їх сьогодні.",
+          "en": "Build starting with Tráelos: Bring them today.",
+          "es": "Ordena empezando con Tráelos: petición afirmativa para hoy."
+        },
+        "answer": "Tráelos hoy.",
+        "options": [
+          "Tráelos",
+          "hoy."
+        ],
+        "type": "ordering"
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "En el hotel, Ana le entrega un mapa a Luis: «Toma el mapa y guárdalo». Más tarde, Luis busca su teléfono. Ana le dice: «No lo olvides en la habitación»."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-21-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Dame el mapa, por favor. Sustituye «el mapa».",
+          "uk": "Dame el mapa, por favor. Sustituye «el mapa».",
+          "en": "Dame el mapa, por favor. Sustituye «el mapa».",
+          "es": "Dame el mapa, por favor. Sustituye «el mapa»."
+        },
+        "answer": "Dámelo.",
+        "options": [
+          "Dámelo.",
+          "Me lo da.",
+          "No me lo des."
+        ]
+      },
+      {
+        "id": "b1-21-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Escribe la dirección a Ana. Sustituye «a Ana» y «la dirección».",
+          "uk": "Escribe la dirección a Ana. Sustituye «a Ana» y «la dirección».",
+          "en": "Escribe la dirección a Ana. Sustituye «a Ana» y «la dirección».",
+          "es": "Escribe la dirección a Ana. Sustituye «a Ana» y «la dirección»."
+        },
+        "answer": "Escríbesela.",
+        "options": [
+          "Escríbesela.",
+          "Se la escribes.",
+          "No se la escribas."
+        ]
+      },
+      {
+        "id": "b1-21-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No entregues el paquete a Luis. Sustituye «a Luis» y «el paquete».",
+          "uk": "No entregues el paquete a Luis. Sustituye «a Luis» y «el paquete».",
+          "en": "No entregues el paquete a Luis. Sustituye «a Luis» y «el paquete».",
+          "es": "No entregues el paquete a Luis. Sustituye «a Luis» y «el paquete»."
+        },
+        "answer": "No se lo entregues.",
+        "options": [
+          "No se lo entregues.",
+          "Entrégaselo.",
+          "Se lo entregas."
+        ]
+      },
+      {
+        "id": "b1-21-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Dame las llaves. Sustituye «las llaves».",
+          "uk": "Dame las llaves. Sustituye «las llaves».",
+          "en": "Dame las llaves. Sustituye «las llaves».",
+          "es": "Dame las llaves. Sustituye «las llaves»."
+        },
+        "answer": "Dámelas.",
+        "options": [
+          "Dámelas.",
+          "Me las das.",
+          "No me las des."
+        ]
+      },
+      {
+        "id": "b1-21-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Muestra las fotos a tus amigos. Sustituye «a tus amigos» y «las fotos».",
+          "uk": "Muestra las fotos a tus amigos. Sustituye «a tus amigos» y «las fotos».",
+          "en": "Muestra las fotos a tus amigos. Sustituye «a tus amigos» y «las fotos».",
+          "es": "Muestra las fotos a tus amigos. Sustituye «a tus amigos» y «las fotos»."
+        },
+        "answer": "Muéstraselas.",
+        "options": [
+          "Muéstraselas.",
+          "Se las muestras.",
+          "No se las muestres."
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-20-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Ana escribe la dirección ___ no olvidarla.",
+          "uk": "Ana escribe la dirección ___ no olvidarla.",
+          "en": "Ana escribe la dirección ___ no olvidarla.",
+          "es": "Ana escribe la dirección ___ no olvidarla."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Hablo despacio ___ tú me entiendas.",
+          "uk": "Hablo despacio ___ tú me entiendas.",
+          "en": "Hablo despacio ___ tú me entiendas.",
+          "es": "Hablo despacio ___ tú me entiendas."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el paquete",
+        "translations": {
+          "ru": "посылка",
+          "uk": "посилка",
+          "en": "package",
+          "es": "objeto o conjunto envuelto"
+        }
+      },
+      {
+        "word": "las llaves",
+        "translations": {
+          "ru": "ключи",
+          "uk": "ключі",
+          "en": "keys",
+          "es": "objetos para abrir cerraduras"
+        }
+      }
+    ]
+  }
+}

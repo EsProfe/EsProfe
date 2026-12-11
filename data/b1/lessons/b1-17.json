@@ -1,0 +1,800 @@
+{
+  "b1-17": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-18",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Желания: quiero que + subjuntivo",
+        "goal": "Выражать желание относительно действий другого человека.",
+        "intro": "Subjuntivo — форма глагола, которая, среди прочего, помогает выразить желание о действии другого человека.",
+        "rules": [
+          [
+            "Два человека",
+            "Quiero que vengas. — Я хочу, чтобы ты пришёл / пришла. Желание выражаю я, действие выполняешь ты."
+          ],
+          [
+            "Один человек",
+            "Quiero descansar. — Я хочу отдохнуть. Если действие относится к тому же человеку, обычно используем инфинитив."
+          ],
+          [
+            "Как образовать формы",
+            "Возьмите форму yo настоящего времени, уберите -o и добавьте окончания: -ar → -e, -es, -e, -emos, -éis, -en; -er / -ir → -a, -as, -a, -amos, -áis, -an."
+          ],
+          [
+            "Примеры",
+            "hablo → que hable; vengo → que vengas; como → que coma; vivo → que viva. Некоторым глаголам нужны особые формы: ir → vaya; ser → sea; estar → esté; saber → sepa. В некоторых глаголах меняется написание: llego → llegue (чтобы сохранить звук)."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Бажання: quiero que + subjuntivo",
+        "goal": "Висловлювати бажання щодо дій іншої людини.",
+        "intro": "Subjuntivo — форма дієслова, яка, зокрема, допомагає висловити бажання щодо дії іншої людини.",
+        "rules": [
+          [
+            "Дві людини",
+            "Quiero que vengas. — Я хочу, щоб ти прийшов / прийшла. Бажання висловлюю я, дію виконуєш ти."
+          ],
+          [
+            "Одна людина",
+            "Quiero descansar. — Я хочу відпочити. Якщо дія стосується тієї самої людини, зазвичай вживаємо інфінітив."
+          ],
+          [
+            "Як утворити форми",
+            "Візьміть форму yo теперішнього часу, приберіть -o і додайте закінчення: -ar → -e, -es, -e, -emos, -éis, -en; -er / -ir → -a, -as, -a, -amos, -áis, -an."
+          ],
+          [
+            "Приклади",
+            "hablo → que hable; vengo → que vengas; como → que coma; vivo → que viva. Деякі дієслова мають особливі форми: ir → vaya; ser → sea; estar → esté; saber → sepa. У деяких дієсловах змінюється написання: llego → llegue (щоб зберегти звук)."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Wishes: quiero que + subjunctive",
+        "goal": "Express a wish about another person’s action.",
+        "intro": "The subjunctive is a verb mood used, among other things, to express a wish about another person’s action.",
+        "rules": [
+          [
+            "Two people",
+            "Quiero que vengas. — I want you to come. I express the wish; you perform the action."
+          ],
+          [
+            "One person",
+            "Quiero descansar. — I want to rest. When the same person performs the action, the infinitive is normally used."
+          ],
+          [
+            "How to form it",
+            "Take the present-tense yo form, remove -o and add: -ar → -e, -es, -e, -emos, -éis, -en; -er / -ir → -a, -as, -a, -amos, -áis, -an."
+          ],
+          [
+            "Examples",
+            "hablo → que hable; vengo → que vengas; como → que coma; vivo → que viva. Some verbs have special forms: ir → vaya; ser → sea; estar → esté; saber → sepa. Some verbs change spelling to preserve the sound: llego → llegue."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Deseos: quiero que + subjuntivo",
+        "goal": "Expresar un deseo sobre la acción de otra persona.",
+        "intro": "El subjuntivo es un modo verbal que, entre otros usos, permite expresar un deseo sobre la acción de otra persona.",
+        "rules": [
+          [
+            "Dos personas",
+            "Quiero que vengas: yo expreso el deseo y tú realizas la acción."
+          ],
+          [
+            "Una persona",
+            "Quiero descansar: cuando la misma persona realiza la acción, normalmente usamos infinitivo."
+          ],
+          [
+            "Cómo formar las formas",
+            "Partimos de la forma yo del presente, quitamos -o y añadimos: -ar → -e, -es, -e, -emos, -éis, -en; -er / -ir → -a, -as, -a, -amos, -áis, -an."
+          ],
+          [
+            "Ejemplos",
+            "hablo → que hable; vengo → que vengas; como → que coma; vivo → que viva. Algunos verbos tienen formas especiales: ir → vaya; ser → sea; estar → esté; saber → sepa. Algunos verbos cambian la escritura para conservar el sonido: llego → llegue."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Quiero descansar.",
+        "translations": {
+          "ru": "Я хочу отдохнуть.",
+          "uk": "Я хочу відпочити.",
+          "en": "I want to rest.",
+          "es": "La misma persona descansa."
+        }
+      },
+      {
+        "word": "Quiero que descanses.",
+        "translations": {
+          "ru": "Я хочу, чтобы ты отдохнул(а).",
+          "uk": "Я хочу, щоб ти відпочив / відпочила.",
+          "en": "I want you to rest.",
+          "es": "Otra persona descansa."
+        }
+      },
+      {
+        "word": "Queremos que lleguen a tiempo.",
+        "translations": {
+          "ru": "Мы хотим, чтобы они пришли вовремя.",
+          "uk": "Ми хочемо, щоб вони прийшли вчасно.",
+          "en": "We want them to arrive on time.",
+          "es": "Otras personas llegan."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-17-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ con Ana. (hablar)",
+          "uk": "Quiero que tú ___ con Ana. (hablar)",
+          "en": "Quiero que tú ___ con Ana. (hablar)",
+          "es": "Quiero que tú ___ con Ana. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "hablar"
+        ]
+      },
+      {
+        "id": "b1-17-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Queremos que vosotros ___ más despacio. (hablar)",
+          "uk": "Queremos que vosotros ___ más despacio. (hablar)",
+          "en": "Queremos que vosotros ___ más despacio. (hablar)",
+          "es": "Queremos que vosotros ___ más despacio. (hablar)"
+        },
+        "answer": "habléis",
+        "options": [
+          "habléis",
+          "hablamos",
+          "habláis"
+        ]
+      },
+      {
+        "id": "b1-17-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que ella ___ temprano. (llegar)",
+          "uk": "Quiero que ella ___ temprano. (llegar)",
+          "en": "Quiero que ella ___ temprano. (llegar)",
+          "es": "Quiero que ella ___ temprano. (llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegar"
+        ]
+      },
+      {
+        "id": "b1-17-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que ellos ___ temprano. (llegar)",
+          "uk": "Quiero que ellos ___ temprano. (llegar)",
+          "en": "Quiero que ellos ___ temprano. (llegar)",
+          "es": "Quiero que ellos ___ temprano. (llegar)"
+        },
+        "answer": "lleguen",
+        "options": [
+          "lleguen",
+          "llegan",
+          "llegar"
+        ]
+      },
+      {
+        "id": "b1-17-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana quiere que yo ___ agua. (beber)",
+          "uk": "Ana quiere que yo ___ agua. (beber)",
+          "en": "Ana quiere que yo ___ agua. (beber)",
+          "es": "Ana quiere que yo ___ agua. (beber)"
+        },
+        "answer": "beba",
+        "options": [
+          "beba",
+          "bebo",
+          "beber"
+        ]
+      },
+      {
+        "id": "b1-17-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ verduras. (comer)",
+          "uk": "Quiero que tú ___ verduras. (comer)",
+          "en": "Quiero que tú ___ verduras. (comer)",
+          "es": "Quiero que tú ___ verduras. (comer)"
+        },
+        "answer": "comas",
+        "options": [
+          "comas",
+          "comes",
+          "comer"
+        ]
+      },
+      {
+        "id": "b1-17-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Él quiere que nosotros ___ en Valencia. (vivir)",
+          "uk": "Él quiere que nosotros ___ en Valencia. (vivir)",
+          "en": "Él quiere que nosotros ___ en Valencia. (vivir)",
+          "es": "Él quiere que nosotros ___ en Valencia. (vivir)"
+        },
+        "answer": "vivamos",
+        "options": [
+          "vivamos",
+          "vivimos",
+          "vivir"
+        ]
+      },
+      {
+        "id": "b1-17-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Queremos que ella ___ aquí. (vivir)",
+          "uk": "Queremos que ella ___ aquí. (vivir)",
+          "en": "Queremos que ella ___ aquí. (vivir)",
+          "es": "Queremos que ella ___ aquí. (vivir)"
+        },
+        "answer": "viva",
+        "options": [
+          "viva",
+          "vive",
+          "vivir"
+        ]
+      },
+      {
+        "id": "b1-17-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ a la reunión. (venir)",
+          "uk": "Quiero que tú ___ a la reunión. (venir)",
+          "en": "Quiero que tú ___ a la reunión. (venir)",
+          "es": "Quiero que tú ___ a la reunión. (venir)"
+        },
+        "answer": "vengas",
+        "options": [
+          "vengas",
+          "vienes",
+          "venir"
+        ]
+      },
+      {
+        "id": "b1-17-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Queremos que ellos ___ a casa. (venir)",
+          "uk": "Queremos que ellos ___ a casa. (venir)",
+          "en": "Queremos que ellos ___ a casa. (venir)",
+          "es": "Queremos que ellos ___ a casa. (venir)"
+        },
+        "answer": "vengan",
+        "options": [
+          "vengan",
+          "vienen",
+          "venir"
+        ]
+      },
+      {
+        "id": "b1-17-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ al médico. (ir)",
+          "uk": "Quiero que tú ___ al médico. (ir)",
+          "en": "Quiero que tú ___ al médico. (ir)",
+          "es": "Quiero que tú ___ al médico. (ir)"
+        },
+        "answer": "vayas",
+        "options": [
+          "vayas",
+          "vas",
+          "ir"
+        ]
+      },
+      {
+        "id": "b1-17-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que ella ___ al médico. (ir)",
+          "uk": "Quiero que ella ___ al médico. (ir)",
+          "en": "Quiero que ella ___ al médico. (ir)",
+          "es": "Quiero que ella ___ al médico. (ir)"
+        },
+        "answer": "vaya",
+        "options": [
+          "vaya",
+          "va",
+          "ir"
+        ]
+      },
+      {
+        "id": "b1-17-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ amable. (ser)",
+          "uk": "Quiero que tú ___ amable. (ser)",
+          "en": "Quiero que tú ___ amable. (ser)",
+          "es": "Quiero que tú ___ amable. (ser)"
+        },
+        "answer": "seas",
+        "options": [
+          "seas",
+          "eres",
+          "ser"
+        ]
+      },
+      {
+        "id": "b1-17-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Queremos que ellas ___ puntuales. (ser)",
+          "uk": "Queremos que ellas ___ puntuales. (ser)",
+          "en": "Queremos que ellas ___ puntuales. (ser)",
+          "es": "Queremos que ellas ___ puntuales. (ser)"
+        },
+        "answer": "sean",
+        "options": [
+          "sean",
+          "son",
+          "ser"
+        ]
+      },
+      {
+        "id": "b1-17-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ tranquilo. (estar)",
+          "uk": "Quiero que tú ___ tranquilo. (estar)",
+          "en": "Quiero que tú ___ tranquilo. (estar)",
+          "es": "Quiero que tú ___ tranquilo. (estar)"
+        },
+        "answer": "estés",
+        "options": [
+          "estés",
+          "estás",
+          "estar"
+        ]
+      },
+      {
+        "id": "b1-17-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ella quiere que nosotros ___ preparados. (estar)",
+          "uk": "Ella quiere que nosotros ___ preparados. (estar)",
+          "en": "Ella quiere que nosotros ___ preparados. (estar)",
+          "es": "Ella quiere que nosotros ___ preparados. (estar)"
+        },
+        "answer": "estemos",
+        "options": [
+          "estemos",
+          "estamos",
+          "estar"
+        ]
+      },
+      {
+        "id": "b1-17-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ la noticia. (saber)",
+          "uk": "Quiero que tú ___ la noticia. (saber)",
+          "en": "Quiero que tú ___ la noticia. (saber)",
+          "es": "Quiero que tú ___ la noticia. (saber)"
+        },
+        "answer": "sepas",
+        "options": [
+          "sepas",
+          "sabes",
+          "saber"
+        ]
+      },
+      {
+        "id": "b1-17-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Él quiere que ella ___ el resultado. (saber)",
+          "uk": "Él quiere que ella ___ el resultado. (saber)",
+          "en": "Él quiere que ella ___ el resultado. (saber)",
+          "es": "Él quiere que ella ___ el resultado. (saber)"
+        },
+        "answer": "sepa",
+        "options": [
+          "sepa",
+          "sabe",
+          "saber"
+        ]
+      },
+      {
+        "id": "b1-17-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Yo quiero ___ en casa. El deseo y la acción son míos. (descansar)",
+          "uk": "Yo quiero ___ en casa. El deseo y la acción son míos. (descansar)",
+          "en": "Yo quiero ___ en casa. El deseo y la acción son míos. (descansar)",
+          "es": "Yo quiero ___ en casa. El deseo y la acción son míos. (descansar)"
+        },
+        "answer": "descansar",
+        "options": [
+          "descansar",
+          "descanse",
+          "descansas"
+        ]
+      },
+      {
+        "id": "b1-17-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "María quiere ___ temprano. María también realiza la acción. (salir)",
+          "uk": "María quiere ___ temprano. María también realiza la acción. (salir)",
+          "en": "María quiere ___ temprano. María también realiza la acción. (salir)",
+          "es": "María quiere ___ temprano. María también realiza la acción. (salir)"
+        },
+        "answer": "salir",
+        "options": [
+          "salir",
+          "salga",
+          "sales"
+        ]
+      },
+      {
+        "id": "b1-17-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Nosotros queremos ___ español. Nosotros realizamos la acción. (aprender)",
+          "uk": "Nosotros queremos ___ español. Nosotros realizamos la acción. (aprender)",
+          "en": "Nosotros queremos ___ español. Nosotros realizamos la acción. (aprender)",
+          "es": "Nosotros queremos ___ español. Nosotros realizamos la acción. (aprender)"
+        },
+        "answer": "aprender",
+        "options": [
+          "aprender",
+          "aprendamos",
+          "aprendes"
+        ]
+      },
+      {
+        "id": "b1-17-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Yo quiero que tú ___ temprano. (descansar)",
+          "uk": "Yo quiero que tú ___ temprano. (descansar)",
+          "en": "Yo quiero que tú ___ temprano. (descansar)",
+          "es": "Yo quiero que tú ___ temprano. (descansar)"
+        },
+        "answer": "descanses",
+        "options": [
+          "descanses",
+          "descansas",
+          "descansar"
+        ]
+      },
+      {
+        "id": "b1-17-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana quiere que yo ___ en casa. (descansar)",
+          "uk": "Ana quiere que yo ___ en casa. (descansar)",
+          "en": "Ana quiere que yo ___ en casa. (descansar)",
+          "es": "Ana quiere que yo ___ en casa. (descansar)"
+        },
+        "answer": "descanse",
+        "options": [
+          "descanse",
+          "descanso",
+          "descansar"
+        ]
+      },
+      {
+        "id": "b1-17-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Los padres quieren que los niños ___ tranquilos. (estar)",
+          "uk": "Los padres quieren que los niños ___ tranquilos. (estar)",
+          "en": "Los padres quieren que los niños ___ tranquilos. (estar)",
+          "es": "Los padres quieren que los niños ___ tranquilos. (estar)"
+        },
+        "answer": "estén",
+        "options": [
+          "estén",
+          "están",
+          "estar"
+        ]
+      },
+      {
+        "id": "b1-17-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я хочу отдохнуть. Quiero ___.",
+          "uk": "Я хочу відпочити. Quiero ___.",
+          "en": "I want to rest. Quiero ___.",
+          "es": "El deseo y la acción son míos: quiero ___. (descansar)"
+        },
+        "answer": "descansar",
+        "options": [
+          "descansar",
+          "descanses",
+          "descansa"
+        ]
+      },
+      {
+        "id": "b1-17-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я хочу, чтобы ты отдохнул(а). Quiero que tú ___.",
+          "uk": "Я хочу, щоб ти відпочив / відпочила. Quiero que tú ___.",
+          "en": "I want you to rest. Quiero que tú ___.",
+          "es": "El deseo es mío; tú realizas la acción: quiero que tú ___. (descansar)"
+        },
+        "answer": "descanses",
+        "options": [
+          "descanses",
+          "descansas",
+          "descansar"
+        ]
+      },
+      {
+        "id": "b1-17-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Мы хотим, чтобы они пришли. Queremos que ellos ___.",
+          "uk": "Ми хочемо, щоб вони прийшли. Queremos que ellos ___.",
+          "en": "We want them to come. Queremos que ellos ___.",
+          "es": "El deseo es nuestro; ellos realizan la acción: queremos que ellos ___. (venir)"
+        },
+        "answer": "vengan",
+        "options": [
+          "vengan",
+          "vienen",
+          "venir"
+        ]
+      },
+      {
+        "id": "b1-17-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Соберите: Она хочет, чтобы я пришёл / пришла.",
+          "uk": "Складіть: Вона хоче, щоб я прийшов / прийшла.",
+          "en": "Build: She wants me to come.",
+          "es": "Ordena las palabras: ella expresa su deseo sobre mi llegada."
+        },
+        "answer": "Ella quiere que yo venga.",
+        "options": [
+          "Ella",
+          "quiere",
+          "que",
+          "yo",
+          "venga."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-17-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Соберите: Я хочу, чтобы ты был(а) здесь.",
+          "uk": "Складіть: Я хочу, щоб ти був / була тут.",
+          "en": "Build: I want you to be here.",
+          "es": "Ordena las palabras: expreso mi deseo sobre tu presencia aquí."
+        },
+        "answer": "Quiero que tú estés aquí.",
+        "options": [
+          "Quiero",
+          "que",
+          "tú",
+          "estés",
+          "aquí."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-17-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Соберите: Мы хотим пойти.",
+          "uk": "Складіть: Ми хочемо піти.",
+          "en": "Build: We want to go.",
+          "es": "Ordena: nuestro deseo y la acción pertenecen a nosotros."
+        },
+        "answer": "Nosotros queremos ir.",
+        "options": [
+          "Nosotros",
+          "queremos",
+          "ir."
+        ],
+        "type": "ordering"
+      }
+    ],
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Два человека</b><p>Subjuntivo — форма глагола, которая, среди прочего, помогает выразить желание о действии другого человека.</p><p>Quiero que vengas. — Я хочу, чтобы ты пришёл / пришла. Желание выражаю я, действие выполняешь ты.</p><p><a href=\"?level=A2&amp;lesson=a2-21\">Первое знакомство с Subjuntivo — урок A2-21</a></p></div><div class=\"rule\"><b>Один человек</b><p>Quiero descansar. — Я хочу отдохнуть. Если действие относится к тому же человеку, обычно используем инфинитив.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Как образовать формы</b><p>У многих глаголов берём форму первого лица единственного числа (yo) в presente de indicativo, убираем -o и добавляем окончания Subjuntivo. Изменения основы часто сохраняются; есть исключения и формы с разными основами по лицам.</p><table style=\"width:100%;border-collapse:collapse;font-size:.95em\"><thead><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>tú</td><td>habl<strong class=\"b1-subjunctive-ending\">es</strong></td><td>com<strong class=\"b1-subjunctive-ending\">as</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">as</strong></td></tr><tr><td>él / ella / usted</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>nosotros / nosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">emos</strong></td><td>com<strong class=\"b1-subjunctive-ending\">amos</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">amos</strong></td></tr><tr><td>vosotros / vosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">éis</strong></td><td>com<strong class=\"b1-subjunctive-ending\">áis</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">áis</strong></td></tr><tr><td>ellos / ellas / ustedes</td><td>habl<strong class=\"b1-subjunctive-ending\">en</strong></td><td>com<strong class=\"b1-subjunctive-ending\">an</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">an</strong></td></tr></tbody></table></div><div class=\"rule\"><b>Примеры форм</b><p>Например:<br>tengo → que tenga<br>introduzco → que introduzca<br>hablo → que hable<br>vengo → que vengas<br>como → que coma<br>vivo → que viva</p><b>Особые формы</b><p>ir → vaya<br>ser → sea<br>estar → esté<br>saber → sepa</p><p>Изменение написания для сохранения звука: llego → llegue.</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Дві людини</b><p>Subjuntivo — форма дієслова, яка, зокрема, допомагає висловити бажання щодо дії іншої людини.</p><p>Quiero que vengas. — Я хочу, щоб ти прийшов / прийшла. Бажання висловлюю я, дію виконуєш ти.</p><p><a href=\"?level=A2&amp;lesson=a2-21\">Перше знайомство із Subjuntivo — урок A2-21</a></p></div><div class=\"rule\"><b>Одна людина</b><p>Quiero descansar. — Я хочу відпочити. Якщо дія стосується тієї самої людини, зазвичай вживаємо інфінітив.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Як утворити форми</b><p>У багатьох дієсловах беремо форму першої особи однини (yo) в presente de indicativo, прибираємо -o та додаємо закінчення Subjuntivo. Зміни основи часто зберігаються; є винятки й форми з різними основами за особами.</p><table style=\"width:100%;border-collapse:collapse;font-size:.95em\"><thead><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>tú</td><td>habl<strong class=\"b1-subjunctive-ending\">es</strong></td><td>com<strong class=\"b1-subjunctive-ending\">as</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">as</strong></td></tr><tr><td>él / ella / usted</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>nosotros / nosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">emos</strong></td><td>com<strong class=\"b1-subjunctive-ending\">amos</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">amos</strong></td></tr><tr><td>vosotros / vosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">éis</strong></td><td>com<strong class=\"b1-subjunctive-ending\">áis</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">áis</strong></td></tr><tr><td>ellos / ellas / ustedes</td><td>habl<strong class=\"b1-subjunctive-ending\">en</strong></td><td>com<strong class=\"b1-subjunctive-ending\">an</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">an</strong></td></tr></tbody></table></div><div class=\"rule\"><b>Приклади форм</b><p>Наприклад:<br>tengo → que tenga<br>introduzco → que introduzca<br>hablo → que hable<br>vengo → que vengas<br>como → que coma<br>vivo → que viva</p><b>Особливі форми</b><p>ir → vaya<br>ser → sea<br>estar → esté<br>saber → sepa</p><p>Зміна написання для збереження звука: llego → llegue.</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Two people</b><p>The subjunctive is a verb mood used, among other things, to express a wish about another person’s action.</p><p>Quiero que vengas. — I want you to come. I express the wish; you perform the action.</p><p><a href=\"?level=A2&amp;lesson=a2-21\">First introduction to the subjunctive — A2 lesson 21</a></p></div><div class=\"rule\"><b>One person</b><p>Quiero descansar. — I want to rest. When the same person performs the action, the infinitive is normally used.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>How to form the subjunctive</b><p>For many verbs, take the first-person singular (yo) of the presente de indicativo, remove -o and add the subjunctive endings. Stem changes often remain; exceptions and person-dependent stems exist.</p><table style=\"width:100%;border-collapse:collapse;font-size:.95em\"><thead><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>tú</td><td>habl<strong class=\"b1-subjunctive-ending\">es</strong></td><td>com<strong class=\"b1-subjunctive-ending\">as</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">as</strong></td></tr><tr><td>él / ella / usted</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>nosotros / nosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">emos</strong></td><td>com<strong class=\"b1-subjunctive-ending\">amos</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">amos</strong></td></tr><tr><td>vosotros / vosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">éis</strong></td><td>com<strong class=\"b1-subjunctive-ending\">áis</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">áis</strong></td></tr><tr><td>ellos / ellas / ustedes</td><td>habl<strong class=\"b1-subjunctive-ending\">en</strong></td><td>com<strong class=\"b1-subjunctive-ending\">an</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">an</strong></td></tr></tbody></table></div><div class=\"rule\"><b>Examples</b><p>For example:<br>tengo → que tenga<br>introduzco → que introduzca<br>hablo → que hable<br>vengo → que vengas<br>como → que coma<br>vivo → que viva</p><b>Special forms</b><p>ir → vaya<br>ser → sea<br>estar → esté<br>saber → sepa</p><p>Spelling change to preserve the sound: llego → llegue.</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Dos personas</b><p>El subjuntivo es un modo verbal que, entre otros usos, permite expresar un deseo sobre la acción de otra persona.</p><p>Quiero que vengas: yo expreso el deseo y tú realizas la acción.</p><p><a href=\"?level=A2&amp;lesson=a2-21\">Primera introducción al subjuntivo — lección A2-21</a></p></div><div class=\"rule\"><b>Una persona</b><p>Quiero descansar: cuando la misma persona realiza la acción, normalmente usamos infinitivo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Cómo formar el subjuntivo</b><p>En muchos verbos tomamos la primera persona singular (yo) del presente de indicativo, quitamos -o y añadimos las terminaciones del subjuntivo. Los cambios de raíz suelen mantenerse; existen excepciones y raíces distintas según la persona.</p><table style=\"width:100%;border-collapse:collapse;font-size:.95em\"><thead><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr></thead><tbody><tr><td>yo</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>tú</td><td>habl<strong class=\"b1-subjunctive-ending\">es</strong></td><td>com<strong class=\"b1-subjunctive-ending\">as</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">as</strong></td></tr><tr><td>él / ella / usted</td><td>habl<strong class=\"b1-subjunctive-ending\">e</strong></td><td>com<strong class=\"b1-subjunctive-ending\">a</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">a</strong></td></tr><tr><td>nosotros / nosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">emos</strong></td><td>com<strong class=\"b1-subjunctive-ending\">amos</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">amos</strong></td></tr><tr><td>vosotros / vosotras</td><td>habl<strong class=\"b1-subjunctive-ending\">éis</strong></td><td>com<strong class=\"b1-subjunctive-ending\">áis</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">áis</strong></td></tr><tr><td>ellos / ellas / ustedes</td><td>habl<strong class=\"b1-subjunctive-ending\">en</strong></td><td>com<strong class=\"b1-subjunctive-ending\">an</strong></td><td>viv<strong class=\"b1-subjunctive-ending\">an</strong></td></tr></tbody></table></div><div class=\"rule\"><b>Ejemplos</b><p>Por ejemplo:<br>tengo → que tenga<br>introduzco → que introduzca<br>hablo → que hable<br>vengo → que vengas<br>como → que coma<br>vivo → que viva</p><b>Formas especiales</b><p>ir → vaya<br>ser → sea<br>estar → esté<br>saber → sepa</p><p>Cambio ortográfico para conservar el sonido: llego → llegue.</p></div></div></div>"
+      ]
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-17-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que tú ___ la ventana. (abrir)",
+          "uk": "Quiero que tú ___ la ventana. (abrir)",
+          "en": "Quiero que tú ___ la ventana. (abrir)",
+          "es": "Quiero que tú ___ la ventana. (abrir)"
+        },
+        "answer": "abras",
+        "options": [
+          "abras",
+          "abres",
+          "abriste"
+        ]
+      },
+      {
+        "id": "b1-17-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Deseamos que ellos ___ seguros. (estar)",
+          "uk": "Deseamos que ellos ___ seguros. (estar)",
+          "en": "Deseamos que ellos ___ seguros. (estar)",
+          "es": "Deseamos que ellos ___ seguros. (estar)"
+        },
+        "answer": "estén",
+        "options": [
+          "estén",
+          "están",
+          "estuvieron"
+        ]
+      },
+      {
+        "id": "b1-17-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana quiere que nosotros ___ el informe. (leer)",
+          "uk": "Ana quiere que nosotros ___ el informe. (leer)",
+          "en": "Ana quiere que nosotros ___ el informe. (leer)",
+          "es": "Ana quiere que nosotros ___ el informe. (leer)"
+        },
+        "answer": "leamos",
+        "options": [
+          "leamos",
+          "leemos",
+          "leímos"
+        ]
+      },
+      {
+        "id": "b1-17-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Espero que usted ___ tiempo. (tener)",
+          "uk": "Espero que usted ___ tiempo. (tener)",
+          "en": "Espero que usted ___ tiempo. (tener)",
+          "es": "Espero que usted ___ tiempo. (tener)"
+        },
+        "answer": "tenga",
+        "options": [
+          "tenga",
+          "tiene",
+          "tuvo"
+        ]
+      },
+      {
+        "id": "b1-17-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Queremos que la biblioteca ___ los domingos. (abrir)",
+          "uk": "Queremos que la biblioteca ___ los domingos. (abrir)",
+          "en": "Queremos que la biblioteca ___ los domingos. (abrir)",
+          "es": "Queremos que la biblioteca ___ los domingos. (abrir)"
+        },
+        "answer": "abra",
+        "options": [
+          "abra",
+          "abre",
+          "abrió"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-16-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?"
+        },
+        "answer": "Con una amiga",
+        "options": [
+          "Con una amiga",
+          "Con su profesora",
+          "Con su vecina"
+        ]
+      },
+      {
+        "id": "b1-16-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?"
+        },
+        "answer": "Un café",
+        "options": [
+          "Un café",
+          "Un té",
+          "Un zumo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la ventana",
+        "translations": {
+          "ru": "окно",
+          "uk": "вікно",
+          "en": "window",
+          "es": "abertura para ver y dejar pasar la luz"
+        }
+      },
+      {
+        "word": "el informe",
+        "translations": {
+          "ru": "отчёт",
+          "uk": "звіт",
+          "en": "report",
+          "es": "documento que presenta información"
+        }
+      }
+    ]
+  }
+}

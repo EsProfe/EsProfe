@@ -1,0 +1,849 @@
+{
+  "b1-22": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-23",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Реальные условия: si + presente",
+        "goal": "Говорить о реальном или возможном условии и его результате.",
+        "intro": "",
+        "rules": [
+          [
+            "Условие и результат",
+            "Si tengo tiempo, te llamo. — Если у меня есть время, я тебе звоню. В условии после si используем настоящее время."
+          ],
+          [
+            "Будущее",
+            "Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente, в результате возможно будущее."
+          ],
+          [
+            "Совет или просьба",
+            "Si puedes, llámame. — Если можешь, позвони мне. В результате также возможно повелительное наклонение."
+          ],
+          [
+            "Порядок частей",
+            "Te llamaré si tengo tiempo. — Я позвоню тебе, если у меня будет время. Если условие впереди, после него ставится запятая."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Реальні умови: si + presente",
+        "goal": "Говорити про реальну або можливу умову та її результат.",
+        "intro": "",
+        "rules": [
+          [
+            "Умова і результат",
+            "Si tengo tiempo, te llamo. — Якщо я маю час, я тобі телефоную. Після si в умові вживаємо теперішній час."
+          ],
+          [
+            "Майбутнє",
+            "Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente; у результаті можливий майбутній час."
+          ],
+          [
+            "Порада або прохання",
+            "Si puedes, llámame. — Якщо можеш, зателефонуй мені. У результаті можливий також наказовий спосіб."
+          ],
+          [
+            "Порядок частин",
+            "Te llamaré si tengo tiempo. — Я зателефоную тобі, якщо матиму час. Якщо умова стоїть першою, після неї ставимо кому."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Real conditions: si + present",
+        "goal": "Talk about a real or possible condition and its result.",
+        "intro": "",
+        "rules": [
+          [
+            "Condition and result",
+            "Si tengo tiempo, te llamo. — If I have time, I call you. Use the present tense after si in the condition."
+          ],
+          [
+            "Future result",
+            "Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present after si; the result can be in the future."
+          ],
+          [
+            "Advice or request",
+            "Si puedes, llámame. — If you can, call me. The result can also be an imperative."
+          ],
+          [
+            "Clause order",
+            "Te llamaré si tengo tiempo. — I will call you if I have time. Use a comma when the condition comes first."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Condiciones reales: si + presente",
+        "goal": "Hablar de una condición real o posible y de su resultado.",
+        "intro": "",
+        "rules": [
+          [
+            "Condición y resultado",
+            "Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente."
+          ],
+          [
+            "Resultado futuro",
+            "Si mañana llueve, iremos en autobús. Después de si usamos el presente; el resultado puede ir en futuro."
+          ],
+          [
+            "Consejo o petición",
+            "Si puedes, llámame. El resultado también puede expresarse con un imperativo."
+          ],
+          [
+            "Orden de las partes",
+            "Te llamaré si tengo tiempo. Cuando la condición va primero, se separa con una coma."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, te llamo. — Если у меня есть время, я тебе звоню. В условии после si используем настоящее время.</p></div><div class=\"rule\"><b>Будущее</b><p>Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente, в результате возможно будущее.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Совет или просьба</b><p>Si puedes, llámame. — Если можешь, позвони мне. В результате также возможно повелительное наклонение.</p></div><div class=\"rule\"><b>Порядок частей</b><p>Te llamaré si tengo tiempo. — Я позвоню тебе, если у меня будет время. Если условие впереди, после него ставится запятая.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Завтра Марта приедет к Пабло. Если будет хорошая погода, они погуляют по центру. Если пойдёт дождь, они посетят музей.</p></div><div class=\"rule\"><b>Слова</b><p>hacer buen tiempo — стоять хорошей погоде<br>pasear — гулять<br>visitar — посещать<br>el centro — центр города</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, te llamo. — Якщо я маю час, я тобі телефоную. Після si в умові вживаємо теперішній час.</p></div><div class=\"rule\"><b>Майбутнє</b><p>Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente; у результаті можливий майбутній час.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Порада або прохання</b><p>Si puedes, llámame. — Якщо можеш, зателефонуй мені. У результаті можливий також наказовий спосіб.</p></div><div class=\"rule\"><b>Порядок частин</b><p>Te llamaré si tengo tiempo. — Я зателефоную тобі, якщо матиму час. Якщо умова стоїть першою, після неї ставимо кому.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Завтра Марта приїде до Пабло. Якщо буде гарна погода, вони прогуляються центром. Якщо піде дощ, вони відвідають музей.</p></div><div class=\"rule\"><b>Слова</b><p>hacer buen tiempo — бути гарній погоді<br>pasear — гуляти<br>visitar — відвідувати<br>el centro — центр міста</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, te llamo. — If I have time, I call you. Use the present tense after si in the condition.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present after si; the result can be in the future.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Advice or request</b><p>Si puedes, llámame. — If you can, call me. The result can also be an imperative.</p></div><div class=\"rule\"><b>Clause order</b><p>Te llamaré si tengo tiempo. — I will call you if I have time. Use a comma when the condition comes first.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>A short story</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Tomorrow Marta is visiting Pablo. If the weather is good, they will walk around the centre. If it rains, they will visit the museum.</p></div><div class=\"rule\"><b>Words</b><p>hacer buen tiempo — for the weather to be good<br>pasear — walk<br>visitar — visit<br>el centro — town centre</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana llueve, iremos en autobús. Después de si usamos el presente; el resultado puede ir en futuro.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Consejo o petición</b><p>Si puedes, llámame. El resultado también puede expresarse con un imperativo.</p></div><div class=\"rule\"><b>Orden de las partes</b><p>Te llamaré si tengo tiempo. Cuando la condición va primero, se separa con una coma.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>El plan depende del tiempo.</p></div><div class=\"rule\"><b>Palabras</b><p>hacer buen tiempo — tener un tiempo agradable<br>pasear — caminar por placer<br>visitar — ir a ver un lugar o a una persona<br>el centro — zona central de la ciudad</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "Si mañana llueve, iremos en autobús.",
+        "translations": {
+          "ru": "Если завтра пойдёт дождь, мы поедем на автобусе.",
+          "uk": "Якщо завтра піде дощ, ми поїдемо автобусом.",
+          "en": "If it rains tomorrow, we will go by bus.",
+          "es": "El resultado depende de una condición futura posible."
+        }
+      },
+      {
+        "word": "Te llamaré si tengo tiempo.",
+        "translations": {
+          "ru": "Я позвоню тебе, если у меня будет время.",
+          "uk": "Я зателефоную тобі, якщо матиму час.",
+          "en": "I will call you if I have time.",
+          "es": "La condición aparece después del resultado."
+        }
+      },
+      {
+        "word": "Si puedes, ayúdame.",
+        "translations": {
+          "ru": "Если можешь, помоги мне.",
+          "uk": "Якщо можеш, допоможи мені.",
+          "en": "If you can, help me.",
+          "es": "La condición va seguida de una petición."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-22-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si mañana ___, iremos en autobús. (llover)",
+          "uk": "Si mañana ___, iremos en autobús. (llover)",
+          "en": "Si mañana ___, iremos en autobús. (llover)",
+          "es": "Si mañana ___, iremos en autobús. (llover)"
+        },
+        "answer": "llueve",
+        "options": [
+          "llueve",
+          "lloverá",
+          "llovió"
+        ]
+      },
+      {
+        "id": "b1-22-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si yo ___ tiempo, te llamaré. (tener)",
+          "uk": "Si yo ___ tiempo, te llamaré. (tener)",
+          "en": "Si yo ___ tiempo, te llamaré. (tener)",
+          "es": "Si yo ___ tiempo, te llamaré. (tener)"
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tendré",
+          "tuviera"
+        ]
+      },
+      {
+        "id": "b1-22-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si tú ___ temprano, desayunaremos juntos. (llegar)",
+          "uk": "Si tú ___ temprano, desayunaremos juntos. (llegar)",
+          "en": "Si tú ___ temprano, desayunaremos juntos. (llegar)",
+          "es": "Si tú ___ temprano, desayunaremos juntos. (llegar)"
+        },
+        "answer": "llegas",
+        "options": [
+          "llegas",
+          "llegarás",
+          "llegaste"
+        ]
+      },
+      {
+        "id": "b1-22-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "uk": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "en": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "es": "Compraremos fruta si la tienda ___ abierta. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "estará",
+          "estuvo"
+        ]
+      },
+      {
+        "id": "b1-22-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si nosotros ___ el tren, llegaremos a las seis. (tomar)",
+          "uk": "Si nosotros ___ el tren, llegaremos a las seis. (tomar)",
+          "en": "Si nosotros ___ el tren, llegaremos a las seis. (tomar)",
+          "es": "Si nosotros ___ el tren, llegaremos a las seis. (tomar)"
+        },
+        "answer": "tomamos",
+        "options": [
+          "tomamos",
+          "tomaremos",
+          "tomábamos"
+        ]
+      },
+      {
+        "id": "b1-22-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si vosotros ___ el mapa, encontraréis la calle. (mirar)",
+          "uk": "Si vosotros ___ el mapa, encontraréis la calle. (mirar)",
+          "en": "Si vosotros ___ el mapa, encontraréis la calle. (mirar)",
+          "es": "Si vosotros ___ el mapa, encontraréis la calle. (mirar)"
+        },
+        "answer": "miráis",
+        "options": [
+          "miráis",
+          "miraréis",
+          "mirasteis"
+        ]
+      },
+      {
+        "id": "b1-22-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si ellas ___ ayuda, les responderé. (necesitar)",
+          "uk": "Si ellas ___ ayuda, les responderé. (necesitar)",
+          "en": "Si ellas ___ ayuda, les responderé. (necesitar)",
+          "es": "Si ellas ___ ayuda, les responderé. (necesitar)"
+        },
+        "answer": "necesitan",
+        "options": [
+          "necesitan",
+          "necesitarán",
+          "necesitaban"
+        ]
+      },
+      {
+        "id": "b1-22-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si no ___ el correo, comprueba la carpeta de spam. (tú: recibir)",
+          "uk": "Si no ___ el correo, comprueba la carpeta de spam. (tú: recibir)",
+          "en": "Si no ___ el correo, comprueba la carpeta de spam. (tú: recibir)",
+          "es": "Si no ___ el correo, comprueba la carpeta de spam. (tú: recibir)"
+        },
+        "answer": "recibes",
+        "options": [
+          "recibes",
+          "recibirás",
+          "recibiste"
+        ]
+      },
+      {
+        "id": "b1-22-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Te escribiré si yo ___ noticias. (tener)",
+          "uk": "Te escribiré si yo ___ noticias. (tener)",
+          "en": "Te escribiré si yo ___ noticias. (tener)",
+          "es": "Te escribiré si yo ___ noticias. (tener)"
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tendré",
+          "tenía"
+        ]
+      },
+      {
+        "id": "b1-22-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si usted ___ alguna pregunta, pregúnteme. (tener)",
+          "uk": "Si usted ___ alguna pregunta, pregúnteme. (tener)",
+          "en": "Si usted ___ alguna pregunta, pregúnteme. (tener)",
+          "es": "Si usted ___ alguna pregunta, pregúnteme. (tener)"
+        },
+        "answer": "tiene",
+        "options": [
+          "tiene",
+          "tendrá",
+          "tuvo"
+        ]
+      },
+      {
+        "id": "b1-22-q11",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si mañana ___ buen tiempo, iremos al parque. (hacer)",
+          "uk": "Si mañana ___ buen tiempo, iremos al parque. (hacer)",
+          "en": "Si mañana ___ buen tiempo, iremos al parque. (hacer)",
+          "es": "Si mañana ___ buen tiempo, iremos al parque. (hacer)"
+        },
+        "answer": "hace",
+        "options": [
+          "hace",
+          "hará",
+          "hizo"
+        ]
+      },
+      {
+        "id": "b1-22-q12",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si el museo ___ cerrado, buscaremos otro plan. (estar)",
+          "uk": "Si el museo ___ cerrado, buscaremos otro plan. (estar)",
+          "en": "Si el museo ___ cerrado, buscaremos otro plan. (estar)",
+          "es": "Si el museo ___ cerrado, buscaremos otro plan. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "estará",
+          "estuvo"
+        ]
+      },
+      {
+        "id": "b1-22-q13",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si tú no ___ la dirección, te la envío. (saber)",
+          "uk": "Si tú no ___ la dirección, te la envío. (saber)",
+          "en": "Si tú no ___ la dirección, te la envío. (saber)",
+          "es": "Si tú no ___ la dirección, te la envío. (saber)"
+        },
+        "answer": "sabes",
+        "options": [
+          "sabes",
+          "sabrás",
+          "sabías"
+        ]
+      },
+      {
+        "id": "b1-22-q14",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si mi hermana ___ esta tarde, cenaremos juntas. (venir)",
+          "uk": "Si mi hermana ___ esta tarde, cenaremos juntas. (venir)",
+          "en": "Si mi hermana ___ esta tarde, cenaremos juntas. (venir)",
+          "es": "Si mi hermana ___ esta tarde, cenaremos juntas. (venir)"
+        },
+        "answer": "viene",
+        "options": [
+          "viene",
+          "vendrá",
+          "vino"
+        ]
+      },
+      {
+        "id": "b1-22-q15",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si nosotros ___ las llaves, abriremos la puerta. (encontrar)",
+          "uk": "Si nosotros ___ las llaves, abriremos la puerta. (encontrar)",
+          "en": "Si nosotros ___ las llaves, abriremos la puerta. (encontrar)",
+          "es": "Si nosotros ___ las llaves, abriremos la puerta. (encontrar)"
+        },
+        "answer": "encontramos",
+        "options": [
+          "encontramos",
+          "encontraremos",
+          "encontrábamos"
+        ]
+      },
+      {
+        "id": "b1-22-q16",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si tú ___ hambre, prepara un bocadillo. (tener)",
+          "uk": "Si tú ___ hambre, prepara un bocadillo. (tener)",
+          "en": "Si tú ___ hambre, prepara un bocadillo. (tener)",
+          "es": "Si tú ___ hambre, prepara un bocadillo. (tener)"
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tendrás",
+          "tenías"
+        ]
+      },
+      {
+        "id": "b1-22-q17",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si ellos ___ el horario, llegarán a tiempo. (consultar)",
+          "uk": "Si ellos ___ el horario, llegarán a tiempo. (consultar)",
+          "en": "Si ellos ___ el horario, llegarán a tiempo. (consultar)",
+          "es": "Si ellos ___ el horario, llegarán a tiempo. (consultar)"
+        },
+        "answer": "consultan",
+        "options": [
+          "consultan",
+          "consultarán",
+          "consultaron"
+        ]
+      },
+      {
+        "id": "b1-22-q18",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Lleva paraguas si ___ a llover. (empezar)",
+          "uk": "Lleva paraguas si ___ a llover. (empezar)",
+          "en": "Lleva paraguas si ___ a llover. (empezar)",
+          "es": "Lleva paraguas si ___ a llover. (empezar)"
+        },
+        "answer": "empieza",
+        "options": [
+          "empieza",
+          "empezará",
+          "empezó"
+        ]
+      },
+      {
+        "id": "b1-22-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Если завтра будет дождь, мы останемся дома.",
+          "uk": "Оберіть переклад: Якщо завтра буде дощ, ми залишимося вдома.",
+          "en": "Choose: If it rains tomorrow, we will stay home.",
+          "es": "Elige: quedarse en casa en caso de lluvia mañana."
+        },
+        "answer": "Si mañana llueve, nos quedaremos en casa.",
+        "options": [
+          "Si mañana llueve, nos quedaremos en casa.",
+          "Si mañana lloverá, nos quedaremos en casa.",
+          "Si mañana llueve, no nos quedaremos en casa."
+        ]
+      },
+      {
+        "id": "b1-22-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Я позвоню тебе, если у меня будет время.",
+          "uk": "Оберіть переклад: Я зателефоную тобі, якщо матиму час.",
+          "en": "Choose: I will call you if I have time.",
+          "es": "Elige: llamar en caso de tener tiempo."
+        },
+        "answer": "Te llamaré si tengo tiempo.",
+        "options": [
+          "Te llamaré si tengo tiempo.",
+          "Te llamaré si tendré tiempo.",
+          "No te llamaré si tengo tiempo."
+        ]
+      },
+      {
+        "id": "b1-22-q21",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Если можешь, помоги мне.",
+          "uk": "Оберіть переклад: Якщо можеш, допоможи мені.",
+          "en": "Choose: If you can, help me.",
+          "es": "Elige: pedir ayuda si la otra persona puede."
+        },
+        "answer": "Si puedes, ayúdame.",
+        "options": [
+          "Si puedes, ayúdame.",
+          "Si podrás, ayúdame.",
+          "Si puedes, no me ayudes."
+        ]
+      },
+      {
+        "id": "b1-22-q22",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Если магазин открыт, я куплю хлеб.",
+          "uk": "Оберіть переклад: Якщо магазин відчинений, я куплю хліб.",
+          "en": "Choose: If the shop is open, I will buy bread.",
+          "es": "Elige: comprar pan si la tienda está abierta."
+        },
+        "answer": "Si la tienda está abierta, compraré pan.",
+        "options": [
+          "Si la tienda está abierta, compraré pan.",
+          "Si la tienda estará abierta, compraré pan.",
+          "Si la tienda está cerrada, compraré pan."
+        ]
+      },
+      {
+        "id": "b1-22-q23",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Мы пойдём пешком, если погода будет хорошая.",
+          "uk": "Оберіть переклад: Ми підемо пішки, якщо погода буде гарна.",
+          "en": "Choose: We will walk if the weather is good.",
+          "es": "Elige: ir andando con buen tiempo."
+        },
+        "answer": "Iremos andando si hace buen tiempo.",
+        "options": [
+          "Iremos andando si hace buen tiempo.",
+          "Iremos andando si hará buen tiempo.",
+          "No iremos andando si hace buen tiempo."
+        ]
+      },
+      {
+        "id": "b1-22-q24",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Если ты найдёшь ключи, открой дверь.",
+          "uk": "Оберіть переклад: Якщо знайдеш ключі, відчини двері.",
+          "en": "Choose: If you find the keys, open the door.",
+          "es": "Elige: pedir que abran la puerta si encuentran las llaves (tú)."
+        },
+        "answer": "Si encuentras las llaves, abre la puerta.",
+        "options": [
+          "Si encuentras las llaves, abre la puerta.",
+          "Si encontrarás las llaves, abre la puerta.",
+          "Si encuentras las llaves, no abras la puerta."
+        ]
+      },
+      {
+        "id": "b1-22-q25",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Si: Если можешь, позвони мне.",
+          "uk": "Складіть, починаючи з Si: Якщо можеш, зателефонуй мені.",
+          "en": "Build starting with Si: If you can, call me.",
+          "es": "Ordena empezando con Si: condición y petición de llamar."
+        },
+        "answer": "Si puedes, llámame.",
+        "options": [
+          "Si",
+          "puedes,",
+          "llámame."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-22-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Te: Я напишу тебе, если узнаю.",
+          "uk": "Складіть, починаючи з Te: Я напишу тобі, якщо дізнаюся.",
+          "en": "Build starting with Te: I will write to you if I find out.",
+          "es": "Ordena empezando con Te: escribir en caso de enterarse."
+        },
+        "answer": "Te escribiré si me entero.",
+        "options": [
+          "Te",
+          "escribiré",
+          "si",
+          "me",
+          "entero."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-22-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Si: Если идёт дождь, я беру зонт.",
+          "uk": "Складіть, починаючи з Si: Якщо йде дощ, я беру парасолю.",
+          "en": "Build starting with Si: If it rains, I take an umbrella.",
+          "es": "Ordena empezando con Si: coger paraguas en caso de lluvia."
+        },
+        "answer": "Si llueve, llevo paraguas.",
+        "options": [
+          "Si",
+          "llueve,",
+          "llevo",
+          "paraguas."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-22-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Vamos: Мы идём пешком, если есть время.",
+          "uk": "Складіть, починаючи з Vamos: Ми йдемо пішки, якщо є час.",
+          "en": "Build starting with Vamos: We walk if we have time.",
+          "es": "Ordena empezando con Vamos: ir andando si hay tiempo."
+        },
+        "answer": "Vamos andando si tenemos tiempo.",
+        "options": [
+          "Vamos",
+          "andando",
+          "si",
+          "tenemos",
+          "tiempo."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-22-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Si: Если найдёшь карту, принеси её.",
+          "uk": "Складіть, починаючи з Si: Якщо знайдеш мапу, принеси її.",
+          "en": "Build starting with Si: If you find the map, bring it.",
+          "es": "Ordena empezando con Si: condición de encontrar el mapa y petición de traerlo."
+        },
+        "answer": "Si encuentras el mapa, tráelo.",
+        "options": [
+          "Si",
+          "encuentras",
+          "el",
+          "mapa,",
+          "tráelo."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-22-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Visitaremos: Мы посетим музей, если он открыт.",
+          "uk": "Складіть, починаючи з Visitaremos: Ми відвідаємо музей, якщо він відкритий.",
+          "en": "Build starting with Visitaremos: We will visit the museum if it is open.",
+          "es": "Ordena empezando con Visitaremos: visita si está abierto."
+        },
+        "answer": "Visitaremos el museo si está abierto.",
+        "options": [
+          "Visitaremos",
+          "el",
+          "museo",
+          "si",
+          "está",
+          "abierto."
+        ],
+        "type": "ordering"
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-22-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si mañana ___, llevaremos paraguas. (llover)",
+          "uk": "Si mañana ___, llevaremos paraguas. (llover)",
+          "en": "Si mañana ___, llevaremos paraguas. (llover)",
+          "es": "Si mañana ___, llevaremos paraguas. (llover)"
+        },
+        "answer": "llueve",
+        "options": [
+          "llueve",
+          "llovió ayer",
+          "lloverá ayer"
+        ]
+      },
+      {
+        "id": "b1-22-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si tienes tiempo, ___ al taller.",
+          "uk": "Si tienes tiempo, ___ al taller.",
+          "en": "Si tienes tiempo, ___ al taller.",
+          "es": "Si tienes tiempo, ___ al taller."
+        },
+        "answer": "ven",
+        "options": [
+          "ven",
+          "viniste ayer",
+          "venías de niño"
+        ]
+      },
+      {
+        "id": "b1-22-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si el museo está abierto, lo ___.",
+          "uk": "Si el museo está abierto, lo ___.",
+          "en": "Si el museo está abierto, lo ___.",
+          "es": "Si el museo está abierto, lo ___."
+        },
+        "answer": "visitaremos",
+        "options": [
+          "visitaremos",
+          "visitamos ayer",
+          "visitábamos de niños"
+        ]
+      },
+      {
+        "id": "b1-22-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si ___ las verduras, prepararemos la cena. (yo, comprar)",
+          "uk": "Si ___ las verduras, prepararemos la cena. (yo, comprar)",
+          "en": "Si ___ las verduras, prepararemos la cena. (yo, comprar)",
+          "es": "Si ___ las verduras, prepararemos la cena. (yo, comprar)"
+        },
+        "answer": "compro",
+        "options": [
+          "compro",
+          "compré ayer",
+          "compraba de niño"
+        ]
+      },
+      {
+        "id": "b1-22-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si reducimos los residuos, ___ menos basura.",
+          "uk": "Si reducimos los residuos, ___ menos basura.",
+          "en": "Si reducimos los residuos, ___ menos basura.",
+          "es": "Si reducimos los residuos, ___ menos basura."
+        },
+        "answer": "produciremos",
+        "options": [
+          "produciremos",
+          "produjimos ayer",
+          "producíamos ayer"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-21-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: Cierra la puerta. → ___, por favor.",
+          "uk": "Tú: Cierra la puerta. → ___, por favor.",
+          "en": "Tú: Cierra la puerta. → ___, por favor.",
+          "es": "Tú: Cierra la puerta. → ___, por favor."
+        },
+        "answer": "Ciérrala",
+        "options": [
+          "Ciérrala",
+          "La cierra",
+          "No la cierres"
+        ]
+      },
+      {
+        "id": "b1-21-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "uk": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "en": "Tú: No olvides el móvil. → ___ en el hotel.",
+          "es": "Tú: No olvides el móvil. → ___ en el hotel."
+        },
+        "answer": "No lo olvides",
+        "options": [
+          "No lo olvides",
+          "Olvídalo",
+          "No olvídalo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "los residuos",
+        "translations": {
+          "ru": "отходы",
+          "uk": "відходи",
+          "en": "waste",
+          "es": "materiales desechados"
+        }
+      },
+      {
+        "word": "la basura",
+        "translations": {
+          "ru": "мусор",
+          "uk": "сміття",
+          "en": "rubbish",
+          "es": "cosas que se tiran"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "b1-11": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Начало и продолжение действия",
+        "goal": "Сказать, что действие начинается или продолжается.",
+        "intro": "Сравните начало действия и его продолжение.",
+        "rules": [
+          [
+            "Начинать: empezar a",
+            "Empiezo a estudiar. — Я начинаю учиться. После empezar a используем инфинитив."
+          ],
+          [
+            "Продолжать: seguir",
+            "Sigo estudiando. — Я продолжаю учиться. Для продолжения действия используем seguir + герундий. Также возможно seguir sin + инфинитив: sigo sin trabajar — я по-прежнему не работаю."
+          ],
+          [
+            "Формы глаголов",
+            "Empezar: empiezo, empiezas, empieza, empezamos, empezáis, empiezan. Seguir: sigo, sigues, sigue, seguimos, seguís, siguen."
+          ],
+          [
+            "Герундий",
+            "estudiar → estudiando — учась\nvender → vendiendo — продавая\nleer → leyendo — читая"
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Початок і продовження дії",
+        "goal": "Сказати, що дія починається або триває.",
+        "intro": "Порівняйте початок дії та її продовження.",
+        "rules": [
+          [
+            "Починати: empezar a",
+            "Empiezo a estudiar. — Я починаю вчитися. Після empezar a вживаємо інфінітив."
+          ],
+          [
+            "Продовжувати: seguir",
+            "Sigo estudiando. — Я продовжую вчитися. Для тривання дії вживаємо seguir + герундій. Також можливе seguir sin + інфінітив: sigo sin trabajar — я досі не працюю."
+          ],
+          [
+            "Форми дієслів",
+            "Empezar: empiezo, empiezas, empieza, empezamos, empezáis, empiezan. Seguir: sigo, sigues, sigue, seguimos, seguís, siguen."
+          ],
+          [
+            "Герундій",
+            "estudiar → estudiando — навчаючись\nvender → vendiendo — продаючи\nleer → leyendo — читаючи"
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Starting and continuing an action",
+        "goal": "Say that an action starts or continues.",
+        "intro": "Compare the start of an action with its continuation.",
+        "rules": [
+          [
+            "Starting: empezar a",
+            "Empiezo a estudiar. — I am starting to study. Empezar a takes an infinitive."
+          ],
+          [
+            "Continuing: seguir",
+            "Sigo estudiando. — I keep studying. Use seguir + gerund for a continuing action. Another pattern is seguir sin + infinitive: sigo sin trabajar — I am still not working."
+          ],
+          [
+            "Verb forms",
+            "Empezar: empiezo, empiezas, empieza, empezamos, empezáis, empiezan. Seguir: sigo, sigues, sigue, seguimos, seguís, siguen."
+          ],
+          [
+            "Gerund",
+            "estudiar → estudiando — studying\nvender → vendiendo — selling\nleer → leyendo — reading"
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Empezar y continuar una acción",
+        "goal": "Decir que una acción empieza o continúa.",
+        "intro": "Compara el comienzo de una acción con su continuación.",
+        "rules": [
+          [
+            "Comenzar: empezar a",
+            "Empiezo a estudiar. Después de empezar a usamos el infinitivo."
+          ],
+          [
+            "Continuar: seguir",
+            "Sigo estudiando expresa la continuación de una acción: seguir + gerundio. También existe seguir sin + infinitivo: sigo sin trabajar."
+          ],
+          [
+            "Formas verbales",
+            "Empezar: empiezo, empiezas, empieza, empezamos, empezáis, empiezan. Seguir: sigo, sigues, sigue, seguimos, seguís, siguen."
+          ],
+          [
+            "Gerundio",
+            "estudiar → estudiando\nvender → vendiendo\nleer → leyendo"
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Empiezo a estudiar.",
+        "translations": {
+          "ru": "Я начинаю учиться.",
+          "uk": "Я починаю навчатися.",
+          "en": "I am starting to study.",
+          "es": "Comienzo de una acción."
+        }
+      },
+      {
+        "word": "Sigo estudiando.",
+        "translations": {
+          "ru": "Я продолжаю учиться.",
+          "uk": "Я продовжую навчатися.",
+          "en": "I keep studying.",
+          "es": "Continuación de una acción."
+        }
+      },
+      {
+        "word": "Ella empieza a leer.",
+        "translations": {
+          "ru": "Она начинает читать.",
+          "uk": "Вона починає читати.",
+          "en": "She starts reading.",
+          "es": "Una acción que comienza."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-11-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает читать.",
+          "uk": "Оберіть іспанську фразу: Вона починає читати.",
+          "en": "Choose the Spanish sentence: She starts reading.",
+          "es": "Elige la frase: Ella comienza la acción de leer."
+        },
+        "answer": "Ella empieza a leer.",
+        "options": [
+          "Ella empieza a leer.",
+          "Ella sigue leyendo.",
+          "Ella deja de leer."
+        ]
+      },
+      {
+        "id": "b1-11-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает читать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує читати.",
+          "en": "Choose the Spanish sentence: She keeps reading.",
+          "es": "Elige la frase: Ella continúa con la acción de leer."
+        },
+        "answer": "Ella sigue leyendo.",
+        "options": [
+          "Ella empieza a leer.",
+          "Ella sigue leyendo.",
+          "Ella deja de leer."
+        ]
+      },
+      {
+        "id": "b1-11-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает учиться.",
+          "uk": "Оберіть іспанську фразу: Вона починає навчатися.",
+          "en": "Choose the Spanish sentence: She starts studying.",
+          "es": "Elige la frase: Ella comienza la acción de estudiar."
+        },
+        "answer": "Ella empieza a estudiar.",
+        "options": [
+          "Ella empieza a estudiar.",
+          "Ella sigue estudiando.",
+          "Ella deja de estudiar."
+        ]
+      },
+      {
+        "id": "b1-11-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает учиться.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує навчатися.",
+          "en": "Choose the Spanish sentence: She keeps studying.",
+          "es": "Elige la frase: Ella continúa con la acción de estudiar."
+        },
+        "answer": "Ella sigue estudiando.",
+        "options": [
+          "Ella empieza a estudiar.",
+          "Ella sigue estudiando.",
+          "Ella deja de estudiar."
+        ]
+      },
+      {
+        "id": "b1-11-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает готовить.",
+          "uk": "Оберіть іспанську фразу: Вона починає готувати.",
+          "en": "Choose the Spanish sentence: She starts cooking.",
+          "es": "Elige la frase: Ella comienza la acción de cocinar."
+        },
+        "answer": "Ella empieza a cocinar.",
+        "options": [
+          "Ella empieza a cocinar.",
+          "Ella sigue cocinando.",
+          "Ella deja de cocinar."
+        ]
+      },
+      {
+        "id": "b1-11-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает готовить.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує готувати.",
+          "en": "Choose the Spanish sentence: She keeps cooking.",
+          "es": "Elige la frase: Ella continúa con la acción de cocinar."
+        },
+        "answer": "Ella sigue cocinando.",
+        "options": [
+          "Ella empieza a cocinar.",
+          "Ella sigue cocinando.",
+          "Ella deja de cocinar."
+        ]
+      },
+      {
+        "id": "b1-11-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает работать.",
+          "uk": "Оберіть іспанську фразу: Вона починає працювати.",
+          "en": "Choose the Spanish sentence: She starts working.",
+          "es": "Elige la frase: Ella comienza la acción de trabajar."
+        },
+        "answer": "Ella empieza a trabajar.",
+        "options": [
+          "Ella empieza a trabajar.",
+          "Ella sigue trabajando.",
+          "Ella deja de trabajar."
+        ]
+      },
+      {
+        "id": "b1-11-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает работать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує працювати.",
+          "en": "Choose the Spanish sentence: She keeps working.",
+          "es": "Elige la frase: Ella continúa con la acción de trabajar."
+        },
+        "answer": "Ella sigue trabajando.",
+        "options": [
+          "Ella empieza a trabajar.",
+          "Ella sigue trabajando.",
+          "Ella deja de trabajar."
+        ]
+      },
+      {
+        "id": "b1-11-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает идти.",
+          "uk": "Оберіть іспанську фразу: Вона починає іти.",
+          "en": "Choose the Spanish sentence: She starts walking.",
+          "es": "Elige la frase: Ella comienza la acción de caminar."
+        },
+        "answer": "Ella empieza a caminar.",
+        "options": [
+          "Ella empieza a caminar.",
+          "Ella sigue caminando.",
+          "Ella deja de caminar."
+        ]
+      },
+      {
+        "id": "b1-11-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает идти.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує іти.",
+          "en": "Choose the Spanish sentence: She keeps walking.",
+          "es": "Elige la frase: Ella continúa con la acción de caminar."
+        },
+        "answer": "Ella sigue caminando.",
+        "options": [
+          "Ella empieza a caminar.",
+          "Ella sigue caminando.",
+          "Ella deja de caminar."
+        ]
+      },
+      {
+        "id": "b1-11-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает писать.",
+          "uk": "Оберіть іспанську фразу: Вона починає писати.",
+          "en": "Choose the Spanish sentence: She starts writing.",
+          "es": "Elige la frase: Ella comienza la acción de escribir."
+        },
+        "answer": "Ella empieza a escribir.",
+        "options": [
+          "Ella empieza a escribir.",
+          "Ella sigue escribiendo.",
+          "Ella deja de escribir."
+        ]
+      },
+      {
+        "id": "b1-11-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает писать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує писати.",
+          "en": "Choose the Spanish sentence: She keeps writing.",
+          "es": "Elige la frase: Ella continúa con la acción de escribir."
+        },
+        "answer": "Ella sigue escribiendo.",
+        "options": [
+          "Ella empieza a escribir.",
+          "Ella sigue escribiendo.",
+          "Ella deja de escribir."
+        ]
+      },
+      {
+        "id": "b1-11-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает ждать.",
+          "uk": "Оберіть іспанську фразу: Вона починає чекати.",
+          "en": "Choose the Spanish sentence: She starts waiting.",
+          "es": "Elige la frase: Ella comienza la acción de esperar."
+        },
+        "answer": "Ella empieza a esperar.",
+        "options": [
+          "Ella empieza a esperar.",
+          "Ella sigue esperando.",
+          "Ella deja de esperar."
+        ]
+      },
+      {
+        "id": "b1-11-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает ждать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує чекати.",
+          "en": "Choose the Spanish sentence: She keeps waiting.",
+          "es": "Elige la frase: Ella continúa con la acción de esperar."
+        },
+        "answer": "Ella sigue esperando.",
+        "options": [
+          "Ella empieza a esperar.",
+          "Ella sigue esperando.",
+          "Ella deja de esperar."
+        ]
+      },
+      {
+        "id": "b1-11-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает говорить.",
+          "uk": "Оберіть іспанську фразу: Вона починає говорити.",
+          "en": "Choose the Spanish sentence: She starts talking.",
+          "es": "Elige la frase: Ella comienza la acción de hablar."
+        },
+        "answer": "Ella empieza a hablar.",
+        "options": [
+          "Ella empieza a hablar.",
+          "Ella sigue hablando.",
+          "Ella deja de hablar."
+        ]
+      },
+      {
+        "id": "b1-11-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает говорить.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує говорити.",
+          "en": "Choose the Spanish sentence: She keeps talking.",
+          "es": "Elige la frase: Ella continúa con la acción de hablar."
+        },
+        "answer": "Ella sigue hablando.",
+        "options": [
+          "Ella empieza a hablar.",
+          "Ella sigue hablando.",
+          "Ella deja de hablar."
+        ]
+      },
+      {
+        "id": "b1-11-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает искать.",
+          "uk": "Оберіть іспанську фразу: Вона починає шукати.",
+          "en": "Choose the Spanish sentence: She starts searching.",
+          "es": "Elige la frase: Ella comienza la acción de buscar."
+        },
+        "answer": "Ella empieza a buscar.",
+        "options": [
+          "Ella empieza a buscar.",
+          "Ella sigue buscando.",
+          "Ella deja de buscar."
+        ]
+      },
+      {
+        "id": "b1-11-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает искать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує шукати.",
+          "en": "Choose the Spanish sentence: She keeps searching.",
+          "es": "Elige la frase: Ella continúa con la acción de buscar."
+        },
+        "answer": "Ella sigue buscando.",
+        "options": [
+          "Ella empieza a buscar.",
+          "Ella sigue buscando.",
+          "Ella deja de buscar."
+        ]
+      },
+      {
+        "id": "b1-11-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает убирать.",
+          "uk": "Оберіть іспанську фразу: Вона починає прибирати.",
+          "en": "Choose the Spanish sentence: She starts cleaning.",
+          "es": "Elige la frase: Ella comienza la acción de limpiar."
+        },
+        "answer": "Ella empieza a limpiar.",
+        "options": [
+          "Ella empieza a limpiar.",
+          "Ella sigue limpiando.",
+          "Ella deja de limpiar."
+        ]
+      },
+      {
+        "id": "b1-11-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает убирать.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує прибирати.",
+          "en": "Choose the Spanish sentence: She keeps cleaning.",
+          "es": "Elige la frase: Ella continúa con la acción de limpiar."
+        },
+        "answer": "Ella sigue limpiando.",
+        "options": [
+          "Ella empieza a limpiar.",
+          "Ella sigue limpiando.",
+          "Ella deja de limpiar."
+        ]
+      },
+      {
+        "id": "b1-11-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает готовить ужин.",
+          "uk": "Оберіть іспанську фразу: Вона починає готувати вечерю.",
+          "en": "Choose the Spanish sentence: She starts preparing dinner.",
+          "es": "Elige la frase: Ella comienza la acción de preparar la cena."
+        },
+        "answer": "Ella empieza a preparar la cena.",
+        "options": [
+          "Ella empieza a preparar la cena.",
+          "Ella sigue preparando la cena.",
+          "Ella deja de preparar la cena."
+        ]
+      },
+      {
+        "id": "b1-11-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает готовить ужин.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує готувати вечерю.",
+          "en": "Choose the Spanish sentence: She keeps preparing dinner.",
+          "es": "Elige la frase: Ella continúa con la acción de preparar la cena."
+        },
+        "answer": "Ella sigue preparando la cena.",
+        "options": [
+          "Ella empieza a preparar la cena.",
+          "Ella sigue preparando la cena.",
+          "Ella deja de preparar la cena."
+        ]
+      },
+      {
+        "id": "b1-11-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает слушать музыку.",
+          "uk": "Оберіть іспанську фразу: Вона починає слухати музику.",
+          "en": "Choose the Spanish sentence: She starts listening to music.",
+          "es": "Elige la frase: Ella comienza la acción de escuchar música."
+        },
+        "answer": "Ella empieza a escuchar música.",
+        "options": [
+          "Ella empieza a escuchar música.",
+          "Ella sigue escuchando música.",
+          "Ella deja de escuchar música."
+        ]
+      },
+      {
+        "id": "b1-11-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает слушать музыку.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує слухати музику.",
+          "en": "Choose the Spanish sentence: She keeps listening to music.",
+          "es": "Elige la frase: Ella continúa con la acción de escuchar música."
+        },
+        "answer": "Ella sigue escuchando música.",
+        "options": [
+          "Ella empieza a escuchar música.",
+          "Ella sigue escuchando música.",
+          "Ella deja de escuchar música."
+        ]
+      },
+      {
+        "id": "b1-11-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает практиковать испанский.",
+          "uk": "Оберіть іспанську фразу: Вона починає практикувати іспанську.",
+          "en": "Choose the Spanish sentence: She starts practising Spanish.",
+          "es": "Elige la frase: Ella comienza la acción de practicar español."
+        },
+        "answer": "Ella empieza a practicar español.",
+        "options": [
+          "Ella empieza a practicar español.",
+          "Ella sigue practicando español.",
+          "Ella deja de practicar español."
+        ]
+      },
+      {
+        "id": "b1-11-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает практиковать испанский.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує практикувати іспанську.",
+          "en": "Choose the Spanish sentence: She keeps practising Spanish.",
+          "es": "Elige la frase: Ella continúa con la acción de practicar español."
+        },
+        "answer": "Ella sigue practicando español.",
+        "options": [
+          "Ella empieza a practicar español.",
+          "Ella sigue practicando español.",
+          "Ella deja de practicar español."
+        ]
+      },
+      {
+        "id": "b1-11-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает убирать комнату.",
+          "uk": "Оберіть іспанську фразу: Вона починає прибирати кімнату.",
+          "en": "Choose the Spanish sentence: She starts tidying the room.",
+          "es": "Elige la frase: Ella comienza la acción de ordenar la habitación."
+        },
+        "answer": "Ella empieza a ordenar la habitación.",
+        "options": [
+          "Ella empieza a ordenar la habitación.",
+          "Ella sigue ordenando la habitación.",
+          "Ella deja de ordenar la habitación."
+        ]
+      },
+      {
+        "id": "b1-11-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает убирать комнату.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує прибирати кімнату.",
+          "en": "Choose the Spanish sentence: She keeps tidying the room.",
+          "es": "Elige la frase: Ella continúa con la acción de ordenar la habitación."
+        },
+        "answer": "Ella sigue ordenando la habitación.",
+        "options": [
+          "Ella empieza a ordenar la habitación.",
+          "Ella sigue ordenando la habitación.",
+          "Ella deja de ordenar la habitación."
+        ]
+      },
+      {
+        "id": "b1-11-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она начинает изучать испанский.",
+          "uk": "Оберіть іспанську фразу: Вона починає вивчати іспанську.",
+          "en": "Choose the Spanish sentence: She starts learning Spanish.",
+          "es": "Elige la frase: Ella comienza la acción de aprender español."
+        },
+        "answer": "Ella empieza a aprender español.",
+        "options": [
+          "Ella empieza a aprender español.",
+          "Ella sigue aprendiendo español.",
+          "Ella deja de aprender español."
+        ]
+      },
+      {
+        "id": "b1-11-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите испанскую фразу: Она продолжает изучать испанский.",
+          "uk": "Оберіть іспанську фразу: Вона продовжує вивчати іспанську.",
+          "en": "Choose the Spanish sentence: She keeps learning Spanish.",
+          "es": "Elige la frase: Ella continúa con la acción de aprender español."
+        },
+        "answer": "Ella sigue aprendiendo español.",
+        "options": [
+          "Ella empieza a aprender español.",
+          "Ella sigue aprendiendo español.",
+          "Ella deja de aprender español."
+        ]
+      }
+    ],
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Начинать: empezar a</b><p>Empiezo a estudiar. — Я начинаю учиться. После empezar a используем инфинитив.</p></div><div class=\"rule\"><b>Продолжать: seguir</b><p>Sigo estudiando. — Я продолжаю учиться. Следующее действие выражается герундием.<br>Sigo sin trabajar. — Я по-прежнему не работаю: seguir sin + инфинитив.</p></div><div class=\"rule\"><b>Герундий</b><p>estudiar → estudiando — учась<br>vender → vendiendo — продавая<br>leer → leyendo — читая</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Empezar</b><p>yo — empiezo<br>tú — empiezas<br>él / ella / usted — empieza<br>nosotros / nosotras — empezamos<br>vosotros / vosotras — empezáis<br>ellos / ellas / ustedes — empiezan</p></div><div class=\"rule\"><b>Seguir</b><p>yo — sigo<br>tú — sigues<br>él / ella / usted — sigue<br>nosotros / nosotras — seguimos<br>vosotros / vosotras — seguís<br>ellos / ellas / ustedes — siguen</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Починати: empezar a</b><p>Empiezo a estudiar. — Я починаю вчитися. Після empezar a вживаємо інфінітив.</p></div><div class=\"rule\"><b>Продовжувати: seguir</b><p>Sigo estudiando. — Я продовжую вчитися. Наступну дію виражаємо герундієм.<br>Sigo sin trabajar. — Я досі не працюю: seguir sin + інфінітив.</p></div><div class=\"rule\"><b>Герундій</b><p>estudiar → estudiando — навчаючись<br>vender → vendiendo — продаючи<br>leer → leyendo — читаючи</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Empezar</b><p>yo — empiezo<br>tú — empiezas<br>él / ella / usted — empieza<br>nosotros / nosotras — empezamos<br>vosotros / vosotras — empezáis<br>ellos / ellas / ustedes — empiezan</p></div><div class=\"rule\"><b>Seguir</b><p>yo — sigo<br>tú — sigues<br>él / ella / usted — sigue<br>nosotros / nosotras — seguimos<br>vosotros / vosotras — seguís<br>ellos / ellas / ustedes — siguen</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Starting: empezar a</b><p>Empiezo a estudiar. — I am starting to study. Empezar a takes an infinitive.</p></div><div class=\"rule\"><b>Continuing: seguir</b><p>Sigo estudiando. — I keep studying. Use a gerund for the continuing action.<br>Sigo sin trabajar. — I am still not working: seguir sin + infinitive.</p></div><div class=\"rule\"><b>Gerund</b><p>estudiar → estudiando — studying<br>vender → vendiendo — selling<br>leer → leyendo — reading</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Empezar</b><p>yo — empiezo<br>tú — empiezas<br>él / ella / usted — empieza<br>nosotros / nosotras — empezamos<br>vosotros / vosotras — empezáis<br>ellos / ellas / ustedes — empiezan</p></div><div class=\"rule\"><b>Seguir</b><p>yo — sigo<br>tú — sigues<br>él / ella / usted — sigue<br>nosotros / nosotras — seguimos<br>vosotros / vosotras — seguís<br>ellos / ellas / ustedes — siguen</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Comenzar: empezar a</b><p>Empiezo a estudiar. Después de empezar a usamos el infinitivo.</p></div><div class=\"rule\"><b>Continuar: seguir</b><p>Sigo estudiando. Para expresar la continuación de una acción usamos seguir + gerundio.<br>Sigo sin trabajar. También existe seguir sin + infinitivo.</p></div><div class=\"rule\"><b>Gerundio</b><p>estudiar → estudiando<br>vender → vendiendo<br>leer → leyendo</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Empezar</b><p>yo — empiezo<br>tú — empiezas<br>él / ella / usted — empieza<br>nosotros / nosotras — empezamos<br>vosotros / vosotras — empezáis<br>ellos / ellas / ustedes — empiezan</p></div><div class=\"rule\"><b>Seguir</b><p>yo — sigo<br>tú — sigues<br>él / ella / usted — sigue<br>nosotros / nosotras — seguimos<br>vosotros / vosotras — seguís<br>ellos / ellas / ustedes — siguen</p></div></div></div>"
+      ]
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-11-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El grupo empieza ___ un huerto en la escuela.",
+          "uk": "El grupo empieza ___ un huerto en la escuela.",
+          "en": "El grupo empieza ___ un huerto en la escuela.",
+          "es": "El grupo empieza ___ un huerto en la escuela."
+        },
+        "answer": "a crear",
+        "options": [
+          "a crear",
+          "creando",
+          "crear"
+        ]
+      },
+      {
+        "id": "b1-11-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Aunque llueve, los voluntarios siguen ___ el parque.",
+          "uk": "Aunque llueve, los voluntarios siguen ___ el parque.",
+          "en": "Aunque llueve, los voluntarios siguen ___ el parque.",
+          "es": "Aunque llueve, los voluntarios siguen ___ el parque."
+        },
+        "answer": "limpiando",
+        "options": [
+          "limpiando",
+          "limpiar",
+          "a limpiar"
+        ]
+      },
+      {
+        "id": "b1-11-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mis vecinos siguen sin ___ respuesta del ayuntamiento.",
+          "uk": "Mis vecinos siguen sin ___ respuesta del ayuntamiento.",
+          "en": "Mis vecinos siguen sin ___ respuesta del ayuntamiento.",
+          "es": "Mis vecinos siguen sin ___ respuesta del ayuntamiento."
+        },
+        "answer": "recibir",
+        "options": [
+          "recibir",
+          "recibiendo",
+          "a recibir"
+        ]
+      },
+      {
+        "id": "b1-11-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El bebé empieza ___ sus primeros pasos.",
+          "uk": "El bebé empieza ___ sus primeros pasos.",
+          "en": "El bebé empieza ___ sus primeros pasos.",
+          "es": "El bebé empieza ___ sus primeros pasos."
+        },
+        "answer": "a dar",
+        "options": [
+          "a dar",
+          "dando",
+          "dar"
+        ]
+      },
+      {
+        "id": "b1-11-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La investigadora sigue ___ nuevas soluciones.",
+          "uk": "La investigadora sigue ___ nuevas soluciones.",
+          "en": "La investigadora sigue ___ nuevas soluciones.",
+          "es": "La investigadora sigue ___ nuevas soluciones."
+        },
+        "answer": "buscando",
+        "options": [
+          "buscando",
+          "buscar",
+          "a buscar"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-10-q01",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "uk": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "en": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "es": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She left home",
+          "She read the message",
+          "She found the keys"
+        ],
+        "answer": "She left home",
+        "optionsByLang": {
+          "ru": [
+            "Вышла из дома",
+            "Прочитала сообщение",
+            "Нашла ключи"
+          ],
+          "uk": [
+            "Вийшла з дому",
+            "Прочитала повідомлення",
+            "Знайшла ключі"
+          ],
+          "en": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ],
+          "es": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из дома",
+          "uk": "Вийшла з дому",
+          "en": "She left home",
+          "es": "She left home"
+        }
+      },
+      {
+        "id": "b1-10-q04",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "uk": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "en": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "es": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She called her sister",
+          "She visited the museum",
+          "She paid the bill"
+        ],
+        "answer": "She visited the museum",
+        "optionsByLang": {
+          "ru": [
+            "Позвонила сестре",
+            "Посетила музей",
+            "Оплатила счёт"
+          ],
+          "uk": [
+            "Зателефонувала сестрі",
+            "Відвідала музей",
+            "Сплатила рахунок"
+          ],
+          "en": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ],
+          "es": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ]
+        },
+        "answers": {
+          "ru": "Посетила музей",
+          "uk": "Відвідала музей",
+          "en": "She visited the museum",
+          "es": "She visited the museum"
+        }
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el ayuntamiento",
+        "translations": {
+          "ru": "мэрия",
+          "uk": "мерія",
+          "en": "town hall",
+          "es": "gobierno local de un municipio"
+        }
+      },
+      {
+        "word": "la solución",
+        "translations": {
+          "ru": "решение",
+          "uk": "рішення",
+          "en": "solution",
+          "es": "respuesta a un problema"
+        }
+      }
+    ]
+  }
+}

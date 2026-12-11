@@ -1,0 +1,1282 @@
+{
+  "b1-24": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-25",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Направления и расположение",
+        "goal": "Различать движение, положение и выражения места.",
+        "intro": "",
+        "rules": [
+          [
+            "Направления",
+            "arriba — вверх; abajo — вниз; adelante — вперёд; atrás — назад; a la izquierda — налево; a la derecha — направо"
+          ],
+          [
+            "Положение",
+            "delante de — перед; detrás de — за; dentro de — внутри; fuera de — снаружи; debajo de — под; sobre / encima de — на / над"
+          ],
+          [
+            "Движение и положение",
+            "Camina hacia adelante. — Иди вперёд.; Está delante de la mesa. — Он / она перед столом.; De + el = del: detrás del museo."
+          ],
+          [
+            "Где?",
+            "en alguna parte — где-нибудь; en ninguna parte — нигде; en todas partes — везде"
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Напрямки та розташування",
+        "goal": "Розрізняти рух, розташування та вирази місця.",
+        "intro": "",
+        "rules": [
+          [
+            "Напрямки",
+            "arriba — вгору; abajo — вниз; adelante — уперед; atrás — назад; a la izquierda — ліворуч; a la derecha — праворуч"
+          ],
+          [
+            "Розташування",
+            "delante de — перед; detrás de — за; dentro de — усередині; fuera de — зовні; debajo de — під; sobre / encima de — на / над"
+          ],
+          [
+            "Рух і розташування",
+            "Camina hacia adelante. — Іди вперед.; Está delante de la mesa. — Він / вона перед столом.; De + el = del: detrás del museo."
+          ],
+          [
+            "Де?",
+            "en alguna parte — десь; en ninguna parte — ніде; en todas partes — усюди"
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Directions and location",
+        "goal": "Distinguish movement, position and expressions of place.",
+        "intro": "",
+        "rules": [
+          [
+            "Directions",
+            "arriba — up; abajo — down; adelante — forward; atrás — backward; a la izquierda — left; a la derecha — right"
+          ],
+          [
+            "Position",
+            "delante de — in front of; detrás de — behind; dentro de — inside; fuera de — outside; debajo de — under; sobre / encima de — on / above"
+          ],
+          [
+            "Movement and position",
+            "Camina hacia adelante. — Walk forward.; Está delante de la mesa. — It is in front of the table.; De + el = del: detrás del museo."
+          ],
+          [
+            "Where?",
+            "en alguna parte — somewhere; en ninguna parte — nowhere; en todas partes — everywhere"
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Direcciones y ubicación",
+        "goal": "Distinguir el movimiento, la posición y las expresiones de lugar.",
+        "intro": "",
+        "rules": [
+          [
+            "Direcciones",
+            "arriba — hacia una posición más alta; abajo — hacia una posición más baja; adelante — hacia delante; atrás — hacia la parte posterior; a la izquierda — hacia el lado izquierdo; a la derecha — hacia el lado derecho"
+          ],
+          [
+            "Posición",
+            "delante de — en la parte anterior de; detrás de — en la parte posterior de; dentro de — en el interior de; fuera de — en el exterior de; debajo de — en la parte inferior de; sobre / encima de — en la parte superior de"
+          ],
+          [
+            "Movimiento y posición",
+            "Camina hacia adelante.; Está delante de la mesa.; De + el = del: detrás del museo."
+          ],
+          [
+            "¿Dónde?",
+            "en alguna parte — en algún lugar; en ninguna parte — en ningún lugar; en todas partes — en todos los lugares"
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Направления</b><p>arriba — вверх<br>abajo — вниз<br>adelante — вперёд<br>atrás — назад<br>a la izquierda — налево<br>a la derecha — направо</p></div><div class=\"rule\"><b>Положение</b><p>delante de — перед<br>detrás de — за<br>dentro de — внутри<br>fuera de — снаружи<br>debajo de — под<br>sobre / encima de — на / над</p></div></div></div>",
+        "<div class=\"content\"><div class=\"b1-direction-layout\"><div class=\"rule b1-direction-picture\"><b>Положение и направления: посмотрите на кошку и стрелки</b><p><img src=\"assets/b1-directions-cat.webp\" alt=\"Положение и направления: посмотрите на кошку и стрелки\" class=\"b1-direction-illustration\"></p></div><div class=\"rule b1-direction-text\"><p>Кошка: sobre la mesa — на столе<br>debajo de la mesa — под столом<br>a la izquierda — слева<br>a la derecha — справа.<br>Стрелки: adelante — вперёд<br>atrás — назад<br>arriba — вверх<br>abajo — вниз<br>a la izquierda — налево<br>a la derecha — направо.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Движение и положение</b><p>Camina hacia adelante. — Иди вперёд.<br>Está delante de la mesa. — Он / она перед столом.<br>De + el = del: detrás del museo.</p></div><div class=\"rule\"><b>Где?</b><p>en alguna parte — где-нибудь<br>en ninguna parte — нигде<br>en todas partes — везде</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>La oficina está delante del museo. Ana gira a la derecha y entra. Su bolso está dentro de la oficina.</p></div><div class=\"rule\"><b>Перевод</b><p>Офис находится перед музеем. Ана поворачивает направо и входит. Её сумка находится внутри офиса.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"rule b1-toast\"><h3>Un brindis español — Испанский тост</h3><div class=\"b1-toast-visual\"><img src=\"assets/b1-brindis.png\" alt=\"Arriba, abajo, al centro y adentro\" class=\"b1-toast-image\"><div class=\"b1-toast-labels\"><div><b>Arriba</b></div><div><b>Abajo</b></div><div><b>Al centro</b></div><div><b>Adentro</b></div></div></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Напрямки</b><p>arriba — вгору<br>abajo — вниз<br>adelante — уперед<br>atrás — назад<br>a la izquierda — ліворуч<br>a la derecha — праворуч</p></div><div class=\"rule\"><b>Розташування</b><p>delante de — перед<br>detrás de — за<br>dentro de — усередині<br>fuera de — зовні<br>debajo de — під<br>sobre / encima de — на / над</p></div></div></div>",
+        "<div class=\"content\"><div class=\"b1-direction-layout\"><div class=\"rule b1-direction-picture\"><b>Розташування й напрямки: подивіться на кота та стрілки</b><p><img src=\"assets/b1-directions-cat.webp\" alt=\"Розташування й напрямки: подивіться на кота та стрілки\" class=\"b1-direction-illustration\"></p></div><div class=\"rule b1-direction-text\"><p>Кіт: sobre la mesa — на столі<br>debajo de la mesa — під столом<br>a la izquierda — ліворуч<br>a la derecha — праворуч.<br>Стрілки: adelante — уперед<br>atrás — назад<br>arriba — вгору<br>abajo — вниз<br>a la izquierda — ліворуч<br>a la derecha — праворуч.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Рух і розташування</b><p>Camina hacia adelante. — Іди вперед.<br>Está delante de la mesa. — Він / вона перед столом.<br>De + el = del: detrás del museo.</p></div><div class=\"rule\"><b>Де?</b><p>en alguna parte — десь<br>en ninguna parte — ніде<br>en todas partes — усюди</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>La oficina está delante del museo. Ana gira a la derecha y entra. Su bolso está dentro de la oficina.</p></div><div class=\"rule\"><b>Переклад</b><p>Офіс розташований перед музеєм. Ана повертає праворуч і заходить. Її сумка всередині офісу.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"rule b1-toast\"><h3>Un brindis español — Іспанський тост</h3><div class=\"b1-toast-visual\"><img src=\"assets/b1-brindis.png\" alt=\"Arriba, abajo, al centro y adentro\" class=\"b1-toast-image\"><div class=\"b1-toast-labels\"><div><b>Arriba</b></div><div><b>Abajo</b></div><div><b>Al centro</b></div><div><b>Adentro</b></div></div></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Directions</b><p>arriba — up<br>abajo — down<br>adelante — forward<br>atrás — backward<br>a la izquierda — left<br>a la derecha — right</p></div><div class=\"rule\"><b>Position</b><p>delante de — in front of<br>detrás de — behind<br>dentro de — inside<br>fuera de — outside<br>debajo de — under<br>sobre / encima de — on / above</p></div></div></div>",
+        "<div class=\"content\"><div class=\"b1-direction-layout\"><div class=\"rule b1-direction-picture\"><b>Position and directions: look at the cat and arrows</b><p><img src=\"assets/b1-directions-cat.webp\" alt=\"Position and directions: look at the cat and arrows\" class=\"b1-direction-illustration\"></p></div><div class=\"rule b1-direction-text\"><p>Cat: sobre la mesa — on the table<br>debajo de la mesa — under the table<br>a la izquierda — on the left<br>a la derecha — on the right.<br>Arrows: adelante — forward<br>atrás — backward<br>arriba — up<br>abajo — down<br>a la izquierda — to the left<br>a la derecha — to the right.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Movement and position</b><p>Camina hacia adelante. — Walk forward.<br>Está delante de la mesa. — It is in front of the table.<br>De + el = del: detrás del museo.</p></div><div class=\"rule\"><b>Where?</b><p>en alguna parte — somewhere<br>en ninguna parte — nowhere<br>en todas partes — everywhere</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Short story</b><p>La oficina está delante del museo. Ana gira a la derecha y entra. Su bolso está dentro de la oficina.</p></div><div class=\"rule\"><b>Meaning</b><p>The office is in front of the museum. Ana turns right and goes in. Her bag is inside the office.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"rule b1-toast\"><h3>Un brindis español — A Spanish toast</h3><div class=\"b1-toast-visual\"><img src=\"assets/b1-brindis.png\" alt=\"Arriba, abajo, al centro y adentro\" class=\"b1-toast-image\"><div class=\"b1-toast-labels\"><div><b>Arriba</b></div><div><b>Abajo</b></div><div><b>Al centro</b></div><div><b>Adentro</b></div></div></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Direcciones</b><p>arriba — hacia una posición más alta<br>abajo — hacia una posición más baja<br>adelante — hacia delante<br>atrás — hacia la parte posterior<br>a la izquierda — hacia el lado izquierdo<br>a la derecha — hacia el lado derecho</p></div><div class=\"rule\"><b>Posición</b><p>delante de — en la parte anterior de<br>detrás de — en la parte posterior de<br>dentro de — en el interior de<br>fuera de — en el exterior de<br>debajo de — en la parte inferior de<br>sobre / encima de — en la parte superior de</p></div></div></div>",
+        "<div class=\"content\"><div class=\"b1-direction-layout\"><div class=\"rule b1-direction-picture\"><b>Posición y direcciones: observa al gato y las flechas</b><p><img src=\"assets/b1-directions-cat.webp\" alt=\"Posición y direcciones: observa al gato y las flechas\" class=\"b1-direction-illustration\"></p></div><div class=\"rule b1-direction-text\"><p>El gato: sobre la mesa<br>debajo de la mesa<br>a la izquierda<br>a la derecha.<br>Flechas: adelante<br>atrás<br>arriba<br>abajo<br>a la izquierda<br>a la derecha.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Movimiento y posición</b><p>Camina hacia adelante.<br>Está delante de la mesa.<br>De + el = del: detrás del museo.</p></div><div class=\"rule\"><b>¿Dónde?</b><p>en alguna parte — en algún lugar<br>en ninguna parte — en ningún lugar<br>en todas partes — en todos los lugares</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Historia breve</b><p>La oficina está delante del museo. Ana gira a la derecha y entra. Su bolso está dentro de la oficina.</p></div><div class=\"rule\"><b>Sentido</b><p>Ana busca su bolso en la oficina.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"rule b1-toast\"><h3>Un brindis español</h3><div class=\"b1-toast-visual\"><img src=\"assets/b1-brindis.png\" alt=\"Arriba, abajo, al centro y adentro\" class=\"b1-toast-image\"><div class=\"b1-toast-labels\"><div><b>Arriba</b></div><div><b>Abajo</b></div><div><b>Al centro</b></div><div><b>Adentro</b></div></div></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "arriba",
+        "translations": {
+          "ru": "вверх",
+          "uk": "вгору",
+          "en": "up",
+          "es": "hacia una posición más alta"
+        }
+      },
+      {
+        "word": "abajo",
+        "translations": {
+          "ru": "вниз",
+          "uk": "вниз",
+          "en": "down",
+          "es": "hacia una posición más baja"
+        }
+      },
+      {
+        "word": "adelante",
+        "translations": {
+          "ru": "вперёд",
+          "uk": "уперед",
+          "en": "forward",
+          "es": "hacia delante"
+        }
+      },
+      {
+        "word": "atrás",
+        "translations": {
+          "ru": "назад",
+          "uk": "назад",
+          "en": "backward",
+          "es": "hacia atrás"
+        }
+      },
+      {
+        "word": "a la izquierda",
+        "translations": {
+          "ru": "налево",
+          "uk": "ліворуч",
+          "en": "to the left",
+          "es": "hacia la izquierda"
+        }
+      },
+      {
+        "word": "a la derecha",
+        "translations": {
+          "ru": "направо",
+          "uk": "праворуч",
+          "en": "to the right",
+          "es": "hacia la derecha"
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-24-v01",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: arriba",
+          "uk": "Оберіть переклад: arriba",
+          "en": "Choose the translation: arriba",
+          "es": "Elige el significado: arriba"
+        },
+        "answer": "вверх",
+        "answers": {
+          "ru": "вверх",
+          "uk": "вгору",
+          "en": "up",
+          "es": "hacia una posición más alta"
+        },
+        "options": [
+          "вверх",
+          "вниз",
+          "назад",
+          "направо"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "вверх",
+            "вниз",
+            "назад",
+            "направо"
+          ],
+          "uk": [
+            "вгору",
+            "вниз",
+            "назад",
+            "праворуч"
+          ],
+          "en": [
+            "up",
+            "down",
+            "backward",
+            "to the right"
+          ],
+          "es": [
+            "hacia una posición más alta",
+            "hacia una posición más baja",
+            "hacia la parte posterior",
+            "hacia el lado derecho"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r01",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: вверх",
+          "uk": "Доберіть іспанський вираз: вгору",
+          "en": "Choose the Spanish expression: up",
+          "es": "Elige la expresión: hacia una posición más alta"
+        },
+        "answer": "arriba",
+        "options": [
+          "arriba",
+          "abajo",
+          "atrás",
+          "a la derecha"
+        ]
+      },
+      {
+        "id": "b1-24-v02",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: abajo",
+          "uk": "Оберіть переклад: abajo",
+          "en": "Choose the translation: abajo",
+          "es": "Elige el significado: abajo"
+        },
+        "answer": "вниз",
+        "answers": {
+          "ru": "вниз",
+          "uk": "вниз",
+          "en": "down",
+          "es": "hacia una posición más baja"
+        },
+        "options": [
+          "вниз",
+          "вперёд",
+          "налево",
+          "перед"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "вниз",
+            "вперёд",
+            "налево",
+            "перед"
+          ],
+          "uk": [
+            "вниз",
+            "уперед",
+            "ліворуч",
+            "перед"
+          ],
+          "en": [
+            "down",
+            "forward",
+            "to the left",
+            "in front of"
+          ],
+          "es": [
+            "hacia una posición más baja",
+            "hacia delante",
+            "hacia el lado izquierdo",
+            "en la parte anterior de"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r02",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: вниз",
+          "uk": "Доберіть іспанський вираз: вниз",
+          "en": "Choose the Spanish expression: down",
+          "es": "Elige la expresión: hacia una posición más baja"
+        },
+        "answer": "abajo",
+        "options": [
+          "abajo",
+          "adelante",
+          "a la izquierda",
+          "delante de"
+        ]
+      },
+      {
+        "id": "b1-24-v03",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: adelante",
+          "uk": "Оберіть переклад: adelante",
+          "en": "Choose the translation: adelante",
+          "es": "Elige el significado: adelante"
+        },
+        "answer": "вперёд",
+        "answers": {
+          "ru": "вперёд",
+          "uk": "уперед",
+          "en": "forward",
+          "es": "hacia delante"
+        },
+        "options": [
+          "вперёд",
+          "назад",
+          "направо",
+          "за"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "вперёд",
+            "назад",
+            "направо",
+            "за"
+          ],
+          "uk": [
+            "уперед",
+            "назад",
+            "праворуч",
+            "за"
+          ],
+          "en": [
+            "forward",
+            "backward",
+            "to the right",
+            "behind"
+          ],
+          "es": [
+            "hacia delante",
+            "hacia la parte posterior",
+            "hacia el lado derecho",
+            "en la parte posterior de"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r03",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: вперёд",
+          "uk": "Доберіть іспанський вираз: уперед",
+          "en": "Choose the Spanish expression: forward",
+          "es": "Elige la expresión: hacia delante"
+        },
+        "answer": "adelante",
+        "options": [
+          "adelante",
+          "atrás",
+          "a la derecha",
+          "detrás de"
+        ]
+      },
+      {
+        "id": "b1-24-v04",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: atrás",
+          "uk": "Оберіть переклад: atrás",
+          "en": "Choose the translation: atrás",
+          "es": "Elige el significado: atrás"
+        },
+        "answer": "назад",
+        "answers": {
+          "ru": "назад",
+          "uk": "назад",
+          "en": "backward",
+          "es": "hacia la parte posterior"
+        },
+        "options": [
+          "назад",
+          "налево",
+          "перед",
+          "внутри"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "назад",
+            "налево",
+            "перед",
+            "внутри"
+          ],
+          "uk": [
+            "назад",
+            "ліворуч",
+            "перед",
+            "всередині"
+          ],
+          "en": [
+            "backward",
+            "to the left",
+            "in front of",
+            "inside"
+          ],
+          "es": [
+            "hacia la parte posterior",
+            "hacia el lado izquierdo",
+            "en la parte anterior de",
+            "en el interior de"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r04",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: назад",
+          "uk": "Доберіть іспанський вираз: назад",
+          "en": "Choose the Spanish expression: backward",
+          "es": "Elige la expresión: hacia la parte posterior"
+        },
+        "answer": "atrás",
+        "options": [
+          "atrás",
+          "a la izquierda",
+          "delante de",
+          "dentro de"
+        ]
+      },
+      {
+        "id": "b1-24-v05",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: a la izquierda",
+          "uk": "Оберіть переклад: a la izquierda",
+          "en": "Choose the translation: a la izquierda",
+          "es": "Elige el significado: a la izquierda"
+        },
+        "answer": "налево",
+        "answers": {
+          "ru": "налево",
+          "uk": "ліворуч",
+          "en": "to the left",
+          "es": "hacia el lado izquierdo"
+        },
+        "options": [
+          "налево",
+          "направо",
+          "за",
+          "снаружи"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "налево",
+            "направо",
+            "за",
+            "снаружи"
+          ],
+          "uk": [
+            "ліворуч",
+            "праворуч",
+            "за",
+            "зовні"
+          ],
+          "en": [
+            "to the left",
+            "to the right",
+            "behind",
+            "outside"
+          ],
+          "es": [
+            "hacia el lado izquierdo",
+            "hacia el lado derecho",
+            "en la parte posterior de",
+            "en el exterior de"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r05",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: налево",
+          "uk": "Доберіть іспанський вираз: ліворуч",
+          "en": "Choose the Spanish expression: to the left",
+          "es": "Elige la expresión: hacia el lado izquierdo"
+        },
+        "answer": "a la izquierda",
+        "options": [
+          "a la izquierda",
+          "a la derecha",
+          "detrás de",
+          "fuera de"
+        ]
+      },
+      {
+        "id": "b1-24-v06",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: a la derecha",
+          "uk": "Оберіть переклад: a la derecha",
+          "en": "Choose the translation: a la derecha",
+          "es": "Elige el significado: a la derecha"
+        },
+        "answer": "направо",
+        "answers": {
+          "ru": "направо",
+          "uk": "праворуч",
+          "en": "to the right",
+          "es": "hacia el lado derecho"
+        },
+        "options": [
+          "направо",
+          "перед",
+          "внутри",
+          "под"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "направо",
+            "перед",
+            "внутри",
+            "под"
+          ],
+          "uk": [
+            "праворуч",
+            "перед",
+            "всередині",
+            "під"
+          ],
+          "en": [
+            "to the right",
+            "in front of",
+            "inside",
+            "under"
+          ],
+          "es": [
+            "hacia el lado derecho",
+            "en la parte anterior de",
+            "en el interior de",
+            "en la parte inferior de"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r06",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: направо",
+          "uk": "Доберіть іспанський вираз: праворуч",
+          "en": "Choose the Spanish expression: to the right",
+          "es": "Elige la expresión: hacia el lado derecho"
+        },
+        "answer": "a la derecha",
+        "options": [
+          "a la derecha",
+          "delante de",
+          "dentro de",
+          "debajo de"
+        ]
+      },
+      {
+        "id": "b1-24-v07",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: delante de",
+          "uk": "Оберіть переклад: delante de",
+          "en": "Choose the translation: delante de",
+          "es": "Elige el significado: delante de"
+        },
+        "answer": "перед",
+        "answers": {
+          "ru": "перед",
+          "uk": "перед",
+          "en": "in front of",
+          "es": "en la parte anterior de"
+        },
+        "options": [
+          "перед",
+          "за",
+          "снаружи",
+          "вверх"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "перед",
+            "за",
+            "снаружи",
+            "вверх"
+          ],
+          "uk": [
+            "перед",
+            "за",
+            "зовні",
+            "вгору"
+          ],
+          "en": [
+            "in front of",
+            "behind",
+            "outside",
+            "up"
+          ],
+          "es": [
+            "en la parte anterior de",
+            "en la parte posterior de",
+            "en el exterior de",
+            "hacia una posición más alta"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r07",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: перед",
+          "uk": "Доберіть іспанський вираз: перед",
+          "en": "Choose the Spanish expression: in front of",
+          "es": "Elige la expresión: en la parte anterior de"
+        },
+        "answer": "delante de",
+        "options": [
+          "delante de",
+          "detrás de",
+          "fuera de",
+          "arriba"
+        ]
+      },
+      {
+        "id": "b1-24-v08",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: detrás de",
+          "uk": "Оберіть переклад: detrás de",
+          "en": "Choose the translation: detrás de",
+          "es": "Elige el significado: detrás de"
+        },
+        "answer": "за",
+        "answers": {
+          "ru": "за",
+          "uk": "за",
+          "en": "behind",
+          "es": "en la parte posterior de"
+        },
+        "options": [
+          "за",
+          "внутри",
+          "под",
+          "вниз"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "за",
+            "внутри",
+            "под",
+            "вниз"
+          ],
+          "uk": [
+            "за",
+            "всередині",
+            "під",
+            "вниз"
+          ],
+          "en": [
+            "behind",
+            "inside",
+            "under",
+            "down"
+          ],
+          "es": [
+            "en la parte posterior de",
+            "en el interior de",
+            "en la parte inferior de",
+            "hacia una posición más baja"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r08",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: за",
+          "uk": "Доберіть іспанський вираз: за",
+          "en": "Choose the Spanish expression: behind",
+          "es": "Elige la expresión: en la parte posterior de"
+        },
+        "answer": "detrás de",
+        "options": [
+          "detrás de",
+          "dentro de",
+          "debajo de",
+          "abajo"
+        ]
+      },
+      {
+        "id": "b1-24-v09",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: dentro de",
+          "uk": "Оберіть переклад: dentro de",
+          "en": "Choose the translation: dentro de",
+          "es": "Elige el significado: dentro de"
+        },
+        "answer": "внутри",
+        "answers": {
+          "ru": "внутри",
+          "uk": "всередині",
+          "en": "inside",
+          "es": "en el interior de"
+        },
+        "options": [
+          "внутри",
+          "снаружи",
+          "вверх",
+          "вперёд"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "внутри",
+            "снаружи",
+            "вверх",
+            "вперёд"
+          ],
+          "uk": [
+            "всередині",
+            "зовні",
+            "вгору",
+            "уперед"
+          ],
+          "en": [
+            "inside",
+            "outside",
+            "up",
+            "forward"
+          ],
+          "es": [
+            "en el interior de",
+            "en el exterior de",
+            "hacia una posición más alta",
+            "hacia delante"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r09",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: внутри",
+          "uk": "Доберіть іспанський вираз: всередині",
+          "en": "Choose the Spanish expression: inside",
+          "es": "Elige la expresión: en el interior de"
+        },
+        "answer": "dentro de",
+        "options": [
+          "dentro de",
+          "fuera de",
+          "arriba",
+          "adelante"
+        ]
+      },
+      {
+        "id": "b1-24-v10",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: fuera de",
+          "uk": "Оберіть переклад: fuera de",
+          "en": "Choose the translation: fuera de",
+          "es": "Elige el significado: fuera de"
+        },
+        "answer": "снаружи",
+        "answers": {
+          "ru": "снаружи",
+          "uk": "зовні",
+          "en": "outside",
+          "es": "en el exterior de"
+        },
+        "options": [
+          "снаружи",
+          "под",
+          "вниз",
+          "назад"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "снаружи",
+            "под",
+            "вниз",
+            "назад"
+          ],
+          "uk": [
+            "зовні",
+            "під",
+            "вниз",
+            "назад"
+          ],
+          "en": [
+            "outside",
+            "under",
+            "down",
+            "backward"
+          ],
+          "es": [
+            "en el exterior de",
+            "en la parte inferior de",
+            "hacia una posición más baja",
+            "hacia la parte posterior"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r10",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: снаружи",
+          "uk": "Доберіть іспанський вираз: зовні",
+          "en": "Choose the Spanish expression: outside",
+          "es": "Elige la expresión: en el exterior de"
+        },
+        "answer": "fuera de",
+        "options": [
+          "fuera de",
+          "debajo de",
+          "abajo",
+          "atrás"
+        ]
+      },
+      {
+        "id": "b1-24-v11",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: debajo de",
+          "uk": "Оберіть переклад: debajo de",
+          "en": "Choose the translation: debajo de",
+          "es": "Elige el significado: debajo de"
+        },
+        "answer": "под",
+        "answers": {
+          "ru": "под",
+          "uk": "під",
+          "en": "under",
+          "es": "en la parte inferior de"
+        },
+        "options": [
+          "под",
+          "вверх",
+          "вперёд",
+          "налево"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "под",
+            "вверх",
+            "вперёд",
+            "налево"
+          ],
+          "uk": [
+            "під",
+            "вгору",
+            "уперед",
+            "ліворуч"
+          ],
+          "en": [
+            "under",
+            "up",
+            "forward",
+            "to the left"
+          ],
+          "es": [
+            "en la parte inferior de",
+            "hacia una posición más alta",
+            "hacia delante",
+            "hacia el lado izquierdo"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r11",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: под",
+          "uk": "Доберіть іспанський вираз: під",
+          "en": "Choose the Spanish expression: under",
+          "es": "Elige la expresión: en la parte inferior de"
+        },
+        "answer": "debajo de",
+        "options": [
+          "debajo de",
+          "arriba",
+          "adelante",
+          "a la izquierda"
+        ]
+      },
+      {
+        "id": "b1-24-o01",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Кот под столом. Начните с «El».",
+          "uk": "Складіть речення: Кіт під столом. Почніть із «El».",
+          "en": "Build the sentence: The cat is under the table. Start with “El”.",
+          "es": "Ordena las palabras para expresar: ubicación inferior del gato respecto a la mesa. Empieza por «El»."
+        },
+        "answer": "El gato está debajo de la mesa.",
+        "options": [
+          "El",
+          "gato",
+          "está",
+          "debajo",
+          "de",
+          "la",
+          "mesa."
+        ]
+      },
+      {
+        "id": "b1-24-o02",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Сумка внутри коробки. Начните с «El».",
+          "uk": "Складіть речення: Сумка всередині коробки. Почніть із «El».",
+          "en": "Build the sentence: The bag is inside the box. Start with “El”.",
+          "es": "Ordena las palabras para expresar: ubicación del bolso en el interior de la caja. Empieza por «El»."
+        },
+        "answer": "El bolso está dentro de la caja.",
+        "options": [
+          "El",
+          "bolso",
+          "está",
+          "dentro",
+          "de",
+          "la",
+          "caja."
+        ]
+      },
+      {
+        "id": "b1-24-o03",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Аптека справа от банка. Начните с «La».",
+          "uk": "Складіть речення: Аптека праворуч від банку. Почніть із «La».",
+          "en": "Build the sentence: The pharmacy is to the right of the bank. Start with “La”.",
+          "es": "Ordena las palabras para expresar: ubicación de la farmacia en el lado derecho del banco. Empieza por «La»."
+        },
+        "answer": "La farmacia está a la derecha del banco.",
+        "options": [
+          "La",
+          "farmacia",
+          "está",
+          "a",
+          "la",
+          "derecha",
+          "del",
+          "banco."
+        ]
+      },
+      {
+        "id": "b1-24-o04",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Музей перед вокзалом. Начните с «El».",
+          "uk": "Складіть речення: Музей перед вокзалом. Почніть із «El».",
+          "en": "Build the sentence: The museum is in front of the station. Start with “El”.",
+          "es": "Ordena las palabras para expresar: ubicación del museo en la parte anterior de la estación. Empieza por «El»."
+        },
+        "answer": "El museo está delante de la estación.",
+        "options": [
+          "El",
+          "museo",
+          "está",
+          "delante",
+          "de",
+          "la",
+          "estación."
+        ]
+      },
+      {
+        "id": "b1-24-o05",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Иди вперёд по улице. Начните с «Camina».",
+          "uk": "Складіть речення: Іди вперед вулицею. Почніть із «Camina».",
+          "en": "Build the sentence: Walk forward along the street. Start with “Camina”.",
+          "es": "Ordena las palabras para expresar: movimiento hacia delante por la calle. Empieza por «Camina»."
+        },
+        "answer": "Camina hacia adelante por la calle.",
+        "options": [
+          "Camina",
+          "hacia",
+          "adelante",
+          "por",
+          "la",
+          "calle."
+        ]
+      },
+      {
+        "id": "b1-24-o06",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Поднимайся вверх по лестнице. Начните с «Sube».",
+          "uk": "Складіть речення: Піднімайся вгору сходами. Почніть із «Sube».",
+          "en": "Build the sentence: Go up the stairs. Start with “Sube”.",
+          "es": "Ordena las palabras para expresar: movimiento ascendente por las escaleras. Empieza por «Sube»."
+        },
+        "answer": "Sube las escaleras hacia arriba.",
+        "options": [
+          "Sube",
+          "las",
+          "escaleras",
+          "hacia",
+          "arriba."
+        ]
+      },
+      {
+        "id": "b1-24-o07",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Посмотри за дверью. Начните с «Mira».",
+          "uk": "Складіть речення: Подивися за дверима. Почніть із «Mira».",
+          "en": "Build the sentence: Look behind the door. Start with “Mira”.",
+          "es": "Ordena las palabras para expresar: petición de mirar en la parte posterior de la puerta. Empieza por «Mira»."
+        },
+        "answer": "Mira detrás de la puerta.",
+        "options": [
+          "Mira",
+          "detrás",
+          "de",
+          "la",
+          "puerta."
+        ]
+      },
+      {
+        "id": "b1-24-o08",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Велосипед снаружи гаража. Начните с «La».",
+          "uk": "Складіть речення: Велосипед зовні гаража. Почніть із «La».",
+          "en": "Build the sentence: The bicycle is outside the garage. Start with “La”.",
+          "es": "Ordena las palabras para expresar: ubicación de la bicicleta en el exterior del garaje. Empieza por «La»."
+        },
+        "answer": "La bicicleta está fuera del garaje.",
+        "options": [
+          "La",
+          "bicicleta",
+          "está",
+          "fuera",
+          "del",
+          "garaje."
+        ]
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 3,
+      "text": "La oficina está delante del museo. Ana gira a la derecha y entra. Su bolso está dentro de la oficina."
+    },
+    "toastAudio": {
+      "pageIndex": 4,
+      "text": "¡Arriba, abajo, al centro y adentro!"
+    },
+    "examplesLayout": "six",
+    "homeworkBank": [
+      {
+        "id": "b1-24-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El gato está ___ la mesa: en la parte inferior.",
+          "uk": "El gato está ___ la mesa: en la parte inferior.",
+          "en": "El gato está ___ la mesa: en la parte inferior.",
+          "es": "El gato está ___ la mesa: en la parte inferior."
+        },
+        "answer": "debajo de",
+        "options": [
+          "debajo de",
+          "encima de",
+          "delante de"
+        ]
+      },
+      {
+        "id": "b1-24-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Para entrar en la casa, caminamos hacia ___.",
+          "uk": "Para entrar en la casa, caminamos hacia ___.",
+          "en": "Para entrar en la casa, caminamos hacia ___.",
+          "es": "Para entrar en la casa, caminamos hacia ___."
+        },
+        "answer": "dentro",
+        "options": [
+          "dentro",
+          "fuera",
+          "atrás"
+        ]
+      },
+      {
+        "id": "b1-24-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si giras a la izquierda, no giras ___.",
+          "uk": "Si giras a la izquierda, no giras ___.",
+          "en": "Si giras a la izquierda, no giras ___.",
+          "es": "Si giras a la izquierda, no giras ___."
+        },
+        "answer": "a la derecha",
+        "options": [
+          "a la derecha",
+          "hacia la izquierda",
+          "a la izquierda"
+        ]
+      },
+      {
+        "id": "b1-24-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La farmacia está ___ del banco; el banco queda detrás de ella.",
+          "uk": "La farmacia está ___ del banco; el banco queda detrás de ella.",
+          "en": "La farmacia está ___ del banco; el banco queda detrás de ella.",
+          "es": "La farmacia está ___ del banco; el banco queda detrás de ella."
+        },
+        "answer": "delante",
+        "options": [
+          "delante",
+          "detrás",
+          "debajo"
+        ]
+      },
+      {
+        "id": "b1-24-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La pelota está sobre la silla: no está ___ ella.",
+          "uk": "La pelota está sobre la silla: no está ___ ella.",
+          "en": "La pelota está sobre la silla: no está ___ ella.",
+          "es": "La pelota está sobre la silla: no está ___ ella."
+        },
+        "answer": "debajo de",
+        "options": [
+          "debajo de",
+          "encima de",
+          "sobre"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-23-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No salgo ___ estoy enfermo.",
+          "uk": "No salgo ___ estoy enfermo.",
+          "en": "No salgo ___ estoy enfermo.",
+          "es": "No salgo ___ estoy enfermo."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "El tren se retrasó; ___ llegamos tarde.",
+          "uk": "El tren se retrasó; ___ llegamos tarde.",
+          "en": "El tren se retrasó; ___ llegamos tarde.",
+          "es": "El tren se retrasó; ___ llegamos tarde."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "como"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la farmacia",
+        "translations": {
+          "ru": "аптека",
+          "uk": "аптека",
+          "en": "pharmacy",
+          "es": "establecimiento donde se venden medicamentos"
+        }
+      },
+      {
+        "word": "la pelota",
+        "translations": {
+          "ru": "мяч",
+          "uk": "м’яч",
+          "en": "ball",
+          "es": "objeto redondo para jugar"
+        }
+      }
+    ]
+  }
+}

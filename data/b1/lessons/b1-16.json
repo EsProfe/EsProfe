@@ -1,0 +1,829 @@
+{
+  "b1-16": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-17",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Истории из жизни: планы и неожиданности",
+        "goal": "Понять короткие истории и рассказать о последовательности событий.",
+        "intro": "Прочитайте историю. Найдите, что произошло сначала, что изменилось и чем всё закончилось.",
+        "rules": [
+          [
+            "История: встреча",
+            "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora."
+          ],
+          [
+            "Полезные слова",
+            "reunirse — встретиться; llegar tarde — опоздать; esperar — ждать; al final — в конце, в итоге."
+          ],
+          [
+            "Контекст",
+            "Iba a reunirse — собиралась встретиться. Recibió — получила. Esperó — подождала. Планы и события связаны в одном рассказе."
+          ],
+          [
+            "Порядок событий",
+            "Сначала Lucía пришла в кафе, затем получила сообщение, а в конце подруги поговорили."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Історії з життя: плани та несподіванки",
+        "goal": "Зрозуміти короткі історії й розповісти про послідовність подій.",
+        "intro": "Прочитайте історію. Знайдіть, що сталося спочатку, що змінилося і чим усе закінчилося.",
+        "rules": [
+          [
+            "Історія: зустріч",
+            "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora."
+          ],
+          [
+            "Корисні слова",
+            "reunirse — зустрітися; llegar tarde — запізнитися; esperar — чекати; al final — зрештою, наприкінці."
+          ],
+          [
+            "Контекст",
+            "Iba a reunirse — збиралася зустрітися. Recibió — отримала. Esperó — почекала. Плани й події поєднані в одній розповіді."
+          ],
+          [
+            "Порядок подій",
+            "Спочатку Lucía прийшла до кафе, потім отримала повідомлення, а наприкінці подруги поговорили."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Everyday stories: plans and surprises",
+        "goal": "Understand short stories and describe the order of events.",
+        "intro": "Read the story. Identify what happened first, what changed and how it ended.",
+        "rules": [
+          [
+            "Story: a meeting",
+            "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora."
+          ],
+          [
+            "Useful words",
+            "reunirse — to meet; llegar tarde — to arrive late; esperar — to wait; al final — in the end."
+          ],
+          [
+            "Context",
+            "Iba a reunirse — was going to meet. Recibió — received. Esperó — waited. Plans and events combine in one story."
+          ],
+          [
+            "Order of events",
+            "First Lucía arrived at the café, then received a message, and in the end the friends talked."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Historias cotidianas: planes y sorpresas",
+        "goal": "Comprender historias breves y contar la secuencia de los hechos.",
+        "intro": "Lee la historia. Identifica qué pasó primero, qué cambió y cómo terminó.",
+        "rules": [
+          [
+            "Historia: una cita",
+            "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora."
+          ],
+          [
+            "Palabras útiles",
+            "reunirse — encontrarse con alguien; llegar tarde — llegar después de la hora; esperar — permanecer hasta que llegue alguien; al final — para terminar."
+          ],
+          [
+            "Contexto",
+            "Iba a reunirse expresa un plan. Recibió y esperó presentan hechos terminados."
+          ],
+          [
+            "Orden de los hechos",
+            "Primero Lucía llegó a la cafetería, después recibió un mensaje y al final las amigas charlaron."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Lucía recibió un mensaje.",
+        "translations": {
+          "ru": "Лусия получила сообщение.",
+          "uk": "Лусія отримала повідомлення.",
+          "en": "Lucía received a message.",
+          "es": "Un hecho terminado."
+        }
+      },
+      {
+        "word": "Su amiga llegaría tarde.",
+        "translations": {
+          "ru": "Её подруга опоздает.",
+          "uk": "Її подруга запізниться.",
+          "en": "Her friend would arrive late.",
+          "es": "La amiga no llegaría a tiempo."
+        }
+      },
+      {
+        "word": "Al final, charlaron.",
+        "translations": {
+          "ru": "В итоге они поговорили.",
+          "uk": "Зрештою вони поговорили.",
+          "en": "In the end, they talked.",
+          "es": "Hablaron al final."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-16-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Con quién iba a reunirse Lucía?"
+        },
+        "answer": "Con una amiga",
+        "options": [
+          "Con una amiga",
+          "Con su profesora",
+          "Con su vecina"
+        ]
+      },
+      {
+        "id": "b1-16-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Dónde recibió el mensaje?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Dónde recibió el mensaje?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Dónde recibió el mensaje?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Dónde recibió el mensaje?"
+        },
+        "answer": "En una cafetería",
+        "options": [
+          "En una cafetería",
+          "En una biblioteca",
+          "En una estación"
+        ]
+      },
+      {
+        "id": "b1-16-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué decía el mensaje?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué decía el mensaje?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué decía el mensaje?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué decía el mensaje?"
+        },
+        "answer": "Que su amiga llegaría tarde",
+        "options": [
+          "Que su amiga llegaría tarde",
+          "Que la cafetería estaba cerrada",
+          "Que había perdido el tren"
+        ]
+      },
+      {
+        "id": "b1-16-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué pidió Lucía?"
+        },
+        "answer": "Un café",
+        "options": [
+          "Un café",
+          "Un té",
+          "Un zumo"
+        ]
+      },
+      {
+        "id": "b1-16-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué hizo Lucía después de pedir?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué hizo Lucía después de pedir?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué hizo Lucía después de pedir?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Qué hizo Lucía después de pedir?"
+        },
+        "answer": "Esperó",
+        "options": [
+          "Esperó",
+          "Volvió a casa",
+          "Llamó al médico"
+        ]
+      },
+      {
+        "id": "b1-16-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Cuánto tiempo charlaron al final?",
+          "uk": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Cuánto tiempo charlaron al final?",
+          "en": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Cuánto tiempo charlaron al final?",
+          "es": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora. ¿Cuánto tiempo charlaron al final?"
+        },
+        "answer": "Una hora",
+        "options": [
+          "Una hora",
+          "Dos horas",
+          "Diez minutos"
+        ]
+      },
+      {
+        "id": "b1-16-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo quería ir Pablo al trabajo?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo quería ir Pablo al trabajo?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo quería ir Pablo al trabajo?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo quería ir Pablo al trabajo?"
+        },
+        "answer": "En autobús",
+        "options": [
+          "En autobús",
+          "En tren",
+          "En bicicleta"
+        ]
+      },
+      {
+        "id": "b1-16-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Dónde descubrió que el autobús se había ido?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Dónde descubrió que el autobús se había ido?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Dónde descubrió que el autobús se había ido?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Dónde descubrió que el autobús se había ido?"
+        },
+        "answer": "En la parada",
+        "options": [
+          "En la parada",
+          "En el trabajo",
+          "En el supermercado"
+        ]
+      },
+      {
+        "id": "b1-16-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Qué había pasado con el autobús?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Qué había pasado con el autobús?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Qué había pasado con el autobús?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Qué había pasado con el autobús?"
+        },
+        "answer": "Ya se había ido",
+        "options": [
+          "Ya se había ido",
+          "Todavía no había salido",
+          "Se había averiado"
+        ]
+      },
+      {
+        "id": "b1-16-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿A quién llamó Pablo?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿A quién llamó Pablo?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿A quién llamó Pablo?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿A quién llamó Pablo?"
+        },
+        "answer": "A una compañera",
+        "options": [
+          "A una compañera",
+          "A su profesor",
+          "A un conductor"
+        ]
+      },
+      {
+        "id": "b1-16-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo fueron al trabajo?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo fueron al trabajo?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo fueron al trabajo?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Cómo fueron al trabajo?"
+        },
+        "answer": "En coche",
+        "options": [
+          "En coche",
+          "En metro",
+          "A pie"
+        ]
+      },
+      {
+        "id": "b1-16-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Llegaron a tiempo?",
+          "uk": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Llegaron a tiempo?",
+          "en": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Llegaron a tiempo?",
+          "es": "Pablo quería ir al trabajo en autobús. Cuando llegó a la parada, vio que el autobús ya se había ido. Entonces llamó a una compañera y fueron juntos en coche. Llegaron a tiempo. ¿Llegaron a tiempo?"
+        },
+        "answer": "Sí",
+        "options": [
+          "Sí",
+          "No",
+          "El texto no lo dice"
+        ]
+      },
+      {
+        "id": "b1-16-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hacía Elena cuando se fue la luz?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hacía Elena cuando se fue la luz?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hacía Elena cuando se fue la luz?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hacía Elena cuando se fue la luz?"
+        },
+        "answer": "Preparaba la cena",
+        "options": [
+          "Preparaba la cena",
+          "Veía una película",
+          "Dormía"
+        ]
+      },
+      {
+        "id": "b1-16-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué problema hubo?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué problema hubo?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué problema hubo?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué problema hubo?"
+        },
+        "answer": "Se fue la luz",
+        "options": [
+          "Se fue la luz",
+          "Se terminó el agua",
+          "Se perdió la llave"
+        ]
+      },
+      {
+        "id": "b1-16-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Por qué llamó Elena a su vecino?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Por qué llamó Elena a su vecino?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Por qué llamó Elena a su vecino?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Por qué llamó Elena a su vecino?"
+        },
+        "answer": "No podía cocinar",
+        "options": [
+          "No podía cocinar",
+          "Quería comprar un libro",
+          "Necesitaba ir al médico"
+        ]
+      },
+      {
+        "id": "b1-16-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué tenía el vecino?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué tenía el vecino?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué tenía el vecino?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué tenía el vecino?"
+        },
+        "answer": "Una linterna",
+        "options": [
+          "Una linterna",
+          "Un paraguas",
+          "Una maleta"
+        ]
+      },
+      {
+        "id": "b1-16-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hizo el vecino?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hizo el vecino?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hizo el vecino?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hizo el vecino?"
+        },
+        "answer": "La ayudó",
+        "options": [
+          "La ayudó",
+          "Se fue sin ayudar",
+          "Llamó a un restaurante"
+        ]
+      },
+      {
+        "id": "b1-16-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hicieron cuando volvió la luz?",
+          "uk": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hicieron cuando volvió la luz?",
+          "en": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hicieron cuando volvió la luz?",
+          "es": "El sábado, Elena estaba preparando la cena cuando se fue la luz. Como no podía cocinar, llamó a su vecino. Él tenía una linterna y la ayudó. Cuando volvió la luz, terminaron la cena juntos. ¿Qué hicieron cuando volvió la luz?"
+        },
+        "answer": "Terminaron la cena",
+        "options": [
+          "Terminaron la cena",
+          "Salieron al cine",
+          "Se fueron a dormir"
+        ]
+      },
+      {
+        "id": "b1-16-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Lucía recibió un mensaje ___ llegó a la cafetería.",
+          "uk": "Lucía recibió un mensaje ___ llegó a la cafetería.",
+          "en": "Lucía recibió un mensaje ___ llegó a la cafetería.",
+          "es": "Lucía recibió un mensaje ___ llegó a la cafetería."
+        },
+        "answer": "cuando",
+        "options": [
+          "cuando",
+          "aunque",
+          "sin"
+        ]
+      },
+      {
+        "id": "b1-16-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pablo perdió el autobús. ___ llamó a una compañera.",
+          "uk": "Pablo perdió el autobús. ___ llamó a una compañera.",
+          "en": "Pablo perdió el autobús. ___ llamó a una compañera.",
+          "es": "Pablo perdió el autobús. ___ llamó a una compañera."
+        },
+        "answer": "Entonces",
+        "options": [
+          "Entonces",
+          "Mientras",
+          "Aunque"
+        ]
+      },
+      {
+        "id": "b1-16-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Elena llamó a su vecino ___ no podía cocinar.",
+          "uk": "Elena llamó a su vecino ___ no podía cocinar.",
+          "en": "Elena llamó a su vecino ___ no podía cocinar.",
+          "es": "Elena llamó a su vecino ___ no podía cocinar."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "pero",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-16-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Lucía pidió un café y ___.",
+          "uk": "Lucía pidió un café y ___.",
+          "en": "Lucía pidió un café y ___.",
+          "es": "Lucía pidió un café y ___."
+        },
+        "answer": "esperó",
+        "options": [
+          "esperó",
+          "esperar",
+          "esperando"
+        ]
+      },
+      {
+        "id": "b1-16-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El autobús ya se había ___ cuando Pablo llegó.",
+          "uk": "El autobús ya se había ___ cuando Pablo llegó.",
+          "en": "El autobús ya se había ___ cuando Pablo llegó.",
+          "es": "El autobús ya se había ___ cuando Pablo llegó."
+        },
+        "answer": "ido",
+        "options": [
+          "ido",
+          "iba",
+          "ir"
+        ]
+      },
+      {
+        "id": "b1-16-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al final, las amigas ___ durante una hora.",
+          "uk": "Al final, las amigas ___ durante una hora.",
+          "en": "Al final, las amigas ___ durante una hora.",
+          "es": "Al final, las amigas ___ durante una hora."
+        },
+        "answer": "charlaron",
+        "options": [
+          "charlaron",
+          "charlar",
+          "charlando"
+        ]
+      },
+      {
+        "id": "b1-16-q25",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Лусия получила сообщение.",
+          "uk": "Складіть: Лусія отримала повідомлення.",
+          "en": "Build: Lucía received a message.",
+          "es": "Ordena las palabras para decir que Lucía recibió una noticia."
+        },
+        "answer": "Lucía recibió un mensaje.",
+        "options": [
+          "Lucía",
+          "recibió",
+          "un",
+          "mensaje."
+        ]
+      },
+      {
+        "id": "b1-16-q26",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Её подруга опаздывала.",
+          "uk": "Складіть: Її подруга запізнювалася.",
+          "en": "Build: Her friend was arriving late.",
+          "es": "Ordena las palabras para decir que la amiga no llegaba a tiempo."
+        },
+        "answer": "Su amiga llegaba tarde.",
+        "options": [
+          "Su",
+          "amiga",
+          "llegaba",
+          "tarde."
+        ]
+      },
+      {
+        "id": "b1-16-q27",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Они приехали вовремя.",
+          "uk": "Складіть: Вони прибули вчасно.",
+          "en": "Build: They arrived on time.",
+          "es": "Ordena las palabras para decir que llegaron puntualmente."
+        },
+        "answer": "Llegaron a tiempo.",
+        "options": [
+          "Llegaron",
+          "a",
+          "tiempo."
+        ]
+      },
+      {
+        "id": "b1-16-q28",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Елена позвонила соседу.",
+          "uk": "Складіть: Елена зателефонувала сусідові.",
+          "en": "Build: Elena called her neighbour.",
+          "es": "Ordena las palabras para decir que Elena telefoneó al vecino."
+        },
+        "answer": "Elena llamó a su vecino.",
+        "options": [
+          "Elena",
+          "llamó",
+          "a",
+          "su",
+          "vecino."
+        ]
+      },
+      {
+        "id": "b1-16-q29",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Автобус уже ушёл.",
+          "uk": "Складіть: Автобус уже поїхав.",
+          "en": "Build: The bus had already left.",
+          "es": "Ordena las palabras para decir que el autobús había salido antes."
+        },
+        "answer": "El autobús ya se había ido.",
+        "options": [
+          "El",
+          "autobús",
+          "ya",
+          "se",
+          "había",
+          "ido."
+        ]
+      },
+      {
+        "id": "b1-16-q30",
+        "tag": "topic",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите: Она заказала кофе и подождала.",
+          "uk": "Складіть: Вона замовила каву і почекала.",
+          "en": "Build: She ordered a coffee and waited.",
+          "es": "Ordena las palabras para decir que ella solicitó café y se quedó esperando."
+        },
+        "answer": "Pidió un café y esperó.",
+        "options": [
+          "Pidió",
+          "un",
+          "café",
+          "y",
+          "esperó."
+        ]
+      }
+    ],
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"rule\"><b>История: встреча</b><p>Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Полезные слова</b><p>reunirse — встретиться; llegar tarde — опоздать; esperar — ждать; al final — в конце, в итоге.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Контекст</b><p>Iba a reunirse — собиралась встретиться. Recibió — получила. Esperó — подождала. Планы и события связаны в одном рассказе.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Порядок событий</b><p>Сначала Lucía пришла в кафе, затем получила сообщение, а в конце подруги поговорили.</p></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"rule\"><b>Історія: зустріч</b><p>Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Корисні слова</b><p>reunirse — зустрітися; llegar tarde — запізнитися; esperar — чекати; al final — зрештою, наприкінці.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Контекст</b><p>Iba a reunirse — збиралася зустрітися. Recibió — отримала. Esperó — почекала. Плани й події поєднані в одній розповіді.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Порядок подій</b><p>Спочатку Lucía прийшла до кафе, потім отримала повідомлення, а наприкінці подруги поговорили.</p></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"rule\"><b>Story: a meeting</b><p>Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Useful words</b><p>reunirse — to meet; llegar tarde — to arrive late; esperar — to wait; al final — in the end.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Context</b><p>Iba a reunirse — was going to meet. Recibió — received. Esperó — waited. Plans and events combine in one story.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Order of events</b><p>First Lucía arrived at the café, then received a message, and in the end the friends talked.</p></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"rule\"><b>Historia: una cita</b><p>Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Palabras útiles</b><p>reunirse — encontrarse con alguien; llegar tarde — llegar después de la hora; esperar — permanecer hasta que llegue alguien; al final — para terminar.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Contexto</b><p>Iba a reunirse expresa un plan. Recibió y esperó presentan hechos terminados.</p></div></div>",
+        "<div class=\"content\"><div class=\"rule\"><b>Orden de los hechos</b><p>Primero Lucía llegó a la cafetería, después recibió un mensaje y al final las amigas charlaron.</p></div></div>"
+      ]
+    },
+    "storyAudio": {
+      "pageIndex": 0,
+      "text": "Ayer Lucía iba a reunirse con una amiga. Cuando llegó a la cafetería, recibió un mensaje: su amiga llegaría tarde. Lucía pidió un café y esperó. Al final, charlaron durante una hora."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-16-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando preparábamos la excursión, ___ la lluvia.",
+          "uk": "Cuando preparábamos la excursión, ___ la lluvia.",
+          "en": "Cuando preparábamos la excursión, ___ la lluvia.",
+          "es": "Cuando preparábamos la excursión, ___ la lluvia."
+        },
+        "answer": "empezó",
+        "options": [
+          "empezó",
+          "empezará mañana",
+          "empieza mañana"
+        ]
+      },
+      {
+        "id": "b1-16-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al llegar al refugio, los caminantes ya ___ la ruta.",
+          "uk": "Al llegar al refugio, los caminantes ya ___ la ruta.",
+          "en": "Al llegar al refugio, los caminantes ya ___ la ruta.",
+          "es": "Al llegar al refugio, los caminantes ya ___ la ruta."
+        },
+        "answer": "habían terminado",
+        "options": [
+          "habían terminado",
+          "terminarán mañana",
+          "terminan mañana"
+        ]
+      },
+      {
+        "id": "b1-16-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras Julia ___, recibió una llamada.",
+          "uk": "Mientras Julia ___, recibió una llamada.",
+          "en": "Mientras Julia ___, recibió una llamada.",
+          "es": "Mientras Julia ___, recibió una llamada."
+        },
+        "answer": "cocinaba",
+        "options": [
+          "cocinaba",
+          "cocinará",
+          "va a cocinar mañana"
+        ]
+      },
+      {
+        "id": "b1-16-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer Pablo ___ a una amiga en el mercado.",
+          "uk": "Ayer Pablo ___ a una amiga en el mercado.",
+          "en": "Ayer Pablo ___ a una amiga en el mercado.",
+          "es": "Ayer Pablo ___ a una amiga en el mercado."
+        },
+        "answer": "encontró",
+        "options": [
+          "encontró",
+          "encontrará mañana",
+          "encuentra mañana"
+        ]
+      },
+      {
+        "id": "b1-16-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero revisamos el mapa y ___ salimos.",
+          "uk": "Primero revisamos el mapa y ___ salimos.",
+          "en": "Primero revisamos el mapa y ___ salimos.",
+          "es": "Primero revisamos el mapa y ___ salimos."
+        },
+        "answer": "después",
+        "options": [
+          "después",
+          "antes",
+          "mañana"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-15-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я сейчас читаю.",
+          "uk": "Я зараз читаю.",
+          "en": "I am reading now.",
+          "es": "Una acción de leer en este momento."
+        },
+        "answer": "estoy leyendo",
+        "options": [
+          "estoy leyendo",
+          "sigo sin leer",
+          "dejé de leer"
+        ]
+      },
+      {
+        "id": "b1-15-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я читаю уже два часа.",
+          "uk": "Я читаю вже дві години.",
+          "en": "I have been reading for two hours.",
+          "es": "Leo desde hace dos horas y continúo."
+        },
+        "answer": "llevo dos horas leyendo",
+        "options": [
+          "llevo dos horas leyendo",
+          "sigo sin leer",
+          "leí hace dos horas"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el refugio",
+        "translations": {
+          "ru": "убежище",
+          "uk": "притулок",
+          "en": "shelter",
+          "es": "lugar para protegerse"
+        }
+      },
+      {
+        "word": "el caminante",
+        "translations": {
+          "ru": "путешественник пешком",
+          "uk": "мандрівник пішки",
+          "en": "male walker",
+          "es": "persona que camina (masculino)"
+        }
+      },
+      {
+        "word": "la caminante",
+        "translations": {
+          "ru": "путешественница пешком",
+          "uk": "мандрівниця пішки",
+          "en": "female walker",
+          "es": "persona que camina (femenino)"
+        }
+      }
+    ]
+  }
+}

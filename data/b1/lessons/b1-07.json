@@ -1,0 +1,1050 @@
+{
+  "b1-07": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Действие в процессе и событие",
+        "goal": "Рассказать, что происходило в тот момент, когда случилось другое событие.",
+        "intro": "Представьте ситуацию и событие, которое произошло во время неё.",
+        "rules": [
+          [
+            "Действие в процессе",
+            "Leía un libro. — Я читал(а) книгу: действие происходило в тот момент."
+          ],
+          [
+            "Отдельное событие",
+            "Llegó una amiga. — Пришла подруга: событие произошло."
+          ],
+          [
+            "Объединяем",
+            "Leía un libro cuando llegó una amiga. — Я читал(а) книгу, когда пришла подруга."
+          ],
+          [
+            "Другой способ описать процесс",
+            "Estaba leyendo. — Я находился / находилась в процессе чтения. Estaba + герундий подчёркивает процесс."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Дія в процесі та подія",
+        "goal": "Розповісти, що відбувалося в той момент, коли сталася інша подія.",
+        "intro": "Уявіть ситуацію та подію, що сталася під час неї.",
+        "rules": [
+          [
+            "Дія в процесі",
+            "Leía un libro. — Я читав / читала книжку: дія тривала в той момент."
+          ],
+          [
+            "Окрема подія",
+            "Llegó una amiga. — Прийшла подруга: подія сталася."
+          ],
+          [
+            "Поєднуємо",
+            "Leía un libro cuando llegó una amiga. — Я читав / читала книжку, коли прийшла подруга."
+          ],
+          [
+            "Інший спосіб описати процес",
+            "Estaba leyendo. — Я був / була в процесі читання. Estaba + герундій підкреслює процес."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "An action in progress and an event",
+        "goal": "Describe what was happening when another event occurred.",
+        "intro": "Picture a situation and an event that occurred during it.",
+        "rules": [
+          [
+            "An action in progress",
+            "Leía un libro. — I was reading a book: the action was in progress."
+          ],
+          [
+            "A separate event",
+            "Llegó una amiga. — A friend arrived: an event occurred."
+          ],
+          [
+            "Put them together",
+            "Leía un libro cuando llegó una amiga. — I was reading a book when a friend arrived."
+          ],
+          [
+            "Another way to describe an ongoing action",
+            "Estaba leyendo. — I was reading. Estaba + gerund highlights the ongoing action."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Una acción en curso y un acontecimiento",
+        "goal": "Contar qué estaba pasando cuando ocurrió otro acontecimiento.",
+        "intro": "Imagina una situación y un hecho que ocurrió mientras transcurría.",
+        "rules": [
+          [
+            "Una acción en curso",
+            "Leía un libro. Presenta una acción que estaba en desarrollo."
+          ],
+          [
+            "Un acontecimiento",
+            "Llegó una amiga. Presenta un hecho que ocurrió."
+          ],
+          [
+            "Juntos",
+            "Leía un libro cuando llegó una amiga. Una acción en curso y un acontecimiento."
+          ],
+          [
+            "Otra forma de expresar el desarrollo",
+            "Estaba leyendo. Estaba + gerundio destaca la acción en curso."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Leía un libro cuando llegó una amiga.",
+        "translations": {
+          "ru": "Я читал(а) книгу, когда пришла подруга.",
+          "uk": "Я читав / читала книжку, коли прийшла подруга.",
+          "en": "I was reading a book when a friend arrived.",
+          "es": "Una acción en curso y un hecho puntual."
+        }
+      },
+      {
+        "word": "Estaba cocinando cuando llegó Ana.",
+        "translations": {
+          "ru": "Я готовил(а), когда пришла Ана.",
+          "uk": "Я готував / готувала, коли прийшла Ана.",
+          "en": "I was cooking when Ana arrived.",
+          "es": "Una acción en desarrollo y una llegada."
+        }
+      },
+      {
+        "word": "Llovía cuando salimos de casa.",
+        "translations": {
+          "ru": "Шёл дождь, когда мы вышли из дома.",
+          "uk": "Йшов дощ, коли ми вийшли з дому.",
+          "en": "It was raining when we left home.",
+          "es": "La lluvia era el contexto al salir."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-07-v2-q01",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я мыл(а) посуду, когда вошла мама. Yo ___ los platos cuando mi madre ___.",
+          "uk": "Я мив / мила посуд, коли увійшла мама. Yo ___ los platos cuando mi madre ___.",
+          "en": "I was washing the dishes when Mum came in. Yo ___ los platos cuando mi madre ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ los platos cuando mi madre ___."
+        },
+        "answer": "estaba fregando · entró",
+        "options": [
+          "estaba fregando · entró",
+          "estuve fregando · entraba",
+          "estaba fregando · entraba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q02",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда папа позвал меня, я ел(а) мороженое. Cuando mi padre me ___, yo ___ un helado.",
+          "uk": "Коли тато покликав мене, я їв / їла морозиво. Cuando mi padre me ___, yo ___ un helado.",
+          "en": "When Dad called me, I was eating an ice cream. Cuando mi padre me ___, yo ___ un helado.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando mi padre me ___, yo ___ un helado."
+        },
+        "answer": "llamó · comía",
+        "options": [
+          "llamó · comía",
+          "llamaba · comí",
+          "llamaba · comía"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q03",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я смотрел(а) фильм, когда кто-то постучал в дверь. Yo ___ una película cuando alguien ___ a la puerta.",
+          "uk": "Я дивився / дивилася фільм, коли хтось постукав у двері. Yo ___ una película cuando alguien ___ a la puerta.",
+          "en": "I was watching a film when someone knocked at the door. Yo ___ una película cuando alguien ___ a la puerta.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ una película cuando alguien ___ a la puerta."
+        },
+        "answer": "veía · llamó",
+        "options": [
+          "veía · llamó",
+          "vi · llamaba",
+          "veía · llamaba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q04",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда пришли гости, я одевался / одевалась. Cuando ___ los invitados, yo me ___.",
+          "uk": "Коли прийшли гості, я одягався / одягалася. Cuando ___ los invitados, yo me ___.",
+          "en": "When the guests arrived, I was getting dressed. Cuando ___ los invitados, yo me ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando ___ los invitados, yo me ___."
+        },
+        "answer": "llegaron · vestía",
+        "options": [
+          "llegaron · vestía",
+          "llegaban · vestí",
+          "llegaban · vestía"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q05",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я шёл / шла домой, когда начался дождь. Yo ___ hacia casa cuando ___ a llover.",
+          "uk": "Я йшов / йшла додому, коли почався дощ. Yo ___ hacia casa cuando ___ a llover.",
+          "en": "I was walking home when it started to rain. Yo ___ hacia casa cuando ___ a llover.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ hacia casa cuando ___ a llover."
+        },
+        "answer": "caminaba · empezó",
+        "options": [
+          "caminaba · empezó",
+          "caminé · empezaba",
+          "caminaba · empezaba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q06",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда автобус приехал, мы ждали на остановке. Cuando ___ el autobús, nosotros ___ en la parada.",
+          "uk": "Коли автобус приїхав, ми чекали на зупинці. Cuando ___ el autobús, nosotros ___ en la parada.",
+          "en": "When the bus arrived, we were waiting at the stop. Cuando ___ el autobús, nosotros ___ en la parada.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando ___ el autobús, nosotros ___ en la parada."
+        },
+        "answer": "llegó · esperábamos",
+        "options": [
+          "llegó · esperábamos",
+          "llegaba · esperamos",
+          "llegaba · esperábamos"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q07",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я готовил(а), когда заиграла музыка. Yo ___ cuando ___ la música.",
+          "uk": "Я готував / готувала, коли зазвучала музика. Yo ___ cuando ___ la música.",
+          "en": "I was cooking when the music started. Yo ___ cuando ___ la música.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ cuando ___ la música."
+        },
+        "answer": "estaba cocinando · empezó",
+        "options": [
+          "estaba cocinando · empezó",
+          "estuve cocinando · empezaba",
+          "estaba cocinando · empezaba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q08",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда мы вышли из дома, шёл дождь. Cuando ___ de casa, ___.",
+          "uk": "Коли ми вийшли з дому, ішов дощ. Cuando ___ de casa, ___.",
+          "en": "When we left home, it was raining. Cuando ___ de casa, ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando ___ de casa, ___."
+        },
+        "answer": "salimos · llovía",
+        "options": [
+          "salimos · llovía",
+          "salíamos · llovió",
+          "salíamos · llovía"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q09",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я читал(а), когда зазвонил телефон. Yo ___ cuando ___ el teléfono.",
+          "uk": "Я читав / читала, коли задзвонив телефон. Yo ___ cuando ___ el teléfono.",
+          "en": "I was reading when the phone rang. Yo ___ cuando ___ el teléfono.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ cuando ___ el teléfono."
+        },
+        "answer": "leía · sonó",
+        "options": [
+          "leía · sonó",
+          "leí · sonaba",
+          "leía · sonaba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q10",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда учитель вошёл, ученики разговаривали. Cuando ___ el profesor, los alumnos ___.",
+          "uk": "Коли вчитель увійшов, учні розмовляли. Cuando ___ el profesor, los alumnos ___.",
+          "en": "When the teacher came in, the students were talking. Cuando ___ el profesor, los alumnos ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando ___ el profesor, los alumnos ___."
+        },
+        "answer": "entró · estaban hablando",
+        "options": [
+          "entró · estaban hablando",
+          "entraba · estuvieron hablando",
+          "entraba · estaban hablando"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q11",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mientras María preparaba la mesa, su hermana ___ con el pan. (llegar)",
+          "uk": "Mientras María preparaba la mesa, su hermana ___ con el pan. (llegar)",
+          "en": "Mientras María preparaba la mesa, su hermana ___ con el pan. (llegar)",
+          "es": "Mientras María preparaba la mesa, su hermana ___ con el pan. (llegar)"
+        },
+        "answer": "llegó",
+        "options": [
+          "llegó",
+          "llegaba",
+          "llega"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q12",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cuando se cayó el vaso, yo ya ___ la mesa. (limpiar)",
+          "uk": "Cuando se cayó el vaso, yo ya ___ la mesa. (limpiar)",
+          "en": "Cuando se cayó el vaso, yo ya ___ la mesa. (limpiar)",
+          "es": "Cuando se cayó el vaso, yo ya ___ la mesa. (limpiar)"
+        },
+        "answer": "limpiaba",
+        "options": [
+          "limpiaba",
+          "limpié",
+          "limpio"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q13",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mientras cruzábamos la plaza, de repente un músico ___ a tocar. (empezar)",
+          "uk": "Mientras cruzábamos la plaza, de repente un músico ___ a tocar. (empezar)",
+          "en": "Mientras cruzábamos la plaza, de repente un músico ___ a tocar. (empezar)",
+          "es": "Mientras cruzábamos la plaza, de repente un músico ___ a tocar. (empezar)"
+        },
+        "answer": "empezó",
+        "options": [
+          "empezó",
+          "empezaba",
+          "empieza"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q14",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cuando abrió la puerta, el perro ya ___ desde hacía una hora. (dormir)",
+          "uk": "Cuando abrió la puerta, el perro ya ___ desde hacía una hora. (dormir)",
+          "en": "Cuando abrió la puerta, el perro ya ___ desde hacía una hora. (dormir)",
+          "es": "Cuando abrió la puerta, el perro ya ___ desde hacía una hora. (dormir)"
+        },
+        "answer": "dormía",
+        "options": [
+          "dormía",
+          "durmió",
+          "duerme"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q15",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mientras el niño dibujaba, su abuela ___ de la compra. (volver)",
+          "uk": "Mientras el niño dibujaba, su abuela ___ de la compra. (volver)",
+          "en": "Mientras el niño dibujaba, su abuela ___ de la compra. (volver)",
+          "es": "Mientras el niño dibujaba, su abuela ___ de la compra. (volver)"
+        },
+        "answer": "volvió",
+        "options": [
+          "volvió",
+          "volvía",
+          "vuelve"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q16",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cuando se rompió la taza, Elena ya ___ el desayuno. (preparar)",
+          "uk": "Cuando se rompió la taza, Elena ya ___ el desayuno. (preparar)",
+          "en": "Cuando se rompió la taza, Elena ya ___ el desayuno. (preparar)",
+          "es": "Cuando se rompió la taza, Elena ya ___ el desayuno. (preparar)"
+        },
+        "answer": "preparaba",
+        "options": [
+          "preparaba",
+          "preparó",
+          "prepara"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q17",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mientras paseábamos por la playa, de repente ___ el sol. (salir)",
+          "uk": "Mientras paseábamos por la playa, de repente ___ el sol. (salir)",
+          "en": "Mientras paseábamos por la playa, de repente ___ el sol. (salir)",
+          "es": "Mientras paseábamos por la playa, de repente ___ el sol. (salir)"
+        },
+        "answer": "salió",
+        "options": [
+          "salió",
+          "salía",
+          "sale"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q18",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cuando llegaron los amigos, nosotros ya ___ desde hacía media hora. (jugar)",
+          "uk": "Cuando llegaron los amigos, nosotros ya ___ desde hacía media hora. (jugar)",
+          "en": "Cuando llegaron los amigos, nosotros ya ___ desde hacía media hora. (jugar)",
+          "es": "Cuando llegaron los amigos, nosotros ya ___ desde hacía media hora. (jugar)"
+        },
+        "answer": "jugábamos",
+        "options": [
+          "jugábamos",
+          "jugamos",
+          "jugaremos"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q19",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mientras escribía un mensaje, de repente la batería ___. (agotarse)",
+          "uk": "Mientras escribía un mensaje, de repente la batería ___. (agotarse)",
+          "en": "Mientras escribía un mensaje, de repente la batería ___. (agotarse)",
+          "es": "Mientras escribía un mensaje, de repente la batería ___. (agotarse)"
+        },
+        "answer": "se agotó",
+        "options": [
+          "se agotó",
+          "se agotaba",
+          "se agota"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q20",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cuando empezó la reunión, Marta todavía ___ por la ventana. (mirar)",
+          "uk": "Cuando empezó la reunión, Marta todavía ___ por la ventana. (mirar)",
+          "en": "Cuando empezó la reunión, Marta todavía ___ por la ventana. (mirar)",
+          "es": "Cuando empezó la reunión, Marta todavía ___ por la ventana. (mirar)"
+        },
+        "answer": "miraba",
+        "options": [
+          "miraba",
+          "miró",
+          "mira"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q21",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает предложение? Estaba fregando los platos cuando sonó el teléfono.",
+          "uk": "Що означає речення? Estaba fregando los platos cuando sonó el teléfono.",
+          "en": "What does the sentence mean? Estaba fregando los platos cuando sonó el teléfono.",
+          "es": "¿Qué expresa la frase? Estaba fregando los platos cuando sonó el teléfono."
+        },
+        "answer": "В тот момент человек мыл посуду.",
+        "answers": {
+          "es": "La persona lavaba los platos en ese momento.",
+          "uk": "Людина мила посуд у той момент.",
+          "ru": "В тот момент человек мыл посуду.",
+          "en": "The person was washing the dishes at that moment."
+        },
+        "options": [
+          "В тот момент человек мыл посуду.",
+          "Человек начал мыть посуду позже.",
+          "Человек ничего не мыл."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "В тот момент человек мыл посуду.",
+            "Человек начал мыть посуду позже.",
+            "Человек ничего не мыл."
+          ],
+          "uk": [
+            "Людина мила посуд у той момент.",
+            "Людина почала мити після цього.",
+            "Людина нічого не мила."
+          ],
+          "en": [
+            "The person was washing the dishes at that moment.",
+            "The person started washing afterwards.",
+            "The person did not wash anything."
+          ],
+          "es": [
+            "La persona lavaba los platos en ese momento.",
+            "La persona empezó a lavar después.",
+            "La persona no lavó nada."
+          ]
+        }
+      },
+      {
+        "id": "b1-07-v2-q22",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает предложение? Cuando Ana llegó, Pablo estaba escribiendo.",
+          "uk": "Що означає речення? Cuando Ana llegó, Pablo estaba escribiendo.",
+          "en": "What does the sentence mean? Cuando Ana llegó, Pablo estaba escribiendo.",
+          "es": "¿Qué expresa la frase? Cuando Ana llegó, Pablo estaba escribiendo."
+        },
+        "answer": "Пабло уже писал.",
+        "answers": {
+          "es": "Pablo ya estaba escribiendo.",
+          "uk": "Пабло вже писав.",
+          "ru": "Пабло уже писал.",
+          "en": "Pablo was already writing."
+        },
+        "options": [
+          "Пабло уже писал.",
+          "Пабло начал писать на следующий день.",
+          "Пабло не писал."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Пабло уже писал.",
+            "Пабло начал писать на следующий день.",
+            "Пабло не писал."
+          ],
+          "uk": [
+            "Пабло вже писав.",
+            "Пабло почав писати наступного дня.",
+            "Пабло не писав."
+          ],
+          "en": [
+            "Pablo was already writing.",
+            "Pablo began writing the next day.",
+            "Pablo did not write."
+          ],
+          "es": [
+            "Pablo ya estaba escribiendo.",
+            "Pablo comenzó a escribir al día siguiente.",
+            "Pablo no escribió."
+          ]
+        }
+      },
+      {
+        "id": "b1-07-v2-q23",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает предложение? Caminábamos por el parque cuando vimos un perro.",
+          "uk": "Що означає речення? Caminábamos por el parque cuando vimos un perro.",
+          "en": "What does the sentence mean? Caminábamos por el parque cuando vimos un perro.",
+          "es": "¿Qué expresa la frase? Caminábamos por el parque cuando vimos un perro."
+        },
+        "answer": "Прогулка продолжалась, когда мы увидели собаку.",
+        "answers": {
+          "es": "El paseo estaba en curso cuando vimos al perro.",
+          "uk": "Прогулянка тривала, коли ми побачили собаку.",
+          "ru": "Прогулка продолжалась, когда мы увидели собаку.",
+          "en": "The walk was in progress when we saw the dog."
+        },
+        "options": [
+          "Прогулка продолжалась, когда мы увидели собаку.",
+          "Мы увидели собаку до выхода из дома.",
+          "Мы никогда не видели собаку."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Прогулка продолжалась, когда мы увидели собаку.",
+            "Мы увидели собаку до выхода из дома.",
+            "Мы никогда не видели собаку."
+          ],
+          "uk": [
+            "Прогулянка тривала, коли ми побачили собаку.",
+            "Ми побачили собаку до виходу з дому.",
+            "Ми ніколи не бачили собаку."
+          ],
+          "en": [
+            "The walk was in progress when we saw the dog.",
+            "We saw the dog before leaving home.",
+            "We never saw the dog."
+          ],
+          "es": [
+            "El paseo estaba en curso cuando vimos al perro.",
+            "Vimos al perro antes de salir de casa.",
+            "Nunca vimos al perro."
+          ]
+        }
+      },
+      {
+        "id": "b1-07-v2-q24",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает предложение? Cuando empezó la clase, Lucía todavía buscaba un bolígrafo.",
+          "uk": "Що означає речення? Cuando empezó la clase, Lucía todavía buscaba un bolígrafo.",
+          "en": "What does the sentence mean? Cuando empezó la clase, Lucía todavía buscaba un bolígrafo.",
+          "es": "¿Qué expresa la frase? Cuando empezó la clase, Lucía todavía buscaba un bolígrafo."
+        },
+        "answer": "Лусия искала ручку, когда начался урок.",
+        "answers": {
+          "es": "Lucía buscaba un bolígrafo al comenzar la clase.",
+          "uk": "Лусія шукала ручку на початку заняття.",
+          "ru": "Лусия искала ручку, когда начался урок.",
+          "en": "Lucía was looking for a pen when class started."
+        },
+        "options": [
+          "Лусия искала ручку, когда начался урок.",
+          "Лусия нашла чемодан.",
+          "Урок закончился до прихода Лусии."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Лусия искала ручку, когда начался урок.",
+            "Лусия нашла чемодан.",
+            "Урок закончился до прихода Лусии."
+          ],
+          "uk": [
+            "Лусія шукала ручку на початку заняття.",
+            "Лусія знайшла валізу.",
+            "Заняття закінчилося до приходу Лусії."
+          ],
+          "en": [
+            "Lucía was looking for a pen when class started.",
+            "Lucía found a suitcase.",
+            "Class ended before Lucía arrived."
+          ],
+          "es": [
+            "Lucía buscaba un bolígrafo al comenzar la clase.",
+            "Lucía encontró una maleta.",
+            "La clase terminó antes de que Lucía llegara."
+          ]
+        }
+      },
+      {
+        "id": "b1-07-v2-q25",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает предложение? Estábamos cenando cuando el vecino entró.",
+          "uk": "Що означає речення? Estábamos cenando cuando el vecino entró.",
+          "en": "What does the sentence mean? Estábamos cenando cuando el vecino entró.",
+          "es": "¿Qué expresa la frase? Estábamos cenando cuando el vecino entró."
+        },
+        "answer": "Мы ужинали, когда вошёл сосед.",
+        "answers": {
+          "es": "La cena estaba en curso al entrar el vecino.",
+          "uk": "Ми вечеряли, коли сусід увійшов.",
+          "ru": "Мы ужинали, когда вошёл сосед.",
+          "en": "We were having dinner when the neighbour entered."
+        },
+        "options": [
+          "Мы ужинали, когда вошёл сосед.",
+          "Ужин начался на следующий день.",
+          "Сосед не вошёл."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Мы ужинали, когда вошёл сосед.",
+            "Ужин начался на следующий день.",
+            "Сосед не вошёл."
+          ],
+          "uk": [
+            "Ми вечеряли, коли сусід увійшов.",
+            "Вечеря почалася наступного дня.",
+            "Сусід не увійшов."
+          ],
+          "en": [
+            "We were having dinner when the neighbour entered.",
+            "Dinner began the next day.",
+            "The neighbour did not enter."
+          ],
+          "es": [
+            "La cena estaba en curso al entrar el vecino.",
+            "La cena empezó al día siguiente.",
+            "El vecino no entró."
+          ]
+        }
+      },
+      {
+        "id": "b1-07-v2-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Cuando: Когда мама вошла, я готовил(а).",
+          "uk": "Складіть речення, починаючи з Cuando: Коли мама увійшла, я готував / готувала.",
+          "en": "Build the sentence starting with Cuando: When Mum came in, I was cooking.",
+          "es": "Ordena las palabras empezando por Cuando: su madre entró durante la preparación de la comida."
+        },
+        "answer": "Cuando entró mamá, yo cocinaba.",
+        "options": [
+          "Cuando",
+          "entró",
+          "mamá,",
+          "yo",
+          "cocinaba."
+        ]
+      },
+      {
+        "id": "b1-07-v2-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Yo: Я читал(а), когда пришла Ана.",
+          "uk": "Складіть речення, починаючи з Yo: Я читав / читала, коли прийшла Ана.",
+          "en": "Build the sentence starting with Yo: I was reading when Ana arrived.",
+          "es": "Ordena empezando por Yo: la llegada de Ana ocurrió durante la lectura."
+        },
+        "answer": "Yo leía cuando llegó Ana.",
+        "options": [
+          "Yo",
+          "leía",
+          "cuando",
+          "llegó",
+          "Ana."
+        ]
+      },
+      {
+        "id": "b1-07-v2-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Cuando: Когда начался урок, мы разговаривали.",
+          "uk": "Складіть речення, починаючи з Cuando: Коли почався урок, ми розмовляли.",
+          "en": "Build starting with Cuando: When class began, we were talking.",
+          "es": "Ordena empezando por Cuando: la clase empezó durante nuestra conversación."
+        },
+        "answer": "Cuando empezó la clase, nosotros hablábamos.",
+        "options": [
+          "Cuando",
+          "empezó",
+          "la",
+          "clase,",
+          "nosotros",
+          "hablábamos."
+        ]
+      },
+      {
+        "id": "b1-07-v2-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Ella: Она ужинала, когда пришли гости.",
+          "uk": "Складіть речення, починаючи з Ella: Вона вечеряла, коли прийшли гості.",
+          "en": "Build starting with Ella: She was having dinner when the guests arrived.",
+          "es": "Ordena empezando por Ella: la llegada de los invitados ocurrió durante la cena."
+        },
+        "answer": "Ella cenaba cuando llegaron los invitados.",
+        "options": [
+          "Ella",
+          "cenaba",
+          "cuando",
+          "llegaron",
+          "los",
+          "invitados."
+        ]
+      },
+      {
+        "id": "b1-07-v2-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу, начиная с Cuando: Когда я вошёл / вошла, они пели.",
+          "uk": "Складіть речення, починаючи з Cuando: Коли я увійшов / увійшла, вони співали.",
+          "en": "Build starting with Cuando: When I came in, they were singing.",
+          "es": "Ordena empezando por Cuando: mi entrada ocurrió durante su canción."
+        },
+        "answer": "Cuando entré, ellos cantaban.",
+        "options": [
+          "Cuando",
+          "entré,",
+          "ellos",
+          "cantaban."
+        ]
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-08-cordoba.webp",
+      "alt": {
+        "ru": "CÓRDOBA",
+        "uk": "CÓRDOBA",
+        "en": "CÓRDOBA",
+        "es": "CÓRDOBA"
+      },
+      "caption": {
+        "ru": "CÓRDOBA",
+        "uk": "CÓRDOBA",
+        "en": "CÓRDOBA",
+        "es": "CÓRDOBA"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Слова: дома</b><p>fregar los platos — мыть посуду<br>llamar a alguien — позвать или позвонить кому-то<br>llamar a la puerta — постучать в дверь<br>vestirse — одеваться.</p></div><div class=\"rule\"><b>Ещё слова</b><p>caerse — упасть<br>apagarse — погаснуть<br>cruzar — пересекать<br>agotarse (la batería) — разрядиться<br>bolígrafo — ручка.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Действие в процессе</b><p>Leía un libro. — Я читал(а) книгу: действие происходило в тот момент.</p></div><div class=\"rule\"><b>Отдельное событие</b><p>Llegó una amiga. — Пришла подруга: событие произошло.</p></div><div class=\"rule\"><b>Объединяем</b><p>Leía un libro cuando llegó una amiga. — Я читал(а) книгу, когда пришла подруга.</p></div><div class=\"rule\"><b>Другой способ описать процесс</b><p>Estaba leyendo. — Я находился / находилась в процессе чтения. Estaba + герундий подчёркивает процесс.</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Слова: вдома</b><p>fregar los platos — мити посуд<br>llamar a alguien — покликати або зателефонувати комусь<br>llamar a la puerta — постукати у двері<br>vestirse — одягатися.</p></div><div class=\"rule\"><b>Ще слова</b><p>caerse — впасти<br>apagarse — згаснути<br>cruzar — перетинати<br>agotarse (la batería) — розрядитися<br>bolígrafo — ручка.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Дія в процесі</b><p>Leía un libro. — Я читав / читала книжку: дія тривала в той момент.</p></div><div class=\"rule\"><b>Окрема подія</b><p>Llegó una amiga. — Прийшла подруга: подія сталася.</p></div><div class=\"rule\"><b>Поєднуємо</b><p>Leía un libro cuando llegó una amiga. — Я читав / читала книжку, коли прийшла подруга.</p></div><div class=\"rule\"><b>Інший спосіб описати процес</b><p>Estaba leyendo. — Я був / була в процесі читання. Estaba + герундій підкреслює процес.</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Words: at home</b><p>fregar los platos — wash the dishes<br>llamar a alguien — call someone<br>llamar a la puerta — knock at the door<br>vestirse — get dressed.</p></div><div class=\"rule\"><b>More words</b><p>caerse — fall<br>apagarse — go out<br>cruzar — cross<br>agotarse (la batería) — run out<br>bolígrafo — pen.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>An action in progress</b><p>Leía un libro. — I was reading a book: the action was in progress.</p></div><div class=\"rule\"><b>A separate event</b><p>Llegó una amiga. — A friend arrived: an event occurred.</p></div><div class=\"rule\"><b>Put them together</b><p>Leía un libro cuando llegó una amiga. — I was reading a book when a friend arrived.</p></div><div class=\"rule\"><b>Another way to describe an ongoing action</b><p>Estaba leyendo. — I was reading. Estaba + gerund highlights the ongoing action.</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Palabras: en casa</b><p>fregar los platos — lavar los platos<br>llamar a alguien — pedir su atención o telefonearle<br>llamar a la puerta — dar golpes en ella<br>vestirse — ponerse la ropa.</p></div><div class=\"rule\"><b>Más palabras</b><p>caerse — caer al suelo<br>apagarse — dejar de funcionar o dar luz<br>cruzar — pasar de un lado al otro<br>agotarse (la batería) — quedarse sin carga<br>bolígrafo — instrumento para escribir.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una acción en curso</b><p>Leía un libro. Presenta una acción que estaba en desarrollo.</p></div><div class=\"rule\"><b>Un acontecimiento</b><p>Llegó una amiga. Presenta un hecho que ocurrió.</p></div><div class=\"rule\"><b>Juntos</b><p>Leía un libro cuando llegó una amiga. Una acción en curso y un acontecimiento.</p></div><div class=\"rule\"><b>Otra forma de expresar el desarrollo</b><p>Estaba leyendo. Estaba + gerundio destaca la acción en curso.</p></div></div></div>"
+      ]
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-07-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras el mecánico ___ la rueda, llegó la dueña.",
+          "uk": "Mientras el mecánico ___ la rueda, llegó la dueña.",
+          "en": "Mientras el mecánico ___ la rueda, llegó la dueña.",
+          "es": "Mientras el mecánico ___ la rueda, llegó la dueña."
+        },
+        "answer": "estaba reparando",
+        "options": [
+          "estaba reparando",
+          "reparará",
+          "ha reparado mañana"
+        ]
+      },
+      {
+        "id": "b1-07-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La profesora estaba explicando el ejercicio cuando ___ la alarma.",
+          "uk": "La profesora estaba explicando el ejercicio cuando ___ la alarma.",
+          "en": "La profesora estaba explicando el ejercicio cuando ___ la alarma.",
+          "es": "La profesora estaba explicando el ejercicio cuando ___ la alarma."
+        },
+        "answer": "sonó",
+        "options": [
+          "sonó",
+          "sonará",
+          "suena mañana"
+        ]
+      },
+      {
+        "id": "b1-07-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Los niños ___ semillas cuando empezó a llover.",
+          "uk": "Los niños ___ semillas cuando empezó a llover.",
+          "en": "Los niños ___ semillas cuando empezó a llover.",
+          "es": "Los niños ___ semillas cuando empezó a llover."
+        },
+        "answer": "estaban plantando",
+        "options": [
+          "estaban plantando",
+          "plantarán",
+          "han plantado mañana"
+        ]
+      },
+      {
+        "id": "b1-07-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras yo estaba leyendo, mi hermana ___ una canción.",
+          "uk": "Mientras yo estaba leyendo, mi hermana ___ una canción.",
+          "en": "Mientras yo estaba leyendo, mi hermana ___ una canción.",
+          "es": "Mientras yo estaba leyendo, mi hermana ___ una canción."
+        },
+        "answer": "puso",
+        "options": [
+          "puso",
+          "pondrá mañana",
+          "pone mañana"
+        ]
+      },
+      {
+        "id": "b1-07-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El artista ___ el mural cuando apareció su amigo.",
+          "uk": "El artista ___ el mural cuando apareció su amigo.",
+          "en": "El artista ___ el mural cuando apareció su amigo.",
+          "es": "El artista ___ el mural cuando apareció su amigo."
+        },
+        "answer": "estaba pintando",
+        "options": [
+          "estaba pintando",
+          "pintará",
+          "va a pintar mañana"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-06-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "uk": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "en": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?",
+          "es": "Primero Laura salió de casa; después leyó el mensaje. ¿Qué hizo primero?"
+        },
+        "options": [
+          "She left home",
+          "She read the message",
+          "She found the keys"
+        ],
+        "answer": "She left home",
+        "optionsByLang": {
+          "ru": [
+            "Вышла из дома",
+            "Прочитала сообщение",
+            "Нашла ключи"
+          ],
+          "uk": [
+            "Вийшла з дому",
+            "Прочитала повідомлення",
+            "Знайшла ключі"
+          ],
+          "en": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ],
+          "es": [
+            "She left home",
+            "She read the message",
+            "She found the keys"
+          ]
+        },
+        "answers": {
+          "ru": "Вышла из дома",
+          "uk": "Вийшла з дому",
+          "en": "She left home",
+          "es": "She left home"
+        }
+      },
+      {
+        "id": "b1-06-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "uk": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "en": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?",
+          "es": "Primero Laura llamó a su hermana; después visitó el museo. ¿Qué hizo después?"
+        },
+        "options": [
+          "She called her sister",
+          "She visited the museum",
+          "She paid the bill"
+        ],
+        "answer": "She visited the museum",
+        "optionsByLang": {
+          "ru": [
+            "Позвонила сестре",
+            "Посетила музей",
+            "Оплатила счёт"
+          ],
+          "uk": [
+            "Зателефонувала сестрі",
+            "Відвідала музей",
+            "Сплатила рахунок"
+          ],
+          "en": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ],
+          "es": [
+            "She called her sister",
+            "She visited the museum",
+            "She paid the bill"
+          ]
+        },
+        "answers": {
+          "ru": "Посетила музей",
+          "uk": "Відвідала музей",
+          "en": "She visited the museum",
+          "es": "She visited the museum"
+        }
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la rueda",
+        "translations": {
+          "ru": "колесо",
+          "uk": "колесо",
+          "en": "wheel",
+          "es": "pieza circular de un vehículo"
+        }
+      },
+      {
+        "word": "la semilla",
+        "translations": {
+          "ru": "семя",
+          "uk": "насінина",
+          "en": "seed",
+          "es": "parte de la planta que puede germinar"
+        }
+      }
+    ]
+  }
+}
