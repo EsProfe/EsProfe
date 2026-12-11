@@ -1,0 +1,1070 @@
+{
+  "b1-09": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Ранее в прошлом: причины и последствия (pretérito pluscuamperfecto)",
+        "goal": "Объяснить, как предыдущее действие связано с последующим событием.",
+        "intro": "Найдите сначала последствие, затем его возможную причину в прошлом.",
+        "rules": [
+          [
+            "Причина раньше результата",
+            "No pude entrar porque había perdido la llave. — Я не смог(ла) войти, потому что потерял(а) ключ раньше."
+          ],
+          [
+            "Отрицание",
+            "Ana no había reservado mesa, así que esperó. — Ана не забронировала столик и поэтому ждала."
+          ],
+          [
+            "Порядок в речи",
+            "Причина может стоять до или после результата: Había llovido, así que el suelo estaba mojado."
+          ],
+          [
+            "Не каждое прошлое требует новой формы",
+            "Сначала определите смысл: прошедшее действие можно передать разными формами в зависимости от контекста."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Раніше в минулому: причини та наслідки (pretérito pluscuamperfecto)",
+        "goal": "Пояснити, як попередня дія пов’язана з подальшою подією.",
+        "intro": "Знайдіть спочатку наслідок, а потім його можливу причину в минулому.",
+        "rules": [
+          [
+            "Причина раніше за наслідок",
+            "No pude entrar porque había perdido la llave. — Я не зміг / змогла увійти, бо раніше загубив / загубила ключ."
+          ],
+          [
+            "Заперечення",
+            "Ana no había reservado mesa, así que esperó. — Ана не забронювала столик, тому чекала."
+          ],
+          [
+            "Порядок у мовленні",
+            "Причина може стояти до або після наслідку: Había llovido, así que el suelo estaba mojado."
+          ],
+          [
+            "Значення визначає форму",
+            "Спочатку визначте зміст: минулу дію можна передати різними формами залежно від контексту."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Earlier in the past: causes and consequences (pretérito pluscuamperfecto)",
+        "goal": "Explain how an earlier action relates to a later event.",
+        "intro": "Identify the consequence and then its possible earlier cause.",
+        "rules": [
+          [
+            "Cause before consequence",
+            "No pude entrar porque había perdido la llave. — I could not get in because I had lost the key earlier."
+          ],
+          [
+            "Negation",
+            "Ana no había reservado mesa, así que esperó. — Ana had not booked a table, so she waited."
+          ],
+          [
+            "Order in speech",
+            "The cause may come before or after the consequence: Había llovido, así que el suelo estaba mojado."
+          ],
+          [
+            "Meaning guides the form",
+            "First consider the meaning: past actions can be expressed in different forms depending on context."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Causas y consecuencias (pretérito pluscuamperfecto)",
+        "goal": "Explicar cómo una acción anterior se relaciona con un hecho posterior.",
+        "intro": "Identifica la consecuencia y después su posible causa anterior.",
+        "rules": [
+          [
+            "Causa anterior al resultado",
+            "No pude entrar porque había perdido la llave. La pérdida ocurrió antes de intentar entrar."
+          ],
+          [
+            "Negación",
+            "Ana no había reservado mesa, así que esperó. La reserva no existía cuando llegó."
+          ],
+          [
+            "Orden del relato",
+            "La causa puede aparecer antes o después del resultado: Había llovido, así que el suelo estaba mojado."
+          ],
+          [
+            "El contexto importa",
+            "Primero determina el significado: distintas formas de pasado pueden funcionar según el contexto."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "No pude entrar porque había perdido la llave.",
+        "translations": {
+          "ru": "Я не смог(ла) войти, потому что потерял(а) ключ.",
+          "uk": "Я не зміг / змогла увійти, бо загубив / загубила ключ.",
+          "en": "I could not get in because I had lost the key.",
+          "es": "La pérdida fue anterior."
+        }
+      },
+      {
+        "word": "Ana no había reservado mesa, así que esperó.",
+        "translations": {
+          "ru": "Ана не забронировала столик и поэтому ждала.",
+          "uk": "Ана не забронювала столик, тому чекала.",
+          "en": "Ana had not booked a table, so she waited.",
+          "es": "No tenía reserva al llegar."
+        }
+      },
+      {
+        "word": "Había llovido, así que el suelo estaba mojado.",
+        "translations": {
+          "ru": "Прошёл дождь, поэтому земля была мокрой.",
+          "uk": "Пройшов дощ, тому земля була мокрою.",
+          "en": "It had rained, so the ground was wet.",
+          "es": "La lluvia fue anterior."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-09-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "uk": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "en": "Ana no pudo entrar porque ella ___ la llave. (perder)",
+          "es": "Ana no pudo entrar porque ella ___ la llave. (perder)"
+        },
+        "answer": "había perdido",
+        "options": [
+          "había perdido",
+          "perderá",
+          "va a perder"
+        ]
+      },
+      {
+        "id": "b1-09-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "uk": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "en": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)",
+          "es": "Cuando llegó el autobús, yo ya ___ el billete. (comprar)"
+        },
+        "answer": "había comprado",
+        "options": [
+          "había comprado",
+          "compraré",
+          "voy a comprar"
+        ]
+      },
+      {
+        "id": "b1-09-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "uk": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "en": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)",
+          "es": "Al empezar la reunión, nosotros ya ___ el informe. (terminar)"
+        },
+        "answer": "habíamos terminado",
+        "options": [
+          "habíamos terminado",
+          "terminaremos",
+          "vamos a terminar"
+        ]
+      },
+      {
+        "id": "b1-09-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El suelo estaba mojado porque antes ___. (llover)",
+          "uk": "El suelo estaba mojado porque antes ___. (llover)",
+          "en": "El suelo estaba mojado porque antes ___. (llover)",
+          "es": "El suelo estaba mojado porque antes ___. (llover)"
+        },
+        "answer": "había llovido",
+        "options": [
+          "había llovido",
+          "lloverá",
+          "va a llover"
+        ]
+      },
+      {
+        "id": "b1-09-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "uk": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "en": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)",
+          "es": "Al llegar al restaurante, ellos descubrieron que no ___ mesa. (reservar)"
+        },
+        "answer": "habían reservado",
+        "options": [
+          "habían reservado",
+          "reservarán",
+          "van a reservar"
+        ]
+      },
+      {
+        "id": "b1-09-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "uk": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "en": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)",
+          "es": "Cuando Marta abrió el correo, tú ya ___ el mensaje. (enviar)"
+        },
+        "answer": "habías enviado",
+        "options": [
+          "habías enviado",
+          "enviarás",
+          "vas a enviar"
+        ]
+      },
+      {
+        "id": "b1-09-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "uk": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "en": "En aquel momento yo no tenía hambre porque ya ___. (comer)",
+          "es": "En aquel momento yo no tenía hambre porque ya ___. (comer)"
+        },
+        "answer": "había comido",
+        "options": [
+          "había comido",
+          "comeré",
+          "voy a comer"
+        ]
+      },
+      {
+        "id": "b1-09-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "uk": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "en": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)",
+          "es": "Cuando llegasteis, vosotros ya ___ la noticia. (leer)"
+        },
+        "answer": "habíais leído",
+        "options": [
+          "habíais leído",
+          "leeréis",
+          "vais a leer"
+        ]
+      },
+      {
+        "id": "b1-09-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando salimos, Juan ya ___ la puerta. (cerrar)",
+          "uk": "Cuando salimos, Juan ya ___ la puerta. (cerrar)",
+          "en": "Cuando salimos, Juan ya ___ la puerta. (cerrar)",
+          "es": "Cuando salimos, Juan ya ___ la puerta. (cerrar)"
+        },
+        "answer": "había cerrado",
+        "options": [
+          "había cerrado",
+          "cerrará",
+          "va a cerrar"
+        ]
+      },
+      {
+        "id": "b1-09-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al empezar el curso, ella ya ___ los materiales. (recibir)",
+          "uk": "Al empezar el curso, ella ya ___ los materiales. (recibir)",
+          "en": "Al empezar el curso, ella ya ___ los materiales. (recibir)",
+          "es": "Al empezar el curso, ella ya ___ los materiales. (recibir)"
+        },
+        "answer": "había recibido",
+        "options": [
+          "había recibido",
+          "recibirá",
+          "va a recibir"
+        ]
+      },
+      {
+        "id": "b1-09-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegó Ana, yo todavía no ___ la cena. (preparar)",
+          "uk": "Cuando llegó Ana, yo todavía no ___ la cena. (preparar)",
+          "en": "Cuando llegó Ana, yo todavía no ___ la cena. (preparar)",
+          "es": "Cuando llegó Ana, yo todavía no ___ la cena. (preparar)"
+        },
+        "answer": "había preparado",
+        "options": [
+          "había preparado",
+          "prepararé",
+          "voy a preparar"
+        ]
+      },
+      {
+        "id": "b1-09-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de subir al tren, nosotros ya ___ los billetes. (comprar)",
+          "uk": "Antes de subir al tren, nosotros ya ___ los billetes. (comprar)",
+          "en": "Antes de subir al tren, nosotros ya ___ los billetes. (comprar)",
+          "es": "Antes de subir al tren, nosotros ya ___ los billetes. (comprar)"
+        },
+        "answer": "habíamos comprado",
+        "options": [
+          "habíamos comprado",
+          "compraremos",
+          "vamos a comprar"
+        ]
+      },
+      {
+        "id": "b1-09-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al sonar el teléfono, él ya ___ de casa. (salir)",
+          "uk": "Al sonar el teléfono, él ya ___ de casa. (salir)",
+          "en": "Al sonar el teléfono, él ya ___ de casa. (salir)",
+          "es": "Al sonar el teléfono, él ya ___ de casa. (salir)"
+        },
+        "answer": "había salido",
+        "options": [
+          "había salido",
+          "saldrá",
+          "va a salir"
+        ]
+      },
+      {
+        "id": "b1-09-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llamaron, ellos ya ___ al museo. (ir)",
+          "uk": "Cuando llamaron, ellos ya ___ al museo. (ir)",
+          "en": "Cuando llamaron, ellos ya ___ al museo. (ir)",
+          "es": "Cuando llamaron, ellos ya ___ al museo. (ir)"
+        },
+        "answer": "habían ido",
+        "options": [
+          "habían ido",
+          "irán",
+          "van a ir"
+        ]
+      },
+      {
+        "id": "b1-09-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al verla, tú recordaste que ya la ___ antes. (conocer)",
+          "uk": "Al verla, tú recordaste que ya la ___ antes. (conocer)",
+          "en": "Al verla, tú recordaste que ya la ___ antes. (conocer)",
+          "es": "Al verla, tú recordaste que ya la ___ antes. (conocer)"
+        },
+        "answer": "habías conocido",
+        "options": [
+          "habías conocido",
+          "conocerás",
+          "vas a conocer"
+        ]
+      },
+      {
+        "id": "b1-09-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En aquel momento yo estaba cansado porque ___ mucho. (trabajar)",
+          "uk": "En aquel momento yo estaba cansado porque ___ mucho. (trabajar)",
+          "en": "En aquel momento yo estaba cansado porque ___ mucho. (trabajar)",
+          "es": "En aquel momento yo estaba cansado porque ___ mucho. (trabajar)"
+        },
+        "answer": "había trabajado",
+        "options": [
+          "había trabajado",
+          "trabajaré",
+          "voy a trabajar"
+        ]
+      },
+      {
+        "id": "b1-09-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegó Luis, nosotras ya ___ de comer. (terminar)",
+          "uk": "Cuando llegó Luis, nosotras ya ___ de comer. (terminar)",
+          "en": "Cuando llegó Luis, nosotras ya ___ de comer. (terminar)",
+          "es": "Cuando llegó Luis, nosotras ya ___ de comer. (terminar)"
+        },
+        "answer": "habíamos terminado",
+        "options": [
+          "habíamos terminado",
+          "terminaremos",
+          "vamos a terminar"
+        ]
+      },
+      {
+        "id": "b1-09-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de la clase, vosotros ya ___ el texto. (leer)",
+          "uk": "Antes de la clase, vosotros ya ___ el texto. (leer)",
+          "en": "Antes de la clase, vosotros ya ___ el texto. (leer)",
+          "es": "Antes de la clase, vosotros ya ___ el texto. (leer)"
+        },
+        "answer": "habíais leído",
+        "options": [
+          "habíais leído",
+          "leeréis",
+          "vais a leer"
+        ]
+      },
+      {
+        "id": "b1-09-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando visitamos Córdoba, Ana ya ___ allí dos veces. (estar)",
+          "uk": "Cuando visitamos Córdoba, Ana ya ___ allí dos veces. (estar)",
+          "en": "Cuando visitamos Córdoba, Ana ya ___ allí dos veces. (estar)",
+          "es": "Cuando visitamos Córdoba, Ana ya ___ allí dos veces. (estar)"
+        },
+        "answer": "había estado",
+        "options": [
+          "había estado",
+          "estará",
+          "va a estar"
+        ]
+      },
+      {
+        "id": "b1-09-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al abrir la caja, él descubrió que alguien ___ el paquete. (cambiar)",
+          "uk": "Al abrir la caja, él descubrió que alguien ___ el paquete. (cambiar)",
+          "en": "Al abrir la caja, él descubrió que alguien ___ el paquete. (cambiar)",
+          "es": "Al abrir la caja, él descubrió que alguien ___ el paquete. (cambiar)"
+        },
+        "answer": "había cambiado",
+        "options": [
+          "había cambiado",
+          "cambiará",
+          "va a cambiar"
+        ]
+      },
+      {
+        "id": "b1-09-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Marta no pudo abrir la puerta porque había perdido la llave. ¿Por qué no pudo entrar?",
+          "uk": "Marta no pudo abrir la puerta porque había perdido la llave. ¿Por qué no pudo entrar?",
+          "en": "Marta no pudo abrir la puerta porque había perdido la llave. ¿Por qué no pudo entrar?",
+          "es": "Marta no pudo abrir la puerta porque había perdido la llave. ¿Por qué no pudo entrar?"
+        },
+        "answer": "She lost the key",
+        "options": [
+          "She lost the key",
+          "She arrived early",
+          "She bought a door"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Она потеряла ключ",
+            "Она пришла рано",
+            "Она купила дверь"
+          ],
+          "uk": [
+            "Вона загубила ключ",
+            "Вона прийшла рано",
+            "Вона купила двері"
+          ],
+          "en": [
+            "She lost the key",
+            "She arrived early",
+            "She bought a door"
+          ],
+          "es": [
+            "She lost the key",
+            "She arrived early",
+            "She bought a door"
+          ]
+        },
+        "answers": {
+          "ru": "Она потеряла ключ",
+          "uk": "Вона загубила ключ",
+          "en": "She lost the key",
+          "es": "She lost the key"
+        }
+      },
+      {
+        "id": "b1-09-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El suelo estaba mojado porque había llovido. ¿Qué ocurrió antes?",
+          "uk": "El suelo estaba mojado porque había llovido. ¿Qué ocurrió antes?",
+          "en": "El suelo estaba mojado porque había llovido. ¿Qué ocurrió antes?",
+          "es": "El suelo estaba mojado porque había llovido. ¿Qué ocurrió antes?"
+        },
+        "answer": "It rained",
+        "options": [
+          "It rained",
+          "Someone opened the shop",
+          "The lesson began"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Прошёл дождь",
+            "Кто-то открыл магазин",
+            "Начался урок"
+          ],
+          "uk": [
+            "Пройшов дощ",
+            "Хтось відкрив магазин",
+            "Почався урок"
+          ],
+          "en": [
+            "It rained",
+            "Someone opened the shop",
+            "The lesson began"
+          ],
+          "es": [
+            "It rained",
+            "Someone opened the shop",
+            "The lesson began"
+          ]
+        },
+        "answers": {
+          "ru": "Прошёл дождь",
+          "uk": "Пройшов дощ",
+          "en": "It rained",
+          "es": "It rained"
+        }
+      },
+      {
+        "id": "b1-09-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Luis tenía hambre porque no había desayunado. ¿Por qué tenía hambre?",
+          "uk": "Luis tenía hambre porque no había desayunado. ¿Por qué tenía hambre?",
+          "en": "Luis tenía hambre porque no había desayunado. ¿Por qué tenía hambre?",
+          "es": "Luis tenía hambre porque no había desayunado. ¿Por qué tenía hambre?"
+        },
+        "answer": "He had not had breakfast",
+        "options": [
+          "He had not had breakfast",
+          "He prepared dinner",
+          "He bought a book"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Он не позавтракал",
+            "Он приготовил ужин",
+            "Он купил книгу"
+          ],
+          "uk": [
+            "Він не поснідав",
+            "Він приготував вечерю",
+            "Він купив книжку"
+          ],
+          "en": [
+            "He had not had breakfast",
+            "He prepared dinner",
+            "He bought a book"
+          ],
+          "es": [
+            "He had not had breakfast",
+            "He prepared dinner",
+            "He bought a book"
+          ]
+        },
+        "answers": {
+          "ru": "Он не позавтракал",
+          "uk": "Він не поснідав",
+          "en": "He had not had breakfast",
+          "es": "He had not had breakfast"
+        }
+      },
+      {
+        "id": "b1-09-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana estaba tranquila porque había terminado el examen. ¿Qué había ocurrido antes?",
+          "uk": "Ana estaba tranquila porque había terminado el examen. ¿Qué había ocurrido antes?",
+          "en": "Ana estaba tranquila porque había terminado el examen. ¿Qué había ocurrido antes?",
+          "es": "Ana estaba tranquila porque había terminado el examen. ¿Qué había ocurrido antes?"
+        },
+        "answer": "She finished the exam",
+        "options": [
+          "She finished the exam",
+          "She started a journey",
+          "She closed the shop"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Она закончила экзамен",
+            "Она начала путешествие",
+            "Она закрыла магазин"
+          ],
+          "uk": [
+            "Вона закінчила іспит",
+            "Вона почала подорож",
+            "Вона зачинила магазин"
+          ],
+          "en": [
+            "She finished the exam",
+            "She started a journey",
+            "She closed the shop"
+          ],
+          "es": [
+            "She finished the exam",
+            "She started a journey",
+            "She closed the shop"
+          ]
+        },
+        "answers": {
+          "ru": "Она закончила экзамен",
+          "uk": "Вона закінчила іспит",
+          "en": "She finished the exam",
+          "es": "She finished the exam"
+        }
+      },
+      {
+        "id": "b1-09-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó antes de nuestra llegada?",
+          "uk": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó antes de nuestra llegada?",
+          "en": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó antes de nuestra llegada?",
+          "es": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó antes de nuestra llegada?"
+        },
+        "answer": "The museum closed",
+        "options": [
+          "The museum closed",
+          "The museum opened",
+          "We bought a ticket"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Музей закрылся",
+            "Музей открылся",
+            "Мы купили билет"
+          ],
+          "uk": [
+            "Музей зачинився",
+            "Музей відчинився",
+            "Ми купили квиток"
+          ],
+          "en": [
+            "The museum closed",
+            "The museum opened",
+            "We bought a ticket"
+          ],
+          "es": [
+            "The museum closed",
+            "The museum opened",
+            "We bought a ticket"
+          ]
+        },
+        "answers": {
+          "ru": "Музей закрылся",
+          "uk": "Музей зачинився",
+          "en": "The museum closed",
+          "es": "The museum closed"
+        }
+      },
+      {
+        "id": "b1-09-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Carlos esperó en el restaurante porque no había reservado mesa. ¿Qué no había hecho?",
+          "uk": "Carlos esperó en el restaurante porque no había reservado mesa. ¿Qué no había hecho?",
+          "en": "Carlos esperó en el restaurante porque no había reservado mesa. ¿Qué no había hecho?",
+          "es": "Carlos esperó en el restaurante porque no había reservado mesa. ¿Qué no había hecho?"
+        },
+        "answer": "He had not booked a table",
+        "options": [
+          "He had not booked a table",
+          "He had not bought a bicycle",
+          "He had not written a book"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Не забронировал столик",
+            "Не купил велосипед",
+            "Не написал книгу"
+          ],
+          "uk": [
+            "Не забронював столик",
+            "Не купив велосипед",
+            "Не написав книжку"
+          ],
+          "en": [
+            "He had not booked a table",
+            "He had not bought a bicycle",
+            "He had not written a book"
+          ],
+          "es": [
+            "He had not booked a table",
+            "He had not bought a bicycle",
+            "He had not written a book"
+          ]
+        },
+        "answers": {
+          "ru": "Не забронировал столик",
+          "uk": "Не забронював столик",
+          "en": "He had not booked a table",
+          "es": "He had not booked a table"
+        }
+      },
+      {
+        "id": "b1-09-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Encontré las gafas que había dejado en la mesa. ¿Dónde las dejé?",
+          "uk": "Encontré las gafas que había dejado en la mesa. ¿Dónde las dejé?",
+          "en": "Encontré las gafas que había dejado en la mesa. ¿Dónde las dejé?",
+          "es": "Encontré las gafas que había dejado en la mesa. ¿Dónde las dejé?"
+        },
+        "answer": "On the table",
+        "options": [
+          "On the table",
+          "At the bus stop",
+          "In the library"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "На столе",
+            "На остановке",
+            "В библиотеке"
+          ],
+          "uk": [
+            "На столі",
+            "На зупинці",
+            "У бібліотеці"
+          ],
+          "en": [
+            "On the table",
+            "At the bus stop",
+            "In the library"
+          ],
+          "es": [
+            "On the table",
+            "At the bus stop",
+            "In the library"
+          ]
+        },
+        "answers": {
+          "ru": "На столе",
+          "uk": "На столі",
+          "en": "On the table",
+          "es": "On the table"
+        }
+      },
+      {
+        "id": "b1-09-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Sofía reconoció a Elena porque ya la había conocido. ¿Por qué la reconoció?",
+          "uk": "Sofía reconoció a Elena porque ya la había conocido. ¿Por qué la reconoció?",
+          "en": "Sofía reconoció a Elena porque ya la había conocido. ¿Por qué la reconoció?",
+          "es": "Sofía reconoció a Elena porque ya la había conocido. ¿Por qué la reconoció?"
+        },
+        "answer": "They had met before",
+        "options": [
+          "They had met before",
+          "They had never met",
+          "They met after this conversation"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Они уже познакомились раньше",
+            "Они никогда не встречались",
+            "Они познакомились после этого разговора"
+          ],
+          "uk": [
+            "Вони вже познайомилися раніше",
+            "Вони ніколи не зустрічалися",
+            "Вони познайомилися після цієї розмови"
+          ],
+          "en": [
+            "They had met before",
+            "They had never met",
+            "They met after this conversation"
+          ],
+          "es": [
+            "They had met before",
+            "They had never met",
+            "They met after this conversation"
+          ]
+        },
+        "answers": {
+          "ru": "Они уже познакомились раньше",
+          "uk": "Вони вже познайомилися раніше",
+          "en": "They had met before",
+          "es": "They had met before"
+        }
+      },
+      {
+        "id": "b1-09-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pedro estaba contento porque había encontrado trabajo. ¿Qué había encontrado?",
+          "uk": "Pedro estaba contento porque había encontrado trabajo. ¿Qué había encontrado?",
+          "en": "Pedro estaba contento porque había encontrado trabajo. ¿Qué había encontrado?",
+          "es": "Pedro estaba contento porque había encontrado trabajo. ¿Qué había encontrado?"
+        },
+        "answer": "A job",
+        "options": [
+          "A job",
+          "A key",
+          "A book"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Работу",
+            "Ключ",
+            "Книгу"
+          ],
+          "uk": [
+            "Роботу",
+            "Ключ",
+            "Книжку"
+          ],
+          "en": [
+            "A job",
+            "A key",
+            "A book"
+          ],
+          "es": [
+            "A job",
+            "A key",
+            "A book"
+          ]
+        },
+        "answers": {
+          "ru": "Работу",
+          "uk": "Роботу",
+          "en": "A job",
+          "es": "A job"
+        }
+      },
+      {
+        "id": "b1-09-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Llegamos tarde porque habíamos perdido el autobús. ¿Qué pasó antes?",
+          "uk": "Llegamos tarde porque habíamos perdido el autobús. ¿Qué pasó antes?",
+          "en": "Llegamos tarde porque habíamos perdido el autobús. ¿Qué pasó antes?",
+          "es": "Llegamos tarde porque habíamos perdido el autobús. ¿Qué pasó antes?"
+        },
+        "answer": "We missed the bus",
+        "options": [
+          "We missed the bus",
+          "We bought tickets",
+          "We opened a window"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Мы пропустили автобус",
+            "Мы купили билеты",
+            "Мы открыли окно"
+          ],
+          "uk": [
+            "Ми пропустили автобус",
+            "Ми купили квитки",
+            "Ми відчинили вікно"
+          ],
+          "en": [
+            "We missed the bus",
+            "We bought tickets",
+            "We opened a window"
+          ],
+          "es": [
+            "We missed the bus",
+            "We bought tickets",
+            "We opened a window"
+          ]
+        },
+        "answers": {
+          "ru": "Мы пропустили автобус",
+          "uk": "Ми пропустили автобус",
+          "en": "We missed the bus",
+          "es": "We missed the bus"
+        }
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-07-granada.webp",
+      "alt": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      },
+      "caption": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      }
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-09-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El suelo estaba mojado porque antes ___.",
+          "uk": "El suelo estaba mojado porque antes ___.",
+          "en": "El suelo estaba mojado porque antes ___.",
+          "es": "El suelo estaba mojado porque antes ___."
+        },
+        "answer": "había llovido",
+        "options": [
+          "había llovido",
+          "lloverá mañana",
+          "llueve mañana"
+        ]
+      },
+      {
+        "id": "b1-09-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No encontramos pan: la panadería ya ___.",
+          "uk": "No encontramos pan: la panadería ya ___.",
+          "en": "No encontramos pan: la panadería ya ___.",
+          "es": "No encontramos pan: la panadería ya ___."
+        },
+        "answer": "había cerrado",
+        "options": [
+          "había cerrado",
+          "cerrará mañana",
+          "cierra mañana"
+        ]
+      },
+      {
+        "id": "b1-09-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La mesa estaba lista porque Julia la ___ antes.",
+          "uk": "La mesa estaba lista porque Julia la ___ antes.",
+          "en": "La mesa estaba lista porque Julia la ___ antes.",
+          "es": "La mesa estaba lista porque Julia la ___ antes."
+        },
+        "answer": "había preparado",
+        "options": [
+          "había preparado",
+          "preparará mañana",
+          "prepara mañana"
+        ]
+      },
+      {
+        "id": "b1-09-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Pedro no pudo llamar porque ___ su móvil en casa.",
+          "uk": "Pedro no pudo llamar porque ___ su móvil en casa.",
+          "en": "Pedro no pudo llamar porque ___ su móvil en casa.",
+          "es": "Pedro no pudo llamar porque ___ su móvil en casa."
+        },
+        "answer": "había olvidado",
+        "options": [
+          "había olvidado",
+          "olvidará mañana",
+          "olvida mañana"
+        ]
+      },
+      {
+        "id": "b1-09-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La planta creció porque la ___ con regularidad.",
+          "uk": "La planta creció porque la ___ con regularidad.",
+          "en": "La planta creció porque la ___ con regularidad.",
+          "es": "La planta creció porque la ___ con regularidad."
+        },
+        "answer": "habían regado",
+        "options": [
+          "habían regado",
+          "regarán mañana",
+          "riegan mañana"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-08-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже прочитал(а) книгу.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже прочитав / прочитала книжку.",
+          "en": "Choose the translation: When Ana arrived, I already had read the book.",
+          "es": "Elige la frase: la acción «leer el libro» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había leído el libro.",
+        "options": [
+          "Cuando llegó Ana, yo ya había leído el libro.",
+          "Cuando llegó Ana, yo todavía no había leído el libro.",
+          "Cuando llegó Ana, yo iba a leer el libro."
+        ]
+      },
+      {
+        "id": "b1-08-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже закрыл(а) окно.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже зачинив / зачинила вікно.",
+          "en": "Choose the translation: When Luis arrived, I already had closed the window.",
+          "es": "Elige la frase: la acción «cerrar la ventana» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había cerrado la ventana.",
+        "options": [
+          "Cuando llegó Luis, yo ya había cerrado la ventana.",
+          "Cuando llegó Luis, yo todavía no había cerrado la ventana.",
+          "Cuando llegó Luis, yo iba a cerrar la ventana."
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el suelo",
+        "translations": {
+          "ru": "пол",
+          "uk": "підлога",
+          "en": "floor",
+          "es": "superficie sobre la que se camina"
+        }
+      },
+      {
+        "word": "regar",
+        "translations": {
+          "ru": "поливать",
+          "uk": "поливати",
+          "en": "to water",
+          "es": "echar agua a las plantas"
+        }
+      }
+    ]
+  }
+}

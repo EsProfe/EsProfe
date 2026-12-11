@@ -1,0 +1,1072 @@
+{
+  "b1-08": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Что произошло раньше: pluscuamperfecto",
+        "goal": "Рассказать о действии, которое уже произошло до другого события в прошлом.",
+        "intro": "Сначала определите два события и их порядок: что произошло раньше?",
+        "rules": [
+          [
+            "Два момента в прошлом",
+            "Cuando llegué, Ana ya había salido. — Когда я пришёл / пришла, Ана уже ушла. Сначала ушла Ана, затем пришёл говорящий."
+          ],
+          [
+            "Как образуется",
+            "Imperfecto глагола haber + причастие: había, habías, había, habíamos, habíais, habían + participio."
+          ],
+          [
+            "Примеры форм",
+            "había terminado; habíamos comido; habían escrito. Причастие не меняется по роду и числу."
+          ],
+          [
+            "Отрицание",
+            "Cuando llegué, Ana todavía no había salido. — Когда я пришёл / пришла, Ана ещё не ушла. No стоит перед había."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Що сталося раніше: pluscuamperfecto",
+        "goal": "Розповісти про дію, яка вже сталася до іншої події в минулому.",
+        "intro": "Спочатку визначте дві події та їхній порядок: що сталося раніше?",
+        "rules": [
+          [
+            "Два моменти в минулому",
+            "Cuando llegué, Ana ya había salido. — Коли я прийшов / прийшла, Ана вже пішла. Спочатку пішла Ана, потім прийшов мовець."
+          ],
+          [
+            "Як утворюється",
+            "Imperfecto дієслова haber + дієприкметник: había, habías, había, habíamos, habíais, habían + participio."
+          ],
+          [
+            "Приклади форм",
+            "había terminado; habíamos comido; habían escrito. Дієприкметник не змінюється за родом і числом."
+          ],
+          [
+            "Заперечення",
+            "Cuando llegué, Ana todavía no había salido. — Коли я прийшов / прийшла, Ана ще не пішла. No стоїть перед había."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "What happened earlier: pluscuamperfecto",
+        "goal": "Describe an action that had already happened before another past event.",
+        "intro": "First identify the two events and their order: which happened earlier?",
+        "rules": [
+          [
+            "Two moments in the past",
+            "Cuando llegué, Ana ya había salido. — When I arrived, Ana had already left. Ana left first, then the speaker arrived."
+          ],
+          [
+            "How to form it",
+            "Imperfecto of haber + past participle: había, habías, había, habíamos, habíais, habían + participio."
+          ],
+          [
+            "Examples",
+            "había terminado; habíamos comido; habían escrito. The participle does not change for gender or number."
+          ],
+          [
+            "Negation",
+            "Cuando llegué, Ana todavía no había salido. — When I arrived, Ana had not left yet. No comes before había."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Qué ocurrió antes: pluscuamperfecto",
+        "goal": "Contar una acción que ya había sucedido antes de otro hecho pasado.",
+        "intro": "Primero identifica los dos hechos y su orden: ¿cuál ocurrió antes?",
+        "rules": [
+          [
+            "Dos momentos en el pasado",
+            "Cuando llegué, Ana ya había salido. Primero salió Ana; después llegó quien habla."
+          ],
+          [
+            "Formación",
+            "Imperfecto de haber + participio: había, habías, había, habíamos, habíais, habían + participio."
+          ],
+          [
+            "Ejemplos",
+            "había terminado; habíamos comido; habían escrito. El participio no cambia de género ni número."
+          ],
+          [
+            "Negación",
+            "Cuando llegué, Ana todavía no había salido. No se coloca delante de había."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Cuando llegué, Ana ya había salido.",
+        "translations": {
+          "ru": "Когда я пришёл / пришла, Ана уже ушла.",
+          "uk": "Коли я прийшов / прийшла, Ана вже пішла.",
+          "en": "When I arrived, Ana had already left.",
+          "es": "Ana salió antes de mi llegada."
+        }
+      },
+      {
+        "word": "Ya habíamos terminado cuando empezó la reunión.",
+        "translations": {
+          "ru": "Мы уже закончили, когда началось собрание.",
+          "uk": "Ми вже закінчили, коли почалася нарада.",
+          "en": "We had already finished when the meeting began.",
+          "es": "Terminamos antes de que empezara la reunión."
+        }
+      },
+      {
+        "word": "Todavía no había comido cuando llegó Luis.",
+        "translations": {
+          "ru": "Я ещё не поел / не поела, когда пришёл Луис.",
+          "uk": "Я ще не поїв / не поїла, коли прийшов Луїс.",
+          "en": "I had not eaten yet when Luis arrived.",
+          "es": "Aún no había comido al llegar Luis."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-08-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже прочитал(а) книгу.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже прочитав / прочитала книжку.",
+          "en": "Choose the translation: When Ana arrived, I already had read the book.",
+          "es": "Elige la frase: la acción «leer el libro» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había leído el libro.",
+        "options": [
+          "Cuando llegó Ana, yo ya había leído el libro.",
+          "Cuando llegó Ana, yo todavía no había leído el libro.",
+          "Cuando llegó Ana, yo iba a leer el libro."
+        ]
+      },
+      {
+        "id": "b1-08-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже приготовил(а) ужин.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже приготував / приготувала вечерю.",
+          "en": "Choose the translation: When the meeting began, I already had prepared dinner.",
+          "es": "Elige la frase: la acción «preparar la cena» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había preparado la cena.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había preparado la cena.",
+          "Cuando empezó la reunión, yo todavía no había preparado la cena.",
+          "Cuando empezó la reunión, yo iba a preparar la cena."
+        ]
+      },
+      {
+        "id": "b1-08-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла подруга, я уже написал(а) письмо.",
+          "uk": "Оберіть переклад: Коли прийшла подруга, я вже написав / написала листа.",
+          "en": "Choose the translation: When a friend arrived, I already had written an email.",
+          "es": "Elige la frase: la acción «escribir un correo» ya estaba terminada antes de la llegada de una amiga."
+        },
+        "answer": "Cuando llegó una amiga, yo ya había escrito un correo.",
+        "options": [
+          "Cuando llegó una amiga, yo ya había escrito un correo.",
+          "Cuando llegó una amiga, yo todavía no había escrito un correo.",
+          "Cuando llegó una amiga, yo iba a escribir un correo."
+        ]
+      },
+      {
+        "id": "b1-08-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже закрыл(а) окно.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже зачинив / зачинила вікно.",
+          "en": "Choose the translation: When Luis arrived, I already had closed the window.",
+          "es": "Elige la frase: la acción «cerrar la ventana» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había cerrado la ventana.",
+        "options": [
+          "Cuando llegó Luis, yo ya había cerrado la ventana.",
+          "Cuando llegó Luis, yo todavía no había cerrado la ventana.",
+          "Cuando llegó Luis, yo iba a cerrar la ventana."
+        ]
+      },
+      {
+        "id": "b1-08-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже купил(а) хлеб.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже купив / купила хліб.",
+          "en": "Choose the translation: When the film began, I already had bought the bread.",
+          "es": "Elige la frase: la acción «comprar el pan» ya estaba terminada antes del inicio de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había comprado el pan.",
+        "options": [
+          "Cuando empezó la película, yo ya había comprado el pan.",
+          "Cuando empezó la película, yo todavía no había comprado el pan.",
+          "Cuando empezó la película, yo iba a comprar el pan."
+        ]
+      },
+      {
+        "id": "b1-08-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже закончил(а) отчёт.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже закінчив / закінчила звіт.",
+          "en": "Choose the translation: When Ana arrived, I already had finished the report.",
+          "es": "Elige la frase: la acción «terminar el informe» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había terminado el informe.",
+        "options": [
+          "Cuando llegó Ana, yo ya había terminado el informe.",
+          "Cuando llegó Ana, yo todavía no había terminado el informe.",
+          "Cuando llegó Ana, yo iba a terminar el informe."
+        ]
+      },
+      {
+        "id": "b1-08-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже сделал(а) покупки.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже зробив / зробила покупки.",
+          "en": "Choose the translation: When the meeting began, I already had done the shopping.",
+          "es": "Elige la frase: la acción «hacer la compra» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había hecho la compra.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había hecho la compra.",
+          "Cuando empezó la reunión, yo todavía no había hecho la compra.",
+          "Cuando empezó la reunión, yo iba a hacer la compra."
+        ]
+      },
+      {
+        "id": "b1-08-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришли покупатели, я уже открыл(а) магазин.",
+          "uk": "Оберіть переклад: Коли прийшли покупці, я вже відкрив / відкрила магазин.",
+          "en": "Choose the translation: When the customers arrived, I already had opened the shop.",
+          "es": "Elige la frase: la acción «abrir la tienda» ya estaba terminada antes de la llegada de los clientes."
+        },
+        "answer": "Cuando llegaron los clientes, yo ya había abierto la tienda.",
+        "options": [
+          "Cuando llegaron los clientes, yo ya había abierto la tienda.",
+          "Cuando llegaron los clientes, yo todavía no había abierto la tienda.",
+          "Cuando llegaron los clientes, yo iba a abrir la tienda."
+        ]
+      },
+      {
+        "id": "b1-08-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже посмотрел(а) фильм.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже переглянув / переглянула фільм.",
+          "en": "Choose the translation: When Luis arrived, I already had watched the film.",
+          "es": "Elige la frase: la acción «ver la película» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había visto la película.",
+        "options": [
+          "Cuando llegó Luis, yo ya había visto la película.",
+          "Cuando llegó Luis, yo todavía no había visto la película.",
+          "Cuando llegó Luis, yo iba a ver la película."
+        ]
+      },
+      {
+        "id": "b1-08-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже позвонил(а) врачу.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже зателефонував / зателефонувала лікарю.",
+          "en": "Choose the translation: When the film began, I already had called the doctor.",
+          "es": "Elige la frase: la acción «llamar al médico» ya estaba terminada antes del inicio de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había llamado al médico.",
+        "options": [
+          "Cuando empezó la película, yo ya había llamado al médico.",
+          "Cuando empezó la película, yo todavía no había llamado al médico.",
+          "Cuando empezó la película, yo iba a llamar al médico."
+        ]
+      },
+      {
+        "id": "b1-08-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже забронировал(а) столик.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже забронював / забронювала столик.",
+          "en": "Choose the translation: When Ana arrived, I already had reserved the table.",
+          "es": "Elige la frase: la acción «reservar la mesa» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había reservado la mesa.",
+        "options": [
+          "Cuando llegó Ana, yo ya había reservado la mesa.",
+          "Cuando llegó Ana, yo todavía no había reservado la mesa.",
+          "Cuando llegó Ana, yo iba a reservar la mesa."
+        ]
+      },
+      {
+        "id": "b1-08-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже отправил(а) сообщение.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже надіслав / надіслала повідомлення.",
+          "en": "Choose the translation: When the meeting began, I already had sent the message.",
+          "es": "Elige la frase: la acción «enviar el mensaje» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había enviado el mensaje.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había enviado el mensaje.",
+          "Cuando empezó la reunión, yo todavía no había enviado el mensaje.",
+          "Cuando empezó la reunión, yo iba a enviar el mensaje."
+        ]
+      },
+      {
+        "id": "b1-08-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже купил(а) билеты.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже купив / купила квитки.",
+          "en": "Choose the translation: When the film started, I already had bought the tickets.",
+          "es": "Elige la frase: la acción «comprar los billetes» ya estaba terminada antes del comienzo de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había comprado los billetes.",
+        "options": [
+          "Cuando empezó la película, yo ya había comprado los billetes.",
+          "Cuando empezó la película, yo todavía no había comprado los billetes.",
+          "Cuando empezó la película, yo iba a comprar los billetes."
+        ]
+      },
+      {
+        "id": "b1-08-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже приготовил(а) завтрак.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже приготував / приготувала сніданок.",
+          "en": "Choose the translation: When Luis arrived, I already had prepared breakfast.",
+          "es": "Elige la frase: la acción «preparar el desayuno» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había preparado el desayuno.",
+        "options": [
+          "Cuando llegó Luis, yo ya había preparado el desayuno.",
+          "Cuando llegó Luis, yo todavía no había preparado el desayuno.",
+          "Cuando llegó Luis, yo iba a preparar el desayuno."
+        ]
+      },
+      {
+        "id": "b1-08-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже убрал(а) кухню.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже прибрав / прибрала кухню.",
+          "en": "Choose the translation: When the film began, I already had cleaned the kitchen.",
+          "es": "Elige la frase: la acción «limpiar la cocina» ya estaba terminada antes del inicio de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había limpiado la cocina.",
+        "options": [
+          "Cuando empezó la película, yo ya había limpiado la cocina.",
+          "Cuando empezó la película, yo todavía no había limpiado la cocina.",
+          "Cuando empezó la película, yo iba a limpiar la cocina."
+        ]
+      },
+      {
+        "id": "b1-08-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришла Ана, я уже вернул(а) книгу.",
+          "uk": "Оберіть переклад: Коли прийшла Ана, я вже повернув / повернула книжку.",
+          "en": "Choose the translation: When Ana arrived, I already had returned the book.",
+          "es": "Elige la frase: la acción «devolver el libro» ya estaba terminada antes de la llegada de Ana."
+        },
+        "answer": "Cuando llegó Ana, yo ya había devuelto el libro.",
+        "options": [
+          "Cuando llegó Ana, yo ya había devuelto el libro.",
+          "Cuando llegó Ana, yo todavía no había devuelto el libro.",
+          "Cuando llegó Ana, yo iba a devolver el libro."
+        ]
+      },
+      {
+        "id": "b1-08-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда началось собрание, я уже выключил(а) свет.",
+          "uk": "Оберіть переклад: Коли почалася нарада, я вже вимкнув / вимкнула світло.",
+          "en": "Choose the translation: When the meeting began, I already had turned off the light.",
+          "es": "Elige la frase: la acción «apagar la luz» ya estaba terminada antes del inicio de la reunión."
+        },
+        "answer": "Cuando empezó la reunión, yo ya había apagado la luz.",
+        "options": [
+          "Cuando empezó la reunión, yo ya había apagado la luz.",
+          "Cuando empezó la reunión, yo todavía no había apagado la luz.",
+          "Cuando empezó la reunión, yo iba a apagar la luz."
+        ]
+      },
+      {
+        "id": "b1-08-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл сосед, я уже закрыл(а) дверь.",
+          "uk": "Оберіть переклад: Коли прийшов сусід, я вже зачинив / зачинила двері.",
+          "en": "Choose the translation: When the neighbour arrived, I already had closed the door.",
+          "es": "Elige la frase: la acción «cerrar la puerta» ya estaba terminada antes de la llegada del vecino."
+        },
+        "answer": "Cuando llegó el vecino, yo ya había cerrado la puerta.",
+        "options": [
+          "Cuando llegó el vecino, yo ya había cerrado la puerta.",
+          "Cuando llegó el vecino, yo todavía no había cerrado la puerta.",
+          "Cuando llegó el vecino, yo iba a cerrar la puerta."
+        ]
+      },
+      {
+        "id": "b1-08-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда пришёл Луис, я уже собрал(а) чемодан.",
+          "uk": "Оберіть переклад: Коли прийшов Луїс, я вже зібрав / зібрала валізу.",
+          "en": "Choose the translation: When Luis arrived, I already had packed the suitcase.",
+          "es": "Elige la frase: la acción «preparar la maleta» ya estaba terminada antes de la llegada de Luis."
+        },
+        "answer": "Cuando llegó Luis, yo ya había preparado la maleta.",
+        "options": [
+          "Cuando llegó Luis, yo ya había preparado la maleta.",
+          "Cuando llegó Luis, yo todavía no había preparado la maleta.",
+          "Cuando llegó Luis, yo iba a preparar la maleta."
+        ]
+      },
+      {
+        "id": "b1-08-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Выберите перевод: Когда начался фильм, я уже оплатил(а) счёт.",
+          "uk": "Оберіть переклад: Коли почався фільм, я вже сплатив / сплатила рахунок.",
+          "en": "Choose the translation: When the film began, I already had paid the bill.",
+          "es": "Elige la frase: la acción «pagar la factura» ya estaba terminada antes del inicio de la película."
+        },
+        "answer": "Cuando empezó la película, yo ya había pagado la factura.",
+        "options": [
+          "Cuando empezó la película, yo ya había pagado la factura.",
+          "Cuando empezó la película, yo todavía no había pagado la factura.",
+          "Cuando empezó la película, yo iba a pagar la factura."
+        ]
+      },
+      {
+        "id": "b1-08-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó primero?",
+          "uk": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó primero?",
+          "en": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó primero?",
+          "es": "Cuando llegamos, el museo ya había cerrado. ¿Qué pasó primero?"
+        },
+        "answer": "The museum closed",
+        "options": [
+          "The museum closed",
+          "We arrived",
+          "The museum opened"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Закрылся музей",
+            "Мы пришли",
+            "Музей открылся"
+          ],
+          "uk": [
+            "Музей зачинився",
+            "Ми прийшли",
+            "Музей відчинився"
+          ],
+          "en": [
+            "The museum closed",
+            "We arrived",
+            "The museum opened"
+          ],
+          "es": [
+            "The museum closed",
+            "We arrived",
+            "The museum opened"
+          ]
+        },
+        "answers": {
+          "ru": "Закрылся музей",
+          "uk": "Музей зачинився",
+          "en": "The museum closed",
+          "es": "The museum closed"
+        }
+      },
+      {
+        "id": "b1-08-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de llamar, Laura había terminado su trabajo. ¿Qué hizo primero?",
+          "uk": "Antes de llamar, Laura había terminado su trabajo. ¿Qué hizo primero?",
+          "en": "Antes de llamar, Laura había terminado su trabajo. ¿Qué hizo primero?",
+          "es": "Antes de llamar, Laura había terminado su trabajo. ¿Qué hizo primero?"
+        },
+        "answer": "She finished her work",
+        "options": [
+          "She finished her work",
+          "She called",
+          "She started work"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Закончила работу",
+            "Позвонила",
+            "Начала работу"
+          ],
+          "uk": [
+            "Закінчила роботу",
+            "Зателефонувала",
+            "Почала роботу"
+          ],
+          "en": [
+            "She finished her work",
+            "She called",
+            "She started work"
+          ],
+          "es": [
+            "She finished her work",
+            "She called",
+            "She started work"
+          ]
+        },
+        "answers": {
+          "ru": "Закончила работу",
+          "uk": "Закінчила роботу",
+          "en": "She finished her work",
+          "es": "She finished her work"
+        }
+      },
+      {
+        "id": "b1-08-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando salió el tren, Ana ya había llegado a la estación. ¿Qué pasó primero?",
+          "uk": "Cuando salió el tren, Ana ya había llegado a la estación. ¿Qué pasó primero?",
+          "en": "Cuando salió el tren, Ana ya había llegado a la estación. ¿Qué pasó primero?",
+          "es": "Cuando salió el tren, Ana ya había llegado a la estación. ¿Qué pasó primero?"
+        },
+        "answer": "Ana arrived at the station",
+        "options": [
+          "Ana arrived at the station",
+          "The train left",
+          "Ana bought a ticket"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Ана прибыла на вокзал",
+            "Поезд отправился",
+            "Ана купила билет"
+          ],
+          "uk": [
+            "Ана прибула на вокзал",
+            "Потяг вирушив",
+            "Ана купила квиток"
+          ],
+          "en": [
+            "Ana arrived at the station",
+            "The train left",
+            "Ana bought a ticket"
+          ],
+          "es": [
+            "Ana arrived at the station",
+            "The train left",
+            "Ana bought a ticket"
+          ]
+        },
+        "answers": {
+          "ru": "Ана прибыла на вокзал",
+          "uk": "Ана прибула на вокзал",
+          "en": "Ana arrived at the station",
+          "es": "Ana arrived at the station"
+        }
+      },
+      {
+        "id": "b1-08-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al empezar la reunión, Luis ya había enviado el informe. ¿Qué pasó primero?",
+          "uk": "Al empezar la reunión, Luis ya había enviado el informe. ¿Qué pasó primero?",
+          "en": "Al empezar la reunión, Luis ya había enviado el informe. ¿Qué pasó primero?",
+          "es": "Al empezar la reunión, Luis ya había enviado el informe. ¿Qué pasó primero?"
+        },
+        "answer": "Luis sent the report",
+        "options": [
+          "Luis sent the report",
+          "The meeting began",
+          "Luis wrote a letter"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Луис отправил отчёт",
+            "Началось собрание",
+            "Луис написал письмо"
+          ],
+          "uk": [
+            "Луїс надіслав звіт",
+            "Почалася нарада",
+            "Луїс написав листа"
+          ],
+          "en": [
+            "Luis sent the report",
+            "The meeting began",
+            "Luis wrote a letter"
+          ],
+          "es": [
+            "Luis sent the report",
+            "The meeting began",
+            "Luis wrote a letter"
+          ]
+        },
+        "answers": {
+          "ru": "Луис отправил отчёт",
+          "uk": "Луїс надіслав звіт",
+          "en": "Luis sent the report",
+          "es": "Luis sent the report"
+        }
+      },
+      {
+        "id": "b1-08-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando volvimos a casa, ellos ya habían preparado la cena. ¿Qué pasó antes?",
+          "uk": "Cuando volvimos a casa, ellos ya habían preparado la cena. ¿Qué pasó antes?",
+          "en": "Cuando volvimos a casa, ellos ya habían preparado la cena. ¿Qué pasó antes?",
+          "es": "Cuando volvimos a casa, ellos ya habían preparado la cena. ¿Qué pasó antes?"
+        },
+        "answer": "They prepared dinner",
+        "options": [
+          "They prepared dinner",
+          "We returned home",
+          "They bought groceries"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Они приготовили ужин",
+            "Мы вернулись домой",
+            "Они купили продукты"
+          ],
+          "uk": [
+            "Вони приготували вечерю",
+            "Ми повернулися додому",
+            "Вони купили продукти"
+          ],
+          "en": [
+            "They prepared dinner",
+            "We returned home",
+            "They bought groceries"
+          ],
+          "es": [
+            "They prepared dinner",
+            "We returned home",
+            "They bought groceries"
+          ]
+        },
+        "answers": {
+          "ru": "Они приготовили ужин",
+          "uk": "Вони приготували вечерю",
+          "en": "They prepared dinner",
+          "es": "They prepared dinner"
+        }
+      },
+      {
+        "id": "b1-08-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al llegar al cine, Marta vio que ya había empezado la película. ¿Qué pasó primero?",
+          "uk": "Al llegar al cine, Marta vio que ya había empezado la película. ¿Qué pasó primero?",
+          "en": "Al llegar al cine, Marta vio que ya había empezado la película. ¿Qué pasó primero?",
+          "es": "Al llegar al cine, Marta vio que ya había empezado la película. ¿Qué pasó primero?"
+        },
+        "answer": "The film began",
+        "options": [
+          "The film began",
+          "Marta arrived at the cinema",
+          "Marta bought a ticket"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Начался фильм",
+            "Марта пришла в кино",
+            "Марта купила билет"
+          ],
+          "uk": [
+            "Почався фільм",
+            "Марта прийшла в кіно",
+            "Марта купила квиток"
+          ],
+          "en": [
+            "The film began",
+            "Marta arrived at the cinema",
+            "Marta bought a ticket"
+          ],
+          "es": [
+            "The film began",
+            "Marta arrived at the cinema",
+            "Marta bought a ticket"
+          ]
+        },
+        "answers": {
+          "ru": "Начался фильм",
+          "uk": "Почався фільм",
+          "en": "The film began",
+          "es": "The film began"
+        }
+      },
+      {
+        "id": "b1-08-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando Pablo abrió el correo, su hermana ya había enviado la foto. ¿Qué pasó antes?",
+          "uk": "Cuando Pablo abrió el correo, su hermana ya había enviado la foto. ¿Qué pasó antes?",
+          "en": "Cuando Pablo abrió el correo, su hermana ya había enviado la foto. ¿Qué pasó antes?",
+          "es": "Cuando Pablo abrió el correo, su hermana ya había enviado la foto. ¿Qué pasó antes?"
+        },
+        "answer": "His sister sent the photo",
+        "options": [
+          "His sister sent the photo",
+          "Pablo opened the email",
+          "Pablo took a photo"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Сестра отправила фото",
+            "Пабло открыл почту",
+            "Пабло сделал фото"
+          ],
+          "uk": [
+            "Сестра надіслала фото",
+            "Пабло відкрив пошту",
+            "Пабло зробив фото"
+          ],
+          "en": [
+            "His sister sent the photo",
+            "Pablo opened the email",
+            "Pablo took a photo"
+          ],
+          "es": [
+            "His sister sent the photo",
+            "Pablo opened the email",
+            "Pablo took a photo"
+          ]
+        },
+        "answers": {
+          "ru": "Сестра отправила фото",
+          "uk": "Сестра надіслала фото",
+          "en": "His sister sent the photo",
+          "es": "His sister sent the photo"
+        }
+      },
+      {
+        "id": "b1-08-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de salir, nosotros ya habíamos cerrado las ventanas. ¿Qué hicimos primero?",
+          "uk": "Antes de salir, nosotros ya habíamos cerrado las ventanas. ¿Qué hicimos primero?",
+          "en": "Antes de salir, nosotros ya habíamos cerrado las ventanas. ¿Qué hicimos primero?",
+          "es": "Antes de salir, nosotros ya habíamos cerrado las ventanas. ¿Qué hicimos primero?"
+        },
+        "answer": "We closed the windows",
+        "options": [
+          "We closed the windows",
+          "We left",
+          "We opened the windows"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Закрыли окна",
+            "Вышли",
+            "Открыли окна"
+          ],
+          "uk": [
+            "Зачинили вікна",
+            "Вийшли",
+            "Відчинили вікна"
+          ],
+          "en": [
+            "We closed the windows",
+            "We left",
+            "We opened the windows"
+          ],
+          "es": [
+            "We closed the windows",
+            "We left",
+            "We opened the windows"
+          ]
+        },
+        "answers": {
+          "ru": "Закрыли окна",
+          "uk": "Зачинили вікна",
+          "en": "We closed the windows",
+          "es": "We closed the windows"
+        }
+      },
+      {
+        "id": "b1-08-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando empezó la clase, María ya había preparado los materiales. ¿Qué pasó primero?",
+          "uk": "Cuando empezó la clase, María ya había preparado los materiales. ¿Qué pasó primero?",
+          "en": "Cuando empezó la clase, María ya había preparado los materiales. ¿Qué pasó primero?",
+          "es": "Cuando empezó la clase, María ya había preparado los materiales. ¿Qué pasó primero?"
+        },
+        "answer": "María prepared the materials",
+        "options": [
+          "María prepared the materials",
+          "The lesson began",
+          "María bought materials"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Мария подготовила материалы",
+            "Началось занятие",
+            "Мария купила материалы"
+          ],
+          "uk": [
+            "Марія підготувала матеріали",
+            "Почався урок",
+            "Марія купила матеріали"
+          ],
+          "en": [
+            "María prepared the materials",
+            "The lesson began",
+            "María bought materials"
+          ],
+          "es": [
+            "María prepared the materials",
+            "The lesson began",
+            "María bought materials"
+          ]
+        },
+        "answers": {
+          "ru": "Мария подготовила материалы",
+          "uk": "Марія підготувала матеріали",
+          "en": "María prepared the materials",
+          "es": "María prepared the materials"
+        }
+      },
+      {
+        "id": "b1-08-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al llegar al restaurante, ellos descubrieron que habían olvidado la reserva. ¿Qué pasó antes?",
+          "uk": "Al llegar al restaurante, ellos descubrieron que habían olvidado la reserva. ¿Qué pasó antes?",
+          "en": "Al llegar al restaurante, ellos descubrieron que habían olvidado la reserva. ¿Qué pasó antes?",
+          "es": "Al llegar al restaurante, ellos descubrieron que habían olvidado la reserva. ¿Qué pasó antes?"
+        },
+        "answer": "They forgot the booking",
+        "options": [
+          "They forgot the booking",
+          "They arrived at the restaurant",
+          "They ordered dinner"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Они забыли о брони",
+            "Они пришли в ресторан",
+            "Они заказали ужин"
+          ],
+          "uk": [
+            "Вони забули про бронювання",
+            "Вони прийшли до ресторану",
+            "Вони замовили вечерю"
+          ],
+          "en": [
+            "They forgot the booking",
+            "They arrived at the restaurant",
+            "They ordered dinner"
+          ],
+          "es": [
+            "They forgot the booking",
+            "They arrived at the restaurant",
+            "They ordered dinner"
+          ]
+        },
+        "answers": {
+          "ru": "Они забыли о брони",
+          "uk": "Вони забули про бронювання",
+          "en": "They forgot the booking",
+          "es": "They forgot the booking"
+        }
+      }
+    ],
+    "illustration": {
+      "src": "a2/assets/a2-07-granada.webp",
+      "alt": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      },
+      "caption": {
+        "ru": "GRANADA",
+        "uk": "GRANADA",
+        "en": "GRANADA",
+        "es": "GRANADA"
+      }
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-08-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando llegamos al teatro, la función ya ___.",
+          "uk": "Cuando llegamos al teatro, la función ya ___.",
+          "en": "Cuando llegamos al teatro, la función ya ___.",
+          "es": "Cuando llegamos al teatro, la función ya ___."
+        },
+        "answer": "había empezado",
+        "options": [
+          "había empezado",
+          "empezará mañana",
+          "empieza mañana"
+        ]
+      },
+      {
+        "id": "b1-08-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "María estaba cansada porque ___ toda la noche.",
+          "uk": "María estaba cansada porque ___ toda la noche.",
+          "en": "María estaba cansada porque ___ toda la noche.",
+          "es": "María estaba cansada porque ___ toda la noche."
+        },
+        "answer": "había trabajado",
+        "options": [
+          "había trabajado",
+          "trabajará mañana",
+          "trabaja mañana"
+        ]
+      },
+      {
+        "id": "b1-08-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes de mudarse, Diego nunca ___ cerca del mar.",
+          "uk": "Antes de mudarse, Diego nunca ___ cerca del mar.",
+          "en": "Antes de mudarse, Diego nunca ___ cerca del mar.",
+          "es": "Antes de mudarse, Diego nunca ___ cerca del mar."
+        },
+        "answer": "había vivido",
+        "options": [
+          "había vivido",
+          "vivirá mañana",
+          "vive mañana"
+        ]
+      },
+      {
+        "id": "b1-08-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando abrimos la caja, alguien ya ___ el regalo.",
+          "uk": "Cuando abrimos la caja, alguien ya ___ el regalo.",
+          "en": "Cuando abrimos la caja, alguien ya ___ el regalo.",
+          "es": "Cuando abrimos la caja, alguien ya ___ el regalo."
+        },
+        "answer": "había envuelto",
+        "options": [
+          "había envuelto",
+          "envolverá mañana",
+          "envuelve mañana"
+        ]
+      },
+      {
+        "id": "b1-08-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No pude pagar porque ___ la cartera en casa.",
+          "uk": "No pude pagar porque ___ la cartera en casa.",
+          "en": "No pude pagar porque ___ la cartera en casa.",
+          "es": "No pude pagar porque ___ la cartera en casa."
+        },
+        "answer": "había dejado",
+        "options": [
+          "había dejado",
+          "dejaré mañana",
+          "dejo mañana"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-07-v2-q01",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я мыл(а) посуду, когда вошла мама. Yo ___ los platos cuando mi madre ___.",
+          "uk": "Я мив / мила посуд, коли увійшла мама. Yo ___ los platos cuando mi madre ___.",
+          "en": "I was washing the dishes when Mum came in. Yo ___ los platos cuando mi madre ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Yo ___ los platos cuando mi madre ___."
+        },
+        "answer": "estaba fregando · entró",
+        "options": [
+          "estaba fregando · entró",
+          "estuve fregando · entraba",
+          "estaba fregando · entraba"
+        ]
+      },
+      {
+        "id": "b1-07-v2-q04",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда пришли гости, я одевался / одевалась. Cuando ___ los invitados, yo me ___.",
+          "uk": "Коли прийшли гості, я одягався / одягалася. Cuando ___ los invitados, yo me ___.",
+          "en": "When the guests arrived, I was getting dressed. Cuando ___ los invitados, yo me ___.",
+          "es": "Completa: una acción estaba en curso y ocurrió un hecho. Cuando ___ los invitados, yo me ___."
+        },
+        "answer": "llegaron · vestía",
+        "options": [
+          "llegaron · vestía",
+          "llegaban · vestí",
+          "llegaban · vestía"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la cartera",
+        "translations": {
+          "ru": "бумажник",
+          "uk": "гаманець",
+          "en": "wallet",
+          "es": "objeto para guardar dinero"
+        }
+      },
+      {
+        "word": "envolver",
+        "translations": {
+          "ru": "заворачивать",
+          "uk": "загортати",
+          "en": "to wrap",
+          "es": "cubrir algo con papel u otro material"
+        }
+      }
+    ]
+  }
+}

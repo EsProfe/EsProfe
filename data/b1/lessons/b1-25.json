@@ -1,0 +1,1379 @@
+{
+  "b1-25": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": null,
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Кто-то, никто, что-то, ничего",
+        "goal": "Говорить о неопределённых людях и предметах и строить отрицания.",
+        "intro": "",
+        "rules": [
+          [
+            "Люди и предметы",
+            "alguien — кто-то; nadie — никто; algo — что-то; nada — ничего; alguno / alguna — какой-то / какая-то; ninguno / ninguna — ни один / ни одна"
+          ],
+          [
+            "Время и место",
+            "alguna vez — когда-нибудь; nunca — никогда; en alguna parte — где-нибудь; en ninguna parte — нигде; en todas partes — везде"
+          ],
+          [
+            "Порядок отрицания",
+            "Nadie viene. — Никто не приходит.; No viene nadie. — Никто не приходит.; После глагола с отрицательным словом перед глаголом обычно стоит no."
+          ],
+          [
+            "Перед существительным",
+            "algún libro — какая-нибудь книга; ningún libro — ни одной книги; alguna carta — какое-нибудь письмо; ninguna carta — ни одного письма"
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Хтось, ніхто, щось, нічого",
+        "goal": "Говорити про невизначених людей і предмети та будувати заперечення.",
+        "intro": "",
+        "rules": [
+          [
+            "Люди та предмети",
+            "alguien — хтось; nadie — ніхто; algo — щось; nada — нічого; alguno / alguna — якийсь / якась; ninguno / ninguna — жоден / жодна"
+          ],
+          [
+            "Час і місце",
+            "alguna vez — коли-небудь; nunca — ніколи; en alguna parte — десь; en ninguna parte — ніде; en todas partes — усюди"
+          ],
+          [
+            "Порядок заперечення",
+            "Nadie viene. — Ніхто не приходить.; No viene nadie. — Ніхто не приходить.; Коли заперечне слово стоїть після дієслова, перед ним зазвичай вживаємо no."
+          ],
+          [
+            "Перед іменником",
+            "algún libro — якась книжка; ningún libro — жодної книжки; alguna carta — якийсь лист; ninguna carta — жодного листа"
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Someone, nobody, something, nothing",
+        "goal": "Talk about indefinite people and things and form negative sentences.",
+        "intro": "",
+        "rules": [
+          [
+            "People and things",
+            "alguien — someone; nadie — nobody; algo — something; nada — nothing; alguno / alguna — some; ninguno / ninguna — none"
+          ],
+          [
+            "Time and place",
+            "alguna vez — ever; nunca — never; en alguna parte — somewhere; en ninguna parte — nowhere; en todas partes — everywhere"
+          ],
+          [
+            "Negative order",
+            "Nadie viene. — Nobody is coming.; No viene nadie. — Nobody is coming.; When the negative word follows the verb, no normally comes before the verb."
+          ],
+          [
+            "Before a noun",
+            "algún libro — a book / some book; ningún libro — no book; alguna carta — some letter; ninguna carta — no letter"
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Alguien, nadie, algo y nada",
+        "goal": "Hablar de personas o cosas indeterminadas y formar negaciones.",
+        "intro": "",
+        "rules": [
+          [
+            "Personas y cosas",
+            "alguien — alguna persona; nadie — ninguna persona; algo — alguna cosa; nada — ninguna cosa; alguno / alguna — uno / una indeterminado/a; ninguno / ninguna — ni uno / ni una"
+          ],
+          [
+            "Tiempo y lugar",
+            "alguna vez — en alguna ocasión; nunca — en ninguna ocasión; en alguna parte — en algún lugar; en ninguna parte — en ningún lugar; en todas partes — en todos los lugares"
+          ],
+          [
+            "Posición de la negación",
+            "Nadie viene.; No viene nadie.; Si el término negativo sigue al verbo, normalmente se pone no delante del verbo."
+          ],
+          [
+            "Antes del sustantivo",
+            "algún libro — uno indeterminado; ningún libro — ni uno; alguna carta — una indeterminada; ninguna carta — ni una"
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Люди и предметы</b><p>alguien — кто-то<br>nadie — никто<br>algo — что-то<br>nada — ничего<br>alguno / alguna — какой-то / какая-то<br>ninguno / ninguna — ни один / ни одна</p></div><div class=\"rule\"><b>Время и место</b><p>alguna vez — когда-нибудь<br>nunca — никогда<br>en alguna parte — где-нибудь<br>en ninguna parte — нигде<br>en todas partes — везде</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Порядок отрицания</b><p>Nadie viene. — Никто не приходит.<br>No viene nadie. — Никто не приходит.<br>После глагола с отрицательным словом перед глаголом обычно стоит no.</p></div><div class=\"rule\"><b>Перед существительным</b><p>algún libro — какая-нибудь книга<br>ningún libro — ни одной книги<br>alguna carta — какое-нибудь письмо<br>ninguna carta — ни одного письма</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Alguien llama a la puerta. Ana abre, pero no ve a nadie. Después encuentra una nota en el suelo.</p></div><div class=\"rule\"><b>Перевод</b><p>Кто-то стучит в дверь. Ана открывает, но никого не видит. Затем она находит на полу записку.</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Люди та предмети</b><p>alguien — хтось<br>nadie — ніхто<br>algo — щось<br>nada — нічого<br>alguno / alguna — якийсь / якась<br>ninguno / ninguna — жоден / жодна</p></div><div class=\"rule\"><b>Час і місце</b><p>alguna vez — коли-небудь<br>nunca — ніколи<br>en alguna parte — десь<br>en ninguna parte — ніде<br>en todas partes — усюди</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Порядок заперечення</b><p>Nadie viene. — Ніхто не приходить.<br>No viene nadie. — Ніхто не приходить.<br>Коли заперечне слово стоїть після дієслова, перед ним зазвичай вживаємо no.</p></div><div class=\"rule\"><b>Перед іменником</b><p>algún libro — якась книжка<br>ningún libro — жодної книжки<br>alguna carta — якийсь лист<br>ninguna carta — жодного листа</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Alguien llama a la puerta. Ana abre, pero no ve a nadie. Después encuentra una nota en el suelo.</p></div><div class=\"rule\"><b>Переклад</b><p>Хтось стукає у двері. Ана відчиняє, але нікого не бачить. Потім вона знаходить на підлозі записку.</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>People and things</b><p>alguien — someone<br>nadie — nobody<br>algo — something<br>nada — nothing<br>alguno / alguna — some<br>ninguno / ninguna — none</p></div><div class=\"rule\"><b>Time and place</b><p>alguna vez — ever<br>nunca — never<br>en alguna parte — somewhere<br>en ninguna parte — nowhere<br>en todas partes — everywhere</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Negative order</b><p>Nadie viene. — Nobody is coming.<br>No viene nadie. — Nobody is coming.<br>When the negative word follows the verb, no normally comes before the verb.</p></div><div class=\"rule\"><b>Before a noun</b><p>algún libro — a book / some book<br>ningún libro — no book<br>alguna carta — some letter<br>ninguna carta — no letter</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Short story</b><p>Alguien llama a la puerta. Ana abre, pero no ve a nadie. Después encuentra una nota en el suelo.</p></div><div class=\"rule\"><b>Meaning</b><p>Someone knocks on the door. Ana opens it, but sees nobody. Then she finds a note on the floor.</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Personas y cosas</b><p>alguien — alguna persona<br>nadie — ninguna persona<br>algo — alguna cosa<br>nada — ninguna cosa<br>alguno / alguna — uno / una indeterminado/a<br>ninguno / ninguna — ni uno / ni una</p></div><div class=\"rule\"><b>Tiempo y lugar</b><p>alguna vez — en alguna ocasión<br>nunca — en ninguna ocasión<br>en alguna parte — en algún lugar<br>en ninguna parte — en ningún lugar<br>en todas partes — en todos los lugares</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Posición de la negación</b><p>Nadie viene.<br>No viene nadie.<br>Si el término negativo sigue al verbo, normalmente se pone no delante del verbo.</p></div><div class=\"rule\"><b>Antes del sustantivo</b><p>algún libro — uno indeterminado<br>ningún libro — ni uno<br>alguna carta — una indeterminada<br>ninguna carta — ni una</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Historia breve</b><p>Alguien llama a la puerta. Ana abre, pero no ve a nadie. Después encuentra una nota en el suelo.</p></div><div class=\"rule\"><b>Sentido</b><p>Ana abre la puerta y encuentra una nota.</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "alguien",
+        "translations": {
+          "ru": "кто-то",
+          "uk": "хтось",
+          "en": "someone",
+          "es": "alguna persona"
+        }
+      },
+      {
+        "word": "nadie",
+        "translations": {
+          "ru": "никто",
+          "uk": "ніхто",
+          "en": "nobody",
+          "es": "ninguna persona"
+        }
+      },
+      {
+        "word": "algo",
+        "translations": {
+          "ru": "что-то",
+          "uk": "щось",
+          "en": "something",
+          "es": "alguna cosa"
+        }
+      },
+      {
+        "word": "nada",
+        "translations": {
+          "ru": "ничего",
+          "uk": "нічого",
+          "en": "nothing",
+          "es": "ninguna cosa"
+        }
+      },
+      {
+        "word": "alguno",
+        "translations": {
+          "ru": "какой-то",
+          "uk": "якийсь",
+          "en": "some / one",
+          "es": "algún elemento"
+        }
+      },
+      {
+        "word": "alguna",
+        "translations": {
+          "ru": "какая-то",
+          "uk": "якась",
+          "en": "some / one",
+          "es": "alguna cosa"
+        }
+      },
+      {
+        "word": "ninguno",
+        "translations": {
+          "ru": "ни один",
+          "uk": "жоден",
+          "en": "none",
+          "es": "ni uno"
+        }
+      },
+      {
+        "word": "ninguna",
+        "translations": {
+          "ru": "ни одна",
+          "uk": "жодна",
+          "en": "none",
+          "es": "ni una"
+        }
+      },
+      {
+        "word": "algún",
+        "translations": {
+          "ru": "какой-нибудь",
+          "uk": "якийсь",
+          "en": "some",
+          "es": "alguno ante nombre masculino"
+        }
+      },
+      {
+        "word": "ningún",
+        "translations": {
+          "ru": "ни один",
+          "uk": "жоден",
+          "en": "no / not any",
+          "es": "ninguno ante nombre masculino"
+        }
+      },
+      {
+        "word": "alguna vez",
+        "translations": {
+          "ru": "когда-нибудь",
+          "uk": "коли-небудь",
+          "en": "ever",
+          "es": "en alguna ocasión"
+        }
+      },
+      {
+        "word": "nunca",
+        "translations": {
+          "ru": "никогда",
+          "uk": "ніколи",
+          "en": "never",
+          "es": "en ningún momento"
+        }
+      },
+      {
+        "word": "en alguna parte",
+        "translations": {
+          "ru": "где-нибудь",
+          "uk": "де-небудь",
+          "en": "somewhere",
+          "es": "en algún lugar"
+        }
+      },
+      {
+        "word": "en ninguna parte",
+        "translations": {
+          "ru": "нигде",
+          "uk": "ніде",
+          "en": "nowhere",
+          "es": "en ningún lugar"
+        }
+      },
+      {
+        "word": "en todas partes",
+        "translations": {
+          "ru": "везде",
+          "uk": "усюди",
+          "en": "everywhere",
+          "es": "en todos los lugares"
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-25-v01",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: alguien",
+          "uk": "Оберіть переклад: alguien",
+          "en": "Choose the translation: alguien",
+          "es": "Elige el significado: alguien"
+        },
+        "answer": "кто-то",
+        "answers": {
+          "ru": "кто-то",
+          "uk": "хтось",
+          "en": "someone",
+          "es": "alguna persona"
+        },
+        "options": [
+          "кто-то",
+          "никто",
+          "ничего",
+          "ни один"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "кто-то",
+            "никто",
+            "ничего",
+            "ни один"
+          ],
+          "uk": [
+            "хтось",
+            "ніхто",
+            "нічого",
+            "жоден"
+          ],
+          "en": [
+            "someone",
+            "nobody",
+            "nothing",
+            "none"
+          ],
+          "es": [
+            "alguna persona",
+            "ninguna persona",
+            "ninguna cosa",
+            "ni uno"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r01",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: кто-то",
+          "uk": "Доберіть іспанський вираз: хтось",
+          "en": "Choose the Spanish expression: someone",
+          "es": "Elige la expresión: alguna persona"
+        },
+        "answer": "alguien",
+        "options": [
+          "alguien",
+          "nadie",
+          "nada",
+          "ninguno"
+        ]
+      },
+      {
+        "id": "b1-25-v02",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: nadie",
+          "uk": "Оберіть переклад: nadie",
+          "en": "Choose the translation: nadie",
+          "es": "Elige el significado: nadie"
+        },
+        "answer": "никто",
+        "answers": {
+          "ru": "никто",
+          "uk": "ніхто",
+          "en": "nobody",
+          "es": "ninguna persona"
+        },
+        "options": [
+          "никто",
+          "что-то",
+          "какой-то / один из",
+          "когда-нибудь"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "никто",
+            "что-то",
+            "какой-то / один из",
+            "когда-нибудь"
+          ],
+          "uk": [
+            "ніхто",
+            "щось",
+            "якийсь / один із",
+            "коли-небудь"
+          ],
+          "en": [
+            "nobody",
+            "something",
+            "some / one of",
+            "ever"
+          ],
+          "es": [
+            "ninguna persona",
+            "alguna cosa",
+            "uno indeterminado",
+            "en alguna ocasión"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r02",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: никто",
+          "uk": "Доберіть іспанський вираз: ніхто",
+          "en": "Choose the Spanish expression: nobody",
+          "es": "Elige la expresión: ninguna persona"
+        },
+        "answer": "nadie",
+        "options": [
+          "nadie",
+          "algo",
+          "alguno",
+          "alguna vez"
+        ]
+      },
+      {
+        "id": "b1-25-v03",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: algo",
+          "uk": "Оберіть переклад: algo",
+          "en": "Choose the translation: algo",
+          "es": "Elige el significado: algo"
+        },
+        "answer": "что-то",
+        "answers": {
+          "ru": "что-то",
+          "uk": "щось",
+          "en": "something",
+          "es": "alguna cosa"
+        },
+        "options": [
+          "что-то",
+          "ничего",
+          "ни один",
+          "никогда"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "что-то",
+            "ничего",
+            "ни один",
+            "никогда"
+          ],
+          "uk": [
+            "щось",
+            "нічого",
+            "жоден",
+            "ніколи"
+          ],
+          "en": [
+            "something",
+            "nothing",
+            "none",
+            "never"
+          ],
+          "es": [
+            "alguna cosa",
+            "ninguna cosa",
+            "ni uno",
+            "en ninguna ocasión"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r03",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: что-то",
+          "uk": "Доберіть іспанський вираз: щось",
+          "en": "Choose the Spanish expression: something",
+          "es": "Elige la expresión: alguna cosa"
+        },
+        "answer": "algo",
+        "options": [
+          "algo",
+          "nada",
+          "ninguno",
+          "nunca"
+        ]
+      },
+      {
+        "id": "b1-25-v04",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: nada",
+          "uk": "Оберіть переклад: nada",
+          "en": "Choose the translation: nada",
+          "es": "Elige el significado: nada"
+        },
+        "answer": "ничего",
+        "answers": {
+          "ru": "ничего",
+          "uk": "нічого",
+          "en": "nothing",
+          "es": "ninguna cosa"
+        },
+        "options": [
+          "ничего",
+          "какой-то / один из",
+          "когда-нибудь",
+          "где-нибудь"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "ничего",
+            "какой-то / один из",
+            "когда-нибудь",
+            "где-нибудь"
+          ],
+          "uk": [
+            "нічого",
+            "якийсь / один із",
+            "коли-небудь",
+            "десь"
+          ],
+          "en": [
+            "nothing",
+            "some / one of",
+            "ever",
+            "somewhere"
+          ],
+          "es": [
+            "ninguna cosa",
+            "uno indeterminado",
+            "en alguna ocasión",
+            "en algún lugar"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r04",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: ничего",
+          "uk": "Доберіть іспанський вираз: нічого",
+          "en": "Choose the Spanish expression: nothing",
+          "es": "Elige la expresión: ninguna cosa"
+        },
+        "answer": "nada",
+        "options": [
+          "nada",
+          "alguno",
+          "alguna vez",
+          "en alguna parte"
+        ]
+      },
+      {
+        "id": "b1-25-v05",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: alguno",
+          "uk": "Оберіть переклад: alguno",
+          "en": "Choose the translation: alguno",
+          "es": "Elige el significado: alguno"
+        },
+        "answer": "какой-то / один из",
+        "answers": {
+          "ru": "какой-то / один из",
+          "uk": "якийсь / один із",
+          "en": "some / one of",
+          "es": "uno indeterminado"
+        },
+        "options": [
+          "какой-то / один из",
+          "ни один",
+          "никогда",
+          "нигде"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "какой-то / один из",
+            "ни один",
+            "никогда",
+            "нигде"
+          ],
+          "uk": [
+            "якийсь / один із",
+            "жоден",
+            "ніколи",
+            "ніде"
+          ],
+          "en": [
+            "some / one of",
+            "none",
+            "never",
+            "nowhere"
+          ],
+          "es": [
+            "uno indeterminado",
+            "ni uno",
+            "en ninguna ocasión",
+            "en ningún lugar"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r05",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: какой-то / один из",
+          "uk": "Доберіть іспанський вираз: якийсь / один із",
+          "en": "Choose the Spanish expression: some / one of",
+          "es": "Elige la expresión: uno indeterminado"
+        },
+        "answer": "alguno",
+        "options": [
+          "alguno",
+          "ninguno",
+          "nunca",
+          "en ninguna parte"
+        ]
+      },
+      {
+        "id": "b1-25-v06",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: ninguno",
+          "uk": "Оберіть переклад: ninguno",
+          "en": "Choose the translation: ninguno",
+          "es": "Elige el significado: ninguno"
+        },
+        "answer": "ни один",
+        "answers": {
+          "ru": "ни один",
+          "uk": "жоден",
+          "en": "none",
+          "es": "ni uno"
+        },
+        "options": [
+          "ни один",
+          "когда-нибудь",
+          "где-нибудь",
+          "везде"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "ни один",
+            "когда-нибудь",
+            "где-нибудь",
+            "везде"
+          ],
+          "uk": [
+            "жоден",
+            "коли-небудь",
+            "десь",
+            "усюди"
+          ],
+          "en": [
+            "none",
+            "ever",
+            "somewhere",
+            "everywhere"
+          ],
+          "es": [
+            "ni uno",
+            "en alguna ocasión",
+            "en algún lugar",
+            "en todos los lugares"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r06",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: ни один",
+          "uk": "Доберіть іспанський вираз: жоден",
+          "en": "Choose the Spanish expression: none",
+          "es": "Elige la expresión: ni uno"
+        },
+        "answer": "ninguno",
+        "options": [
+          "ninguno",
+          "alguna vez",
+          "en alguna parte",
+          "en todas partes"
+        ]
+      },
+      {
+        "id": "b1-25-v07",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: alguna vez",
+          "uk": "Оберіть переклад: alguna vez",
+          "en": "Choose the translation: alguna vez",
+          "es": "Elige el significado: alguna vez"
+        },
+        "answer": "когда-нибудь",
+        "answers": {
+          "ru": "когда-нибудь",
+          "uk": "коли-небудь",
+          "en": "ever",
+          "es": "en alguna ocasión"
+        },
+        "options": [
+          "когда-нибудь",
+          "никогда",
+          "нигде",
+          "кто-то"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "когда-нибудь",
+            "никогда",
+            "нигде",
+            "кто-то"
+          ],
+          "uk": [
+            "коли-небудь",
+            "ніколи",
+            "ніде",
+            "хтось"
+          ],
+          "en": [
+            "ever",
+            "never",
+            "nowhere",
+            "someone"
+          ],
+          "es": [
+            "en alguna ocasión",
+            "en ninguna ocasión",
+            "en ningún lugar",
+            "alguna persona"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r07",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: когда-нибудь",
+          "uk": "Доберіть іспанський вираз: коли-небудь",
+          "en": "Choose the Spanish expression: ever",
+          "es": "Elige la expresión: en alguna ocasión"
+        },
+        "answer": "alguna vez",
+        "options": [
+          "alguna vez",
+          "nunca",
+          "en ninguna parte",
+          "alguien"
+        ]
+      },
+      {
+        "id": "b1-25-v08",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: nunca",
+          "uk": "Оберіть переклад: nunca",
+          "en": "Choose the translation: nunca",
+          "es": "Elige el significado: nunca"
+        },
+        "answer": "никогда",
+        "answers": {
+          "ru": "никогда",
+          "uk": "ніколи",
+          "en": "never",
+          "es": "en ninguna ocasión"
+        },
+        "options": [
+          "никогда",
+          "где-нибудь",
+          "везде",
+          "никто"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "никогда",
+            "где-нибудь",
+            "везде",
+            "никто"
+          ],
+          "uk": [
+            "ніколи",
+            "десь",
+            "усюди",
+            "ніхто"
+          ],
+          "en": [
+            "never",
+            "somewhere",
+            "everywhere",
+            "nobody"
+          ],
+          "es": [
+            "en ninguna ocasión",
+            "en algún lugar",
+            "en todos los lugares",
+            "ninguna persona"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r08",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: никогда",
+          "uk": "Доберіть іспанський вираз: ніколи",
+          "en": "Choose the Spanish expression: never",
+          "es": "Elige la expresión: en ninguna ocasión"
+        },
+        "answer": "nunca",
+        "options": [
+          "nunca",
+          "en alguna parte",
+          "en todas partes",
+          "nadie"
+        ]
+      },
+      {
+        "id": "b1-25-v09",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: en alguna parte",
+          "uk": "Оберіть переклад: en alguna parte",
+          "en": "Choose the translation: en alguna parte",
+          "es": "Elige el significado: en alguna parte"
+        },
+        "answer": "где-нибудь",
+        "answers": {
+          "ru": "где-нибудь",
+          "uk": "десь",
+          "en": "somewhere",
+          "es": "en algún lugar"
+        },
+        "options": [
+          "где-нибудь",
+          "нигде",
+          "кто-то",
+          "что-то"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "где-нибудь",
+            "нигде",
+            "кто-то",
+            "что-то"
+          ],
+          "uk": [
+            "десь",
+            "ніде",
+            "хтось",
+            "щось"
+          ],
+          "en": [
+            "somewhere",
+            "nowhere",
+            "someone",
+            "something"
+          ],
+          "es": [
+            "en algún lugar",
+            "en ningún lugar",
+            "alguna persona",
+            "alguna cosa"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r09",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: где-нибудь",
+          "uk": "Доберіть іспанський вираз: десь",
+          "en": "Choose the Spanish expression: somewhere",
+          "es": "Elige la expresión: en algún lugar"
+        },
+        "answer": "en alguna parte",
+        "options": [
+          "en alguna parte",
+          "en ninguna parte",
+          "alguien",
+          "algo"
+        ]
+      },
+      {
+        "id": "b1-25-v10",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: en ninguna parte",
+          "uk": "Оберіть переклад: en ninguna parte",
+          "en": "Choose the translation: en ninguna parte",
+          "es": "Elige el significado: en ninguna parte"
+        },
+        "answer": "нигде",
+        "answers": {
+          "ru": "нигде",
+          "uk": "ніде",
+          "en": "nowhere",
+          "es": "en ningún lugar"
+        },
+        "options": [
+          "нигде",
+          "везде",
+          "никто",
+          "ничего"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "нигде",
+            "везде",
+            "никто",
+            "ничего"
+          ],
+          "uk": [
+            "ніде",
+            "усюди",
+            "ніхто",
+            "нічого"
+          ],
+          "en": [
+            "nowhere",
+            "everywhere",
+            "nobody",
+            "nothing"
+          ],
+          "es": [
+            "en ningún lugar",
+            "en todos los lugares",
+            "ninguna persona",
+            "ninguna cosa"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r10",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: нигде",
+          "uk": "Доберіть іспанський вираз: ніде",
+          "en": "Choose the Spanish expression: nowhere",
+          "es": "Elige la expresión: en ningún lugar"
+        },
+        "answer": "en ninguna parte",
+        "options": [
+          "en ninguna parte",
+          "en todas partes",
+          "nadie",
+          "nada"
+        ]
+      },
+      {
+        "id": "b1-25-v11",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: en todas partes",
+          "uk": "Оберіть переклад: en todas partes",
+          "en": "Choose the translation: en todas partes",
+          "es": "Elige el significado: en todas partes"
+        },
+        "answer": "везде",
+        "answers": {
+          "ru": "везде",
+          "uk": "усюди",
+          "en": "everywhere",
+          "es": "en todos los lugares"
+        },
+        "options": [
+          "везде",
+          "кто-то",
+          "что-то",
+          "какой-то / один из"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "везде",
+            "кто-то",
+            "что-то",
+            "какой-то / один из"
+          ],
+          "uk": [
+            "усюди",
+            "хтось",
+            "щось",
+            "якийсь / один із"
+          ],
+          "en": [
+            "everywhere",
+            "someone",
+            "something",
+            "some / one of"
+          ],
+          "es": [
+            "en todos los lugares",
+            "alguna persona",
+            "alguna cosa",
+            "uno indeterminado"
+          ]
+        }
+      },
+      {
+        "id": "b1-25-r11",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: везде",
+          "uk": "Доберіть іспанський вираз: усюди",
+          "en": "Choose the Spanish expression: everywhere",
+          "es": "Elige la expresión: en todos los lugares"
+        },
+        "answer": "en todas partes",
+        "options": [
+          "en todas partes",
+          "alguien",
+          "algo",
+          "alguno"
+        ]
+      },
+      {
+        "id": "b1-25-o01",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Сегодня утром никто не звонил. Начните с «Nadie».",
+          "uk": "Складіть речення: Сьогодні вранці ніхто не телефонував. Почніть із «Nadie».",
+          "en": "Build the sentence: Nobody called this morning. Start with “Nadie”.",
+          "es": "Ordena las palabras para expresar: ausencia de llamadas de personas esta mañana. Empieza por «Nadie»."
+        },
+        "answer": "Nadie ha llamado esta mañana.",
+        "options": [
+          "Nadie",
+          "ha",
+          "llamado",
+          "esta",
+          "mañana."
+        ]
+      },
+      {
+        "id": "b1-25-o02",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Сегодня я никого не видел(а). Начните с «No».",
+          "uk": "Складіть речення: Сьогодні я нікого не бачив / бачила. Почніть із «No».",
+          "en": "Build the sentence: I have not seen anyone today. Start with “No”.",
+          "es": "Ordena las palabras para expresar: ausencia de personas vistas por mí hoy. Empieza por «No»."
+        },
+        "answer": "No he visto a nadie hoy.",
+        "options": [
+          "No",
+          "he",
+          "visto",
+          "a",
+          "nadie",
+          "hoy."
+        ]
+      },
+      {
+        "id": "b1-25-o03",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Кто-то оставил записку. Начните с «Alguien».",
+          "uk": "Складіть речення: Хтось залишив записку. Почніть із «Alguien».",
+          "en": "Build the sentence: Someone has left a note. Start with “Alguien”.",
+          "es": "Ordena las palabras para expresar: una persona indeterminada dejó una nota. Empieza por «Alguien»."
+        },
+        "answer": "Alguien ha dejado una nota.",
+        "options": [
+          "Alguien",
+          "ha",
+          "dejado",
+          "una",
+          "nota."
+        ]
+      },
+      {
+        "id": "b1-25-o04",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Я ничего не нахожу на столе. Начните с «No».",
+          "uk": "Складіть речення: Я нічого не знаходжу на столі. Почніть із «No».",
+          "en": "Build the sentence: I cannot find anything on the table. Start with “No”.",
+          "es": "Ordena las palabras para expresar: ausencia de cosas que encuentro en la mesa. Empieza por «No»."
+        },
+        "answer": "No encuentro nada en la mesa.",
+        "options": [
+          "No",
+          "encuentro",
+          "nada",
+          "en",
+          "la",
+          "mesa."
+        ]
+      },
+      {
+        "id": "b1-25-o05",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: В офисе никого нет. Начните с «No».",
+          "uk": "Складіть речення: В офісі нікого немає. Почніть із «No».",
+          "en": "Build the sentence: There is nobody in the office. Start with “No”.",
+          "es": "Ordena las palabras para expresar: ausencia de personas en la oficina. Empieza por «No»."
+        },
+        "answer": "No hay nadie en la oficina.",
+        "options": [
+          "No",
+          "hay",
+          "nadie",
+          "en",
+          "la",
+          "oficina."
+        ]
+      },
+      {
+        "id": "b1-25-o06",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Внутри сумки что-то есть. Начните с «Hay».",
+          "uk": "Складіть речення: Усередині сумки щось є. Почніть із «Hay».",
+          "en": "Build the sentence: There is something inside the bag. Start with “Hay”.",
+          "es": "Ordena las palabras para expresar: una cosa indeterminada en el interior de la bolsa. Empieza por «Hay»."
+        },
+        "answer": "Hay algo dentro de la bolsa.",
+        "options": [
+          "Hay",
+          "algo",
+          "dentro",
+          "de",
+          "la",
+          "bolsa."
+        ]
+      },
+      {
+        "id": "b1-25-o07",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Я никуда не ходил(а). Начните с «No».",
+          "uk": "Складіть речення: Я нікуди не ходив / ходила. Почніть із «No».",
+          "en": "Build the sentence: I have not gone anywhere. Start with “No”.",
+          "es": "Ordena las palabras para expresar: ausencia de desplazamientos míos a lugares. Empieza por «No»."
+        },
+        "answer": "No he ido a ninguna parte.",
+        "options": [
+          "No",
+          "he",
+          "ido",
+          "a",
+          "ninguna",
+          "parte."
+        ]
+      },
+      {
+        "id": "b1-25-o08",
+        "tag": "topic",
+        "type": "ordering",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите фразу: Везде есть цветы. Начните с «Hay».",
+          "uk": "Складіть речення: Усюди є квіти. Почніть із «Hay».",
+          "en": "Build the sentence: There are flowers everywhere. Start with “Hay”.",
+          "es": "Ordena las palabras para expresar: flores en todos los lugares. Empieza por «Hay»."
+        },
+        "answer": "Hay flores en todas partes.",
+        "options": [
+          "Hay",
+          "flores",
+          "en",
+          "todas",
+          "partes."
+        ]
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Alguien llama a la puerta. Ana abre, pero no ve a nadie. Después encuentra una nota en el suelo."
+    },
+    "examplesLayout": "vocabulary",
+    "homeworkBank": [
+      {
+        "id": "b1-25-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No hay ___ en la sala: está vacía de personas.",
+          "uk": "No hay ___ en la sala: está vacía de personas.",
+          "en": "No hay ___ en la sala: está vacía de personas.",
+          "es": "No hay ___ en la sala: está vacía de personas."
+        },
+        "answer": "nadie",
+        "options": [
+          "nadie",
+          "alguien",
+          "alguno"
+        ]
+      },
+      {
+        "id": "b1-25-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Hay ___ en la puerta? He oído una voz.",
+          "uk": "¿Hay ___ en la puerta? He oído una voz.",
+          "en": "¿Hay ___ en la puerta? He oído una voz.",
+          "es": "¿Hay ___ en la puerta? He oído una voz."
+        },
+        "answer": "alguien",
+        "options": [
+          "alguien",
+          "nadie",
+          "ninguno"
+        ]
+      },
+      {
+        "id": "b1-25-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No encuentro mi cartera en ___.",
+          "uk": "No encuentro mi cartera en ___.",
+          "en": "No encuentro mi cartera en ___.",
+          "es": "No encuentro mi cartera en ___."
+        },
+        "answer": "ninguna parte",
+        "options": [
+          "ninguna parte",
+          "todas partes",
+          "alguna vez"
+        ]
+      },
+      {
+        "id": "b1-25-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En este jardín hay flores por ___.",
+          "uk": "En este jardín hay flores por ___.",
+          "en": "En este jardín hay flores por ___.",
+          "es": "En este jardín hay flores por ___."
+        },
+        "answer": "todas partes",
+        "options": [
+          "todas partes",
+          "ninguna parte",
+          "nunca"
+        ]
+      },
+      {
+        "id": "b1-25-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No necesito ___ de la tienda.",
+          "uk": "No necesito ___ de la tienda.",
+          "en": "No necesito ___ de la tienda.",
+          "es": "No necesito ___ de la tienda."
+        },
+        "answer": "nada",
+        "options": [
+          "nada",
+          "algo",
+          "alguien"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-24-v01",
+        "tag": "topic",
+        "practiceKind": "pair",
+        "prompt": {
+          "ru": "Выберите перевод: arriba",
+          "uk": "Оберіть переклад: arriba",
+          "en": "Choose the translation: arriba",
+          "es": "Elige el significado: arriba"
+        },
+        "answer": "вверх",
+        "answers": {
+          "ru": "вверх",
+          "uk": "вгору",
+          "en": "up",
+          "es": "hacia una posición más alta"
+        },
+        "options": [
+          "вверх",
+          "вниз",
+          "назад",
+          "направо"
+        ],
+        "optionsByLang": {
+          "ru": [
+            "вверх",
+            "вниз",
+            "назад",
+            "направо"
+          ],
+          "uk": [
+            "вгору",
+            "вниз",
+            "назад",
+            "праворуч"
+          ],
+          "en": [
+            "up",
+            "down",
+            "backward",
+            "to the right"
+          ],
+          "es": [
+            "hacia una posición más alta",
+            "hacia una posición más baja",
+            "hacia la parte posterior",
+            "hacia el lado derecho"
+          ]
+        }
+      },
+      {
+        "id": "b1-24-r02",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Подберите испанское выражение: вниз",
+          "uk": "Доберіть іспанський вираз: вниз",
+          "en": "Choose the Spanish expression: down",
+          "es": "Elige la expresión: hacia una posición más baja"
+        },
+        "answer": "abajo",
+        "options": [
+          "abajo",
+          "adelante",
+          "a la izquierda",
+          "delante de"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la cartera",
+        "translations": {
+          "ru": "бумажник",
+          "uk": "гаманець",
+          "en": "wallet",
+          "es": "objeto para guardar dinero"
+        }
+      },
+      {
+        "word": "el jardín",
+        "translations": {
+          "ru": "сад",
+          "uk": "сад",
+          "en": "garden",
+          "es": "terreno con plantas"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1082 @@
+{
+  "b1-15": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-16",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Герундий: действие, продолжение и длительность",
+        "goal": "Различать estar, seguir и llevar с герундием и конструкцию seguir sin + инфинитив.",
+        "intro": "Сравним конструкции, которые по-разному показывают действие.",
+        "rules": [
+          [
+            "Действие в процессе",
+            "Estoy leyendo. — Я сейчас читаю. Estar + герундий показывает действие в процессе."
+          ],
+          [
+            "Действие продолжается",
+            "Sigo leyendo. — Я продолжаю читать. Seguir + герундий подчёркивает продолжение."
+          ],
+          [
+            "Сколько времени",
+            "Llevo dos horas leyendo. — Я читаю уже два часа. Llevar + время + герундий указывает длительность до настоящего момента."
+          ],
+          [
+            "Действие всё ещё не происходит",
+            "Sigo sin leer. — Я по-прежнему не читаю. После sin используется инфинитив, а не герундий."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Герундій: дія, продовження і тривалість",
+        "goal": "Розрізняти estar, seguir і llevar з герундієм та конструкцію seguir sin + інфінітив.",
+        "intro": "Порівняймо конструкції, які по-різному показують дію.",
+        "rules": [
+          [
+            "Дія у процесі",
+            "Estoy leyendo. — Я зараз читаю. Estar + герундій показує дію в процесі."
+          ],
+          [
+            "Дія триває",
+            "Sigo leyendo. — Я продовжую читати. Seguir + герундій підкреслює продовження."
+          ],
+          [
+            "Як довго",
+            "Llevo dos horas leyendo. — Я читаю вже дві години. Llevar + час + герундій вказує на тривалість до теперішнього моменту."
+          ],
+          [
+            "Дія досі не відбувається",
+            "Sigo sin leer. — Я досі не читаю. Після sin вживається інфінітив, а не герундій."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Gerunds: action, continuation and duration",
+        "goal": "Distinguish estar, seguir and llevar with a gerund, and seguir sin + infinitive.",
+        "intro": "Compare constructions that present an action in different ways.",
+        "rules": [
+          [
+            "Action in progress",
+            "Estoy leyendo. — I am reading now. Estar + gerund presents an action in progress."
+          ],
+          [
+            "Action continues",
+            "Sigo leyendo. — I am still reading. Seguir + gerund highlights continuation."
+          ],
+          [
+            "Duration",
+            "Llevo dos horas leyendo. — I have been reading for two hours. Llevar + time + gerund gives the duration up to now."
+          ],
+          [
+            "Action still not happening",
+            "Sigo sin leer. — I am still not reading. Sin is followed by the infinitive, not the gerund."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Gerundio: acción, continuación y duración",
+        "goal": "Distinguir estar, seguir y llevar con gerundio y seguir sin + infinitivo.",
+        "intro": "Comparamos construcciones que presentan la acción de diferentes maneras.",
+        "rules": [
+          [
+            "Acción en curso",
+            "Estoy leyendo: estar + gerundio presenta una acción en desarrollo."
+          ],
+          [
+            "Acción que continúa",
+            "Sigo leyendo: seguir + gerundio destaca la continuación de la acción."
+          ],
+          [
+            "Duración",
+            "Llevo dos horas leyendo: llevar + tiempo + gerundio indica la duración hasta el presente."
+          ],
+          [
+            "Acción que sigue sin realizarse",
+            "Sigo sin leer: la acción aún no se realiza. Después de sin se usa el infinitivo, no el gerundio."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "examples": [
+      {
+        "word": "Estoy leyendo.",
+        "translations": {
+          "ru": "Я сейчас читаю.",
+          "uk": "Я зараз читаю.",
+          "en": "I am reading now.",
+          "es": "Acción en curso."
+        }
+      },
+      {
+        "word": "Sigo leyendo.",
+        "translations": {
+          "ru": "Я продолжаю читать.",
+          "uk": "Я продовжую читати.",
+          "en": "I am still reading.",
+          "es": "La acción continúa."
+        }
+      },
+      {
+        "word": "Llevo dos horas leyendo.",
+        "translations": {
+          "ru": "Я читаю уже два часа.",
+          "uk": "Я читаю вже дві години.",
+          "en": "I have been reading for two hours.",
+          "es": "Duración hasta ahora."
+        }
+      },
+      {
+        "word": "Sigo sin leer.",
+        "translations": {
+          "ru": "Я по-прежнему не читаю.",
+          "uk": "Я досі не читаю.",
+          "en": "I am still not reading.",
+          "es": "La acción sigue sin realizarse."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-15-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я сейчас читаю.",
+          "uk": "Я зараз читаю.",
+          "en": "I am reading now.",
+          "es": "Una acción de leer en este momento."
+        },
+        "answer": "estoy leyendo",
+        "options": [
+          "estoy leyendo",
+          "sigo sin leer",
+          "dejé de leer"
+        ]
+      },
+      {
+        "id": "b1-15-q02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я продолжаю читать.",
+          "uk": "Я продовжую читати.",
+          "en": "I keep reading.",
+          "es": "La lectura continúa."
+        },
+        "answer": "sigo leyendo",
+        "options": [
+          "sigo leyendo",
+          "sigo sin leer",
+          "terminé de leer"
+        ]
+      },
+      {
+        "id": "b1-15-q03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я по-прежнему не читаю.",
+          "uk": "Я досі не читаю.",
+          "en": "I am still not reading.",
+          "es": "La lectura aún no ocurre."
+        },
+        "answer": "sigo sin leer",
+        "options": [
+          "sigo sin leer",
+          "sigo leyendo",
+          "estoy leyendo"
+        ]
+      },
+      {
+        "id": "b1-15-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Я читаю уже два часа.",
+          "uk": "Я читаю вже дві години.",
+          "en": "I have been reading for two hours.",
+          "es": "Leo desde hace dos horas y continúo."
+        },
+        "answer": "llevo dos horas leyendo",
+        "options": [
+          "llevo dos horas leyendo",
+          "sigo sin leer",
+          "leí hace dos horas"
+        ]
+      },
+      {
+        "id": "b1-15-q05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Она сейчас работает.",
+          "uk": "Вона зараз працює.",
+          "en": "She is working now.",
+          "es": "Ella trabaja en este momento."
+        },
+        "answer": "está trabajando",
+        "options": [
+          "está trabajando",
+          "sigue sin trabajar",
+          "dejó de trabajar"
+        ]
+      },
+      {
+        "id": "b1-15-q06",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Она продолжает работать.",
+          "uk": "Вона продовжує працювати.",
+          "en": "She keeps working.",
+          "es": "Ella continúa trabajando."
+        },
+        "answer": "sigue trabajando",
+        "options": [
+          "sigue trabajando",
+          "sigue sin trabajar",
+          "terminó de trabajar"
+        ]
+      },
+      {
+        "id": "b1-15-q07",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Она по-прежнему не работает.",
+          "uk": "Вона досі не працює.",
+          "en": "She is still not working.",
+          "es": "Ella continúa sin trabajar."
+        },
+        "answer": "sigue sin trabajar",
+        "options": [
+          "sigue sin trabajar",
+          "sigue trabajando",
+          "está trabajando"
+        ]
+      },
+      {
+        "id": "b1-15-q08",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Мы уже час ждём.",
+          "uk": "Ми вже годину чекаємо.",
+          "en": "We have been waiting for an hour.",
+          "es": "Esperamos desde hace una hora y continuamos."
+        },
+        "answer": "llevamos una hora esperando",
+        "options": [
+          "llevamos una hora esperando",
+          "seguimos sin esperar",
+          "esperamos hace una hora"
+        ]
+      },
+      {
+        "id": "b1-15-q09",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Они сейчас готовят.",
+          "uk": "Вони зараз готують.",
+          "en": "They are cooking now.",
+          "es": "Ellos cocinan en este momento."
+        },
+        "answer": "están cocinando",
+        "options": [
+          "están cocinando",
+          "siguen sin cocinar",
+          "dejaron de cocinar"
+        ]
+      },
+      {
+        "id": "b1-15-q10",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ты продолжаешь учиться.",
+          "uk": "Ти продовжуєш навчатися.",
+          "en": "You keep studying.",
+          "es": "Tú continúas estudiando."
+        },
+        "answer": "sigues estudiando",
+        "options": [
+          "sigues estudiando",
+          "sigues sin estudiar",
+          "dejaste de estudiar"
+        ]
+      },
+      {
+        "id": "b1-15-q11",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Empecé a leer hace dos horas y todavía leo: ___ dos horas leyendo.",
+          "uk": "Empecé a leer hace dos horas y todavía leo: ___ dos horas leyendo.",
+          "en": "Empecé a leer hace dos horas y todavía leo: ___ dos horas leyendo.",
+          "es": "Empecé a leer hace dos horas y todavía leo: ___ dos horas leyendo."
+        },
+        "answer": "llevo",
+        "options": [
+          "llevo",
+          "lleva",
+          "llevas"
+        ]
+      },
+      {
+        "id": "b1-15-q12",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana empezó a estudiar hace tres meses y todavía estudia: ___ tres meses estudiando.",
+          "uk": "Ana empezó a estudiar hace tres meses y todavía estudia: ___ tres meses estudiando.",
+          "en": "Ana empezó a estudiar hace tres meses y todavía estudia: ___ tres meses estudiando.",
+          "es": "Ana empezó a estudiar hace tres meses y todavía estudia: ___ tres meses estudiando."
+        },
+        "answer": "lleva",
+        "options": [
+          "lleva",
+          "llevamos",
+          "llevan"
+        ]
+      },
+      {
+        "id": "b1-15-q13",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Empezamos a esperar hace una hora y todavía esperamos: ___ una hora esperando.",
+          "uk": "Empezamos a esperar hace una hora y todavía esperamos: ___ una hora esperando.",
+          "en": "Empezamos a esperar hace una hora y todavía esperamos: ___ una hora esperando.",
+          "es": "Empezamos a esperar hace una hora y todavía esperamos: ___ una hora esperando."
+        },
+        "answer": "llevamos",
+        "options": [
+          "llevamos",
+          "llevo",
+          "lleváis"
+        ]
+      },
+      {
+        "id": "b1-15-q14",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Vosotros empezasteis a trabajar hace una hora y todavía trabajáis: ___ una hora trabajando.",
+          "uk": "Vosotros empezasteis a trabajar hace una hora y todavía trabajáis: ___ una hora trabajando.",
+          "en": "Vosotros empezasteis a trabajar hace una hora y todavía trabajáis: ___ una hora trabajando.",
+          "es": "Vosotros empezasteis a trabajar hace una hora y todavía trabajáis: ___ una hora trabajando."
+        },
+        "answer": "lleváis",
+        "options": [
+          "lleváis",
+          "llevamos",
+          "llevan"
+        ]
+      },
+      {
+        "id": "b1-15-q15",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ellos empezaron a vivir aquí hace años y todavía viven aquí: ___ años viviendo aquí.",
+          "uk": "Ellos empezaron a vivir aquí hace años y todavía viven aquí: ___ años viviendo aquí.",
+          "en": "Ellos empezaron a vivir aquí hace años y todavía viven aquí: ___ años viviendo aquí.",
+          "es": "Ellos empezaron a vivir aquí hace años y todavía viven aquí: ___ años viviendo aquí."
+        },
+        "answer": "llevan",
+        "options": [
+          "llevan",
+          "lleva",
+          "lleváis"
+        ]
+      },
+      {
+        "id": "b1-15-q16",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Luis aún no trabaja: sigue sin ___.",
+          "uk": "Luis aún no trabaja: sigue sin ___.",
+          "en": "Luis aún no trabaja: sigue sin ___.",
+          "es": "Luis aún no trabaja: sigue sin ___."
+        },
+        "answer": "trabajar",
+        "options": [
+          "trabajar",
+          "trabajando",
+          "trabajado"
+        ]
+      },
+      {
+        "id": "b1-15-q17",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Laura continúa leyendo: sigue ___.",
+          "uk": "Laura continúa leyendo: sigue ___.",
+          "en": "Laura continúa leyendo: sigue ___.",
+          "es": "Laura continúa leyendo: sigue ___."
+        },
+        "answer": "leyendo",
+        "options": [
+          "leyendo",
+          "leer",
+          "leído"
+        ]
+      },
+      {
+        "id": "b1-15-q18",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana y yo aún no comemos: seguimos sin ___.",
+          "uk": "Ana y yo aún no comemos: seguimos sin ___.",
+          "en": "Ana y yo aún no comemos: seguimos sin ___.",
+          "es": "Ana y yo aún no comemos: seguimos sin ___."
+        },
+        "answer": "comer",
+        "options": [
+          "comer",
+          "comiendo",
+          "comido"
+        ]
+      },
+      {
+        "id": "b1-15-q19",
+        "tag": "topic",
+        "prompt": {
+          "ru": "María continúa aprendiendo: sigue ___.",
+          "uk": "María continúa aprendiendo: sigue ___.",
+          "en": "María continúa aprendiendo: sigue ___.",
+          "es": "María continúa aprendiendo: sigue ___."
+        },
+        "answer": "aprendiendo",
+        "options": [
+          "aprendiendo",
+          "aprender",
+          "aprendido"
+        ]
+      },
+      {
+        "id": "b1-15-q20",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Yo aún no conduzco: sigo sin ___.",
+          "uk": "Yo aún no conduzco: sigo sin ___.",
+          "en": "Yo aún no conduzco: sigo sin ___.",
+          "es": "Yo aún no conduzco: sigo sin ___."
+        },
+        "answer": "conducir",
+        "options": [
+          "conducir",
+          "conduciendo",
+          "conducido"
+        ]
+      },
+      {
+        "id": "b1-15-q21",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Sigo sin cocinar.",
+          "uk": "Що означає: Sigo sin cocinar.",
+          "en": "What does this mean: Sigo sin cocinar.",
+          "es": "¿Qué expresa: Sigo sin cocinar."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Я по-прежнему не готовлю.",
+            "Я продолжаю готовить.",
+            "Я закончил готовить."
+          ],
+          "uk": [
+            "Я досі не готую.",
+            "Я продовжую готувати.",
+            "Я закінчив готувати."
+          ],
+          "en": [
+            "I am still not cooking.",
+            "I keep cooking.",
+            "I finished cooking."
+          ],
+          "es": [
+            "La acción aún no se realiza.",
+            "La acción continúa.",
+            "La acción terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Я по-прежнему не готовлю.",
+          "uk": "Я досі не готую.",
+          "en": "I am still not cooking.",
+          "es": "La acción aún no se realiza."
+        },
+        "answer": "Я по-прежнему не готовлю.",
+        "options": [
+          "Я по-прежнему не готовлю.",
+          "Я продолжаю готовить.",
+          "Я закончил готовить."
+        ]
+      },
+      {
+        "id": "b1-15-q22",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Sigo cocinando.",
+          "uk": "Що означає: Sigo cocinando.",
+          "en": "What does this mean: Sigo cocinando.",
+          "es": "¿Qué expresa: Sigo cocinando."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Я продолжаю готовить.",
+            "Я по-прежнему не готовлю.",
+            "Я закончил готовить."
+          ],
+          "uk": [
+            "Я продовжую готувати.",
+            "Я досі не готую.",
+            "Я закінчив готувати."
+          ],
+          "en": [
+            "I keep cooking.",
+            "I am still not cooking.",
+            "I finished cooking."
+          ],
+          "es": [
+            "La acción continúa.",
+            "La acción aún no se realiza.",
+            "La acción terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Я продолжаю готовить.",
+          "uk": "Я продовжую готувати.",
+          "en": "I keep cooking.",
+          "es": "La acción continúa."
+        },
+        "answer": "Я продолжаю готовить.",
+        "options": [
+          "Я продолжаю готовить.",
+          "Я по-прежнему не готовлю.",
+          "Я закончил готовить."
+        ]
+      },
+      {
+        "id": "b1-15-q23",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Llevo una hora esperando.",
+          "uk": "Що означає: Llevo una hora esperando.",
+          "en": "What does this mean: Llevo una hora esperando.",
+          "es": "¿Qué expresa: Llevo una hora esperando."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Я жду уже час.",
+            "Я ждал час назад.",
+            "Я ещё не жду."
+          ],
+          "uk": [
+            "Я чекаю вже годину.",
+            "Я чекав годину тому.",
+            "Я ще не чекаю."
+          ],
+          "en": [
+            "I have been waiting for an hour.",
+            "I waited an hour ago.",
+            "I am not waiting yet."
+          ],
+          "es": [
+            "La espera dura una hora hasta ahora.",
+            "La espera ocurrió hace una hora.",
+            "La espera aún no ocurre."
+          ]
+        },
+        "answers": {
+          "ru": "Я жду уже час.",
+          "uk": "Я чекаю вже годину.",
+          "en": "I have been waiting for an hour.",
+          "es": "La espera dura una hora hasta ahora."
+        },
+        "answer": "Я жду уже час.",
+        "options": [
+          "Я жду уже час.",
+          "Я ждал час назад.",
+          "Я ещё не жду."
+        ]
+      },
+      {
+        "id": "b1-15-q24",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Estoy escribiendo.",
+          "uk": "Що означає: Estoy escribiendo.",
+          "en": "What does this mean: Estoy escribiendo.",
+          "es": "¿Qué expresa: Estoy escribiendo."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Я сейчас пишу.",
+            "Я всё ещё не пишу.",
+            "Я закончил писать."
+          ],
+          "uk": [
+            "Я зараз пишу.",
+            "Я досі не пишу.",
+            "Я закінчив писати."
+          ],
+          "en": [
+            "I am writing now.",
+            "I am still not writing.",
+            "I finished writing."
+          ],
+          "es": [
+            "La escritura está en curso.",
+            "La escritura aún no ocurre.",
+            "La escritura terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Я сейчас пишу.",
+          "uk": "Я зараз пишу.",
+          "en": "I am writing now.",
+          "es": "La escritura está en curso."
+        },
+        "answer": "Я сейчас пишу.",
+        "options": [
+          "Я сейчас пишу.",
+          "Я всё ещё не пишу.",
+          "Я закончил писать."
+        ]
+      },
+      {
+        "id": "b1-15-q25",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Sigue sin llover.",
+          "uk": "Що означає: Sigue sin llover.",
+          "en": "What does this mean: Sigue sin llover.",
+          "es": "¿Qué expresa: Sigue sin llover."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Дождя по-прежнему нет.",
+            "Дождь продолжается.",
+            "Дождь закончился."
+          ],
+          "uk": [
+            "Дощу досі немає.",
+            "Дощ триває.",
+            "Дощ закінчився."
+          ],
+          "en": [
+            "It is still not raining.",
+            "It keeps raining.",
+            "The rain stopped."
+          ],
+          "es": [
+            "La lluvia aún no ocurre.",
+            "La lluvia continúa.",
+            "La lluvia terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Дождя по-прежнему нет.",
+          "uk": "Дощу досі немає.",
+          "en": "It is still not raining.",
+          "es": "La lluvia aún no ocurre."
+        },
+        "answer": "Дождя по-прежнему нет.",
+        "options": [
+          "Дождя по-прежнему нет.",
+          "Дождь продолжается.",
+          "Дождь закончился."
+        ]
+      },
+      {
+        "id": "b1-15-q26",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Siguen estudiando.",
+          "uk": "Що означає: Siguen estudiando.",
+          "en": "What does this mean: Siguen estudiando.",
+          "es": "¿Qué expresa: Siguen estudiando."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Они продолжают учиться.",
+            "Они всё ещё не учатся.",
+            "Они закончили учиться."
+          ],
+          "uk": [
+            "Вони продовжують навчатися.",
+            "Вони досі не навчаються.",
+            "Вони закінчили навчатися."
+          ],
+          "en": [
+            "They keep studying.",
+            "They are still not studying.",
+            "They finished studying."
+          ],
+          "es": [
+            "El estudio continúa.",
+            "El estudio aún no ocurre.",
+            "El estudio terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Они продолжают учиться.",
+          "uk": "Вони продовжують навчатися.",
+          "en": "They keep studying.",
+          "es": "El estudio continúa."
+        },
+        "answer": "Они продолжают учиться.",
+        "options": [
+          "Они продолжают учиться.",
+          "Они всё ещё не учатся.",
+          "Они закончили учиться."
+        ]
+      },
+      {
+        "id": "b1-15-q27",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Llevamos tres meses viviendo aquí.",
+          "uk": "Що означає: Llevamos tres meses viviendo aquí.",
+          "en": "What does this mean: Llevamos tres meses viviendo aquí.",
+          "es": "¿Qué expresa: Llevamos tres meses viviendo aquí."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Мы живём здесь уже три месяца.",
+            "Мы жили здесь три месяца назад.",
+            "Мы здесь больше не живём."
+          ],
+          "uk": [
+            "Ми живемо тут уже три місяці.",
+            "Ми жили тут три місяці тому.",
+            "Ми тут більше не живемо."
+          ],
+          "en": [
+            "We have been living here for three months.",
+            "We lived here three months ago.",
+            "We no longer live here."
+          ],
+          "es": [
+            "Vivimos aquí desde hace tres meses.",
+            "Vivimos aquí hace tres meses.",
+            "Ya no vivimos aquí."
+          ]
+        },
+        "answers": {
+          "ru": "Мы живём здесь уже три месяца.",
+          "uk": "Ми живемо тут уже три місяці.",
+          "en": "We have been living here for three months.",
+          "es": "Vivimos aquí desde hace tres meses."
+        },
+        "answer": "Мы живём здесь уже три месяца.",
+        "options": [
+          "Мы живём здесь уже три месяца.",
+          "Мы жили здесь три месяца назад.",
+          "Мы здесь больше не живём."
+        ]
+      },
+      {
+        "id": "b1-15-q28",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Sigo sin recibir respuesta.",
+          "uk": "Що означає: Sigo sin recibir respuesta.",
+          "en": "What does this mean: Sigo sin recibir respuesta.",
+          "es": "¿Qué expresa: Sigo sin recibir respuesta."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Я всё ещё не получаю ответа.",
+            "Я продолжаю получать ответы.",
+            "Я уже ответил."
+          ],
+          "uk": [
+            "Я досі не отримую відповіді.",
+            "Я продовжую отримувати відповіді.",
+            "Я вже відповів."
+          ],
+          "en": [
+            "I still have not received a reply.",
+            "I keep receiving replies.",
+            "I have already replied."
+          ],
+          "es": [
+            "La respuesta todavía no llega.",
+            "Las respuestas siguen llegando.",
+            "Ya he respondido."
+          ]
+        },
+        "answers": {
+          "ru": "Я всё ещё не получаю ответа.",
+          "uk": "Я досі не отримую відповіді.",
+          "en": "I still have not received a reply.",
+          "es": "La respuesta todavía no llega."
+        },
+        "answer": "Я всё ещё не получаю ответа.",
+        "options": [
+          "Я всё ещё не получаю ответа.",
+          "Я продолжаю получать ответы.",
+          "Я уже ответил."
+        ]
+      },
+      {
+        "id": "b1-15-q29",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Están hablando.",
+          "uk": "Що означає: Están hablando.",
+          "en": "What does this mean: Están hablando.",
+          "es": "¿Qué expresa: Están hablando."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Они сейчас разговаривают.",
+            "Они всё ещё не разговаривают.",
+            "Они закончили разговор."
+          ],
+          "uk": [
+            "Вони зараз розмовляють.",
+            "Вони досі не розмовляють.",
+            "Вони закінчили розмову."
+          ],
+          "en": [
+            "They are speaking now.",
+            "They are still not speaking.",
+            "They finished the conversation."
+          ],
+          "es": [
+            "La conversación está en curso.",
+            "La conversación aún no ocurre.",
+            "La conversación terminó."
+          ]
+        },
+        "answers": {
+          "ru": "Они сейчас разговаривают.",
+          "uk": "Вони зараз розмовляють.",
+          "en": "They are speaking now.",
+          "es": "La conversación está en curso."
+        },
+        "answer": "Они сейчас разговаривают.",
+        "options": [
+          "Они сейчас разговаривают.",
+          "Они всё ещё не разговаривают.",
+          "Они закончили разговор."
+        ]
+      },
+      {
+        "id": "b1-15-q30",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Что означает: Lleva diez minutos esperando.",
+          "uk": "Що означає: Lleva diez minutos esperando.",
+          "en": "What does this mean: Lleva diez minutos esperando.",
+          "es": "¿Qué expresa: Lleva diez minutos esperando."
+        },
+        "optionsByLang": {
+          "ru": [
+            "Он или она ждёт уже десять минут.",
+            "Ожидание закончилось десять минут назад.",
+            "Он или она ещё не ждёт."
+          ],
+          "uk": [
+            "Він або вона чекає вже десять хвилин.",
+            "Очікування закінчилося десять хвилин тому.",
+            "Він або вона ще не чекає."
+          ],
+          "en": [
+            "He or she has been waiting for ten minutes.",
+            "The wait ended ten minutes ago.",
+            "He or she is not waiting yet."
+          ],
+          "es": [
+            "La espera dura diez minutos hasta ahora.",
+            "La espera terminó hace diez minutos.",
+            "La espera aún no ocurre."
+          ]
+        },
+        "answers": {
+          "ru": "Он или она ждёт уже десять минут.",
+          "uk": "Він або вона чекає вже десять хвилин.",
+          "en": "He or she has been waiting for ten minutes.",
+          "es": "La espera dura diez minutos hasta ahora."
+        },
+        "answer": "Он или она ждёт уже десять минут.",
+        "options": [
+          "Он или она ждёт уже десять минут.",
+          "Ожидание закончилось десять минут назад.",
+          "Он или она ещё не ждёт."
+        ]
+      }
+    ],
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Действие в процессе</b><p>Estoy leyendo. — Я сейчас читаю. Estar + герундий показывает действие в процессе.</p></div><div class=\"rule\"><b>Действие продолжается</b><p>Sigo leyendo. — Я продолжаю читать. Если сразу после seguir стоит другой глагол, используем герундий, а не инфинитив: seguir + герундий. Например: sigo leyendo, sigo trabajando. Продолжительность (длительность) действия указываем с помощью llevar + время + герундий. Если действие по-прежнему не происходит: seguir sin + инфинитив — Sigo sin leer (я по-прежнему не читаю). В этих конструкциях нельзя сказать «sigo leer».</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Сколько времени</b><p>Llevo dos horas leyendo. — Я читаю уже два часа. Llevar + время + герундий указывает продолжительность (длительность) действия до настоящего момента.</p></div><div class=\"rule\"><b>Действие всё ещё не происходит</b><p>Sigo sin leer. — Я по-прежнему не читаю. После sin используется инфинитив, а не герундий.</p></div><div class=\"rule\"><b>«Не делая»: sin + инфинитив</b><p>sin trabajar — не работая. Salió sin despedirse. — Он / она ушёл(ушла), не попрощавшись. После sin ставим инфинитив. Sigo sin trabajar. — Я по-прежнему не работаю.</p></div><div class=\"rule\"><b>Важно</b><p>Для этого смысла можно сказать: Sin saber qué decir, guardó silencio. — Не зная, что сказать, он / она промолчал(а). В некоторых контекстах также возможно: No sabiendo qué decir, guardó silencio. Но после sin в этой конструкции используется инфинитив, а не герундий.</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Дія у процесі</b><p>Estoy leyendo. — Я зараз читаю. Estar + герундій показує дію в процесі.</p></div><div class=\"rule\"><b>Дія триває</b><p>Sigo leyendo. — Я продовжую читати. Якщо відразу після seguir стоїть інше дієслово, вживаємо герундій, а не інфінітив: seguir + герундій. Наприклад: sigo leyendo, sigo trabajando. Якщо дія досі не відбувається: seguir sin + інфінітив — Sigo sin leer (я досі не читаю). У цих конструкціях не можна сказати «sigo leer».</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Як довго</b><p>Llevo dos horas leyendo. — Я читаю вже дві години. Llevar + час + герундій вказує на тривалість до теперішнього моменту.</p></div><div class=\"rule\"><b>Дія досі не відбувається</b><p>Sigo sin leer. — Я досі не читаю. Після sin вживається інфінітив, а не герундій.</p></div><div class=\"rule\"><b>«Не роблячи»: sin + інфінітив</b><p>sin trabajar — не працюючи. Salió sin despedirse. — Він / вона пішов / пішла, не попрощавшись. Після sin ставимо інфінітив. Sigo sin trabajar. — Я досі не працюю.</p></div><div class=\"rule\"><b>Важливо</b><p>Для цього значення можна сказати: Sin saber qué decir, guardó silencio. — Не знаючи, що сказати, він / вона промовчав / промовчала. У деяких контекстах також можливе No sabiendo qué decir, guardó silencio. Але після sin у цій конструкції вживаємо інфінітив, а не герундій.</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Action in progress</b><p>Estoy leyendo. — I am reading now. Estar + gerund presents an action in progress.</p></div><div class=\"rule\"><b>Action continues</b><p>Sigo leyendo. — I am still reading. When another verb comes directly after seguir, use the gerund, not the infinitive: seguir + gerund. For example: sigo leyendo, sigo trabajando. For an action still not happening, use seguir sin + infinitive: Sigo sin leer. In these constructions, «sigo leer» is incorrect.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Duration</b><p>Llevo dos horas leyendo. — I have been reading for two hours. Llevar + time + gerund gives the duration up to now.</p></div><div class=\"rule\"><b>Action still not happening</b><p>Sigo sin leer. — I am still not reading. Sin is followed by the infinitive, not the gerund.</p></div><div class=\"rule\"><b>“Without doing”: sin + infinitive</b><p>sin trabajar — without working. Salió sin despedirse. — He / she left without saying goodbye. Sin takes an infinitive. Sigo sin trabajar. — I am still not working.</p></div><div class=\"rule\"><b>Note</b><p>For this meaning, use: Sin saber qué decir, guardó silencio. — Not knowing what to say, he / she remained silent. No sabiendo qué decir, guardó silencio is also possible in some contexts. Here sin takes an infinitive, not a gerund.</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Acción en curso</b><p>Estoy leyendo: estar + gerundio presenta una acción en desarrollo.</p></div><div class=\"rule\"><b>Acción que continúa</b><p>Sigo leyendo: cuando otro verbo va inmediatamente después de seguir, se usa el gerundio, no el infinitivo: seguir + gerundio. Por ejemplo: sigo leyendo, sigo trabajando. Para una acción que aún no se realiza, seguir sin + infinitivo: Sigo sin leer. En estas construcciones «sigo leer» es incorrecto.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Duración</b><p>Llevo dos horas leyendo: llevar + tiempo + gerundio indica la duración hasta el presente.</p></div><div class=\"rule\"><b>Acción que sigue sin realizarse</b><p>Sigo sin leer: la acción aún no se realiza. Después de sin se usa el infinitivo, no el gerundio.</p></div><div class=\"rule\"><b>«Sin hacer»: sin + infinitivo</b><p>sin trabajar: ausencia de la acción de trabajar. Salió sin despedirse. Después de sin se usa el infinitivo. Sigo sin trabajar expresa que la situación negativa continúa.</p></div><div class=\"rule\"><b>Atención</b><p>Podemos decir: Sin saber qué decir, guardó silencio. En algunos contextos también es posible: No sabiendo qué decir, guardó silencio. En esta construcción, sin va seguido de infinitivo, no de gerundio.</p></div></div></div>"
+      ]
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-15-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ahora mismo estamos ___ semillas en el balcón.",
+          "uk": "Ahora mismo estamos ___ semillas en el balcón.",
+          "en": "Ahora mismo estamos ___ semillas en el balcón.",
+          "es": "Ahora mismo estamos ___ semillas en el balcón."
+        },
+        "answer": "plantando",
+        "options": [
+          "plantando",
+          "plantar",
+          "plantado"
+        ]
+      },
+      {
+        "id": "b1-15-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La científica sigue ___ los datos.",
+          "uk": "La científica sigue ___ los datos.",
+          "en": "La científica sigue ___ los datos.",
+          "es": "La científica sigue ___ los datos."
+        },
+        "answer": "analizando",
+        "options": [
+          "analizando",
+          "analizar",
+          "a analizar"
+        ]
+      },
+      {
+        "id": "b1-15-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Llevamos una hora ___ el documental.",
+          "uk": "Llevamos una hora ___ el documental.",
+          "en": "Llevamos una hora ___ el documental.",
+          "es": "Llevamos una hora ___ el documental."
+        },
+        "answer": "viendo",
+        "options": [
+          "viendo",
+          "ver",
+          "visto"
+        ]
+      },
+      {
+        "id": "b1-15-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El vecino sigue sin ___ noticias.",
+          "uk": "El vecino sigue sin ___ noticias.",
+          "en": "El vecino sigue sin ___ noticias.",
+          "es": "El vecino sigue sin ___ noticias."
+        },
+        "answer": "recibir",
+        "options": [
+          "recibir",
+          "recibiendo",
+          "a recibir"
+        ]
+      },
+      {
+        "id": "b1-15-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ahora estoy ___ una carta a mi amiga.",
+          "uk": "Ahora estoy ___ una carta a mi amiga.",
+          "en": "Ahora estoy ___ una carta a mi amiga.",
+          "es": "Ahora estoy ___ una carta a mi amiga."
+        },
+        "answer": "escribiendo",
+        "options": [
+          "escribiendo",
+          "escribir",
+          "escrito"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-14-q01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ ayudarme, por favor? (tú, poder)",
+          "uk": "¿___ ayudarme, por favor? (tú, poder)",
+          "en": "¿___ ayudarme, por favor? (tú, poder)",
+          "es": "¿___ ayudarme, por favor? (tú, poder)"
+        },
+        "answer": "podrías",
+        "options": [
+          "podrías",
+          "pudiste",
+          "poder"
+        ]
+      },
+      {
+        "id": "b1-14-q04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ decirme dónde está la estación? (usted, poder)",
+          "uk": "¿___ decirme dónde está la estación? (usted, poder)",
+          "en": "¿___ decirme dónde está la estación? (usted, poder)",
+          "es": "¿___ decirme dónde está la estación? (usted, poder)"
+        },
+        "answer": "podría",
+        "options": [
+          "podría",
+          "podrías",
+          "pudimos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "analizar",
+        "translations": {
+          "ru": "анализировать",
+          "uk": "аналізувати",
+          "en": "to analyse",
+          "es": "examinar con detalle"
+        }
+      },
+      {
+        "word": "el documental",
+        "translations": {
+          "ru": "документальный фильм",
+          "uk": "документальний фільм",
+          "en": "documentary",
+          "es": "película informativa sobre hechos reales"
+        }
+      }
+    ]
+  }
+}

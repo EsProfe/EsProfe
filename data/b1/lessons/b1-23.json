@@ -1,0 +1,852 @@
+{
+  "b1-23": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-24",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Причина и следствие: porque, por eso, así que",
+        "goal": "Объяснять причину и её результат разными способами.",
+        "intro": "",
+        "rules": [
+          [
+            "Причина: porque",
+            "No salimos porque llueve. — Мы не выходим, потому что идёт дождь. Porque вводит причину."
+          ],
+          [
+            "Результат: por eso",
+            "Llueve; por eso no salimos. — Идёт дождь, поэтому мы не выходим. Por eso вводит следствие."
+          ],
+          [
+            "Результат: así que",
+            "He terminado; así que puedo descansar. — Я закончил(а), поэтому могу отдохнуть. Así que тоже вводит следствие."
+          ],
+          [
+            "Порядок",
+            "Como estoy cansada, descanso. — Поскольку я устала, я отдыхаю. Причина с como в этой конструкции стоит перед главным предложением."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Причина й наслідок: porque, por eso, así que",
+        "goal": "Пояснювати причину та її наслідок різними способами.",
+        "intro": "",
+        "rules": [
+          [
+            "Причина: porque",
+            "No salimos porque llueve. — Ми не виходимо, тому що йде дощ. Porque вводить причину."
+          ],
+          [
+            "Наслідок: por eso",
+            "Llueve; por eso no salimos. — Іде дощ, тому ми не виходимо. Por eso вводить наслідок."
+          ],
+          [
+            "Наслідок: así que",
+            "He terminado; así que puedo descansar. — Я закінчив / закінчила, тому можу відпочити. Así que теж вводить наслідок."
+          ],
+          [
+            "Порядок",
+            "Como estoy cansada, descanso. — Оскільки я втомилася, я відпочиваю. Причина з como в цій конструкції стоїть перед головним реченням."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Cause and result: porque, por eso, así que",
+        "goal": "Explain causes and their results in different ways.",
+        "intro": "",
+        "rules": [
+          [
+            "Cause: porque",
+            "No salimos porque llueve. — We are not going out because it is raining. Porque introduces a cause."
+          ],
+          [
+            "Result: por eso",
+            "Llueve; por eso no salimos. — It is raining, so we are not going out. Por eso introduces a result."
+          ],
+          [
+            "Result: así que",
+            "He terminado; así que puedo descansar. — I have finished, so I can rest. Así que also introduces a result."
+          ],
+          [
+            "Order",
+            "Como estoy cansada, descanso. — Since I am tired, I rest. In this pattern the clause with como comes first."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Causa y consecuencia: porque, por eso, así que",
+        "goal": "Explicar causas y resultados de distintas maneras.",
+        "intro": "",
+        "rules": [
+          [
+            "Causa: porque",
+            "No salimos porque llueve. Porque introduce la causa."
+          ],
+          [
+            "Consecuencia: por eso",
+            "Llueve; por eso no salimos. Por eso introduce la consecuencia."
+          ],
+          [
+            "Consecuencia: así que",
+            "He terminado; así que puedo descansar. Así que también introduce una consecuencia."
+          ],
+          [
+            "Orden",
+            "Como estoy cansada, descanso. En esta construcción, la causa con como aparece antes de la oración principal."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Причина: porque</b><p>No salimos porque llueve. — Мы не выходим, потому что идёт дождь. Porque вводит причину.</p></div><div class=\"rule\"><b>Результат: por eso</b><p>Llueve; por eso no salimos. — Идёт дождь, поэтому мы не выходим. Por eso вводит следствие.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Результат: así que</b><p>He terminado; así que puedo descansar. — Я закончил(а), поэтому могу отдохнуть. Así que тоже вводит следствие.</p></div><div class=\"rule\"><b>Порядок</b><p>Como estoy cansada, descanso. — Поскольку я устала, я отдыхаю. Причина с como в этой конструкции стоит перед главным предложением.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Marta llega tarde porque el autobús se ha retrasado. Llama a Luis, así que él sabe que debe esperar.<br>Марта опаздывает, потому что автобус задержался. Она звонит Луису, поэтому он знает, что нужно подождать.</p></div><div class=\"rule\"><b>Слова</b><p>llegar tarde — опаздывать<br>retrasarse — задерживаться<br>esperar — ждать<br>llamar — звонить</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Причина: porque</b><p>No salimos porque llueve. — Ми не виходимо, тому що йде дощ. Porque вводить причину.</p></div><div class=\"rule\"><b>Наслідок: por eso</b><p>Llueve; por eso no salimos. — Іде дощ, тому ми не виходимо. Por eso вводить наслідок.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Наслідок: así que</b><p>He terminado; así que puedo descansar. — Я закінчив / закінчила, тому можу відпочити. Así que теж вводить наслідок.</p></div><div class=\"rule\"><b>Порядок</b><p>Como estoy cansada, descanso. — Оскільки я втомилася, я відпочиваю. Причина з como в цій конструкції стоїть перед головним реченням.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Marta llega tarde porque el autobús se ha retrasado. Llama a Luis, así que él sabe que debe esperar.<br>Марта запізнюється, тому що автобус затримався. Вона телефонує Луїсу, тому він знає, що потрібно зачекати.</p></div><div class=\"rule\"><b>Слова</b><p>llegar tarde — запізнюватися<br>retrasarse — затримуватися<br>esperar — чекати<br>llamar — телефонувати</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Cause: porque</b><p>No salimos porque llueve. — We are not going out because it is raining. Porque introduces a cause.</p></div><div class=\"rule\"><b>Result: por eso</b><p>Llueve; por eso no salimos. — It is raining, so we are not going out. Por eso introduces a result.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Result: así que</b><p>He terminado; así que puedo descansar. — I have finished, so I can rest. Así que also introduces a result.</p></div><div class=\"rule\"><b>Order</b><p>Como estoy cansada, descanso. — Since I am tired, I rest. In this pattern the clause with como comes first.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>A short story</b><p>Marta llega tarde porque el autobús se ha retrasado. Llama a Luis, así que él sabe que debe esperar.<br>Marta is late because the bus has been delayed. She calls Luis, so he knows he has to wait.</p></div><div class=\"rule\"><b>Words</b><p>llegar tarde — arrive late<br>retrasarse — be delayed<br>esperar — wait<br>llamar — call</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Causa: porque</b><p>No salimos porque llueve. Porque introduce la causa.</p></div><div class=\"rule\"><b>Consecuencia: por eso</b><p>Llueve; por eso no salimos. Por eso introduce la consecuencia.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Consecuencia: así que</b><p>He terminado; así que puedo descansar. Así que también introduce una consecuencia.</p></div><div class=\"rule\"><b>Orden</b><p>Como estoy cansada, descanso. En esta construcción, la causa con como aparece antes de la oración principal.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Marta llega tarde porque el autobús se ha retrasado. Llama a Luis, así que él sabe que debe esperar.<br>La causa del retraso es el autobús. La llamada informa a Luis.</p></div><div class=\"rule\"><b>Palabras</b><p>llegar tarde — no llegar a tiempo<br>retrasarse — llegar más tarde de lo previsto<br>esperar — quedarse hasta que algo ocurra<br>llamar — telefonear</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "No salimos porque llueve.",
+        "translations": {
+          "ru": "Мы не выходим, потому что идёт дождь.",
+          "uk": "Ми не виходимо, тому що йде дощ.",
+          "en": "We are not going out because it is raining.",
+          "es": "Porque introduce la causa."
+        }
+      },
+      {
+        "word": "Llueve; por eso no salimos.",
+        "translations": {
+          "ru": "Идёт дождь, поэтому мы не выходим.",
+          "uk": "Іде дощ, тому ми не виходимо.",
+          "en": "It is raining, so we are not going out.",
+          "es": "Por eso introduce el resultado."
+        }
+      },
+      {
+        "word": "Como estoy cansada, descanso.",
+        "translations": {
+          "ru": "Поскольку я устала, я отдыхаю.",
+          "uk": "Оскільки я втомилася, я відпочиваю.",
+          "en": "Since I am tired, I rest.",
+          "es": "La causa introducida por como va primero."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-23-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No salgo ___ estoy enfermo.",
+          "uk": "No salgo ___ estoy enfermo.",
+          "en": "No salgo ___ estoy enfermo.",
+          "es": "No salgo ___ estoy enfermo."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Tengo frío; ___ cierro la ventana.",
+          "uk": "Tengo frío; ___ cierro la ventana.",
+          "en": "Tengo frío; ___ cierro la ventana.",
+          "es": "Tengo frío; ___ cierro la ventana."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No fuimos al cine ___ no quedaban entradas.",
+          "uk": "No fuimos al cine ___ no quedaban entradas.",
+          "en": "No fuimos al cine ___ no quedaban entradas.",
+          "es": "No fuimos al cine ___ no quedaban entradas."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "El tren se retrasó; ___ llegamos tarde.",
+          "uk": "El tren se retrasó; ___ llegamos tarde.",
+          "en": "El tren se retrasó; ___ llegamos tarde.",
+          "es": "El tren se retrasó; ___ llegamos tarde."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "___ no tenía paraguas, se mojó.",
+          "uk": "___ no tenía paraguas, se mojó.",
+          "en": "___ no tenía paraguas, se mojó.",
+          "es": "___ no tenía paraguas, se mojó."
+        },
+        "answer": "Como",
+        "options": [
+          "Como",
+          "Por eso",
+          "Así que"
+        ]
+      },
+      {
+        "id": "b1-23-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Ana estudia ___ mañana tiene un examen.",
+          "uk": "Ana estudia ___ mañana tiene un examen.",
+          "en": "Ana estudia ___ mañana tiene un examen.",
+          "es": "Ana estudia ___ mañana tiene un examen."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "He perdido el mapa; ___ preguntaré el camino.",
+          "uk": "He perdido el mapa; ___ preguntaré el camino.",
+          "en": "He perdido el mapa; ___ preguntaré el camino.",
+          "es": "He perdido el mapa; ___ preguntaré el camino."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No compro el libro ___ es muy caro.",
+          "uk": "No compro el libro ___ es muy caro.",
+          "en": "No compro el libro ___ es muy caro.",
+          "es": "No compro el libro ___ es muy caro."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "La tienda está cerrada; ___ volveremos mañana.",
+          "uk": "La tienda está cerrada; ___ volveremos mañana.",
+          "en": "La tienda está cerrada; ___ volveremos mañana.",
+          "es": "La tienda está cerrada; ___ volveremos mañana."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "___ el museo abre tarde, iremos después de comer.",
+          "uk": "___ el museo abre tarde, iremos después de comer.",
+          "en": "___ el museo abre tarde, iremos después de comer.",
+          "es": "___ el museo abre tarde, iremos después de comer."
+        },
+        "answer": "Como",
+        "options": [
+          "Como",
+          "Por eso",
+          "Así que"
+        ]
+      },
+      {
+        "id": "b1-23-q11",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Luis se queda en casa ___ espera una entrega.",
+          "uk": "Luis se queda en casa ___ espera una entrega.",
+          "en": "Luis se queda en casa ___ espera una entrega.",
+          "es": "Luis se queda en casa ___ espera una entrega."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q12",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "El suelo está mojado; ___ caminamos con cuidado.",
+          "uk": "El suelo está mojado; ___ caminamos con cuidado.",
+          "en": "El suelo está mojado; ___ caminamos con cuidado.",
+          "es": "El suelo está mojado; ___ caminamos con cuidado."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q13",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No llamé ___ no tenía tu número.",
+          "uk": "No llamé ___ no tenía tu número.",
+          "en": "No llamé ___ no tenía tu número.",
+          "es": "No llamé ___ no tenía tu número."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q14",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Ya he terminado; ___ puedo ayudarte.",
+          "uk": "Ya he terminado; ___ puedo ayudarte.",
+          "en": "Ya he terminado; ___ puedo ayudarte.",
+          "es": "Ya he terminado; ___ puedo ayudarte."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q15",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "___ se ha roto la impresora, escribiré el mensaje a mano.",
+          "uk": "___ se ha roto la impresora, escribiré el mensaje a mano.",
+          "en": "___ se ha roto la impresora, escribiré el mensaje a mano.",
+          "es": "___ se ha roto la impresora, escribiré el mensaje a mano."
+        },
+        "answer": "Como",
+        "options": [
+          "Como",
+          "Por eso",
+          "Así que"
+        ]
+      },
+      {
+        "id": "b1-23-q16",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No hay leche; ___ voy a comprarla.",
+          "uk": "No hay leche; ___ voy a comprarla.",
+          "en": "No hay leche; ___ voy a comprarla.",
+          "es": "No hay leche; ___ voy a comprarla."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q17",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Pablo sonríe ___ ha recibido buenas noticias.",
+          "uk": "Pablo sonríe ___ ha recibido buenas noticias.",
+          "en": "Pablo sonríe ___ ha recibido buenas noticias.",
+          "es": "Pablo sonríe ___ ha recibido buenas noticias."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-q18",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "El autobús no llegó; ___ cogimos un taxi.",
+          "uk": "El autobús no llegó; ___ cogimos un taxi.",
+          "en": "El autobús no llegó; ___ cogimos un taxi.",
+          "es": "El autobús no llegó; ___ cogimos un taxi."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "como"
+        ]
+      },
+      {
+        "id": "b1-23-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Я остаюсь дома, потому что я устал.",
+          "uk": "Оберіть переклад: Я залишаюся вдома, тому що я втомився.",
+          "en": "Choose: I am staying home because I am tired.",
+          "es": "Elige: quedarse en casa; la causa es el cansancio."
+        },
+        "answer": "Me quedo en casa porque estoy cansado.",
+        "options": [
+          "Me quedo en casa porque estoy cansado.",
+          "Estoy cansado; por eso salgo de casa.",
+          "Estoy cansado porque me quedo en casa."
+        ]
+      },
+      {
+        "id": "b1-23-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Идёт дождь, поэтому я беру зонт.",
+          "uk": "Оберіть переклад: Іде дощ, тому я беру парасолю.",
+          "en": "Choose: It is raining, so I take an umbrella.",
+          "es": "Elige: la lluvia causa que lleve paraguas."
+        },
+        "answer": "Llueve; por eso llevo paraguas.",
+        "options": [
+          "Llueve; por eso llevo paraguas.",
+          "Llevo paraguas; por eso llueve.",
+          "No llueve; por eso llevo paraguas."
+        ]
+      },
+      {
+        "id": "b1-23-q21",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Поскольку магазин закрыт, мы вернёмся завтра.",
+          "uk": "Оберіть переклад: Оскільки магазин зачинений, ми повернемося завтра.",
+          "en": "Choose: Since the shop is closed, we will come back tomorrow.",
+          "es": "Elige: la tienda está cerrada; el resultado es volver mañana."
+        },
+        "answer": "Como la tienda está cerrada, volveremos mañana.",
+        "options": [
+          "Como la tienda está cerrada, volveremos mañana.",
+          "Como la tienda está abierta, volveremos mañana.",
+          "Volveremos mañana como la tienda está cerrada."
+        ]
+      },
+      {
+        "id": "b1-23-q22",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Мы пришли поздно, потому что автобус задержался.",
+          "uk": "Оберіть переклад: Ми прийшли пізно, тому що автобус затримався.",
+          "en": "Choose: We arrived late because the bus was delayed.",
+          "es": "Elige: la causa de llegar tarde es el retraso del autobús."
+        },
+        "answer": "Llegamos tarde porque el autobús se retrasó.",
+        "options": [
+          "Llegamos tarde porque el autobús se retrasó.",
+          "El autobús se retrasó porque llegamos tarde.",
+          "Llegamos tarde; así que el autobús se retrasó."
+        ]
+      },
+      {
+        "id": "b1-23-q23",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Я закончил, поэтому могу отдохнуть.",
+          "uk": "Оберіть переклад: Я закінчив, тому можу відпочити.",
+          "en": "Choose: I have finished, so I can rest.",
+          "es": "Elige: el resultado de haber terminado es poder descansar."
+        },
+        "answer": "He terminado; así que puedo descansar.",
+        "options": [
+          "He terminado; así que puedo descansar.",
+          "He terminado porque puedo descansar.",
+          "No he terminado; así que puedo descansar."
+        ]
+      },
+      {
+        "id": "b1-23-q24",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Выберите перевод: Я не пошёл, потому что не было билетов.",
+          "uk": "Оберіть переклад: Я не пішов, тому що не було квитків.",
+          "en": "Choose: I did not go because there were no tickets.",
+          "es": "Elige: la falta de entradas explica no ir."
+        },
+        "answer": "No fui porque no había entradas.",
+        "options": [
+          "No fui porque no había entradas.",
+          "No había entradas porque no fui.",
+          "No fui; por eso no había entradas."
+        ]
+      },
+      {
+        "id": "b1-23-q25",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с No: Я не выхожу, потому что идёт дождь.",
+          "uk": "Складіть, починаючи з No: Я не виходжу, тому що йде дощ.",
+          "en": "Build starting with No: I am not going out because it is raining.",
+          "es": "Ordena empezando con No: la lluvia es la causa."
+        },
+        "answer": "No salgo porque llueve.",
+        "options": [
+          "No",
+          "salgo",
+          "porque",
+          "llueve."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-23-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Llueve: Идёт дождь, поэтому я остаюсь.",
+          "uk": "Складіть, починаючи з Llueve: Іде дощ, тому я залишаюся.",
+          "en": "Build starting with Llueve: It is raining, so I stay.",
+          "es": "Ordena empezando con Llueve: quedarse es el resultado."
+        },
+        "answer": "Llueve; por eso me quedo.",
+        "options": [
+          "Llueve;",
+          "por",
+          "eso",
+          "me",
+          "quedo."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-23-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Como: Поскольку я устал, я отдыхаю.",
+          "uk": "Складіть, починаючи з Como: Оскільки я втомився, я відпочиваю.",
+          "en": "Build starting with Como: Since I am tired, I rest.",
+          "es": "Ordena empezando con Como: el cansancio es la causa."
+        },
+        "answer": "Como estoy cansado, descanso.",
+        "options": [
+          "Como",
+          "estoy",
+          "cansado,",
+          "descanso."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-23-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с No: Я не позвонил, потому что не мог.",
+          "uk": "Складіть, починаючи з No: Я не зателефонував, тому що не міг.",
+          "en": "Build starting with No: I did not call because I could not.",
+          "es": "Ordena empezando con No: no poder llamar es la causa."
+        },
+        "answer": "No llamé porque no pude.",
+        "options": [
+          "No",
+          "llamé",
+          "porque",
+          "no",
+          "pude."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-23-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с He: Я закончил, поэтому могу помочь.",
+          "uk": "Складіть, починаючи з He: Я закінчив, тому можу допомогти.",
+          "en": "Build starting with He: I have finished, so I can help.",
+          "es": "Ordena empezando con He: poder ayudar es la consecuencia."
+        },
+        "answer": "He terminado, así que puedo ayudar.",
+        "options": [
+          "He",
+          "terminado,",
+          "así",
+          "que",
+          "puedo",
+          "ayudar."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "b1-23-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с La: Магазин закрыт, поэтому я вернусь.",
+          "uk": "Складіть, починаючи з La: Магазин зачинений, тому я повернуся.",
+          "en": "Build starting with La: The shop is closed, so I will come back.",
+          "es": "Ordena empezando con La: volver es la consecuencia."
+        },
+        "answer": "La tienda está cerrada; por eso volveré.",
+        "options": [
+          "La",
+          "tienda",
+          "está",
+          "cerrada;",
+          "por",
+          "eso",
+          "volveré."
+        ],
+        "type": "ordering"
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Marta llega tarde porque el autobús se ha retrasado. Llama a Luis, así que él sabe que debe esperar."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-23-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Llevo una botella reutilizable ___ quiero reducir residuos.",
+          "uk": "Llevo una botella reutilizable ___ quiero reducir residuos.",
+          "en": "Llevo una botella reutilizable ___ quiero reducir residuos.",
+          "es": "Llevo una botella reutilizable ___ quiero reducir residuos."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El autobús no llegó; ___, fuimos andando.",
+          "uk": "El autobús no llegó; ___, fuimos andando.",
+          "en": "El autobús no llegó; ___, fuimos andando.",
+          "es": "El autobús no llegó; ___, fuimos andando."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-23-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La biblioteca estaba cerrada, ___ volvimos al día siguiente.",
+          "uk": "La biblioteca estaba cerrada, ___ volvimos al día siguiente.",
+          "en": "La biblioteca estaba cerrada, ___ volvimos al día siguiente.",
+          "es": "La biblioteca estaba cerrada, ___ volvimos al día siguiente."
+        },
+        "answer": "así que",
+        "options": [
+          "así que",
+          "porque",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-23-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "María estudia jardinería ___ le interesan las plantas.",
+          "uk": "María estudia jardinería ___ le interesan las plantas.",
+          "en": "María estudia jardinería ___ le interesan las plantas.",
+          "es": "María estudia jardinería ___ le interesan las plantas."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "por eso",
+          "así que"
+        ]
+      },
+      {
+        "id": "b1-23-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Olvidé el paraguas; ___, me mojé.",
+          "uk": "Olvidé el paraguas; ___, me mojé.",
+          "en": "Olvidé el paraguas; ___, me mojé.",
+          "es": "Olvidé el paraguas; ___, me mojé."
+        },
+        "answer": "por eso",
+        "options": [
+          "por eso",
+          "porque",
+          "aunque"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-22-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Si mañana ___, iremos en autobús. (llover)",
+          "uk": "Si mañana ___, iremos en autobús. (llover)",
+          "en": "Si mañana ___, iremos en autobús. (llover)",
+          "es": "Si mañana ___, iremos en autobús. (llover)"
+        },
+        "answer": "llueve",
+        "options": [
+          "llueve",
+          "lloverá",
+          "llovió"
+        ]
+      },
+      {
+        "id": "b1-22-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "uk": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "en": "Compraremos fruta si la tienda ___ abierta. (estar)",
+          "es": "Compraremos fruta si la tienda ___ abierta. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "estará",
+          "estuvo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "reutilizable",
+        "translations": {
+          "ru": "многоразовый",
+          "uk": "багаторазовий",
+          "en": "reusable",
+          "es": "que se puede volver a usar"
+        }
+      },
+      {
+        "word": "mojarse",
+        "translations": {
+          "ru": "промокнуть",
+          "uk": "промокнути",
+          "en": "to get wet",
+          "es": "quedar mojado"
+        }
+      }
+    ]
+  }
+}

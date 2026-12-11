@@ -1,0 +1,1045 @@
+{
+  "b1-19": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-20",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Когда это произойдёт: cuando + subjuntivo",
+        "goal": "Говорить о будущих событиях после cuando и сравнивать их с привычными действиями.",
+        "intro": "После cuando выбор формы зависит от того, говорим ли мы о будущем или о привычном действии.",
+        "rules": [
+          [
+            "Будущее",
+            "Cuando llegues, avísame. — Когда приедешь, сообщи мне. Будущее событие после cuando выражаем presente de subjuntivo."
+          ],
+          [
+            "Привычное действие",
+            "Cuando llegas a casa, descansas. — Когда ты приходишь домой, ты отдыхаешь. О привычной ситуации говорим с indicativo."
+          ],
+          [
+            "Главное предложение",
+            "Cuando llegue el autobús, saldremos. — Когда автобус приедет, мы выйдем. Будущее saldremos стоит в главной части; после cuando — llegue."
+          ],
+          [
+            "Формы и порядок",
+            "llegar → llegues / llegue; terminar → termines; tener → tenga. Можно изменить порядок: Te llamaré cuando llegue. Запятая обычно нужна, когда придаточная часть стоит первой."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Коли це станеться: cuando + subjuntivo",
+        "goal": "Говорити про майбутні події після cuando й порівнювати їх зі звичними діями.",
+        "intro": "Після cuando форма залежить від того, чи йдеться про майбутнє, чи про звичну дію.",
+        "rules": [
+          [
+            "Майбутнє",
+            "Cuando llegues, avísame. — Коли приїдеш, повідом мені. Майбутню подію після cuando виражаємо presente de subjuntivo."
+          ],
+          [
+            "Звична дія",
+            "Cuando llegas a casa, descansas. — Коли ти приходиш додому, ти відпочиваєш. Для звичної ситуації вживаємо indicativo."
+          ],
+          [
+            "Головна частина",
+            "Cuando llegue el autobús, saldremos. — Коли автобус приїде, ми вийдемо. Майбутнє saldremos стоїть у головній частині; після cuando — llegue."
+          ],
+          [
+            "Форми й порядок",
+            "llegar → llegues / llegue; terminar → termines; tener → tenga. Порядок можна змінити: Te llamaré cuando llegue. Кома зазвичай потрібна, коли підрядна частина стоїть першою."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "When it happens: cuando + subjunctive",
+        "goal": "Talk about future events after cuando and compare them with habitual actions.",
+        "intro": "After cuando, the verb form depends on whether the event is future or habitual.",
+        "rules": [
+          [
+            "Future",
+            "Cuando llegues, avísame. — When you arrive, let me know. For a future event after cuando, use the present subjunctive."
+          ],
+          [
+            "Habit",
+            "Cuando llegas a casa, descansas. — When you get home, you rest. The indicative describes a habitual situation."
+          ],
+          [
+            "Main clause",
+            "Cuando llegue el autobús, saldremos. — When the bus arrives, we will leave. The future saldremos is in the main clause; llegue follows cuando."
+          ],
+          [
+            "Forms and order",
+            "llegar → llegues / llegue; terminar → termines; tener → tenga. The order can change: Te llamaré cuando llegue. A comma is normally used when the subordinate clause comes first."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Cuando ocurra: cuando + subjuntivo",
+        "goal": "Hablar de acontecimientos futuros con cuando y compararlos con acciones habituales.",
+        "intro": "Tras cuando, la forma verbal depende de si se habla del futuro o de una acción habitual.",
+        "rules": [
+          [
+            "Futuro",
+            "Cuando llegues, avísame. Para un acontecimiento futuro tras cuando usamos presente de subjuntivo."
+          ],
+          [
+            "Hábito",
+            "Cuando llegas a casa, descansas. Para una situación habitual usamos indicativo."
+          ],
+          [
+            "Oración principal",
+            "Cuando llegue el autobús, saldremos. El futuro saldremos está en la oración principal; tras cuando aparece llegue."
+          ],
+          [
+            "Formas y orden",
+            "llegar → llegues / llegue; terminar → termines; tener → tenga. El orden puede cambiar: Te llamaré cuando llegue. Generalmente se escribe coma cuando la subordinada va primero."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Будущее</b><p>Cuando llegues, avísame. — Когда приедешь, сообщи мне. Будущее событие после cuando выражаем presente de subjuntivo.</p></div><div class=\"rule\"><b>Привычное действие</b><p>Cuando llegas a casa, descansas. — Когда ты приходишь домой, ты отдыхаешь. О привычной ситуации говорим с indicativo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Главное предложение</b><p>Cuando llegue el autobús, saldremos. — Когда автобус приедет, мы выйдем. Будущее saldremos стоит в главной части; после cuando — llegue.</p></div><div class=\"rule\"><b>Формы и порядок</b><p>llegar → llegues / llegue; terminar → termines; tener → tenga. Можно изменить порядок: Te llamaré cuando llegue. Запятая обычно нужна, когда придаточная часть стоит первой.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche.</p></div><div class=\"rule\"><b>Перевод и слова</b><p>Завтра Пабло поедет в Валенсию. Когда он приедет на станцию, он позвонит сестре. Она заберёт его на машине.</p><p>la estación — станция, вокзал<br>recoger a alguien — забрать кого-то</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Майбутнє</b><p>Cuando llegues, avísame. — Коли приїдеш, повідом мені. Майбутню подію після cuando виражаємо presente de subjuntivo.</p></div><div class=\"rule\"><b>Звична дія</b><p>Cuando llegas a casa, descansas. — Коли ти приходиш додому, ти відпочиваєш. Для звичної ситуації вживаємо indicativo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Головна частина</b><p>Cuando llegue el autobús, saldremos. — Коли автобус приїде, ми вийдемо. Майбутнє saldremos стоїть у головній частині; після cuando — llegue.</p></div><div class=\"rule\"><b>Форми й порядок</b><p>llegar → llegues / llegue; terminar → termines; tener → tenga. Порядок можна змінити: Te llamaré cuando llegue. Кома зазвичай потрібна, коли підрядна частина стоїть першою.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche.</p></div><div class=\"rule\"><b>Переклад і слова</b><p>Завтра Пабло поїде до Валенсії. Коли він приїде на станцію, то зателефонує сестрі. Вона забере його машиною.</p><p>la estación — станція, вокзал<br>recoger a alguien — забрати когось</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Future</b><p>Cuando llegues, avísame. — When you arrive, let me know. For a future event after cuando, use the present subjunctive.</p></div><div class=\"rule\"><b>Habit</b><p>Cuando llegas a casa, descansas. — When you get home, you rest. The indicative describes a habitual situation.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Main clause</b><p>Cuando llegue el autobús, saldremos. — When the bus arrives, we will leave. The future saldremos is in the main clause; llegue follows cuando.</p></div><div class=\"rule\"><b>Forms and order</b><p>llegar → llegues / llegue; terminar → termines; tener → tenga. The order can change: Te llamaré cuando llegue. A comma is normally used when the subordinate clause comes first.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Short story</b><p>Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche.</p></div><div class=\"rule\"><b>Meaning and words</b><p>Tomorrow Pablo will travel to Valencia. When he arrives at the station, he will call his sister. She will pick him up by car.</p><p>la estación — station<br>recoger a alguien — pick someone up</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Futuro</b><p>Cuando llegues, avísame. Para un acontecimiento futuro tras cuando usamos presente de subjuntivo.</p></div><div class=\"rule\"><b>Hábito</b><p>Cuando llegas a casa, descansas. Para una situación habitual usamos indicativo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Oración principal</b><p>Cuando llegue el autobús, saldremos. El futuro saldremos está en la oración principal; tras cuando aparece llegue.</p></div><div class=\"rule\"><b>Formas y orden</b><p>llegar → llegues / llegue; terminar → termines; tener → tenga. El orden puede cambiar: Te llamaré cuando llegue. Generalmente se escribe coma cuando la subordinada va primero.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche.</p></div><div class=\"rule\"><b>Sentido y palabras</b><p>Son planes futuros. Primero llegará a la estación, después llamará a su hermana.</p><p>la estación — lugar donde paran los trenes<br>recoger a alguien — ir a buscar a esa persona</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "Cuando llegues, avísame.",
+        "translations": {
+          "ru": "Когда приедешь, сообщи мне.",
+          "uk": "Коли приїдеш, повідом мені.",
+          "en": "When you arrive, let me know.",
+          "es": "Un acontecimiento futuro."
+        }
+      },
+      {
+        "word": "Cuando llegas a casa, descansas.",
+        "translations": {
+          "ru": "Когда ты приходишь домой, ты отдыхаешь.",
+          "uk": "Коли ти приходиш додому, ти відпочиваєш.",
+          "en": "When you get home, you rest.",
+          "es": "Una situación habitual."
+        }
+      },
+      {
+        "word": "Te llamaré cuando llegue.",
+        "translations": {
+          "ru": "Я позвоню тебе, когда приеду.",
+          "uk": "Я зателефоную тобі, коли приїду.",
+          "en": "I will call you when I arrive.",
+          "es": "La subordinada va después."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-19-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "uk": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "en": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "es": "Mañana, cuando tú ___, te daré las llaves. (llegar)"
+        },
+        "answer": "llegues",
+        "options": [
+          "llegues",
+          "llegas",
+          "llegarás"
+        ]
+      },
+      {
+        "id": "b1-19-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Siempre que tú ___ a casa, cenas. (llegar)",
+          "uk": "Siempre que tú ___ a casa, cenas. (llegar)",
+          "en": "Siempre que tú ___ a casa, cenas. (llegar)",
+          "es": "Siempre que tú ___ a casa, cenas. (llegar)"
+        },
+        "answer": "llegas",
+        "options": [
+          "llegas",
+          "llegues",
+          "llegarás"
+        ]
+      },
+      {
+        "id": "b1-19-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "La próxima semana, cuando ella ___ el trabajo, descansará. (terminar)",
+          "uk": "La próxima semana, cuando ella ___ el trabajo, descansará. (terminar)",
+          "en": "La próxima semana, cuando ella ___ el trabajo, descansará. (terminar)",
+          "es": "La próxima semana, cuando ella ___ el trabajo, descansará. (terminar)"
+        },
+        "answer": "termine",
+        "options": [
+          "termine",
+          "termina",
+          "terminará"
+        ]
+      },
+      {
+        "id": "b1-19-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "uk": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "en": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "es": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)"
+        },
+        "answer": "nos levantamos",
+        "options": [
+          "nos levantamos",
+          "nos levantemos",
+          "nos levantaremos"
+        ]
+      },
+      {
+        "id": "b1-19-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mañana, cuando el autobús ___, subiremos. (llegar)",
+          "uk": "Mañana, cuando el autobús ___, subiremos. (llegar)",
+          "en": "Mañana, cuando el autobús ___, subiremos. (llegar)",
+          "es": "Mañana, cuando el autobús ___, subiremos. (llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegará"
+        ]
+      },
+      {
+        "id": "b1-19-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Todos los domingos, cuando mi hermano ___, comemos juntos. (venir)",
+          "uk": "Todos los domingos, cuando mi hermano ___, comemos juntos. (venir)",
+          "en": "Todos los domingos, cuando mi hermano ___, comemos juntos. (venir)",
+          "es": "Todos los domingos, cuando mi hermano ___, comemos juntos. (venir)"
+        },
+        "answer": "viene",
+        "options": [
+          "viene",
+          "venga",
+          "vendrá"
+        ]
+      },
+      {
+        "id": "b1-19-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Esta tarde, cuando tú ___ tiempo, llámame. (tener)",
+          "uk": "Esta tarde, cuando tú ___ tiempo, llámame. (tener)",
+          "en": "Esta tarde, cuando tú ___ tiempo, llámame. (tener)",
+          "es": "Esta tarde, cuando tú ___ tiempo, llámame. (tener)"
+        },
+        "answer": "tengas",
+        "options": [
+          "tengas",
+          "tienes",
+          "tendrás"
+        ]
+      },
+      {
+        "id": "b1-19-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "En verano, cuando hace calor, ellos ___ al mar. (ir)",
+          "uk": "En verano, cuando hace calor, ellos ___ al mar. (ir)",
+          "en": "En verano, cuando hace calor, ellos ___ al mar. (ir)",
+          "es": "En verano, cuando hace calor, ellos ___ al mar. (ir)"
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "vayan",
+          "irán"
+        ]
+      },
+      {
+        "id": "b1-19-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mañana, te llamaré cuando yo ___ en casa. (estar)",
+          "uk": "Mañana, te llamaré cuando yo ___ en casa. (estar)",
+          "en": "Mañana, te llamaré cuando yo ___ en casa. (estar)",
+          "es": "Mañana, te llamaré cuando yo ___ en casa. (estar)"
+        },
+        "answer": "esté",
+        "options": [
+          "esté",
+          "estoy",
+          "estaré"
+        ]
+      },
+      {
+        "id": "b1-19-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cada día, cuando la tienda ___, entran los clientes. (abrir)",
+          "uk": "Cada día, cuando la tienda ___, entran los clientes. (abrir)",
+          "en": "Cada día, cuando la tienda ___, entran los clientes. (abrir)",
+          "es": "Cada día, cuando la tienda ___, entran los clientes. (abrir)"
+        },
+        "answer": "abre",
+        "options": [
+          "abre",
+          "abra",
+          "abrirá"
+        ]
+      },
+      {
+        "id": "b1-19-q11",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Завтра, когда приедешь, позвони мне. Cuando tú ___, llámame.",
+          "uk": "Завтра, коли приїдеш, зателефонуй мені. Cuando tú ___, llámame.",
+          "en": "Tomorrow, call me when you arrive. Cuando tú ___, llámame.",
+          "es": "Una llegada futura: cuando tú ___ mañana, llámame."
+        },
+        "answer": "llegues",
+        "options": [
+          "llegues",
+          "llegas",
+          "llegarás"
+        ]
+      },
+      {
+        "id": "b1-19-q12",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Каждый день, когда ты приходишь, мы обедаем. Cuando tú ___, comemos.",
+          "uk": "Щодня, коли ти приходиш, ми обідаємо. Cuando tú ___, comemos.",
+          "en": "Every day, when you arrive, we have lunch. Cuando tú ___, comemos.",
+          "es": "Un hábito diario: cuando tú ___, comemos."
+        },
+        "answer": "llegas",
+        "options": [
+          "llegas",
+          "llegues",
+          "llegarás"
+        ]
+      },
+      {
+        "id": "b1-19-q13",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда закончим, отдохнём. Cuando nosotros ___, descansaremos.",
+          "uk": "Коли закінчимо, відпочинемо. Cuando nosotros ___, descansaremos.",
+          "en": "When we finish, we will rest. Cuando nosotros ___, descansaremos.",
+          "es": "Una acción futura: cuando nosotros ___, descansaremos."
+        },
+        "answer": "terminemos",
+        "options": [
+          "terminemos",
+          "terminamos",
+          "terminaremos"
+        ]
+      },
+      {
+        "id": "b1-19-q14",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Завтра, когда она придёт, мы поговорим. Cuando ella ___, hablaremos.",
+          "uk": "Завтра, коли вона прийде, ми поговоримо. Cuando ella ___, hablaremos.",
+          "en": "Tomorrow, when she comes, we will talk. Cuando ella ___, hablaremos.",
+          "es": "Una llegada futura: cuando ella ___ mañana, hablaremos."
+        },
+        "answer": "venga",
+        "options": [
+          "venga",
+          "viene",
+          "vendrá"
+        ]
+      },
+      {
+        "id": "b1-19-q15",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда у тебя будет время, напиши мне. Cuando tú ___ tiempo, escríbeme.",
+          "uk": "Коли матимеш час, напиши мені. Cuando tú ___ tiempo, escríbeme.",
+          "en": "When you have time, write to me. Cuando tú ___ tiempo, escríbeme.",
+          "es": "Un momento futuro: cuando tú ___ tiempo, escríbeme."
+        },
+        "answer": "tengas",
+        "options": [
+          "tengas",
+          "tienes",
+          "tendrás"
+        ]
+      },
+      {
+        "id": "b1-19-q16",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Каждый вечер, когда она приходит, она готовит. Cuando ella ___, cocina.",
+          "uk": "Щовечора, коли вона приходить, вона готує. Cuando ella ___, cocina.",
+          "en": "Every evening, when she arrives, she cooks. Cuando ella ___, cocina.",
+          "es": "Un hábito cada tarde: cuando ella ___, cocina."
+        },
+        "answer": "llega",
+        "options": [
+          "llega",
+          "llegue",
+          "llegará"
+        ]
+      },
+      {
+        "id": "b1-19-q17",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда автобус приедет, мы выйдем. Cuando el autobús ___, saldremos.",
+          "uk": "Коли автобус приїде, ми вийдемо. Cuando el autobús ___, saldremos.",
+          "en": "When the bus arrives, we will leave. Cuando el autobús ___, saldremos.",
+          "es": "Una llegada futura del autobús: cuando ___, saldremos."
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegará"
+        ]
+      },
+      {
+        "id": "b1-19-q18",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я напишу, когда буду дома. Te escribiré cuando yo ___ en casa.",
+          "uk": "Я напишу, коли буду вдома. Te escribiré cuando yo ___ en casa.",
+          "en": "I will write when I am at home. Te escribiré cuando yo ___ en casa.",
+          "es": "Una situación futura: te escribiré cuando yo ___ en casa."
+        },
+        "answer": "esté",
+        "options": [
+          "esté",
+          "estoy",
+          "estaré"
+        ]
+      },
+      {
+        "id": "b1-19-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Обычно, когда идёт дождь, мы остаёмся дома. Cuando ___, nos quedamos en casa.",
+          "uk": "Зазвичай, коли йде дощ, ми залишаємось удома. Cuando ___, nos quedamos en casa.",
+          "en": "Usually, when it rains, we stay at home. Cuando ___, nos quedamos en casa.",
+          "es": "Una situación habitual: cuando ___, nos quedamos en casa."
+        },
+        "answer": "llueve",
+        "options": [
+          "llueve",
+          "llueva",
+          "lloverá"
+        ]
+      },
+      {
+        "id": "b1-19-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Когда вы закончите, мы начнём. Cuando vosotros ___, empezaremos.",
+          "uk": "Коли ви закінчите, ми почнемо. Cuando vosotros ___, empezaremos.",
+          "en": "When you finish, we will start. Cuando vosotros ___, empezaremos.",
+          "es": "Un final futuro: cuando vosotros ___, empezaremos."
+        },
+        "answer": "terminéis",
+        "options": [
+          "terminéis",
+          "termináis",
+          "terminaréis"
+        ]
+      },
+      {
+        "id": "b1-19-q21",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Cuando llegues, avísame.",
+          "uk": "Що означає: Cuando llegues, avísame.",
+          "en": "What does this mean: Cuando llegues, avísame.",
+          "es": "¿Qué expresa: Cuando llegues, avísame."
+        },
+        "answer": "Сообщи мне после своего приезда.",
+        "answers": {
+          "ru": "Сообщи мне после своего приезда.",
+          "uk": "Повідом мені після приїзду.",
+          "en": "Let me know when you arrive.",
+          "es": "Avísame al llegar."
+        },
+        "options": [
+          "Сообщи мне после своего приезда.",
+          "Ты обычно приезжаешь рано.",
+          "Ты уже сообщил мне вчера."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Сообщи мне после своего приезда.",
+            "Ты обычно приезжаешь рано.",
+            "Ты уже сообщил мне вчера."
+          ],
+          "uk": [
+            "Повідом мені після приїзду.",
+            "Ти зазвичай приїжджаєш рано.",
+            "Ти вже повідомив мені вчора."
+          ],
+          "en": [
+            "Let me know when you arrive.",
+            "You usually arrive early.",
+            "You already told me yesterday."
+          ],
+          "es": [
+            "Avísame al llegar.",
+            "Llegas temprano habitualmente.",
+            "Ya me avisaste ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-19-q22",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Cuando llegas a casa, descansas.",
+          "uk": "Що означає: Cuando llegas a casa, descansas.",
+          "en": "What does this mean: Cuando llegas a casa, descansas.",
+          "es": "¿Qué expresa: Cuando llegas a casa, descansas."
+        },
+        "answer": "Обычное действие: ты отдыхаешь, когда приходишь домой.",
+        "answers": {
+          "ru": "Обычное действие: ты отдыхаешь, когда приходишь домой.",
+          "uk": "Звична дія: ти відпочиваєш, коли приходиш додому.",
+          "en": "A habit: you rest when you get home.",
+          "es": "Un hábito: descansas al llegar a casa."
+        },
+        "options": [
+          "Обычное действие: ты отдыхаешь, когда приходишь домой.",
+          "Будущее обещание позвонить.",
+          "История о вчерашнем дне."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Обычное действие: ты отдыхаешь, когда приходишь домой.",
+            "Будущее обещание позвонить.",
+            "История о вчерашнем дне."
+          ],
+          "uk": [
+            "Звична дія: ти відпочиваєш, коли приходиш додому.",
+            "Майбутня обіцянка зателефонувати.",
+            "Історія про вчорашній день."
+          ],
+          "en": [
+            "A habit: you rest when you get home.",
+            "A future promise to call.",
+            "A story about yesterday."
+          ],
+          "es": [
+            "Un hábito: descansas al llegar a casa.",
+            "Una promesa futura de llamar.",
+            "Una historia de ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-19-q23",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Cuando tengamos tiempo, iremos al museo.",
+          "uk": "Що означає: Cuando tengamos tiempo, iremos al museo.",
+          "en": "What does this mean: Cuando tengamos tiempo, iremos al museo.",
+          "es": "¿Qué expresa: Cuando tengamos tiempo, iremos al museo."
+        },
+        "answer": "Мы пойдём в музей, когда у нас будет время.",
+        "answers": {
+          "ru": "Мы пойдём в музей, когда у нас будет время.",
+          "uk": "Ми підемо до музею, коли матимемо час.",
+          "en": "We will go to the museum when we have time.",
+          "es": "La visita se realizará cuando tengamos tiempo."
+        },
+        "options": [
+          "Мы пойдём в музей, когда у нас будет время.",
+          "Мы ходим в музей каждое утро.",
+          "Мы уже посетили музей вчера."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Мы пойдём в музей, когда у нас будет время.",
+            "Мы ходим в музей каждое утро.",
+            "Мы уже посетили музей вчера."
+          ],
+          "uk": [
+            "Ми підемо до музею, коли матимемо час.",
+            "Ми ходимо до музею щоранку.",
+            "Ми вже відвідали музей учора."
+          ],
+          "en": [
+            "We will go to the museum when we have time.",
+            "We go to the museum every morning.",
+            "We already visited the museum yesterday."
+          ],
+          "es": [
+            "La visita se realizará cuando tengamos tiempo.",
+            "Vamos al museo todas las mañanas.",
+            "Ya visitamos el museo ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-19-q24",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Te escribiré cuando termine.",
+          "uk": "Що означає: Te escribiré cuando termine.",
+          "en": "What does this mean: Te escribiré cuando termine.",
+          "es": "¿Qué expresa: Te escribiré cuando termine."
+        },
+        "answer": "Я напишу тебе, когда закончу.",
+        "answers": {
+          "ru": "Я напишу тебе, когда закончу.",
+          "uk": "Я напишу тобі, коли закінчу.",
+          "en": "I will write to you when I finish.",
+          "es": "Escribiré después de terminar."
+        },
+        "options": [
+          "Я напишу тебе, когда закончу.",
+          "Я пишу тебе каждый день.",
+          "Я написал тебе вчера."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Я напишу тебе, когда закончу.",
+            "Я пишу тебе каждый день.",
+            "Я написал тебе вчера."
+          ],
+          "uk": [
+            "Я напишу тобі, коли закінчу.",
+            "Я пишу тобі щодня.",
+            "Я написав тобі вчора."
+          ],
+          "en": [
+            "I will write to you when I finish.",
+            "I write to you every day.",
+            "I wrote to you yesterday."
+          ],
+          "es": [
+            "Escribiré después de terminar.",
+            "Te escribo todos los días.",
+            "Te escribí ayer."
+          ]
+        }
+      },
+      {
+        "id": "b1-19-q25",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Cuando llueve, nos quedamos en casa.",
+          "uk": "Що означає: Cuando llueve, nos quedamos en casa.",
+          "en": "What does this mean: Cuando llueve, nos quedamos en casa.",
+          "es": "¿Qué expresa: Cuando llueve, nos quedamos en casa."
+        },
+        "answer": "Когда идёт дождь, мы обычно остаёмся дома.",
+        "answers": {
+          "ru": "Когда идёт дождь, мы обычно остаёмся дома.",
+          "uk": "Коли йде дощ, ми зазвичай залишаємося вдома.",
+          "en": "When it rains, we usually stay home.",
+          "es": "Es una situación habitual."
+        },
+        "options": [
+          "Когда идёт дождь, мы обычно остаёмся дома.",
+          "Мы выйдем, когда завтра пойдёт дождь.",
+          "Вчера дождь не шёл."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Когда идёт дождь, мы обычно остаёмся дома.",
+            "Мы выйдем, когда завтра пойдёт дождь.",
+            "Вчера дождь не шёл."
+          ],
+          "uk": [
+            "Коли йде дощ, ми зазвичай залишаємося вдома.",
+            "Ми вийдемо, коли завтра піде дощ.",
+            "Учора дощу не було."
+          ],
+          "en": [
+            "When it rains, we usually stay home.",
+            "We will go out when it rains tomorrow.",
+            "It did not rain yesterday."
+          ],
+          "es": [
+            "Es una situación habitual.",
+            "Saldremos cuando llueva mañana.",
+            "Ayer no llovió."
+          ]
+        }
+      },
+      {
+        "id": "b1-19-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Cuando: Когда приедешь, сообщи мне.",
+          "uk": "Складіть, починаючи з Cuando: Коли приїдеш, повідом мені.",
+          "en": "Build starting with Cuando: When you arrive, let me know.",
+          "es": "Ordena empezando por Cuando: pide aviso después de una llegada futura."
+        },
+        "answer": "Cuando llegues, avísame.",
+        "options": [
+          "Cuando",
+          "llegues,",
+          "avísame."
+        ]
+      },
+      {
+        "id": "b1-19-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Te: Я позвоню тебе, когда приеду.",
+          "uk": "Складіть, починаючи з Te: Я зателефоную тобі, коли приїду.",
+          "en": "Build starting with Te: I will call you when I arrive.",
+          "es": "Ordena empezando por Te: promete llamar después de llegar."
+        },
+        "answer": "Te llamaré cuando llegue.",
+        "options": [
+          "Te",
+          "llamaré",
+          "cuando",
+          "llegue."
+        ]
+      },
+      {
+        "id": "b1-19-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Cuando: Когда закончим, мы отдохнём.",
+          "uk": "Складіть, починаючи з Cuando: Коли закінчимо, ми відпочинемо.",
+          "en": "Build starting with Cuando: When we finish, we will rest.",
+          "es": "Ordena empezando por Cuando: el descanso ocurrirá después de terminar."
+        },
+        "answer": "Cuando terminemos, descansaremos.",
+        "options": [
+          "Cuando",
+          "terminemos,",
+          "descansaremos."
+        ]
+      },
+      {
+        "id": "b1-19-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Cuando: Когда идёт дождь, мы остаёмся дома.",
+          "uk": "Складіть, починаючи з Cuando: Коли йде дощ, ми залишаємося вдома.",
+          "en": "Build starting with Cuando: When it rains, we stay home.",
+          "es": "Ordena empezando por Cuando: describe un hábito relacionado con la lluvia."
+        },
+        "answer": "Cuando llueve, nos quedamos en casa.",
+        "options": [
+          "Cuando",
+          "llueve,",
+          "nos",
+          "quedamos",
+          "en",
+          "casa."
+        ]
+      },
+      {
+        "id": "b1-19-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Te: Я напишу тебе, когда буду дома.",
+          "uk": "Складіть, починаючи з Te: Я напишу тобі, коли буду вдома.",
+          "en": "Build starting with Te: I will write to you when I am home.",
+          "es": "Ordena empezando por Te: promete escribir después de llegar a casa."
+        },
+        "answer": "Te escribiré cuando esté en casa.",
+        "options": [
+          "Te",
+          "escribiré",
+          "cuando",
+          "esté",
+          "en",
+          "casa."
+        ]
+      },
+      {
+        "id": "b1-19-q31",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Adónde viajará Pablo?",
+          "uk": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Adónde viajará Pablo?",
+          "en": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Adónde viajará Pablo?",
+          "es": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Adónde viajará Pablo?"
+        },
+        "answer": "A Valencia",
+        "options": [
+          "A Valencia",
+          "A Sevilla",
+          "A Granada"
+        ]
+      },
+      {
+        "id": "b1-19-q32",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Qué hará al llegar a la estación?",
+          "uk": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Qué hará al llegar a la estación?",
+          "en": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Qué hará al llegar a la estación?",
+          "es": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Qué hará al llegar a la estación?"
+        },
+        "answer": "Llamará a su hermana",
+        "options": [
+          "Llamará a su hermana",
+          "Comprará una bicicleta",
+          "Visitará el museo"
+        ]
+      },
+      {
+        "id": "b1-19-q33",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Cómo lo recogerá su hermana?",
+          "uk": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Cómo lo recogerá su hermana?",
+          "en": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Cómo lo recogerá su hermana?",
+          "es": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche. ¿Cómo lo recogerá su hermana?"
+        },
+        "answer": "En coche",
+        "options": [
+          "En coche",
+          "En bicicleta",
+          "A pie"
+        ]
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Mañana Pablo viajará a Valencia. Cuando llegue a la estación, llamará a su hermana. Ella lo recogerá en coche."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-19-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Te llamaré cuando ___ a la estación. (yo, llegar)",
+          "uk": "Te llamaré cuando ___ a la estación. (yo, llegar)",
+          "en": "Te llamaré cuando ___ a la estación. (yo, llegar)",
+          "es": "Te llamaré cuando ___ a la estación. (yo, llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llego",
+          "llegué"
+        ]
+      },
+      {
+        "id": "b1-19-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando ___ la lluvia, saldremos. (terminar)",
+          "uk": "Cuando ___ la lluvia, saldremos. (terminar)",
+          "en": "Cuando ___ la lluvia, saldremos. (terminar)",
+          "es": "Cuando ___ la lluvia, saldremos. (terminar)"
+        },
+        "answer": "termine",
+        "options": [
+          "termine",
+          "termina",
+          "terminó"
+        ]
+      },
+      {
+        "id": "b1-19-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Prepararemos la mesa cuando los invitados ___. (venir)",
+          "uk": "Prepararemos la mesa cuando los invitados ___. (venir)",
+          "en": "Prepararemos la mesa cuando los invitados ___. (venir)",
+          "es": "Prepararemos la mesa cuando los invitados ___. (venir)"
+        },
+        "answer": "vengan",
+        "options": [
+          "vengan",
+          "vienen",
+          "vinieron"
+        ]
+      },
+      {
+        "id": "b1-19-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando tú ___ el informe, avísame. (leer)",
+          "uk": "Cuando tú ___ el informe, avísame. (leer)",
+          "en": "Cuando tú ___ el informe, avísame. (leer)",
+          "es": "Cuando tú ___ el informe, avísame. (leer)"
+        },
+        "answer": "leas",
+        "options": [
+          "leas",
+          "lees",
+          "leíste"
+        ]
+      },
+      {
+        "id": "b1-19-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Visitaremos el museo cuando ___ abierto. (estar)",
+          "uk": "Visitaremos el museo cuando ___ abierto. (estar)",
+          "en": "Visitaremos el museo cuando ___ abierto. (estar)",
+          "es": "Visitaremos el museo cuando ___ abierto. (estar)"
+        },
+        "answer": "esté",
+        "options": [
+          "esté",
+          "está",
+          "estuvo"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-18-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Creo que ella ___ en casa. (estar)",
+          "uk": "Creo que ella ___ en casa. (estar)",
+          "en": "Creo que ella ___ en casa. (estar)",
+          "es": "Creo que ella ___ en casa. (estar)"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "esté",
+          "estés"
+        ]
+      },
+      {
+        "id": "b1-18-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "No pienso que Ana ___ tarde. (llegar)",
+          "uk": "No pienso que Ana ___ tarde. (llegar)",
+          "en": "No pienso que Ana ___ tarde. (llegar)",
+          "es": "No pienso que Ana ___ tarde. (llegar)"
+        },
+        "answer": "llegue",
+        "options": [
+          "llegue",
+          "llega",
+          "llegues"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "el invitado",
+        "translations": {
+          "ru": "гость",
+          "uk": "гість",
+          "en": "male guest",
+          "es": "persona invitada (masculino)"
+        }
+      },
+      {
+        "word": "la invitada",
+        "translations": {
+          "ru": "гостья",
+          "uk": "гостя",
+          "en": "female guest",
+          "es": "persona invitada (femenino)"
+        }
+      },
+      {
+        "word": "avisar",
+        "translations": {
+          "ru": "сообщать",
+          "uk": "повідомляти",
+          "en": "to let someone know",
+          "es": "informar a alguien"
+        }
+      }
+    ]
+  }
+}

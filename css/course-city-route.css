@@ -15,3 +15,9 @@
 .course-map{background:#f7fbfa;border-color:#cfe4df}.course-spain-map{max-height:245px;background:linear-gradient(150deg,#bfe6ed,#e9f8fa)}.course-map-land{fill:#f4e3b2;stroke:#e4c487;stroke-width:3}.course-map-line{stroke:#266e78;stroke-width:1.5}.journey-hit{fill:transparent;pointer-events:all}.journey-city{cursor:pointer;outline:none}.journey-dot{fill:#b94532;stroke:#fffdf1;stroke-width:1.2;pointer-events:none}.journey-city:hover .journey-dot,.journey-city:focus .journey-dot,.journey-city.is-selected .journey-dot{fill:#f1ab21;stroke:#fff;stroke-width:2}.journey-city-label{display:none;pointer-events:none;font-size:13px;font-weight:800;fill:#123c4d;paint-order:stroke;stroke:#fffdf2;stroke-width:4px;stroke-linejoin:round}.journey-city:hover .journey-city-label,.journey-city:focus .journey-city-label,.journey-city.is-selected .journey-city-label{display:block}.journey-city:focus-visible .journey-hit{stroke:#174c69;stroke-width:2;stroke-dasharray:2 2}.journey-dot.is-done{fill:#168c61}.journey-dot.is-current{fill:#0878c9}.journey-dot.is-partial{fill:#d9921d}@media(max-width:560px){.course-spain-map{max-height:205px}}
 
 .course-spain-map .journey-city-label{font-size:30px;stroke-width:7px}.course-spain-map .journey-dot{stroke-width:2px}.course-spain-map .journey-city:hover .journey-dot,.course-spain-map .journey-city:focus .journey-dot,.course-spain-map .journey-city.is-selected .journey-dot{stroke-width:4px}
+
+/* B1: completed cities stay labelled without hover or touch. */
+.course-spain-map .b1-completed-city .journey-city-label{display:block;font-size:50px;stroke-width:10px}
+.course-spain-map .b1-completed-city .journey-dot.is-done{fill:#b94532;stroke-width:6px;r:12px}
+
+.course-map-b1 .course-map-legend .is-done{color:#b94532}

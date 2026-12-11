@@ -1,0 +1,904 @@
+{
+  "b1-20": {
+    "level": "B1",
+    "moduleId": "b1-course",
+    "nextLessonId": "b1-21",
+    "ruleTags": {
+      "topic": 0
+    },
+    "i18n": {
+      "ru": {
+        "title": "Цель: para и para que",
+        "goal": "Объяснить, с какой целью совершается действие, используя para и para que.",
+        "intro": "Выбор конструкции зависит от того, кто выполняет действие цели.",
+        "rules": [
+          [
+            "Один человек",
+            "Estudio para aprobar. — Я учусь, чтобы сдать экзамен. Учусь и сдаю экзамен я: para + инфинитив."
+          ],
+          [
+            "Два человека",
+            "Te explico la regla para que apruebes. — Я объясняю тебе правило, чтобы ты сдал(а) экзамен. После para que здесь используем subjuntivo."
+          ],
+          [
+            "Отрицательная цель",
+            "Llevo un mapa para no perderme. — Я беру карту, чтобы не потеряться. Te doy un mapa para que no te pierdas. — Я даю тебе карту, чтобы ты не потерялся / потерялась."
+          ],
+          [
+            "Обратите внимание",
+            "Para выражает цель перед инфинитивом; para que вводит придаточное предложение. В этом уроке мы сравниваем самые частые случаи с одним и разными исполнителями."
+          ]
+        ],
+        "examplesTitle": "Примеры",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажёр",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторение"
+      },
+      "uk": {
+        "title": "Мета: para і para que",
+        "goal": "Пояснити мету дії, використовуючи para і para que.",
+        "intro": "Вибір конструкції залежить від того, хто виконує дію мети.",
+        "rules": [
+          [
+            "Одна людина",
+            "Estudio para aprobar. — Я навчаюся, щоб скласти іспит. Навчаюся і складаю іспит я: para + інфінітив."
+          ],
+          [
+            "Дві людини",
+            "Te explico la regla para que apruebes. — Я пояснюю тобі правило, щоб ти склав / склала іспит. Після para que тут уживаємо subjuntivo."
+          ],
+          [
+            "Заперечна мета",
+            "Llevo un mapa para no perderme. — Я беру мапу, щоб не загубитися. Te doy un mapa para que no te pierdas. — Я даю тобі мапу, щоб ти не загубився / загубилася."
+          ],
+          [
+            "Зверніть увагу",
+            "Para виражає мету перед інфінітивом; para que вводить підрядне речення. У цьому уроці порівнюємо найчастіші випадки з одним і різними виконавцями."
+          ]
+        ],
+        "examplesTitle": "Приклади",
+        "practiceTitle": "Практика",
+        "trainerTitle": "Тренажер",
+        "assessmentTitle": "Контроль",
+        "resultTitle": "Результат",
+        "reviewTitle": "Повторення"
+      },
+      "en": {
+        "title": "Purpose: para and para que",
+        "goal": "Explain the purpose of an action using para and para que.",
+        "intro": "The construction depends on who performs the action expressing the purpose.",
+        "rules": [
+          [
+            "One person",
+            "Estudio para aprobar. — I study in order to pass. I study and I take the exam: para + infinitive."
+          ],
+          [
+            "Two people",
+            "Te explico la regla para que apruebes. — I explain the rule so that you pass. Here para que is followed by the subjunctive."
+          ],
+          [
+            "Negative purpose",
+            "Llevo un mapa para no perderme. — I take a map so that I do not get lost. Te doy un mapa para que no te pierdas. — I give you a map so that you do not get lost."
+          ],
+          [
+            "Notice",
+            "Para expresses purpose before an infinitive; para que introduces a subordinate clause. This lesson compares common cases with the same and different actors."
+          ]
+        ],
+        "examplesTitle": "Examples",
+        "practiceTitle": "Practice",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Assessment",
+        "resultTitle": "Result",
+        "reviewTitle": "Review"
+      },
+      "es": {
+        "title": "Finalidad: para y para que",
+        "goal": "Explicar la finalidad de una acción mediante para y para que.",
+        "intro": "La construcción depende de quién realiza la acción que expresa la finalidad.",
+        "rules": [
+          [
+            "Una persona",
+            "Estudio para aprobar. La misma persona estudia y aprueba: para + infinitivo."
+          ],
+          [
+            "Dos personas",
+            "Te explico la regla para que apruebes. Yo explico y tú apruebas: para que + subjuntivo."
+          ],
+          [
+            "Finalidad negativa",
+            "Llevo un mapa para no perderme. Te doy un mapa para que no te pierdas. La posición de no es antes del infinitivo o del verbo en subjuntivo."
+          ],
+          [
+            "Atención",
+            "Para expresa finalidad delante de infinitivo; para que introduce una oración subordinada. Comparamos los casos frecuentes con el mismo y diferentes sujetos."
+          ]
+        ],
+        "examplesTitle": "Ejemplos",
+        "practiceTitle": "Práctica",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Control",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Repaso"
+      }
+    },
+    "explanationPages": {
+      "ru": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Один человек</b><p>Estudio para aprobar. — Я учусь, чтобы сдать экзамен. Учусь и сдаю экзамен я: para + инфинитив.</p></div><div class=\"rule\"><b>Два человека</b><p>Te explico la regla para que apruebes. — Я объясняю тебе правило, чтобы ты сдал(а) экзамен. После para que здесь используем subjuntivo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Отрицательная цель</b><p>Llevo un mapa para no perderme. — Я беру карту, чтобы не потеряться. Te doy un mapa para que no te pierdas. — Я даю тебе карту, чтобы ты не потерялся / потерялась.</p></div><div class=\"rule\"><b>Обратите внимание</b><p>Para выражает цель перед инфинитивом; para que вводит придаточное предложение. В этом уроке мы сравниваем самые частые случаи с одним и разными исполнителями.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel.</p><p>Ана записывает адрес, чтобы не забыть его. Она также отправляет его Луису, чтобы он нашёл отель.</p></div><div class=\"rule\"><b>Слова</b><p>anotar — записать<br>olvidar — забыть<br>enviar — отправить<br>encontrar — найти</p></div></div></div>"
+      ],
+      "uk": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Одна людина</b><p>Estudio para aprobar. — Я навчаюся, щоб скласти іспит. Навчаюся і складаю іспит я: para + інфінітив.</p></div><div class=\"rule\"><b>Дві людини</b><p>Te explico la regla para que apruebes. — Я пояснюю тобі правило, щоб ти склав / склала іспит. Після para que тут уживаємо subjuntivo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Заперечна мета</b><p>Llevo un mapa para no perderme. — Я беру мапу, щоб не загубитися. Te doy un mapa para que no te pierdas. — Я даю тобі мапу, щоб ти не загубився / загубилася.</p></div><div class=\"rule\"><b>Зверніть увагу</b><p>Para виражає мету перед інфінітивом; para que вводить підрядне речення. У цьому уроці порівнюємо найчастіші випадки з одним і різними виконавцями.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel.</p><p>Ана записує адресу, щоб не забути її. Вона також надсилає її Луїсу, щоб він знайшов готель.</p></div><div class=\"rule\"><b>Слова</b><p>anotar — записати<br>olvidar — забути<br>enviar — надіслати<br>encontrar — знайти</p></div></div></div>"
+      ],
+      "en": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>One person</b><p>Estudio para aprobar. — I study in order to pass. I study and I take the exam: para + infinitive.</p></div><div class=\"rule\"><b>Two people</b><p>Te explico la regla para que apruebes. — I explain the rule so that you pass. Here para que is followed by the subjunctive.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Negative purpose</b><p>Llevo un mapa para no perderme. — I take a map so that I do not get lost. Te doy un mapa para que no te pierdas. — I give you a map so that you do not get lost.</p></div><div class=\"rule\"><b>Notice</b><p>Para expresses purpose before an infinitive; para que introduces a subordinate clause. This lesson compares common cases with the same and different actors.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Short story</b><p>Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel.</p><p>Ana writes down the address so she does not forget it. She also sends it to Luis so he can find the hotel.</p></div><div class=\"rule\"><b>Words</b><p>anotar — write down<br>olvidar — forget<br>enviar — send<br>encontrar — find</p></div></div></div>"
+      ],
+      "es": [
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una persona</b><p>Estudio para aprobar. La misma persona estudia y aprueba: para + infinitivo.</p></div><div class=\"rule\"><b>Dos personas</b><p>Te explico la regla para que apruebes. Yo explico y tú apruebas: para que + subjuntivo.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Finalidad negativa</b><p>Llevo un mapa para no perderme. Te doy un mapa para que no te pierdas. La posición de no es antes del infinitivo o del verbo en subjuntivo.</p></div><div class=\"rule\"><b>Atención</b><p>Para expresa finalidad delante de infinitivo; para que introduce una oración subordinada. Comparamos los casos frecuentes con el mismo y diferentes sujetos.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel.</p><p>Ana anota la dirección para recordar la información. Envía la dirección a Luis con otra finalidad.</p></div><div class=\"rule\"><b>Palabras</b><p>anotar — escribir para recordar<br>olvidar — dejar de recordar<br>enviar — hacer llegar<br>encontrar — hallar</p></div></div></div>"
+      ]
+    },
+    "examples": [
+      {
+        "word": "Estudio para aprobar.",
+        "translations": {
+          "ru": "Я учусь, чтобы сдать экзамен.",
+          "uk": "Я навчаюся, щоб скласти іспит.",
+          "en": "I study to pass.",
+          "es": "La misma persona estudia y aprueba."
+        }
+      },
+      {
+        "word": "Te lo explico para que apruebes.",
+        "translations": {
+          "ru": "Я объясняю тебе это, чтобы ты сдал(а) экзамен.",
+          "uk": "Я пояснюю тобі це, щоб ти склав / склала іспит.",
+          "en": "I explain it to you so that you pass.",
+          "es": "Una persona explica y otra aprueba."
+        }
+      },
+      {
+        "word": "Llevo un mapa para no perderme.",
+        "translations": {
+          "ru": "Я беру карту, чтобы не потеряться.",
+          "uk": "Я беру мапу, щоб не загубитися.",
+          "en": "I take a map so I do not get lost.",
+          "es": "Finalidad negativa con el mismo sujeto."
+        }
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "b1-20-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Ana escribe la dirección ___ no olvidarla.",
+          "uk": "Ana escribe la dirección ___ no olvidarla.",
+          "en": "Ana escribe la dirección ___ no olvidarla.",
+          "es": "Ana escribe la dirección ___ no olvidarla."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q02",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Ana envía la dirección a Luis ___ él encuentre el hotel.",
+          "uk": "Ana envía la dirección a Luis ___ él encuentre el hotel.",
+          "en": "Ana envía la dirección a Luis ___ él encuentre el hotel.",
+          "es": "Ana envía la dirección a Luis ___ él encuentre el hotel."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q03",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Estudiamos ___ aprobar el examen.",
+          "uk": "Estudiamos ___ aprobar el examen.",
+          "en": "Estudiamos ___ aprobar el examen.",
+          "es": "Estudiamos ___ aprobar el examen."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Hablo despacio ___ tú me entiendas.",
+          "uk": "Hablo despacio ___ tú me entiendas.",
+          "en": "Hablo despacio ___ tú me entiendas.",
+          "es": "Hablo despacio ___ tú me entiendas."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q05",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cierro la ventana ___ no tener frío.",
+          "uk": "Cierro la ventana ___ no tener frío.",
+          "en": "Cierro la ventana ___ no tener frío.",
+          "es": "Cierro la ventana ___ no tener frío."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q06",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cierro la ventana ___ los niños no tengan frío.",
+          "uk": "Cierro la ventana ___ los niños no tengan frío.",
+          "en": "Cierro la ventana ___ los niños no tengan frío.",
+          "es": "Cierro la ventana ___ los niños no tengan frío."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q07",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Marta va al mercado ___ comprar fruta.",
+          "uk": "Marta va al mercado ___ comprar fruta.",
+          "en": "Marta va al mercado ___ comprar fruta.",
+          "es": "Marta va al mercado ___ comprar fruta."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q08",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "El profesor escribe el ejemplo ___ los alumnos lo vean.",
+          "uk": "El profesor escribe el ejemplo ___ los alumnos lo vean.",
+          "en": "El profesor escribe el ejemplo ___ los alumnos lo vean.",
+          "es": "El profesor escribe el ejemplo ___ los alumnos lo vean."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q09",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Llevamos agua ___ beber durante el viaje.",
+          "uk": "Llevamos agua ___ beber durante el viaje.",
+          "en": "Llevamos agua ___ beber durante el viaje.",
+          "es": "Llevamos agua ___ beber durante el viaje."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q10",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Te doy una botella ___ tú bebas agua.",
+          "uk": "Te doy una botella ___ tú bebas agua.",
+          "en": "Te doy una botella ___ tú bebas agua.",
+          "es": "Te doy una botella ___ tú bebas agua."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "para",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q11",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я учусь, чтобы сдать экзамен. Estudio ___ aprobar.",
+          "uk": "Я навчаюся, щоб скласти іспит. Estudio ___ aprobar.",
+          "en": "I study to pass. Estudio ___ aprobar.",
+          "es": "La misma persona estudia y aprueba: estudio ___ aprobar."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q12",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я говорю медленно, чтобы ты понял(а). Hablo despacio ___ tú entiendas.",
+          "uk": "Я говорю повільно, щоб ти зрозумів / зрозуміла. Hablo despacio ___ tú entiendas.",
+          "en": "I speak slowly so that you understand. Hablo despacio ___ tú entiendas.",
+          "es": "Una persona habla y otra entiende: hablo despacio ___ tú entiendas."
+        },
+        "answer": "para que",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q13",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Мы берём карту, чтобы не потеряться. Llevamos un mapa ___ no perdernos.",
+          "uk": "Ми беремо мапу, щоб не загубитися. Llevamos un mapa ___ no perdernos.",
+          "en": "We take a map so we do not get lost. Llevamos un mapa ___ no perdernos.",
+          "es": "Las mismas personas llevan el mapa y evitan perderse: llevamos un mapa ___ no perdernos."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q14",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я даю тебе карту, чтобы ты не потерялся / потерялась. Te doy un mapa ___ no te pierdas.",
+          "uk": "Я даю тобі мапу, щоб ти не загубився / загубилася. Te doy un mapa ___ no te pierdas.",
+          "en": "I give you a map so you do not get lost. Te doy un mapa ___ no te pierdas.",
+          "es": "Una persona da el mapa y otra evita perderse: te doy un mapa ___ no te pierdas."
+        },
+        "answer": "para que",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q15",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Она идёт в аптеку, чтобы купить лекарство. Va a la farmacia ___ comprar medicina.",
+          "uk": "Вона йде до аптеки, щоб купити ліки. Va a la farmacia ___ comprar medicina.",
+          "en": "She goes to the pharmacy to buy medicine. Va a la farmacia ___ comprar medicina.",
+          "es": "La misma persona va a la farmacia y compra medicina: va a la farmacia ___ comprar medicina."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q16",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я открываю дверь, чтобы они вошли. Abro la puerta ___ ellos entren.",
+          "uk": "Я відчиняю двері, щоб вони увійшли. Abro la puerta ___ ellos entren.",
+          "en": "I open the door so that they can enter. Abro la puerta ___ ellos entren.",
+          "es": "Una persona abre la puerta y otras entran: abro la puerta ___ ellos entren."
+        },
+        "answer": "para que",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q17",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я пишу список, чтобы помнить покупки. Escribo una lista ___ recordar la compra.",
+          "uk": "Я пишу список, щоб пам’ятати покупки. Escribo una lista ___ recordar la compra.",
+          "en": "I write a list to remember the shopping. Escribo una lista ___ recordar la compra.",
+          "es": "La misma persona escribe y recuerda: escribo una lista ___ recordar la compra."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q18",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Мы повторяем, чтобы ты запомнил(а). Repetimos ___ tú recuerdes.",
+          "uk": "Ми повторюємо, щоб ти запам’ятав / запам’ятала. Repetimos ___ tú recuerdes.",
+          "en": "We repeat so that you remember. Repetimos ___ tú recuerdes.",
+          "es": "Unas personas repiten y otra recuerda: repetimos ___ tú recuerdes."
+        },
+        "answer": "para que",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q19",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Он закрывает окно, чтобы не слышать шум. Cierra la ventana ___ no oír el ruido.",
+          "uk": "Він зачиняє вікно, щоб не чути шум. Cierra la ventana ___ no oír el ruido.",
+          "en": "He closes the window so he cannot hear the noise. Cierra la ventana ___ no oír el ruido.",
+          "es": "La misma persona cierra la ventana y evita oír el ruido: cierra la ventana ___ no oír el ruido."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q20",
+        "tag": "topic",
+        "practiceKind": "translation",
+        "prompt": {
+          "ru": "Я посылаю письмо, чтобы она его прочитала. Envío la carta ___ ella la lea.",
+          "uk": "Я надсилаю листа, щоб вона його прочитала. Envío la carta ___ ella la lea.",
+          "en": "I send the letter so that she reads it. Envío la carta ___ ella la lea.",
+          "es": "Una persona envía la carta y otra la lee: envío la carta ___ ella la lea."
+        },
+        "answer": "para que",
+        "options": [
+          "para",
+          "para que",
+          "aunque"
+        ]
+      },
+      {
+        "id": "b1-20-q21",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué anota Ana la dirección?",
+          "uk": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué anota Ana la dirección?",
+          "en": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué anota Ana la dirección?",
+          "es": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué anota Ana la dirección?"
+        },
+        "answer": "Para no olvidarla",
+        "options": [
+          "Para no olvidarla",
+          "Para vender el hotel",
+          "Para cerrar la estación"
+        ]
+      },
+      {
+        "id": "b1-20-q22",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿A quién envía Ana la dirección?",
+          "uk": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿A quién envía Ana la dirección?",
+          "en": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿A quién envía Ana la dirección?",
+          "es": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿A quién envía Ana la dirección?"
+        },
+        "answer": "A Luis",
+        "options": [
+          "A Luis",
+          "A su profesor",
+          "Al médico"
+        ]
+      },
+      {
+        "id": "b1-20-q23",
+        "tag": "topic",
+        "practiceKind": "reading",
+        "prompt": {
+          "ru": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué envía Ana la dirección?",
+          "uk": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué envía Ana la dirección?",
+          "en": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué envía Ana la dirección?",
+          "es": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel. ¿Para qué envía Ana la dirección?"
+        },
+        "answer": "Para que Luis encuentre el hotel",
+        "options": [
+          "Para que Luis encuentre el hotel",
+          "Para que el hotel cierre",
+          "Para que Luis compre un coche"
+        ]
+      },
+      {
+        "id": "b1-20-q24",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Llevo un mapa para no perderme.",
+          "uk": "Що означає: Llevo un mapa para no perderme.",
+          "en": "What does this mean: Llevo un mapa para no perderme.",
+          "es": "¿Qué expresa: Llevo un mapa para no perderme."
+        },
+        "answer": "Беру карту, чтобы не потеряться.",
+        "answers": {
+          "ru": "Беру карту, чтобы не потеряться.",
+          "uk": "Беру мапу, щоб не загубитися.",
+          "en": "I take a map so I do not get lost.",
+          "es": "El mapa ayuda a evitar perderme."
+        },
+        "options": [
+          "Беру карту, чтобы не потеряться.",
+          "Я потерял(а) карту.",
+          "Я продаю карту."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Беру карту, чтобы не потеряться.",
+            "Я потерял(а) карту.",
+            "Я продаю карту."
+          ],
+          "uk": [
+            "Беру мапу, щоб не загубитися.",
+            "Я загубив / загубила мапу.",
+            "Я продаю мапу."
+          ],
+          "en": [
+            "I take a map so I do not get lost.",
+            "I lost the map.",
+            "I sell the map."
+          ],
+          "es": [
+            "El mapa ayuda a evitar perderme.",
+            "He perdido el mapa.",
+            "Vendo el mapa."
+          ]
+        }
+      },
+      {
+        "id": "b1-20-q25",
+        "tag": "topic",
+        "practiceKind": "meaning",
+        "prompt": {
+          "ru": "Что означает: Hablo despacio para que me entiendas.",
+          "uk": "Що означає: Hablo despacio para que me entiendas.",
+          "en": "What does this mean: Hablo despacio para que me entiendas.",
+          "es": "¿Qué expresa: Hablo despacio para que me entiendas."
+        },
+        "answer": "Говорю медленно, чтобы ты меня понял(а).",
+        "answers": {
+          "ru": "Говорю медленно, чтобы ты меня понял(а).",
+          "uk": "Говорю повільно, щоб ти мене зрозумів / зрозуміла.",
+          "en": "I speak slowly so that you understand me.",
+          "es": "La finalidad es que tú me entiendas."
+        },
+        "options": [
+          "Говорю медленно, чтобы ты меня понял(а).",
+          "Ты говоришь медленно, чтобы я понял.",
+          "Я говорю быстро."
+        ],
+        "optionsByLang": {
+          "ru": [
+            "Говорю медленно, чтобы ты меня понял(а).",
+            "Ты говоришь медленно, чтобы я понял.",
+            "Я говорю быстро."
+          ],
+          "uk": [
+            "Говорю повільно, щоб ти мене зрозумів / зрозуміла.",
+            "Ти говориш повільно, щоб я зрозумів.",
+            "Я говорю швидко."
+          ],
+          "en": [
+            "I speak slowly so that you understand me.",
+            "You speak slowly so that I understand.",
+            "I speak quickly."
+          ],
+          "es": [
+            "La finalidad es que tú me entiendas.",
+            "Tú hablas para que yo entienda.",
+            "Hablo rápido."
+          ]
+        }
+      },
+      {
+        "id": "b1-20-q26",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Estudio: Я учусь, чтобы сдать экзамен.",
+          "uk": "Складіть, починаючи з Estudio: Я навчаюся, щоб скласти іспит.",
+          "en": "Build starting with Estudio: I study to pass.",
+          "es": "Ordena empezando por Estudio: la misma persona estudia y aprueba."
+        },
+        "answer": "Estudio para aprobar.",
+        "options": [
+          "Estudio",
+          "para",
+          "aprobar."
+        ]
+      },
+      {
+        "id": "b1-20-q27",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Hablo: Я говорю медленно, чтобы ты понял(а).",
+          "uk": "Складіть, починаючи з Hablo: Я говорю повільно, щоб ти зрозумів / зрозуміла.",
+          "en": "Build starting with Hablo: I speak slowly so that you understand.",
+          "es": "Ordena empezando por Hablo: una persona habla y otra entiende."
+        },
+        "answer": "Hablo despacio para que entiendas.",
+        "options": [
+          "Hablo",
+          "despacio",
+          "para",
+          "que",
+          "entiendas."
+        ]
+      },
+      {
+        "id": "b1-20-q28",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Llevo: Я беру карту, чтобы не потеряться.",
+          "uk": "Складіть, починаючи з Llevo: Я беру мапу, щоб не загубитися.",
+          "en": "Build starting with Llevo: I take a map so I do not get lost.",
+          "es": "Ordena empezando por Llevo: lleva el mapa y evita perderse la misma persona."
+        },
+        "answer": "Llevo un mapa para no perderme.",
+        "options": [
+          "Llevo",
+          "un",
+          "mapa",
+          "para",
+          "no",
+          "perderme."
+        ]
+      },
+      {
+        "id": "b1-20-q29",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Abro: Я открываю дверь, чтобы ты вошёл / вошла.",
+          "uk": "Складіть, починаючи з Abro: Я відчиняю двері, щоб ти увійшов / увійшла.",
+          "en": "Build starting with Abro: I open the door so you can enter.",
+          "es": "Ordena empezando por Abro: una persona abre y otra entra."
+        },
+        "answer": "Abro la puerta para que entres.",
+        "options": [
+          "Abro",
+          "la",
+          "puerta",
+          "para",
+          "que",
+          "entres."
+        ]
+      },
+      {
+        "id": "b1-20-q30",
+        "tag": "topic",
+        "practiceKind": "ordering",
+        "type": "ordering",
+        "prompt": {
+          "ru": "Соберите, начиная с Escribo: Я пишу список, чтобы помнить.",
+          "uk": "Складіть, починаючи з Escribo: Я пишу список, щоб пам’ятати.",
+          "en": "Build starting with Escribo: I write a list to remember.",
+          "es": "Ordena empezando por Escribo: la misma persona escribe y recuerda."
+        },
+        "answer": "Escribo una lista para recordar.",
+        "options": [
+          "Escribo",
+          "una",
+          "lista",
+          "para",
+          "recordar."
+        ]
+      }
+    ],
+    "storyAudio": {
+      "pageIndex": 2,
+      "text": "Ana anota la dirección para no olvidarla. También se la envía a Luis para que él encuentre el hotel."
+    },
+    "homeworkBank": [
+      {
+        "id": "b1-20-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Estudio el mapa ___ no perderme.",
+          "uk": "Estudio el mapa ___ no perderme.",
+          "en": "Estudio el mapa ___ no perderme.",
+          "es": "Estudio el mapa ___ no perderme."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por eso"
+        ]
+      },
+      {
+        "id": "b1-20-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Te envío la dirección ___ encuentres el lugar.",
+          "uk": "Te envío la dirección ___ encuentres el lugar.",
+          "en": "Te envío la dirección ___ encuentres el lugar.",
+          "es": "Te envío la dirección ___ encuentres el lugar."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "porque",
+          "por eso"
+        ]
+      },
+      {
+        "id": "b1-20-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ella utiliza gafas ___ leer mejor.",
+          "uk": "Ella utiliza gafas ___ leer mejor.",
+          "en": "Ella utiliza gafas ___ leer mejor.",
+          "es": "Ella utiliza gafas ___ leer mejor."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por eso"
+        ]
+      },
+      {
+        "id": "b1-20-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cerramos la puerta ___ no entre el frío.",
+          "uk": "Cerramos la puerta ___ no entre el frío.",
+          "en": "Cerramos la puerta ___ no entre el frío.",
+          "es": "Cerramos la puerta ___ no entre el frío."
+        },
+        "answer": "para que",
+        "options": [
+          "para que",
+          "porque",
+          "por eso"
+        ]
+      },
+      {
+        "id": "b1-20-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Guardamos agua ___ beber durante la excursión.",
+          "uk": "Guardamos agua ___ beber durante la excursión.",
+          "en": "Guardamos agua ___ beber durante la excursión.",
+          "es": "Guardamos agua ___ beber durante la excursión."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por eso"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "b1-19-q01",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "uk": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "en": "Mañana, cuando tú ___, te daré las llaves. (llegar)",
+          "es": "Mañana, cuando tú ___, te daré las llaves. (llegar)"
+        },
+        "answer": "llegues",
+        "options": [
+          "llegues",
+          "llegas",
+          "llegarás"
+        ]
+      },
+      {
+        "id": "b1-19-q04",
+        "tag": "topic",
+        "practiceKind": "fill",
+        "prompt": {
+          "ru": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "uk": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "en": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)",
+          "es": "Cada mañana, cuando nosotros ___, abrimos las ventanas. (levantarse)"
+        },
+        "answer": "nos levantamos",
+        "options": [
+          "nos levantamos",
+          "nos levantemos",
+          "nos levantaremos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la dirección",
+        "translations": {
+          "ru": "адрес",
+          "uk": "адреса",
+          "en": "address",
+          "es": "datos para localizar un lugar"
+        }
+      },
+      {
+        "word": "la excursión",
+        "translations": {
+          "ru": "экскурсия",
+          "uk": "екскурсія",
+          "en": "outing",
+          "es": "salida para visitar un lugar"
+        }
+      }
+    ]
+  }
+}
