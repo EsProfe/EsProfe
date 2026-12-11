@@ -1107,6 +1107,151 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba.</p><div class=\"markers\"><strong>Marcadores temporales</strong><span>hoy · esta semana · este mes · este año · esta mañana</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Pronombre</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">El participio trabajado no cambia con ninguna forma personal de haber.</p><p class=\"negation\">Negación: <b>no he trabajado</b> ✓, no <s>he no trabajado</s>. Haber y participio son palabras separadas.</p></div></div><div class=\"explain-column\"><h2>¿Qué es el participio?</h2><p>El participio es una forma especial del verbo. Se combina con una forma de haber para hablar del pasado. Por ejemplo: visitar → visitado (participio) → he visitado. En los verbos regulares quitamos la terminación del infinitivo y añadimos:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Hay formas irregulares que hay que recordar: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>Después de haber, el participio no varía en género ni en número: he comido, hemos comido.</p><p class=\"meta\">Los marcadores orientan, pero la elección del tiempo depende del contexto y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-01-hw-01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta mañana, Ana ___ una receta nueva.",
+          "uk": "Esta mañana, Ana ___ una receta nueva.",
+          "en": "Esta mañana, Ana ___ una receta nueva.",
+          "es": "Esta mañana, Ana ___ una receta nueva."
+        },
+        "answer": "ha preparado",
+        "options": [
+          "ha preparado",
+          "has preparado",
+          "he preparado"
+        ]
+      },
+      {
+        "id": "a2-01-hw-02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana nosotros ___ en el huerto.",
+          "uk": "Esta semana nosotros ___ en el huerto.",
+          "en": "Esta semana nosotros ___ en el huerto.",
+          "es": "Esta semana nosotros ___ en el huerto."
+        },
+        "answer": "hemos trabajado",
+        "options": [
+          "hemos trabajado",
+          "habéis trabajado",
+          "han trabajado"
+        ]
+      },
+      {
+        "id": "a2-01-hw-03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy yo ___ la biblioteca del barrio.",
+          "uk": "Hoy yo ___ la biblioteca del barrio.",
+          "en": "Hoy yo ___ la biblioteca del barrio.",
+          "es": "Hoy yo ___ la biblioteca del barrio."
+        },
+        "answer": "he visitado",
+        "options": [
+          "he visitado",
+          "has visitado",
+          "ha visitado"
+        ]
+      },
+      {
+        "id": "a2-01-hw-04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes mis amigos ___ una excursión.",
+          "uk": "Este mes mis amigos ___ una excursión.",
+          "en": "Este mes mis amigos ___ una excursión.",
+          "es": "Este mes mis amigos ___ una excursión."
+        },
+        "answer": "han organizado",
+        "options": [
+          "han organizado",
+          "hemos organizado",
+          "habéis organizado"
+        ]
+      },
+      {
+        "id": "a2-01-hw-05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Tú ___ el libro que te presté?",
+          "uk": "¿Tú ___ el libro que te presté?",
+          "en": "¿Tú ___ el libro que te presté?",
+          "es": "¿Tú ___ el libro que te presté?"
+        },
+        "answer": "has terminado",
+        "options": [
+          "has terminado",
+          "he terminado",
+          "han terminado"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "a2-01-review-01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mi hermana ___ dos hermanos.",
+          "uk": "Mi hermana ___ dos hermanos.",
+          "en": "Mi hermana ___ dos hermanos.",
+          "es": "Mi hermana ___ dos hermanos."
+        },
+        "answer": "tiene",
+        "options": [
+          "tiene",
+          "tengo",
+          "tenemos"
+        ]
+      },
+      {
+        "id": "a2-01-review-02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Nosotros ___ en Alicante.",
+          "uk": "Nosotros ___ en Alicante.",
+          "en": "Nosotros ___ en Alicante.",
+          "es": "Nosotros ___ en Alicante."
+        },
+        "answer": "vivimos",
+        "options": [
+          "vivimos",
+          "vive",
+          "vivo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "la receta",
+        "translations": {
+          "ru": "рецепт",
+          "uk": "рецепт",
+          "en": "recipe",
+          "es": "instrucciones para preparar un plato"
+        }
+      },
+      {
+        "word": "el huerto",
+        "translations": {
+          "ru": "огород",
+          "uk": "город",
+          "en": "vegetable garden",
+          "es": "terreno donde se cultivan verduras"
+        }
+      },
+      {
+        "word": "la excursión",
+        "translations": {
+          "ru": "экскурсия, поездка",
+          "uk": "екскурсія, поїздка",
+          "en": "excursion, trip",
+          "es": "salida o viaje breve"
+        }
+      }
+    ]
   }
 }
