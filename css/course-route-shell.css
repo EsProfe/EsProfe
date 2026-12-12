@@ -533,3 +533,19 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .home-question-trainer{display:flex;flex-wrap:wrap;gap:8px}
 
 .course-current-city:has(.course-city-photo-fallback a){display:inline-flex;align-items:center;gap:7px;padding:3px 8px 3px 3px}.course-city-photo-fallback a{display:block;line-height:0}
+
+/* Keep the definite-articles explanation and its navigation compact. */
+@media (min-width: 641px) {
+ .a1-lesson.a1-articles-fit .a1-lesson-navigation,.a1-lesson.a1-articles-fit .a1-stepper { margin:3px 0 4px; }
+ .a1-lesson.a1-articles-fit .a1-lesson-navigation button,.a1-lesson.a1-articles-fit .a1-stepper button,.a1-lesson.a1-articles-fit .a1-main { min-height:32px; padding:4px 10px; font-size:12px; }
+ .a1-lesson.a1-articles-fit > h2:not(.a1-kicker) { font-size:22px; line-height:1.15; margin:3px 0 5px; }
+ .a1-lesson.a1-articles-fit .a1-lesson-intro-text > p { font-size:13px; line-height:1.25; margin:3px 0; }
+ .a1-lesson.a1-articles-fit .a1-lesson-intro-text > .a1-goal { padding:6px 9px; }
+ .a1-lesson.a1-articles-fit > .a1-rule-grid { gap:6px; margin:5px 0; }
+ .a1-lesson.a1-articles-fit > .a1-rule-grid article { min-height:0; padding:7px 9px; }
+ .a1-lesson.a1-articles-fit > .a1-rule-grid h3 { font-size:14px; margin:0 0 3px; }
+ .a1-lesson.a1-articles-fit > .a1-rule-grid p { font-size:13px; line-height:1.25; margin:0; }
+ .a1-lesson.a1-articles-fit .a1-lesson-illustration { margin-bottom:5px; }
+ .a1-lesson.a1-articles-fit .a1-lesson-illustration img { max-height:105px; object-fit:cover; }
+ .a1-lesson.a1-articles-fit .a1-main { margin-top:5px; }
+}
