@@ -473,6 +473,150 @@
           "¿Qué día es?"
         ],
         "answer": "¿Qué hora es?"
+      },
+      {
+        "id": "date-time-extra-20261212-01",
+        "tag": "days",
+        "prompt": {
+          "ru": "Hoy es lunes. Mañana es ___.",
+          "uk": "Hoy es lunes. Mañana es ___.",
+          "en": "Hoy es lunes. Mañana es ___.",
+          "es": "Hoy es lunes. Mañana es ___."
+        },
+        "answer": "martes",
+        "options": [
+          "martes",
+          "domingo",
+          "viernes"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-02",
+        "tag": "days",
+        "prompt": {
+          "ru": "Hoy es viernes. Ayer fue ___.",
+          "uk": "Hoy es viernes. Ayer fue ___.",
+          "en": "Hoy es viernes. Ayer fue ___.",
+          "es": "Hoy es viernes. Ayer fue ___."
+        },
+        "answer": "jueves",
+        "options": [
+          "jueves",
+          "sábado",
+          "domingo"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-03",
+        "tag": "days",
+        "prompt": {
+          "ru": "Después del sábado viene el ___.",
+          "uk": "Después del sábado viene el ___.",
+          "en": "Después del sábado viene el ___.",
+          "es": "Después del sábado viene el ___."
+        },
+        "answer": "domingo",
+        "options": [
+          "domingo",
+          "jueves",
+          "martes"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-04",
+        "tag": "months",
+        "prompt": {
+          "ru": "Después de abril viene ___.",
+          "uk": "Después de abril viene ___.",
+          "en": "Después de abril viene ___.",
+          "es": "Después de abril viene ___."
+        },
+        "answer": "mayo",
+        "options": [
+          "mayo",
+          "marzo",
+          "julio"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-05",
+        "tag": "months",
+        "prompt": {
+          "ru": "El mes anterior a octubre es ___.",
+          "uk": "El mes anterior a octubre es ___.",
+          "en": "El mes anterior a octubre es ___.",
+          "es": "El mes anterior a octubre es ___."
+        },
+        "answer": "septiembre",
+        "options": [
+          "septiembre",
+          "noviembre",
+          "enero"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-06",
+        "tag": "date",
+        "prompt": {
+          "ru": "El día 3 de mayo se escribe: ___.",
+          "uk": "El día 3 de mayo se escribe: ___.",
+          "en": "El día 3 de mayo se escribe: ___.",
+          "es": "El día 3 de mayo se escribe: ___."
+        },
+        "answer": "tres de mayo",
+        "options": [
+          "tres de mayo",
+          "mayo de tres",
+          "treinta de mayo"
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-07",
+        "tag": "time",
+        "prompt": {
+          "ru": "Las 15:00 se pueden decir: ___.",
+          "uk": "Las 15:00 se pueden decir: ___.",
+          "en": "Las 15:00 se pueden decir: ___.",
+          "es": "Las 15:00 se pueden decir: ___."
+        },
+        "answer": "Son las tres de la tarde.",
+        "options": [
+          "Son las tres de la tarde.",
+          "Es la una de la tarde.",
+          "Son las tres de la mañana."
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-08",
+        "tag": "time",
+        "prompt": {
+          "ru": "Las 08:30 se dicen: ___.",
+          "uk": "Las 08:30 se dicen: ___.",
+          "en": "Las 08:30 se dicen: ___.",
+          "es": "Las 08:30 se dicen: ___."
+        },
+        "answer": "Son las ocho y media.",
+        "options": [
+          "Son las ocho y media.",
+          "Son las ocho y cuarto.",
+          "Son las nueve en punto."
+        ]
+      },
+      {
+        "id": "date-time-extra-20261212-09",
+        "tag": "schedule",
+        "prompt": {
+          "ru": "La clase empieza a las diez y termina a las once. Dura ___.",
+          "uk": "La clase empieza a las diez y termina a las once. Dura ___.",
+          "en": "La clase empieza a las diez y termina a las once. Dura ___.",
+          "es": "La clase empieza a las diez y termina a las once. Dura ___."
+        },
+        "answer": "una hora",
+        "options": [
+          "una hora",
+          "dos horas",
+          "tres horas"
+        ]
       }
     ]
   }
