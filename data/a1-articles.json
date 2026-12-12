@@ -8,48 +8,48 @@
       "ru": {
         "title":"Определённые артикли: el, la, los, las",
         "goal":"Цель: правильно выбирать el, la, los или las перед знакомым или конкретным существительным.",
-        "intro":"В испанском определённый артикль согласуется с существительным в роде и числе. Поэтому важно видеть сразу две характеристики: мужской или женский род, единственное или множественное число.",
+        "intro":"Артикль согласуется с существительным в роде и числе: мужской или женский род, единственное или множественное число.",
         "rules":[
           ["Род: el / la","В единственном числе обычно: el + существительное мужского рода (el libro), la + существительное женского рода (la casa). Род слова нужно запоминать вместе с существительным."],
           ["Число: los / las","Во множественном числе: los для мужского рода (los libros), las для женского рода (las casas). Артикль и существительное согласуются в числе."],
           ["Когда употребляем","Определённый артикль употребляется, когда речь идёт о конкретном или уже понятном из ситуации предмете: Cierra la puerta. El profesor está aquí."],
-          ["Важно: не только -o / -a","Окончание часто помогает: libro обычно мужского рода, casa — женского. Но это не абсолютное правило: el día, el problema, la mano. Такие слова лучше учить сразу с артиклем."]
+          ["Важно: не только -o / -a","Многие слова на -ma греческого происхождения — мужского рода: el problema, el sistema, el clima, el idioma. Другие примеры: el mapa, el día, la mano. Окончание -ta само по себе не определяет род: el planeta, la lista. Учи слово с артиклем."]
         ],
         "examplesTitle":"Послушай и сравни","practiceTitle":"Выбери артикль","trainerTitle":"Тренировка el / la / los / las","assessmentTitle":"Проверь себя","resultTitle":"Результат","reviewTitle":"Что повторить","nextTitle":"Следующий урок: Неопределённые артикли"
       },
       "uk": {
         "title":"Означені артиклі: el, la, los, las",
         "goal":"Мета: правильно обирати el, la, los або las перед відомим чи конкретним іменником.",
-        "intro":"В іспанській означений артикль узгоджується з іменником у роді та числі. Тому потрібно одночасно визначати дві характеристики: чоловічий чи жіночий рід, однина чи множина.",
+        "intro":"Артикль узгоджується з іменником у роді та числі: чоловічий або жіночий рід, однина або множина.",
         "rules":[
           ["Рід: el / la","В однині зазвичай: el + іменник чоловічого роду (el libro), la + іменник жіночого роду (la casa). Рід слова варто запам’ятовувати разом з іменником."],
           ["Число: los / las","У множині: los для чоловічого роду (los libros), las для жіночого роду (las casas). Артикль та іменник узгоджуються в числі."],
           ["Коли вживаємо","Означений артикль уживається, коли йдеться про конкретний або вже зрозумілий із ситуації предмет: Cierra la puerta. El profesor está aquí."],
-          ["Важливо: не лише -o / -a","Закінчення часто допомагає: libro зазвичай чоловічого роду, casa — жіночого. Але це не абсолютне правило: el día, el problema, la mano. Такі слова краще вчити одразу з артиклем."]
+          ["Важливо: не лише -o / -a","Багато слів на -ma грецького походження — чоловічого роду: el problema, el sistema, el clima, el idioma. Інші приклади: el mapa, el día, la mano. Закінчення -ta саме по собі не визначає рід: el planeta, la lista. Вчи слово з артиклем."]
         ],
         "examplesTitle":"Послухай і порівняй","practiceTitle":"Обери артикль","trainerTitle":"Тренування el / la / los / las","assessmentTitle":"Перевір себе","resultTitle":"Результат","reviewTitle":"Що повторити","nextTitle":"Наступний урок: Неозначені артиклі"
       },
       "en": {
         "title":"Definite articles: el, la, los, las",
         "goal":"Goal: choose el, la, los or las correctly before a known or specific noun.",
-        "intro":"In Spanish, the definite article agrees with the noun in gender and number. You therefore need to notice two things at once: masculine or feminine, singular or plural.",
+        "intro":"The article agrees with the noun in gender and number: masculine or feminine, singular or plural.",
         "rules":[
           ["Gender: el / la","In the singular, normally use el with a masculine noun (el libro) and la with a feminine noun (la casa). It is best to learn a noun together with its gender."],
           ["Number: los / las","In the plural, use los for masculine nouns (los libros) and las for feminine nouns (las casas). Article and noun agree in number."],
           ["When to use them","The definite article is used for something specific or already clear from the situation: Cierra la puerta. El profesor está aquí."],
-          ["Important: not only -o / -a","Endings often help: libro is normally masculine and casa feminine, but this is not an absolute rule: el día, el problema, la mano. Learn such nouns together with their article."]
+          ["Important: not only -o / -a","Many nouns in -ma of Greek origin are masculine: el problema, el sistema, el clima, el idioma. Other examples: el mapa, el día, la mano. The ending -ta alone does not determine gender: el planeta, la lista. Learn each noun with its article."]
         ],
         "examplesTitle":"Listen and compare","practiceTitle":"Choose the article","trainerTitle":"Practise el / la / los / las","assessmentTitle":"Check yourself","resultTitle":"Result","reviewTitle":"What to review","nextTitle":"Next lesson: Indefinite articles"
       },
       "es": {
         "title":"Artículos determinados: el, la, los, las",
         "goal":"Objetivo: elegir correctamente el, la, los o las delante de un sustantivo conocido o concreto.",
-        "intro":"En español, el artículo determinado concuerda con el sustantivo en género y número. Por eso hay que observar dos características a la vez: masculino o femenino, singular o plural.",
+        "intro":"El artículo concuerda con el sustantivo en género y número: masculino o femenino, singular o plural.",
         "rules":[
           ["Género: el / la","En singular, normalmente usamos el con un sustantivo masculino (el libro) y la con uno femenino (la casa). Conviene aprender el género junto con el sustantivo."],
           ["Número: los / las","En plural usamos los para el masculino (los libros) y las para el femenino (las casas). El artículo y el sustantivo concuerdan en número."],
           ["Cuándo se usan","El artículo determinado se usa cuando hablamos de algo concreto o ya identificable por la situación: Cierra la puerta. El profesor está aquí."],
-          ["Importante: no solo -o / -a","La terminación suele ayudar: libro suele ser masculino y casa, femenino, pero no es una regla absoluta: el día, el problema, la mano. Conviene aprender estas palabras junto con su artículo."]
+          ["Importante: no solo -o / -a","Muchos sustantivos en -ma de origen griego son masculinos: el problema, el sistema, el clima, el idioma. Otros ejemplos: el mapa, el día, la mano. La terminación -ta por sí sola no determina el género: el planeta, la lista. Aprende cada palabra con su artículo."]
         ],
         "examplesTitle":"Escucha y compara","practiceTitle":"Elige el artículo","trainerTitle":"Practica el / la / los / las","assessmentTitle":"Compruébalo","resultTitle":"Resultado","reviewTitle":"Qué repasar","nextTitle":"Siguiente lección: Artículos indeterminados"
       }
