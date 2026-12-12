@@ -1194,6 +1194,118 @@
           "setecientas"
         ],
         "answer": "setecientos"
+      },
+      {
+        "id": "numbers-extra-20261212-01",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "5 + 2 = ___.",
+          "uk": "5 + 2 = ___.",
+          "en": "5 + 2 = ___.",
+          "es": "5 + 2 = ___."
+        },
+        "answer": "siete",
+        "options": [
+          "siete",
+          "seis",
+          "ocho"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-02",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "¿Qué número viene después del diecinueve?",
+          "uk": "¿Qué número viene después del diecinueve?",
+          "en": "¿Qué número viene después del diecinueve?",
+          "es": "¿Qué número viene después del diecinueve?"
+        },
+        "answer": "veinte",
+        "options": [
+          "veinte",
+          "dieciocho",
+          "diez"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-03",
+        "tag": "tens",
+        "prompt": {
+          "ru": "¿Cómo se escribe 42?",
+          "uk": "¿Cómo se escribe 42?",
+          "en": "¿Cómo se escribe 42?",
+          "es": "¿Cómo se escribe 42?"
+        },
+        "answer": "cuarenta y dos",
+        "options": [
+          "cuarenta y dos",
+          "cuatro y dos",
+          "cuarenta dos"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-04",
+        "tag": "tens",
+        "prompt": {
+          "ru": "¿Qué número es sesenta y tres?",
+          "uk": "¿Qué número es sesenta y tres?",
+          "en": "¿Qué número es sesenta y tres?",
+          "es": "¿Qué número es sesenta y tres?"
+        },
+        "answer": "63",
+        "options": [
+          "63",
+          "36",
+          "73"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-05",
+        "tag": "hundreds",
+        "prompt": {
+          "ru": "Hay 100 libros: hay ___ libros.",
+          "uk": "Hay 100 libros: hay ___ libros.",
+          "en": "Hay 100 libros: hay ___ libros.",
+          "es": "Hay 100 libros: hay ___ libros."
+        },
+        "answer": "cien",
+        "options": [
+          "cien",
+          "ciento",
+          "cientos"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-06",
+        "tag": "hundreds",
+        "prompt": {
+          "ru": "¿Cómo se escribe el número 101?",
+          "uk": "¿Cómo se escribe el número 101?",
+          "en": "¿Cómo se escribe el número 101?",
+          "es": "¿Cómo se escribe el número 101?"
+        },
+        "answer": "ciento uno",
+        "options": [
+          "ciento uno",
+          "cien uno",
+          "ciento diez"
+        ]
+      },
+      {
+        "id": "numbers-extra-20261212-07",
+        "tag": "hundreds",
+        "prompt": {
+          "ru": "Hay 200 páginas: hay ___ páginas.",
+          "uk": "Hay 200 páginas: hay ___ páginas.",
+          "en": "Hay 200 páginas: hay ___ páginas.",
+          "es": "Hay 200 páginas: hay ___ páginas."
+        },
+        "answer": "doscientas",
+        "options": [
+          "doscientas",
+          "doscientos",
+          "dos cientos"
+        ]
       }
     ]
   }

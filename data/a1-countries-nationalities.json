@@ -460,6 +460,150 @@
           "Estoy español"
         ],
         "answer": "Hablo español"
+      },
+      {
+        "id": "cn-extra-20261212-01",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Marta es de Ucrania. Ella es ___.",
+          "uk": "Marta es de Ucrania. Ella es ___.",
+          "en": "Marta es de Ucrania. Ella es ___.",
+          "es": "Marta es de Ucrania. Ella es ___."
+        },
+        "answer": "ucraniana",
+        "options": [
+          "ucraniana",
+          "ucraniano",
+          "ucranianos"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-02",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Pedro es de Italia. Él es ___.",
+          "uk": "Pedro es de Italia. Él es ___.",
+          "en": "Pedro es de Italia. Él es ___.",
+          "es": "Pedro es de Italia. Él es ___."
+        },
+        "answer": "italiano",
+        "options": [
+          "italiana",
+          "italiano",
+          "italianas"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-03",
+        "tag": "nationality",
+        "prompt": {
+          "ru": "Laura es de Francia. Ella es ___.",
+          "uk": "Laura es de Francia. Ella es ___.",
+          "en": "Laura es de Francia. Ella es ___.",
+          "es": "Laura es de Francia. Ella es ___."
+        },
+        "answer": "francesa",
+        "options": [
+          "francés",
+          "francesa",
+          "franceses"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-04",
+        "tag": "nationality",
+        "prompt": {
+          "ru": "Luis y Marta son de España. Son ___.",
+          "uk": "Luis y Marta son de España. Son ___.",
+          "en": "Luis y Marta son de España. Son ___.",
+          "es": "Luis y Marta son de España. Son ___."
+        },
+        "answer": "españoles",
+        "options": [
+          "español",
+          "española",
+          "españoles"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-05",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Ana y Rosa son de Italia. Son ___.",
+          "uk": "Ana y Rosa son de Italia. Son ___.",
+          "en": "Ana y Rosa son de Italia. Son ___.",
+          "es": "Ana y Rosa son de Italia. Son ___."
+        },
+        "answer": "italianas",
+        "options": [
+          "italiano",
+          "italianas",
+          "italianos"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-06",
+        "tag": "origin",
+        "prompt": {
+          "ru": "Lucía es de Alemania. Su país es ___.",
+          "uk": "Lucía es de Alemania. Su país es ___.",
+          "en": "Lucía es de Alemania. Su país es ___.",
+          "es": "Lucía es de Alemania. Su país es ___."
+        },
+        "answer": "Alemania",
+        "options": [
+          "Alemania",
+          "Italia",
+          "Francia"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-07",
+        "tag": "origin",
+        "prompt": {
+          "ru": "Andrés es de Francia. Él dice: «Soy ___ Francia».",
+          "uk": "Andrés es de Francia. Él dice: «Soy ___ Francia».",
+          "en": "Andrés es de Francia. Él dice: «Soy ___ Francia».",
+          "es": "Andrés es de Francia. Él dice: «Soy ___ Francia»."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "en",
+          "a"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-08",
+        "tag": "language",
+        "prompt": {
+          "ru": "María habla el idioma de España: habla ___.",
+          "uk": "María habla el idioma de España: habla ___.",
+          "en": "María habla el idioma de España: habla ___.",
+          "es": "María habla el idioma de España: habla ___."
+        },
+        "answer": "español",
+        "options": [
+          "España",
+          "español",
+          "española"
+        ]
+      },
+      {
+        "id": "cn-extra-20261212-09",
+        "tag": "country",
+        "prompt": {
+          "ru": "Roma está en ___.",
+          "uk": "Roma está en ___.",
+          "en": "Roma está en ___.",
+          "es": "Roma está en ___."
+        },
+        "answer": "Italia",
+        "options": [
+          "Francia",
+          "Italia",
+          "Alemania"
+        ]
       }
     ],
     "reference": {
