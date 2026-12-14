@@ -1287,8 +1287,8 @@
       weakTags = Object.entries(weak).sort((a, b) => b[1] - a[1]),
       passed = percent >= PASS(),
       msg = passed ? (weakTags.length ? U().almost : U().mastered) : U().again;
-    if (save && currentLevel() === "B1" && document.documentElement.dataset.learningMode === "free" && passed && weakTags.length === 0) {
-      window.EsProfeSessionProgress?.markB1Cleared?.(lesson.id);
+    if (save && document.documentElement.dataset.learningMode === "free" && passed && weakTags.length === 0) {
+      window.EsProfeSessionProgress?.markLessonCleared?.(currentLevel(), lesson.id);
     }
     if (save) window.EsProfeLearningProgress?.recordLessonResult?.(currentLevel(), lesson.id, {
       percent,

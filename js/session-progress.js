@@ -20,14 +20,19 @@ function render(){const el=ensure();if(!el)return;el.hidden=!enabled;if(!enabled
 function setEnabled(value){enabled=!!value;render()}
 function record(isCorrect){if(!enabled)return;state.answers++;if(isCorrect){state.correct++;state.streak++;state.bestStreak=Math.max(state.bestStreak,state.streak)}else state.streak=0;persist();render();document.dispatchEvent(new CustomEvent("esprofe:sessionProgressChanged",{detail:{...state}}))}
 function reset(){state=blank();try{sessionStorage.removeItem(SESSION_KEY)}catch(_){}render()}
-// Store only B1 map markers on this browser; the rest of free-mode progress stays session-only.
-const B1_MAP_KEY="esprofe_b1_free_cities_v1";
-function readB1(storage){try{const ids=JSON.parse(storage.getItem(B1_MAP_KEY)||"[]");return Array.isArray(ids)?ids.filter(id=>typeof id==="string"&&/^b1-\d+$/.test(id)):[]}catch(_){return []}}
-function completedB1(){let local=[],session=[];try{local=readB1(localStorage)}catch(_){}try{session=readB1(sessionStorage)}catch(_){}return [...new Set([...local,...session])]}
-function markB1Cleared(id){if(!/^b1-\d+$/.test(id))return;const ids=new Set(completedB1());ids.add(id);const value=JSON.stringify([...ids]);try{localStorage.setItem(B1_MAP_KEY,value)}catch(_){}try{sessionStorage.setItem(B1_MAP_KEY,value)}catch(_){}}
-// Preserve markers from an existing tab even before the next lesson is completed.
-try{const ids=completedB1();if(ids.length)localStorage.setItem(B1_MAP_KEY,JSON.stringify(ids))}catch(_){}
-window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedB1().includes(id)};
+// Free-study city markers belong to this browser tab's session only.
+const mapKey = level => `esprofe_${String(level).toLowerCase()}_free_cities_v1`;
+function completedLevel(level) {
+  if (!['A1','A2','B1','B2'].includes(level)) return [];
+  try { const ids = JSON.parse(sessionStorage.getItem(mapKey(level)) || "[]"); return Array.isArray(ids) ? ids.filter(id => typeof id === "string" && /^[a-z0-9][a-z0-9-]*$/.test(id)) : []; } catch (_) { return []; }
+}
+function markLessonCleared(level, id) {
+  if (!['A1','A2','B1','B2'].includes(level) || typeof id !== "string" || !/^[a-z0-9][a-z0-9-]*$/.test(id)) return;
+  const ids = new Set(completedLevel(level)); ids.add(id);
+  try { sessionStorage.setItem(mapKey(level), JSON.stringify([...ids])); } catch (_) {}
+}
+function markB1Cleared(id) { markLessonCleared('B1', id); }
+window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedLevel('B1').includes(id),markLessonCleared,hasLessonCleared:(level,id)=>completedLevel(level).includes(id)};
 document.addEventListener("esprofe:languageChanged",render);
 document.addEventListener("DOMContentLoaded",render);
 })();
