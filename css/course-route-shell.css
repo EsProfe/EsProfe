@@ -554,3 +554,6 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .session-streak-placeholder { visibility:hidden; }
 .a1-lesson .a1-question-card #a1Feedback { min-height:2.8em; margin:6px 0 0; }
 .a1-lesson .a1-question-card { overflow-anchor:none; }
+
+/* Keep exercise cards steady when questions or feedback change. */
+@media (min-width: 641px) { .a1-lesson .a1-question-card { min-height: 320px; box-sizing: border-box; } }
