@@ -1081,7 +1081,7 @@
     const seenAttempts = new Set(), pendingRetries = new Set();
     if (kind === "practice") practiceTotal = firstAttemptTotal;
     if (kind === "trainer") trainerTotal = firstAttemptTotal;
-    let i = 0, score = 0, answered = null, ordered = null;
+    let i = 0, score = 0, answered = null, ordered = null, cachedOptions = null, optionsAt = -1, optionsLanguage = "";
     function show() {
       currentView = show;
       const t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
@@ -1100,8 +1100,9 @@
         if (currentLevel() === "B1" && finalReviewItems.size) return runFinalReview(firstAttemptTotal);
         return renderResult(firstAttemptTotal);
       }
-      const q = items[i],
-        opts = shuffle(localizedOptions(q));
+      const q = items[i];
+      if (optionsAt !== i || optionsLanguage !== lang()) { cachedOptions = shuffle(localizedOptions(q)); optionsAt = i; optionsLanguage = lang(); }
+      const opts = cachedOptions;
       const audio = q.audio
         ? `<button type="button" class="a1-audio" id="a1Listen">🔊 ${esc(U().listen)}</button>`
         : "";
@@ -1173,7 +1174,7 @@
   function runFinalReview(assessmentTotal, optional = false) {
     remember("review");
     const r = root(), questions = [...(optional ? lessonMistakes : finalReviewItems).values()], total = questions.length;
-    let index = 0, answered = null, ordered = null;
+    let index = 0, answered = null, ordered = null, cachedOptions = null, optionsAt = -1, optionsLanguage = "";
     function next() {
       index++; answered = null; ordered = null;
       if (index >= total) return renderResult(assessmentTotal, !optional);
@@ -1197,7 +1198,9 @@
     }
     function show() {
       currentView = show;
-      const entry = questions[index], q = entry.question, opts = shuffle(localizedOptions(q));
+      const entry = questions[index], q = entry.question;
+      if (optionsAt !== index || optionsLanguage !== lang()) { cachedOptions = shuffle(localizedOptions(q)); optionsAt = index; optionsLanguage = lang(); }
+      const opts = cachedOptions;
       const labels = ({ru:['Повторение ошибок','Пройдите ошибочные задания ещё раз.','Ваш прежний ответ'],uk:['Повторення помилок','Пройдіть помилкові завдання ще раз.','Ваша попередня відповідь'],en:['Review mistakes','Try each missed task once more.','Your previous answer'],es:['Repaso de errores','Resuelve de nuevo las actividades con errores.','Tu respuesta anterior']})[lang()] || ['Review mistakes','Try each missed task once more.','Your previous answer'];
       const audio = q.audio ? `<button type="button" class="a1-audio" id="a1Listen">🔊 ${esc(U().listen)}</button>` : "";
       if (q.type === "ordering" && !ordered) ordered = orderingState(q);

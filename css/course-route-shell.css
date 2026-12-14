@@ -549,3 +549,8 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
  .a1-lesson.a1-articles-fit .a1-lesson-illustration img { max-height:105px; object-fit:cover; }
  .a1-lesson.a1-articles-fit .a1-main { margin-top:5px; }
 }
+
+/* Keep the progress bar and exercise feedback from shifting the lesson on answer. */
+.session-streak-placeholder { visibility:hidden; }
+.a1-lesson .a1-question-card #a1Feedback { min-height:2.8em; margin:6px 0 0; }
+.a1-lesson .a1-question-card { overflow-anchor:none; }
