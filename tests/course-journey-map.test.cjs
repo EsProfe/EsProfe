@@ -6,5 +6,5 @@ const entries=[['a',{city:'Valencia',latitude:39.47,longitude:-0.38}],['b',{city
 let html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'course',lang:'ru',progress:{}});
 assert.match(html,/Следующий город: <strong>Valencia/);assert.match(html,/Valencia: 1\/2/);assert.match(html,/is-current/);assert.doesNotMatch(html,/1\/2 пройдено/);
 passed.add('b');html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'course',lang:'ru',progress:{}});assert.match(html,/1\/2 пройдено/);assert.match(html,/Следующий город: <strong>Madrid/);assert.match(html,/is-done/);
-html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'free',lang:'en'});assert.match(html,/Course city map/);assert.doesNotMatch(html,/Next city:/);
+html=window.EsProfeJourneyMap.render(entries,{level:'A2',mode:'free',lang:'en'});assert.match(html,/Completed cities are saved until this tab closes/);assert.doesNotMatch(html,/Next city:/);
 console.log('Map uses saved progress and groups lessons sharing a city');
