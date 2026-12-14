@@ -1,6 +1,7 @@
 {
   "subject-pronouns": {
     "level": "A1",
+    "examplesLayout": "vocabulary",
     "moduleId": "a1-grammar-02",
     "nextLessonId": "basic-word-order",
     "ruleTags": {
