@@ -557,3 +557,8 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 
 /* Keep exercise cards steady when questions or feedback change. */
 @media (min-width: 641px) { .a1-lesson .a1-question-card { min-height: 320px; box-sizing: border-box; } }
+
+/* Reserve the city photo's final dimensions before asynchronous loading. */
+.course-current-city:has(.course-city-photo-fallback) { display:inline-flex; align-items:center; gap:7px; padding:3px 8px 3px 3px; }
+.course-city-photo-fallback[data-city-photo-header] { display:inline-flex; align-items:center; justify-content:center; width:50px; height:40px; flex:0 0 50px; }
+@media (max-width:640px) { .course-city-photo-fallback[data-city-photo-header] { width:40px; height:34px; flex-basis:40px; } }
