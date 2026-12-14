@@ -3,7 +3,7 @@
 (() => {
   let ready = false, applying = false, timer = 0, status = "local";
   const account = () => window.EsProfeStudentAccount;
-  const meaningful = state => !!(state && (Object.keys(state.lessons?.A1 || {}).length || Object.keys(state.reviewQueue || {}).length || state.name || state.completedLessons?.length));
+  const meaningful = state => !!(state && (Object.values(state.lessons || {}).some(lessons => Object.keys(lessons || {}).length) || Object.keys(state.reviewQueue || {}).length || state.name || state.completedLessons?.length));
   const stamp = state => Date.parse(state?.updatedAt || "") || 0;
   const emit = next => { status = next; document.dispatchEvent(new CustomEvent("esprofe:cloudSync", {detail:{status}})); };
   const snapshot = () => ({ progress:window.getProgressData?.() || {}, profile:window.getStudentProfile?.() || {} });

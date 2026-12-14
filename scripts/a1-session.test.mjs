@@ -270,3 +270,15 @@ test('alphabet explanation preserves all seven pages and reaches examples', asyn
 test('B1 header gets its city from the catalog without lesson illustration', async () => {
  const e=await environment(false,'B1');assert.match(e.root.html,/Vigo/);
 });
+
+
+test('passed free lessons record the city for the matching level', async () => {
+  for (const level of ['A1', 'A2', 'B1']) {
+    const e = await environment(false, level), marks = [];
+    e.c.document.documentElement.dataset.learningMode = 'free';
+    e.c.EsProfeSessionProgress = {markLessonCleared: (l, id) => marks.push([l, id])};
+    e.clickId('a1Examples'); e.clickId('a1Start');
+    for (let i=0; i<24; i++) { e.answer(); e.advance(); }
+    assert.deepEqual(marks, [[level, 'session-test']]);
+  }
+});
