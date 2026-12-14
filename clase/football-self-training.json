@@ -1,0 +1,912 @@
+{
+  "lessonId": "football-self-training-a1",
+  "version": 1,
+  "D": {
+    "ru": {
+      "lang": "Язык",
+      "preview": "Уроки с преподавателем",
+      "names": [
+        "Начало",
+        "Слова с картинками",
+        "Вспоминаем модель",
+        "Разминка",
+        "Первый тайм",
+        "Второй тайм",
+        "Разбор ошибок",
+        "Ты — тренер!",
+        "Итоги матча"
+      ],
+      "title": "Футбол 11. Я тренируюсь",
+      "intro": "Я тренируюсь, он тренируется, она бегает. Новые слова о тренировке и 12 голов за два тайма!",
+      "goal": "Короткий урок · 15–20 минут практики",
+      "start": "Начать урок",
+      "next": "Далее",
+      "back": "Назад",
+      "check": "Проверить",
+      "continue": "Следующее задание",
+      "ready": "Готово — дальше",
+      "task": "Задание",
+      "of": "из",
+      "goals": "Голы",
+      "pick": "Выбери ответ.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Пока неверно. Правильный ответ:",
+      "why": "Проверь, о ком говорим: yo — я, él — он, ella — она. Выбери форму для этого человека.",
+      "read": "Прочитай предложение вслух.",
+      "words": "Сначала новые слова с переводом. Каждая форма — отдельная карточка. Затем карточки или все девять пар вместе.",
+      "rule": "Yo — я: говорю о себе. Él — он, ella — она: говорю об одном другом человеке. Entrenar — тренироваться: yo entreno; él entrena; ella entrena. Correr — бегать: yo corro; él corre; ella corre. Каждую форму пока учим как отдельное слово.",
+      "one": "Один",
+      "many": "Несколько",
+      "masc": "Мужской род",
+      "fem": "Женский род",
+      "unchanged": "В ответе по картинке достаточно слова, короткой фразы или полного предложения. В сборке используй все слова.",
+      "warm": "Посмотри на рисунок и выбери ответ.",
+      "match": "Выбери форму или окончание.",
+      "newintro": "Говорим о себе и об одном игроке: ответь, собери фразу и переведи.",
+      "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
+      "note": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего.",
+      "selectType": "Выбери форму",
+      "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
+      "write": "Ответь коротко или полным предложением.",
+      "fix": "Исправь фразу по картинке. Можно написать исправленное слово, номер или предложение.",
+      "answer": "Твой ответ",
+      "own": "Напиши три фразы: о себе с entreno, о себе с corro и об одном игроке с entrena или corre.",
+      "ownnote": "Эти ответы проверяет преподаватель: автоматическая проверка свободных примеров не выполняется.",
+      "finish": "Завершить урок",
+      "result": "Матч завершён!",
+      "first": "Верно с первой попытки",
+      "attempts": "Проверено заданий",
+      "review": "Повторить ошибки",
+      "allright": "Все проверенные задания выполнены правильно!",
+      "pending": "Не все задания пройдены. Можно вернуться к любому этапу.",
+      "home": "Домашнее задание",
+      "hw": "Назови тренера и тренировку. Скажи две фразы о себе и одну о другом игроке.",
+      "saved": "Прогресс и ошибки сохраняются в этом браузере на этом устройстве.",
+      "repeat": "Повторение ошибок",
+      "reviewdone": "Ошибки разобраны!",
+      "empty": "Сначала введи ответ.",
+      "ownempty": "Напиши три предложения перед завершением.",
+      "viewown": "Твои предложения",
+      "reset": "Пройти заново",
+      "resetask": "Начать заново и очистить ответы?",
+      "reveal": "Перевод",
+      "scorehint": "Голы считаются за первый правильный ответ в блоке «Матч».",
+      "speech": "Скажи вслух",
+      "practice": "Практика",
+      "modelstart": "Перейти к упражнениям",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo entreno en el campo.",
+        "Él entrena en el campo.",
+        "Yo corro en el campo."
+      ],
+      "ownRule": "Три короткие фразы. Можно повторять знакомые слова."
+    },
+    "uk": {
+      "lang": "Мова",
+      "preview": "Уроки з викладачем",
+      "names": [
+        "Початок",
+        "Слова з малюнками",
+        "Згадуємо модель",
+        "Розминка",
+        "Перший тайм",
+        "Другий тайм",
+        "Розбір помилок",
+        "Ти — тренер!",
+        "Підсумки матчу"
+      ],
+      "title": "Футбол 11. Я тренуюся",
+      "intro": "Я тренуюся, він тренується, вона бігає. Нові слова про тренування та 12 голів за два тайми!",
+      "goal": "Короткий урок · 15–20 хвилин практики",
+      "start": "Почати урок",
+      "next": "Далі",
+      "back": "Назад",
+      "check": "Перевірити",
+      "continue": "Наступне завдання",
+      "ready": "Готово — далі",
+      "task": "Завдання",
+      "of": "із",
+      "goals": "Голи",
+      "pick": "Обери відповідь.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Поки неправильно. Правильна відповідь:",
+      "why": "Перевір, про кого говоримо: yo — я, él — він, ella — вона. Обери форму для цієї людини.",
+      "read": "Прочитай речення вголос.",
+      "words": "Спочатку нові слова з перекладом. Кожна форма — окрема картка. Потім картки або всі дев’ять пар разом.",
+      "rule": "Yo — я: говорю про себе. Él — він, ella — вона: говорю про одну іншу людину. Entrenar — тренуватися: yo entreno; él entrena; ella entrena. Correr — бігати: yo corro; él corre; ella corre. Кожну форму поки вчимо як окреме слово.",
+      "one": "Один",
+      "many": "Кілька",
+      "masc": "Чоловічий рід",
+      "fem": "Жіночий рід",
+      "unchanged": "У відповіді за малюнком достатньо слова, короткої фрази або повного речення. У складанні використовуй усі слова.",
+      "warm": "Подивись на малюнок і обери відповідь.",
+      "match": "Обери форму або закінчення.",
+      "newintro": "Говоримо про себе й одного гравця: дай відповідь, склади фразу та переклади.",
+      "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
+      "note": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця.",
+      "selectType": "Обери форму",
+      "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
+      "write": "Дай коротку відповідь або повне речення.",
+      "fix": "Виправ фразу за малюнком. Можна написати виправлене слово, номер або речення.",
+      "answer": "Твоя відповідь",
+      "own": "Напиши три фрази: про себе з entreno, про себе з corro та про одного гравця з entrena або corre.",
+      "ownnote": "Ці відповіді перевіряє викладач: автоматичної перевірки власних прикладів немає.",
+      "finish": "Завершити урок",
+      "result": "Матч завершено!",
+      "first": "Правильно з першої спроби",
+      "attempts": "Перевірено завдань",
+      "review": "Повторити помилки",
+      "allright": "Усі перевірені завдання виконано правильно!",
+      "pending": "Пройдено не всі завдання. Можна повернутися до будь-якого етапу.",
+      "home": "Домашнє завдання",
+      "hw": "Назви тренера й тренування. Скажи дві фрази про себе та одну про іншого гравця.",
+      "saved": "Прогрес і помилки зберігаються в цьому браузері на цьому пристрої.",
+      "repeat": "Повторення помилок",
+      "reviewdone": "Помилки опрацьовано!",
+      "empty": "Спочатку введи відповідь.",
+      "ownempty": "Напиши три речення перед завершенням.",
+      "viewown": "Твої речення",
+      "reset": "Пройти ще раз",
+      "resetask": "Почати знову та очистити відповіді?",
+      "reveal": "Переклад",
+      "scorehint": "Голи нараховуються за першу правильну відповідь у блоці «Матч».",
+      "speech": "Скажи вголос",
+      "practice": "Практика",
+      "modelstart": "Перейти до вправ",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo entreno en el campo.",
+        "Él entrena en el campo.",
+        "Yo corro en el campo."
+      ],
+      "ownRule": "Три короткі фрази. Знайомі слова можна повторювати."
+    },
+    "en": {
+      "lang": "Language",
+      "preview": "Teacher-led lessons",
+      "names": [
+        "Kick-off",
+        "Picture vocabulary",
+        "Review the pattern",
+        "Warm-up",
+        "First half",
+        "Second half",
+        "Review mistakes",
+        "You are the coach!",
+        "Match results"
+      ],
+      "title": "Football 11. I train",
+      "intro": "I train, he trains, she runs. Learn training vocabulary and score up to 12 goals over two halves!",
+      "goal": "Short lesson · 15–20 minutes of practice",
+      "start": "Start lesson",
+      "next": "Next",
+      "back": "Back",
+      "check": "Check answer",
+      "continue": "Next question",
+      "ready": "Ready — continue",
+      "task": "Question",
+      "of": "of",
+      "goals": "Goals",
+      "pick": "Choose an answer.",
+      "correct": "Goal! Correct.",
+      "wrong": "Not quite. The correct answer is:",
+      "why": "Check who is speaking: yo means I, él means he and ella means she. Choose the form for that person.",
+      "read": "Read the sentence aloud.",
+      "words": "Learn the new words first. Each form has its own card. Then try flashcards or all nine pairs together.",
+      "rule": "Yo means I: talk about yourself. Él means he and ella means she: talk about one other person. Entrenar means to train: yo entreno; él entrena; ella entrena. Correr means to run: yo corro; él corre; ella corre. Learn each form as a separate word for now.",
+      "one": "One",
+      "many": "More than one",
+      "masc": "Masculine",
+      "fem": "Feminine",
+      "unchanged": "A word, a short phrase or a full sentence is fine for picture answers. Use every token in sentence building.",
+      "warm": "Look at the picture and choose the answer.",
+      "match": "Choose the correct form or ending.",
+      "newintro": "Talk about yourself and one player: answer, build a sentence and translate.",
+      "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
+      "note": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers.",
+      "selectType": "Choose the form",
+      "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
+      "write": "Use a short answer or a full sentence.",
+      "fix": "Correct the sentence using the picture. You may write the corrected word, number or sentence.",
+      "answer": "Your answer",
+      "own": "Write three sentences: about yourself with entreno, about yourself with corro, and about one player with entrena or corre.",
+      "ownnote": "Your teacher checks these answers. Original sentences are not graded automatically.",
+      "finish": "Finish lesson",
+      "result": "Full time!",
+      "first": "Correct on the first try",
+      "attempts": "Questions checked",
+      "review": "Practise mistakes",
+      "allright": "All checked questions were answered correctly!",
+      "pending": "Some questions are still unfinished. You can return to any stage.",
+      "home": "Homework",
+      "hw": "Name the coach and the training session. Say two sentences about yourself and one about another player.",
+      "saved": "Progress and mistakes are saved in this browser on this device.",
+      "repeat": "Mistake practice",
+      "reviewdone": "Mistake practice complete!",
+      "empty": "Enter an answer first.",
+      "ownempty": "Write three sentences before finishing.",
+      "viewown": "Your sentences",
+      "reset": "Start again",
+      "resetask": "Restart and clear all answers?",
+      "reveal": "Translation",
+      "scorehint": "Goals count first-attempt correct answers in the Match section.",
+      "speech": "Say it aloud",
+      "practice": "Practice",
+      "modelstart": "Start the exercises",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo entreno en el campo.",
+        "Él entrena en el campo.",
+        "Yo corro en el campo."
+      ],
+      "ownRule": "Three short sentences. You may reuse familiar words."
+    }
+  },
+  "vocab": [
+    [
+      "entrenar",
+      "тренуватися",
+      "to train",
+      "тренироваться"
+    ],
+    [
+      "entreno",
+      "я тренуюся",
+      "I train",
+      "я тренируюсь"
+    ],
+    [
+      "entrena",
+      "він/вона тренується",
+      "he/she trains",
+      "он/она тренируется"
+    ],
+    [
+      "correr",
+      "бігати",
+      "to run",
+      "бегать"
+    ],
+    [
+      "corro",
+      "я бігаю",
+      "I run",
+      "я бегаю"
+    ],
+    [
+      "corre",
+      "він/вона бігає",
+      "he/she runs",
+      "он/она бегает"
+    ],
+    [
+      "el entrenamiento",
+      "тренування",
+      "training session",
+      "тренировка"
+    ],
+    [
+      "el entrenador",
+      "тренер",
+      "coach",
+      "тренер"
+    ],
+    [
+      "¿Qué hago?",
+      "Що я роблю?",
+      "What do I do?",
+      "Что я делаю?"
+    ]
+  ],
+  "football": [
+    [
+      "entrenar",
+      "тренуватися",
+      "to train",
+      "тренироваться"
+    ],
+    [
+      "entreno",
+      "я тренуюся",
+      "I train",
+      "я тренируюсь"
+    ],
+    [
+      "entrena",
+      "він/вона тренується",
+      "he/she trains",
+      "он/она тренируется"
+    ],
+    [
+      "correr",
+      "бігати",
+      "to run",
+      "бегать"
+    ],
+    [
+      "corro",
+      "я бігаю",
+      "I run",
+      "я бегаю"
+    ],
+    [
+      "corre",
+      "він/вона бігає",
+      "he/she runs",
+      "он/она бегает"
+    ],
+    [
+      "el entrenamiento",
+      "тренування",
+      "training session",
+      "тренировка"
+    ],
+    [
+      "el entrenador",
+      "тренер",
+      "coach",
+      "тренер"
+    ],
+    [
+      "¿Qué hago?",
+      "Що я роблю?",
+      "What do I do?",
+      "Что я делаю?"
+    ]
+  ],
+  "groups": {
+    "3": [
+      {
+        "id": "fst-w0",
+        "p": "¿Quién es?",
+        "a": "Es el entrenador.",
+        "type": "choice",
+        "o": [
+          "Es el entrenador.",
+          "Es el árbitro."
+        ],
+        "meaning": {
+          "ru": "Это тренер.",
+          "uk": "Це тренер.",
+          "en": "He is the coach."
+        },
+        "visual": {
+          "illustration": "practice-coach"
+        }
+      },
+      {
+        "id": "fst-w1",
+        "p": "¿Qué es?",
+        "a": "Es un entrenamiento.",
+        "type": "choice",
+        "o": [
+          "Es un entrenamiento.",
+          "Es un partido."
+        ],
+        "meaning": {
+          "ru": "Это тренировка.",
+          "uk": "Це тренування.",
+          "en": "It is a training session."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        }
+      },
+      {
+        "id": "fst-w2",
+        "p": "¿Qué hace ella?",
+        "a": "Corre.",
+        "type": "choice",
+        "o": [
+          "Corre.",
+          "Marca un gol."
+        ],
+        "meaning": {
+          "ru": "Она бегает на поле.",
+          "uk": "Вона бігає на полі.",
+          "en": "She runs on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-run"
+        }
+      },
+      {
+        "id": "fst-w3",
+        "p": "¿Qué hace él?",
+        "a": "Entrena.",
+        "type": "choice",
+        "o": [
+          "Entrena.",
+          "Recibe una tarjeta roja."
+        ],
+        "meaning": {
+          "ru": "Он тренируется на поле.",
+          "uk": "Він тренується на полі.",
+          "en": "He trains on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        }
+      }
+    ],
+    "4": [
+      {
+        "id": "fst-m0",
+        "p": "Yo ___ en el campo. (entrenar)",
+        "a": "entreno",
+        "type": "choice",
+        "o": [
+          "entreno",
+          "entrena"
+        ],
+        "meaning": {
+          "ru": "Я тренируюсь на поле.",
+          "uk": "Я тренуюся на полі.",
+          "en": "I train on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        },
+        "sentence": "Yo entreno en el campo."
+      },
+      {
+        "id": "fst-m1",
+        "p": "Él ___ en el campo. (entrenar)",
+        "a": "entrena",
+        "type": "choice",
+        "o": [
+          "entrena",
+          "entreno"
+        ],
+        "meaning": {
+          "ru": "Он тренируется на поле.",
+          "uk": "Він тренується на полі.",
+          "en": "He trains on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        },
+        "sentence": "Él entrena en el campo."
+      },
+      {
+        "id": "fst-m2",
+        "p": "Yo ___ en el campo. (correr)",
+        "a": "corro",
+        "type": "choice",
+        "o": [
+          "corro",
+          "corre"
+        ],
+        "meaning": {
+          "ru": "Я бегаю на поле.",
+          "uk": "Я бігаю на полі.",
+          "en": "I run on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-run"
+        },
+        "sentence": "Yo corro en el campo."
+      },
+      {
+        "id": "fst-m3",
+        "p": "Ella ___ en el campo. (correr)",
+        "a": "corre",
+        "type": "choice",
+        "o": [
+          "corre",
+          "corro"
+        ],
+        "meaning": {
+          "ru": "Она бегает на поле.",
+          "uk": "Вона бігає на полі.",
+          "en": "She runs on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-run"
+        },
+        "sentence": "Ella corre en el campo."
+      },
+      {
+        "id": "fst-m4",
+        "p": "El jugador ___ en el campo. (entrenar)",
+        "a": "entrena",
+        "type": "choice",
+        "o": [
+          "entrena",
+          "entreno"
+        ],
+        "meaning": {
+          "ru": "Игрок тренируется на поле.",
+          "uk": "Гравець тренується на полі.",
+          "en": "The player trains on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        },
+        "sentence": "El jugador entrena en el campo."
+      },
+      {
+        "id": "fst-m5",
+        "p": "La jugadora ___ en el campo. (correr)",
+        "a": "corre",
+        "type": "choice",
+        "o": [
+          "corre",
+          "corro"
+        ],
+        "meaning": {
+          "ru": "Футболистка бегает на поле.",
+          "uk": "Футболістка бігає на полі.",
+          "en": "The female player runs on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-run"
+        },
+        "sentence": "La jugadora corre en el campo."
+      }
+    ],
+    "5": [
+      {
+        "id": "fst-q0",
+        "p": "¿Quién es?",
+        "a": "Es el entrenador.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Это тренер.",
+          "uk": "Це тренер.",
+          "en": "He is the coach."
+        },
+        "accepted": [
+          "el entrenador",
+          "un entrenador",
+          "entrenador",
+          "Es un entrenador."
+        ],
+        "visual": {
+          "illustration": "practice-coach"
+        }
+      },
+      {
+        "id": "fst-q1",
+        "p": "¿Qué hago? (yo, correr)",
+        "a": "Corro.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я бегаю.",
+          "uk": "Я бігаю.",
+          "en": "I run."
+        },
+        "accepted": [
+          "Yo corro.",
+          "Corro en el campo.",
+          "Yo corro en el campo."
+        ],
+        "visual": {
+          "illustration": "practice-run"
+        }
+      },
+      {
+        "id": "fst-b0",
+        "p": "Yo · entrenar · en el campo",
+        "a": "Yo entreno en el campo.",
+        "type": "build",
+        "o": [
+          "Yo",
+          "entreno",
+          "en",
+          "el",
+          "campo."
+        ],
+        "meaning": {
+          "ru": "Я тренируюсь на поле.",
+          "uk": "Я тренуюся на полі.",
+          "en": "I train on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-train"
+        }
+      },
+      {
+        "id": "fst-b1",
+        "p": "Ella · correr · en el campo",
+        "a": "Ella corre en el campo.",
+        "type": "build",
+        "o": [
+          "Ella",
+          "corre",
+          "en",
+          "el",
+          "campo."
+        ],
+        "meaning": {
+          "ru": "Она бегает на поле.",
+          "uk": "Вона бігає на полі.",
+          "en": "She runs on the pitch."
+        },
+        "visual": {
+          "illustration": "practice-run"
+        }
+      },
+      {
+        "id": "fst-tr0",
+        "p": "Я бегаю на поле.",
+        "a": "Yo corro en el campo.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я бегаю на поле.",
+          "uk": "Я бігаю на полі.",
+          "en": "I run on the pitch."
+        },
+        "accepted": [
+          "Corro en el campo."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Я бегаю на поле.",
+          "uk": "Я бігаю на полі.",
+          "en": "I run on the pitch."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      },
+      {
+        "id": "fst-tr1",
+        "p": "Он тренируется на поле.",
+        "a": "Él entrena en el campo.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Он тренируется на поле.",
+          "uk": "Він тренується на полі.",
+          "en": "He trains on the pitch."
+        },
+        "accepted": [],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Он тренируется на поле.",
+          "uk": "Він тренується на полі.",
+          "en": "He trains on the pitch."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      }
+    ],
+    "6": [
+      {
+        "id": "fst-f0",
+        "p": "Yo entrena en el campo.",
+        "a": "Yo entreno en el campo.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я тренируюсь на поле.",
+          "uk": "Я тренуюся на полі.",
+          "en": "I train on the pitch."
+        },
+        "accepted": [
+          "entreno",
+          "Entreno en el campo."
+        ],
+        "visual": {
+          "illustration": "practice-train"
+        }
+      },
+      {
+        "id": "fst-f1",
+        "p": "Ella corro en el campo.",
+        "a": "Ella corre en el campo.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она бегает на поле.",
+          "uk": "Вона бігає на полі.",
+          "en": "She runs on the pitch."
+        },
+        "accepted": [
+          "corre"
+        ],
+        "visual": {
+          "illustration": "practice-run"
+        }
+      }
+    ]
+  },
+  "X": {
+    "ru": {
+      "goal": "Ворота",
+      "drag": "Перетащи слово в ворота. На телефоне: нажми слово, затем ворота.",
+      "dropdown": "Или выбери из списка",
+      "choose": "— выбери —",
+      "selected": "В воротах",
+      "your": "Твой вариант",
+      "literal": "Буквально, с сохранением ошибки",
+      "right": "Правильное предложение",
+      "meaning": "Перевод",
+      "contrast": "Yo — я: говорю о себе. Él — он, ella — она: говорю об одном другом человеке. Entrenar — тренироваться: yo entreno; él entrena; ella entrena. Correr — бегать: yo corro; él corre; ella corre. Каждую форму пока учим как отдельное слово.",
+      "explain": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего.",
+      "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
+    },
+    "uk": {
+      "goal": "Ворота",
+      "drag": "Перетягни слово у ворота. На телефоні: натисни слово, потім ворота.",
+      "dropdown": "Або обери зі списку",
+      "choose": "— обери —",
+      "selected": "У воротах",
+      "your": "Твій варіант",
+      "literal": "Буквально, зі збереженням помилки",
+      "right": "Правильне речення",
+      "meaning": "Переклад",
+      "contrast": "Yo — я: говорю про себе. Él — він, ella — вона: говорю про одну іншу людину. Entrenar — тренуватися: yo entreno; él entrena; ella entrena. Correr — бігати: yo corro; él corre; ella corre. Кожну форму поки вчимо як окреме слово.",
+      "explain": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця.",
+      "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
+    },
+    "en": {
+      "goal": "Goal",
+      "drag": "Drag a word into the goal. On a phone: tap a word, then the goal.",
+      "dropdown": "Or choose from the list",
+      "choose": "— choose —",
+      "selected": "In the goal",
+      "your": "Your answer",
+      "literal": "Literal meaning, retaining the error where possible",
+      "right": "Correct sentence",
+      "meaning": "Translation",
+      "contrast": "Yo means I: talk about yourself. Él means he and ella means she: talk about one other person. Entrenar means to train: yo entreno; él entrena; ella entrena. Correr means to run: yo corro; él corre; ella corre. Learn each form as a separate word for now.",
+      "explain": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers.",
+      "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
+    }
+  },
+  "A": {
+    "ru": {
+      "listen": "Прослушать ещё раз",
+      "missing": "Испанский голос недоступен в этом браузере.",
+      "failed": "Не удалось воспроизвести. Нажмите «Прослушать ещё раз»."
+    },
+    "uk": {
+      "listen": "Прослухати ще раз",
+      "missing": "Іспанський голос недоступний у цьому браузері.",
+      "failed": "Не вдалося відтворити. Натисніть «Прослухати ще раз»."
+    },
+    "en": {
+      "listen": "Listen again",
+      "missing": "A Spanish voice is unavailable in this browser.",
+      "failed": "Playback failed. Press “Listen again”."
+    }
+  },
+  "subjects": {},
+  "adjectiveData": {},
+  "colors": [],
+  "ownPrompts": [
+    "Yo entreno …",
+    "Yo corro …",
+    "Él / Ella …"
+  ],
+  "photos": {},
+  "vocabVisuals": [
+    {
+      "illustration": "practice-train"
+    },
+    {
+      "illustration": "practice-train"
+    },
+    {
+      "illustration": "practice-train"
+    },
+    {
+      "illustration": "practice-run"
+    },
+    {
+      "illustration": "practice-run"
+    },
+    {
+      "illustration": "practice-run"
+    },
+    {
+      "illustration": "practice-train"
+    },
+    {
+      "illustration": "practice-coach"
+    },
+    {
+      "illustration": "practice-train"
+    }
+  ],
+  "vocabIds": [
+    "self-training-v0",
+    "self-training-v1",
+    "self-training-v2",
+    "self-training-v3",
+    "self-training-v4",
+    "self-training-v5",
+    "self-training-v6",
+    "self-training-v7",
+    "self-training-v8"
+  ],
+  "completion": {
+    "ru": {
+      "title": "Урок завершён! Ты — чемпион!",
+      "text": "Ты выучил новые слова и использовал их в своих фразах. Отличная работа!"
+    },
+    "uk": {
+      "title": "Урок завершено! Ти — чемпіон!",
+      "text": "Ти вивчив нові слова й використав їх у власних фразах. Чудова робота!"
+    },
+    "en": {
+      "title": "Lesson complete! You are a champion!",
+      "text": "You practised new words and used them in your own sentences. Great work!"
+    }
+  },
+  "layout": "visual",
+  "startWords": [
+    "entrenar",
+    "entreno",
+    "entrena",
+    "correr",
+    "corro",
+    "corre",
+    "el entrenamiento",
+    "el entrenador",
+    "¿Qué hago?"
+  ],
+  "scenes": {},
+  "ruleExamples": [
+    "Yo entreno en el campo.",
+    "Él entrena en el campo.",
+    "Yo corro en el campo.",
+    "Ella corre en el campo."
+  ],
+  "illustrations": {
+    "practice-train": {
+      "file": "practice-train.webp",
+      "alt": {
+        "ru": "Футболист тренируется с мячом и конусами.",
+        "uk": "Футболіст тренується з м’ячем і конусами.",
+        "en": "A football player practises with a ball and cones."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    },
+    "practice-run": {
+      "file": "practice-run.webp",
+      "alt": {
+        "ru": "Футболистка бежит по полю без мяча.",
+        "uk": "Футболістка біжить полем без м’яча.",
+        "en": "A female football player runs across the pitch without a ball."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    },
+    "practice-coach": {
+      "file": "practice-coach.webp",
+      "alt": {
+        "ru": "Тренер со свистком и планшетом.",
+        "uk": "Тренер зі свистком і планшетом.",
+        "en": "A coach with a whistle and clipboard."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    }
+  },
+  "vocabularyOverview": {},
+  "vocabularyPractice": {
+    "pairsPerPage": 9
+  }
+}

@@ -297,7 +297,7 @@ test('goalkeeper identity accepts role, name and full sentences; hay stays in a 
 });
 
 test('current illustrated lessons grade every supported response and keep independent completion',async()=>{
- for(const lessonId of ['football-kit-a1','football-location-a1','football-training-a1','football-stadium-a1','football-actions-a1','football-feelings-a1','football-numbers-a1','football-results-a1','football-cards-a1']){
+ for(const lessonId of ['football-kit-a1','football-location-a1','football-training-a1','football-stadium-a1','football-actions-a1','football-feelings-a1','football-numbers-a1','football-results-a1','football-cards-a1','football-self-training-a1','football-play-score-a1']){
   const meta=require('../clase/lesson-catalog.js').get(lessonId),data=JSON.parse(fs.readFileSync(path.join(__dirname,'../clase',meta.file)));
   for(const [stage,items] of Object.entries(data.groups))for(const [index,item] of items.entries())for(const answer of [item.a,...(item.accepted||[])]){
    const state={...completedState(),stage:Number(stage),modelSeen:true,positions:{3:0,4:0,5:0,6:0,[stage]:index},records:{},drafts:item.type==='choice'?{[item.id]:answer}:{},tokens:item.type==='build'?{[item.id]:item.o.map((_,i)=>i)}:{}};
@@ -357,5 +357,25 @@ test('new results and card questions reject wrong outcomes, verbs, gender and se
  for(const lessonId of ['football-results-a1','football-cards-a1'])for(const lang of ['ru','uk','en']){
   const d=require('../clase/'+require('../clase/lesson-catalog.js').get(lessonId).file);
   const s=await lessonSetup({...completedState(),lang,stage:2,records:{}},lessonId);assert(s.root.innerHTML.includes(d.D[lang].rule));assert(s.root.innerHTML.includes(d.D[lang].note));
+ }
+});
+
+test('new first-person football lessons reject wrong persons, including irregular jugar, on each interface language',async()=>{
+ for(const lessonId of ['football-self-training-a1','football-play-score-a1']){
+  const d=require('../clase/'+require('../clase/lesson-catalog.js').get(lessonId).file);
+  for(const lang of ['ru','uk','en']){
+   for(const [index,item] of d.groups[4].entries()){
+    const wrong=item.o.find(x=>x!==item.a);
+    const state={...completedState(),lang,stage:4,modelSeen:true,positions:{3:0,4:index,5:0,6:0},records:{},drafts:{[item.id]:wrong},tokens:{}};
+    const s=await lessonSetup(state,lessonId);s.root.querySelector('#ep-check').onclick();assert.equal(JSON.parse(s.storage.get(s.key)).records[item.id].ok,false,lang+': '+item.id);
+   }
+   for(const [index,item] of d.groups[5].entries())if(item.translation){
+    const s=await lessonSetup({...completedState(),lang,stage:5,modelSeen:true,positions:{3:0,4:0,5:index,6:0},records:{},drafts:{},tokens:{}},lessonId);
+    assert(s.root.innerHTML.includes(item.meaning[lang]));assert(!s.root.innerHTML.includes('images/'),'translation has no visual answer hint');
+   }
+  }
+  for(const [index,answer] of [[4,lessonId==='football-self-training-a1'?'Corre en el campo.':'Juega al fútbol.'],[5,lessonId==='football-self-training-a1'?'Entreno en el campo.':'Yo marco un gol.']]){
+   const item=d.groups[5][index];const s=await lessonSetup({...completedState(),stage:5,modelSeen:true,positions:{3:0,4:0,5:index,6:0},records:{},drafts:{},tokens:{}},lessonId);s.root.querySelector('#ep-answer').value=answer;s.root.querySelector('#ep-check').onclick();assert.equal(JSON.parse(s.storage.get(s.key)).records[item.id].ok,false,item.id+': '+answer);
+  }
  }
 });

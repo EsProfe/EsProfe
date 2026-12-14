@@ -1,0 +1,910 @@
+{
+  "lessonId": "football-play-score-a1",
+  "version": 1,
+  "D": {
+    "ru": {
+      "lang": "Язык",
+      "preview": "Уроки с преподавателем",
+      "names": [
+        "Начало",
+        "Слова с картинками",
+        "Вспоминаем модель",
+        "Разминка",
+        "Первый тайм",
+        "Второй тайм",
+        "Разбор ошибок",
+        "Ты — тренер!",
+        "Итоги матча"
+      ],
+      "title": "Футбол 12. Я играю и забиваю",
+      "intro": "Рассказываем, кто играет и кто забивает. Два глагола, гол и передача — до 12 голов за урок!",
+      "goal": "Короткий урок · 15–20 минут практики",
+      "start": "Начать урок",
+      "next": "Далее",
+      "back": "Назад",
+      "check": "Проверить",
+      "continue": "Следующее задание",
+      "ready": "Готово — дальше",
+      "task": "Задание",
+      "of": "из",
+      "goals": "Голы",
+      "pick": "Выбери ответ.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Пока неверно. Правильный ответ:",
+      "why": "Проверь, о ком говорим: yo — я, él — он, ella — она. Выбери форму для этого человека.",
+      "read": "Прочитай предложение вслух.",
+      "words": "Сначала новые слова с переводом. Каждая форма — отдельная карточка. Затем карточки или все девять пар вместе.",
+      "rule": "Yo — я, él — он, ella — она. Jugar — играть: yo juego; él juega; ella juega. Это особые формы: учим juego и juega целиком. Marcar — забивать: yo marco; él marca; ella marca. Marcar un gol — забить гол.",
+      "one": "Один",
+      "many": "Несколько",
+      "masc": "Мужской род",
+      "fem": "Женский род",
+      "unchanged": "В ответе по картинке достаточно слова, короткой фразы или полного предложения. В сборке используй все слова.",
+      "warm": "Посмотри на рисунок и выбери ответ.",
+      "match": "Выбери форму или окончание.",
+      "newintro": "Говорим о себе и об одном игроке: ответь, собери фразу и переведи.",
+      "formula": "Yo juego. Ella juega. Yo marco un gol. Él marca un gol.",
+      "note": "Jugar al fútbol — играть в футбол: Yo juego al fútbol. Для él и ella форма одинакова: juega, marca. El gol — гол; el pase — передача мяча. ¿Quién juega? — Кто играет? Отвечаем: Yo juego / Él juega / Ella juega. В заданиях yo, él и ella подсказывают, о ком идёт речь.",
+      "selectType": "Выбери форму",
+      "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
+      "write": "Ответь коротко или полным предложением.",
+      "fix": "Исправь фразу по картинке. Можно написать исправленное слово, номер или предложение.",
+      "answer": "Твой ответ",
+      "own": "Напиши три фразы: о себе с juego, о себе с marco и об одном игроке с juega или marca.",
+      "ownnote": "Эти ответы проверяет преподаватель: автоматическая проверка свободных примеров не выполняется.",
+      "finish": "Завершить урок",
+      "result": "Матч завершён!",
+      "first": "Верно с первой попытки",
+      "attempts": "Проверено заданий",
+      "review": "Повторить ошибки",
+      "allright": "Все проверенные задания выполнены правильно!",
+      "pending": "Не все задания пройдены. Можно вернуться к любому этапу.",
+      "home": "Домашнее задание",
+      "hw": "Назови гол и передачу. Скажи, что делаешь ты и что делает один другой игрок.",
+      "saved": "Прогресс и ошибки сохраняются в этом браузере на этом устройстве.",
+      "repeat": "Повторение ошибок",
+      "reviewdone": "Ошибки разобраны!",
+      "empty": "Сначала введи ответ.",
+      "ownempty": "Напиши три предложения перед завершением.",
+      "viewown": "Твои предложения",
+      "reset": "Пройти заново",
+      "resetask": "Начать заново и очистить ответы?",
+      "reveal": "Перевод",
+      "scorehint": "Голы считаются за первый правильный ответ в блоке «Матч».",
+      "speech": "Скажи вслух",
+      "practice": "Практика",
+      "modelstart": "Перейти к упражнениям",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo juego al fútbol.",
+        "Ella juega al fútbol.",
+        "Yo marco un gol."
+      ],
+      "ownRule": "Три короткие фразы. Можно повторять знакомые слова."
+    },
+    "uk": {
+      "lang": "Мова",
+      "preview": "Уроки з викладачем",
+      "names": [
+        "Початок",
+        "Слова з малюнками",
+        "Згадуємо модель",
+        "Розминка",
+        "Перший тайм",
+        "Другий тайм",
+        "Розбір помилок",
+        "Ти — тренер!",
+        "Підсумки матчу"
+      ],
+      "title": "Футбол 12. Я граю й забиваю",
+      "intro": "Розповідаємо, хто грає й хто забиває. Два дієслова, гол і передача — до 12 голів за урок!",
+      "goal": "Короткий урок · 15–20 хвилин практики",
+      "start": "Почати урок",
+      "next": "Далі",
+      "back": "Назад",
+      "check": "Перевірити",
+      "continue": "Наступне завдання",
+      "ready": "Готово — далі",
+      "task": "Завдання",
+      "of": "із",
+      "goals": "Голи",
+      "pick": "Обери відповідь.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Поки неправильно. Правильна відповідь:",
+      "why": "Перевір, про кого говоримо: yo — я, él — він, ella — вона. Обери форму для цієї людини.",
+      "read": "Прочитай речення вголос.",
+      "words": "Спочатку нові слова з перекладом. Кожна форма — окрема картка. Потім картки або всі дев’ять пар разом.",
+      "rule": "Yo — я, él — він, ella — вона. Jugar — грати: yo juego; él juega; ella juega. Це особливі форми: вчимо juego та juega цілком. Marcar — забивати: yo marco; él marca; ella marca. Marcar un gol — забити гол.",
+      "one": "Один",
+      "many": "Кілька",
+      "masc": "Чоловічий рід",
+      "fem": "Жіночий рід",
+      "unchanged": "У відповіді за малюнком достатньо слова, короткої фрази або повного речення. У складанні використовуй усі слова.",
+      "warm": "Подивись на малюнок і обери відповідь.",
+      "match": "Обери форму або закінчення.",
+      "newintro": "Говоримо про себе й одного гравця: дай відповідь, склади фразу та переклади.",
+      "formula": "Yo juego. Ella juega. Yo marco un gol. Él marca un gol.",
+      "note": "Jugar al fútbol — грати у футбол: Yo juego al fútbol. Для él та ella форма однакова: juega, marca. El gol — гол; el pase — передача м’яча. ¿Quién juega? — Хто грає? Відповідаємо: Yo juego / Él juega / Ella juega. У завданнях yo, él та ella вказують, про кого йдеться.",
+      "selectType": "Обери форму",
+      "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
+      "write": "Дай коротку відповідь або повне речення.",
+      "fix": "Виправ фразу за малюнком. Можна написати виправлене слово, номер або речення.",
+      "answer": "Твоя відповідь",
+      "own": "Напиши три фрази: про себе з juego, про себе з marco та про одного гравця з juega або marca.",
+      "ownnote": "Ці відповіді перевіряє викладач: автоматичної перевірки власних прикладів немає.",
+      "finish": "Завершити урок",
+      "result": "Матч завершено!",
+      "first": "Правильно з першої спроби",
+      "attempts": "Перевірено завдань",
+      "review": "Повторити помилки",
+      "allright": "Усі перевірені завдання виконано правильно!",
+      "pending": "Пройдено не всі завдання. Можна повернутися до будь-якого етапу.",
+      "home": "Домашнє завдання",
+      "hw": "Назви гол і передачу. Скажи, що робиш ти й що робить один інший гравець.",
+      "saved": "Прогрес і помилки зберігаються в цьому браузері на цьому пристрої.",
+      "repeat": "Повторення помилок",
+      "reviewdone": "Помилки опрацьовано!",
+      "empty": "Спочатку введи відповідь.",
+      "ownempty": "Напиши три речення перед завершенням.",
+      "viewown": "Твої речення",
+      "reset": "Пройти ще раз",
+      "resetask": "Почати знову та очистити відповіді?",
+      "reveal": "Переклад",
+      "scorehint": "Голи нараховуються за першу правильну відповідь у блоці «Матч».",
+      "speech": "Скажи вголос",
+      "practice": "Практика",
+      "modelstart": "Перейти до вправ",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo juego al fútbol.",
+        "Ella juega al fútbol.",
+        "Yo marco un gol."
+      ],
+      "ownRule": "Три короткі фрази. Знайомі слова можна повторювати."
+    },
+    "en": {
+      "lang": "Language",
+      "preview": "Teacher-led lessons",
+      "names": [
+        "Kick-off",
+        "Picture vocabulary",
+        "Review the pattern",
+        "Warm-up",
+        "First half",
+        "Second half",
+        "Review mistakes",
+        "You are the coach!",
+        "Match results"
+      ],
+      "title": "Football 12. I play and score",
+      "intro": "Say who plays and who scores. Two verbs, a goal and a pass — score up to 12 goals!",
+      "goal": "Short lesson · 15–20 minutes of practice",
+      "start": "Start lesson",
+      "next": "Next",
+      "back": "Back",
+      "check": "Check answer",
+      "continue": "Next question",
+      "ready": "Ready — continue",
+      "task": "Question",
+      "of": "of",
+      "goals": "Goals",
+      "pick": "Choose an answer.",
+      "correct": "Goal! Correct.",
+      "wrong": "Not quite. The correct answer is:",
+      "why": "Check who is speaking: yo means I, él means he and ella means she. Choose the form for that person.",
+      "read": "Read the sentence aloud.",
+      "words": "Learn the new words first. Each form has its own card. Then try flashcards or all nine pairs together.",
+      "rule": "Yo means I, él means he and ella means she. Jugar means to play: yo juego; él juega; ella juega. Learn the special forms juego and juega as whole words. Marcar means to score: yo marco; él marca; ella marca. Marcar un gol means to score a goal.",
+      "one": "One",
+      "many": "More than one",
+      "masc": "Masculine",
+      "fem": "Feminine",
+      "unchanged": "A word, a short phrase or a full sentence is fine for picture answers. Use every token in sentence building.",
+      "warm": "Look at the picture and choose the answer.",
+      "match": "Choose the correct form or ending.",
+      "newintro": "Talk about yourself and one player: answer, build a sentence and translate.",
+      "formula": "Yo juego. Ella juega. Yo marco un gol. Él marca un gol.",
+      "note": "Jugar al fútbol means to play football: Yo juego al fútbol. Él and ella share the same form: juega, marca. El gol means goal; el pase means pass. ¿Quién juega? means Who plays? Answer: Yo juego / Él juega / Ella juega. The pronouns in each task identify the person.",
+      "selectType": "Choose the form",
+      "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
+      "write": "Use a short answer or a full sentence.",
+      "fix": "Correct the sentence using the picture. You may write the corrected word, number or sentence.",
+      "answer": "Your answer",
+      "own": "Write three sentences: about yourself with juego, about yourself with marco, and about one player with juega or marca.",
+      "ownnote": "Your teacher checks these answers. Original sentences are not graded automatically.",
+      "finish": "Finish lesson",
+      "result": "Full time!",
+      "first": "Correct on the first try",
+      "attempts": "Questions checked",
+      "review": "Practise mistakes",
+      "allright": "All checked questions were answered correctly!",
+      "pending": "Some questions are still unfinished. You can return to any stage.",
+      "home": "Homework",
+      "hw": "Name a goal and a pass. Say what you do and what one other player does.",
+      "saved": "Progress and mistakes are saved in this browser on this device.",
+      "repeat": "Mistake practice",
+      "reviewdone": "Mistake practice complete!",
+      "empty": "Enter an answer first.",
+      "ownempty": "Write three sentences before finishing.",
+      "viewown": "Your sentences",
+      "reset": "Start again",
+      "resetask": "Restart and clear all answers?",
+      "reveal": "Translation",
+      "scorehint": "Goals count first-attempt correct answers in the Match section.",
+      "speech": "Say it aloud",
+      "practice": "Practice",
+      "modelstart": "Start the exercises",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Yo juego al fútbol.",
+        "Ella juega al fútbol.",
+        "Yo marco un gol."
+      ],
+      "ownRule": "Three short sentences. You may reuse familiar words."
+    }
+  },
+  "vocab": [
+    [
+      "jugar",
+      "грати",
+      "to play",
+      "играть"
+    ],
+    [
+      "juego",
+      "я граю",
+      "I play",
+      "я играю"
+    ],
+    [
+      "juega",
+      "він/вона грає",
+      "he/she plays",
+      "он/она играет"
+    ],
+    [
+      "marcar",
+      "забивати",
+      "to score",
+      "забивать"
+    ],
+    [
+      "marco",
+      "я забиваю",
+      "I score",
+      "я забиваю"
+    ],
+    [
+      "marca",
+      "він/вона забиває",
+      "he/she scores",
+      "он/она забивает"
+    ],
+    [
+      "el gol",
+      "гол",
+      "goal",
+      "гол"
+    ],
+    [
+      "el pase",
+      "передача м’яча",
+      "pass",
+      "передача мяча"
+    ],
+    [
+      "¿Quién juega?",
+      "Хто грає?",
+      "Who plays?",
+      "Кто играет?"
+    ]
+  ],
+  "football": [
+    [
+      "jugar",
+      "грати",
+      "to play",
+      "играть"
+    ],
+    [
+      "juego",
+      "я граю",
+      "I play",
+      "я играю"
+    ],
+    [
+      "juega",
+      "він/вона грає",
+      "he/she plays",
+      "он/она играет"
+    ],
+    [
+      "marcar",
+      "забивати",
+      "to score",
+      "забивать"
+    ],
+    [
+      "marco",
+      "я забиваю",
+      "I score",
+      "я забиваю"
+    ],
+    [
+      "marca",
+      "він/вона забиває",
+      "he/she scores",
+      "он/она забивает"
+    ],
+    [
+      "el gol",
+      "гол",
+      "goal",
+      "гол"
+    ],
+    [
+      "el pase",
+      "передача м’яча",
+      "pass",
+      "передача мяча"
+    ],
+    [
+      "¿Quién juega?",
+      "Хто грає?",
+      "Who plays?",
+      "Кто играет?"
+    ]
+  ],
+  "groups": {
+    "3": [
+      {
+        "id": "fps-w0",
+        "p": "¿Qué es?",
+        "a": "Es un gol.",
+        "type": "choice",
+        "o": [
+          "Es un gol.",
+          "Es un pase."
+        ],
+        "meaning": {
+          "ru": "Это гол.",
+          "uk": "Це гол.",
+          "en": "It is a goal."
+        },
+        "visual": {
+          "illustration": "action-score"
+        }
+      },
+      {
+        "id": "fps-w1",
+        "p": "¿Qué es?",
+        "a": "Es un pase.",
+        "type": "choice",
+        "o": [
+          "Es un pase.",
+          "Es un gol."
+        ],
+        "meaning": {
+          "ru": "Это передача мяча.",
+          "uk": "Це передача м’яча.",
+          "en": "It is a pass."
+        },
+        "visual": {
+          "illustration": "action-pass"
+        }
+      },
+      {
+        "id": "fps-w2",
+        "p": "Yo ___ al fútbol. (jugar)",
+        "a": "juego",
+        "type": "choice",
+        "o": [
+          "juego",
+          "juega"
+        ],
+        "meaning": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "visual": {
+          "illustration": "action-pass"
+        },
+        "sentence": "Yo juego al fútbol."
+      },
+      {
+        "id": "fps-w3",
+        "p": "Él ___ un gol. (marcar)",
+        "a": "marca",
+        "type": "choice",
+        "o": [
+          "marca",
+          "marco"
+        ],
+        "meaning": {
+          "ru": "Он забивает гол.",
+          "uk": "Він забиває гол.",
+          "en": "He scores a goal."
+        },
+        "visual": {
+          "illustration": "action-score"
+        },
+        "sentence": "Él marca un gol."
+      }
+    ],
+    "4": [
+      {
+        "id": "fps-m0",
+        "p": "Yo ___ al fútbol. (jugar)",
+        "a": "juego",
+        "type": "choice",
+        "o": [
+          "juego",
+          "juega"
+        ],
+        "meaning": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "visual": {
+          "illustration": "action-pass"
+        },
+        "sentence": "Yo juego al fútbol."
+      },
+      {
+        "id": "fps-m1",
+        "p": "Él ___ al fútbol. (jugar)",
+        "a": "juega",
+        "type": "choice",
+        "o": [
+          "juega",
+          "juego"
+        ],
+        "meaning": {
+          "ru": "Он играет в футбол.",
+          "uk": "Він грає у футбол.",
+          "en": "He plays football."
+        },
+        "visual": {
+          "illustration": "action-pass"
+        },
+        "sentence": "Él juega al fútbol."
+      },
+      {
+        "id": "fps-m2",
+        "p": "Ella ___ al fútbol. (jugar)",
+        "a": "juega",
+        "type": "choice",
+        "o": [
+          "juega",
+          "juego"
+        ],
+        "meaning": {
+          "ru": "Она играет в футбол.",
+          "uk": "Вона грає у футбол.",
+          "en": "She plays football."
+        },
+        "visual": {
+          "illustration": "practice-girl-score"
+        },
+        "sentence": "Ella juega al fútbol."
+      },
+      {
+        "id": "fps-m3",
+        "p": "Yo ___ un gol. (marcar)",
+        "a": "marco",
+        "type": "choice",
+        "o": [
+          "marco",
+          "marca"
+        ],
+        "meaning": {
+          "ru": "Я забиваю гол.",
+          "uk": "Я забиваю гол.",
+          "en": "I score a goal."
+        },
+        "visual": {
+          "illustration": "action-score"
+        },
+        "sentence": "Yo marco un gol."
+      },
+      {
+        "id": "fps-m4",
+        "p": "Él ___ un gol. (marcar)",
+        "a": "marca",
+        "type": "choice",
+        "o": [
+          "marca",
+          "marco"
+        ],
+        "meaning": {
+          "ru": "Он забивает гол.",
+          "uk": "Він забиває гол.",
+          "en": "He scores a goal."
+        },
+        "visual": {
+          "illustration": "action-score"
+        },
+        "sentence": "Él marca un gol."
+      },
+      {
+        "id": "fps-m5",
+        "p": "Ella ___ un gol. (marcar)",
+        "a": "marca",
+        "type": "choice",
+        "o": [
+          "marca",
+          "marco"
+        ],
+        "meaning": {
+          "ru": "Она забивает гол.",
+          "uk": "Вона забиває гол.",
+          "en": "She scores a goal."
+        },
+        "sentence": "Ella marca un gol.",
+        "visual": {
+          "illustration": "practice-girl-score"
+        }
+      }
+    ],
+    "5": [
+      {
+        "id": "fps-q0",
+        "p": "¿Qué es?",
+        "a": "Es un pase.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Это передача мяча.",
+          "uk": "Це передача м’яча.",
+          "en": "It is a pass."
+        },
+        "accepted": [
+          "el pase",
+          "un pase",
+          "pase",
+          "Es el pase."
+        ],
+        "visual": {
+          "illustration": "action-pass"
+        }
+      },
+      {
+        "id": "fps-q1",
+        "p": "¿Qué hago? (yo, marcar)",
+        "a": "Marco un gol.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я забиваю гол.",
+          "uk": "Я забиваю гол.",
+          "en": "I score a goal."
+        },
+        "accepted": [
+          "Yo marco un gol."
+        ],
+        "visual": {
+          "illustration": "action-score"
+        }
+      },
+      {
+        "id": "fps-b0",
+        "p": "Yo · jugar · al fútbol",
+        "a": "Yo juego al fútbol.",
+        "type": "build",
+        "o": [
+          "Yo",
+          "juego",
+          "al",
+          "fútbol."
+        ],
+        "meaning": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "visual": {
+          "illustration": "action-pass"
+        }
+      },
+      {
+        "id": "fps-b1",
+        "p": "Él · marcar · un gol",
+        "a": "Él marca un gol.",
+        "type": "build",
+        "o": [
+          "Él",
+          "marca",
+          "un",
+          "gol."
+        ],
+        "meaning": {
+          "ru": "Он забивает гол.",
+          "uk": "Він забиває гол.",
+          "en": "He scores a goal."
+        },
+        "visual": {
+          "illustration": "action-score"
+        }
+      },
+      {
+        "id": "fps-tr0",
+        "p": "Я играю в футбол.",
+        "a": "Yo juego al fútbol.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "accepted": [
+          "Juego al fútbol."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      },
+      {
+        "id": "fps-tr1",
+        "p": "Она забивает гол.",
+        "a": "Ella marca un gol.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Она забивает гол.",
+          "uk": "Вона забиває гол.",
+          "en": "She scores a goal."
+        },
+        "accepted": [],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Она забивает гол.",
+          "uk": "Вона забиває гол.",
+          "en": "She scores a goal."
+        },
+        "instruction": {
+          "ru": "Переведи на испанский.",
+          "uk": "Переклади іспанською.",
+          "en": "Translate into Spanish."
+        }
+      }
+    ],
+    "6": [
+      {
+        "id": "fps-f0",
+        "p": "Yo juega al fútbol.",
+        "a": "Yo juego al fútbol.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Я играю в футбол.",
+          "uk": "Я граю у футбол.",
+          "en": "I play football."
+        },
+        "accepted": [
+          "juego",
+          "Juego al fútbol."
+        ],
+        "visual": {
+          "illustration": "action-pass"
+        }
+      },
+      {
+        "id": "fps-f1",
+        "p": "Él marco un gol.",
+        "a": "Él marca un gol.",
+        "type": "input",
+        "o": null,
+        "meaning": {
+          "ru": "Он забивает гол.",
+          "uk": "Він забиває гол.",
+          "en": "He scores a goal."
+        },
+        "accepted": [
+          "marca"
+        ],
+        "visual": {
+          "illustration": "action-score"
+        }
+      }
+    ]
+  },
+  "X": {
+    "ru": {
+      "goal": "Ворота",
+      "drag": "Перетащи слово в ворота. На телефоне: нажми слово, затем ворота.",
+      "dropdown": "Или выбери из списка",
+      "choose": "— выбери —",
+      "selected": "В воротах",
+      "your": "Твой вариант",
+      "literal": "Буквально, с сохранением ошибки",
+      "right": "Правильное предложение",
+      "meaning": "Перевод",
+      "contrast": "Yo — я, él — он, ella — она. Jugar — играть: yo juego; él juega; ella juega. Это особые формы: учим juego и juega целиком. Marcar — забивать: yo marco; él marca; ella marca. Marcar un gol — забить гол.",
+      "explain": "Jugar al fútbol — играть в футбол: Yo juego al fútbol. Для él и ella форма одинакова: juega, marca. El gol — гол; el pase — передача мяча. ¿Quién juega? — Кто играет? Отвечаем: Yo juego / Él juega / Ella juega. В заданиях yo, él и ella подсказывают, о ком идёт речь.",
+      "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
+    },
+    "uk": {
+      "goal": "Ворота",
+      "drag": "Перетягни слово у ворота. На телефоні: натисни слово, потім ворота.",
+      "dropdown": "Або обери зі списку",
+      "choose": "— обери —",
+      "selected": "У воротах",
+      "your": "Твій варіант",
+      "literal": "Буквально, зі збереженням помилки",
+      "right": "Правильне речення",
+      "meaning": "Переклад",
+      "contrast": "Yo — я, él — він, ella — вона. Jugar — грати: yo juego; él juega; ella juega. Це особливі форми: вчимо juego та juega цілком. Marcar — забивати: yo marco; él marca; ella marca. Marcar un gol — забити гол.",
+      "explain": "Jugar al fútbol — грати у футбол: Yo juego al fútbol. Для él та ella форма однакова: juega, marca. El gol — гол; el pase — передача м’яча. ¿Quién juega? — Хто грає? Відповідаємо: Yo juego / Él juega / Ella juega. У завданнях yo, él та ella вказують, про кого йдеться.",
+      "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
+    },
+    "en": {
+      "goal": "Goal",
+      "drag": "Drag a word into the goal. On a phone: tap a word, then the goal.",
+      "dropdown": "Or choose from the list",
+      "choose": "— choose —",
+      "selected": "In the goal",
+      "your": "Your answer",
+      "literal": "Literal meaning, retaining the error where possible",
+      "right": "Correct sentence",
+      "meaning": "Translation",
+      "contrast": "Yo means I, él means he and ella means she. Jugar means to play: yo juego; él juega; ella juega. Learn the special forms juego and juega as whole words. Marcar means to score: yo marco; él marca; ella marca. Marcar un gol means to score a goal.",
+      "explain": "Jugar al fútbol means to play football: Yo juego al fútbol. Él and ella share the same form: juega, marca. El gol means goal; el pase means pass. ¿Quién juega? means Who plays? Answer: Yo juego / Él juega / Ella juega. The pronouns in each task identify the person.",
+      "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
+    }
+  },
+  "A": {
+    "ru": {
+      "listen": "Прослушать ещё раз",
+      "missing": "Испанский голос недоступен в этом браузере.",
+      "failed": "Не удалось воспроизвести. Нажмите «Прослушать ещё раз»."
+    },
+    "uk": {
+      "listen": "Прослухати ще раз",
+      "missing": "Іспанський голос недоступний у цьому браузері.",
+      "failed": "Не вдалося відтворити. Натисніть «Прослухати ще раз»."
+    },
+    "en": {
+      "listen": "Listen again",
+      "missing": "A Spanish voice is unavailable in this browser.",
+      "failed": "Playback failed. Press “Listen again”."
+    }
+  },
+  "subjects": {},
+  "adjectiveData": {},
+  "colors": [],
+  "ownPrompts": [
+    "Yo juego …",
+    "Yo marco …",
+    "Él / Ella …"
+  ],
+  "photos": {},
+  "vocabVisuals": [
+    {
+      "illustration": "action-pass"
+    },
+    {
+      "illustration": "action-pass"
+    },
+    {
+      "illustration": "action-pass"
+    },
+    {
+      "illustration": "action-score"
+    },
+    {
+      "illustration": "action-score"
+    },
+    {
+      "illustration": "action-score"
+    },
+    {
+      "illustration": "action-score"
+    },
+    {
+      "illustration": "action-pass"
+    },
+    {
+      "illustration": "action-pass"
+    }
+  ],
+  "vocabIds": [
+    "play-score-v0",
+    "play-score-v1",
+    "play-score-v2",
+    "play-score-v3",
+    "play-score-v4",
+    "play-score-v5",
+    "play-score-v6",
+    "play-score-v7",
+    "play-score-v8"
+  ],
+  "completion": {
+    "ru": {
+      "title": "Урок завершён! Ты — чемпион!",
+      "text": "Ты выучил новые слова и использовал их в своих фразах. Отличная работа!"
+    },
+    "uk": {
+      "title": "Урок завершено! Ти — чемпіон!",
+      "text": "Ти вивчив нові слова й використав їх у власних фразах. Чудова робота!"
+    },
+    "en": {
+      "title": "Lesson complete! You are a champion!",
+      "text": "You practised new words and used them in your own sentences. Great work!"
+    }
+  },
+  "layout": "visual",
+  "startWords": [
+    "jugar",
+    "juego",
+    "juega",
+    "marcar",
+    "marco",
+    "marca",
+    "el gol",
+    "el pase",
+    "¿Quién juega?"
+  ],
+  "scenes": {},
+  "ruleExamples": [
+    "Yo juego al fútbol.",
+    "Ella juega al fútbol.",
+    "Yo marco un gol.",
+    "Él marca un gol."
+  ],
+  "illustrations": {
+    "action-pass": {
+      "file": "action-pass.webp",
+      "alt": {
+        "ru": "передаёт мяч",
+        "uk": "передає м’яч",
+        "en": "passes the ball"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-03"
+    },
+    "action-score": {
+      "file": "action-score.webp",
+      "alt": {
+        "ru": "забивает гол",
+        "uk": "забиває гол",
+        "en": "scores a goal"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-03"
+    },
+    "practice-girl-score": {
+      "file": "practice-girl-score.webp",
+      "alt": {
+        "ru": "Футболистка забивает мяч в ворота.",
+        "uk": "Футболістка забиває м’яч у ворота.",
+        "en": "A female player scores a goal."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    }
+  },
+  "vocabularyOverview": {},
+  "vocabularyPractice": {
+    "pairsPerPage": 9
+  }
+}

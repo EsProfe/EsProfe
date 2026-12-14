@@ -1,5 +1,11 @@
 # Changelog
 
+## [Football lessons 11 and 12] - 2026-12-14
+
+- Added short teacher-led lessons for training/running and playing/scoring, with explicit yo and él/ella models.
+- Nine separate vocabulary cards and a single nine-pair table per lesson; 18 assessed tasks, 12 goals, mistake review and three personal sentences.
+- Reused the common lesson engine, added four compact illustrations, and kept independent lesson IDs, progress and reporting.
+
 ## [Teacher reports] - 2026-10-20
 
 - Added private student reports, first answers, bounded correction history, teacher feedback and explicit guest transfer for the football lesson.

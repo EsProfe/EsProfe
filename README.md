@@ -56,3 +56,7 @@ Repository: `EsProfe/EsProfe`
 ### Проверка занятий преподавателем
 
 Новый кабинет и отчёты футбольного урока: [подключение базы и проверка](docs/TEACHER_REPORTS.md). Публикация этого этапа требует миграции `supabase/teacher-reports.sql` и проверки реальных аккаунтов преподавателя и ученика. Автопроверки: `npm ci --ignore-scripts`, `npm test`.
+
+### Football lessons 11 and 12
+
+The teacher catalog now contains 12 lessons. `football-self-training-a1` introduces entreno/entrena and corro/corre; `football-play-score-a1` introduces juego/juega and marco/marca. Each has nine separate vocabulary cards, all nine matching pairs together, localized RU/UK/EN explanations, 18 assessed tasks and the shared progress/reporting flow. The Spanish lesson titles are also present in the catalog.
