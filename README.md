@@ -59,4 +59,4 @@ Repository: `EsProfe/EsProfe`
 
 ### Football lessons 11 and 12
 
-The teacher catalog now contains 12 lessons. `football-self-training-a1` introduces entreno/entrena and corro/corre; `football-play-score-a1` introduces juego/juega and marco/marca. Each has nine separate vocabulary cards, all nine matching pairs together, localized RU/UK/EN explanations, 18 assessed tasks and the shared progress/reporting flow. The Spanish lesson titles are also present in the catalog.
+The teacher catalog now contains 12 lessons. `football-self-training-a1` introduces entreno/entrena and corro/corre; `football-play-score-a1` introduces juego/juega and marco/marca. Their verb cards explicitly include yo, él and ella on separate cards, with all matching pairs together, localized RU/UK/EN explanations, 20 assessed tasks and the shared progress/reporting flow. The Spanish lesson titles are also present in the catalog.

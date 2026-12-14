@@ -33,7 +33,7 @@
       "wrong": "Пока неверно. Правильный ответ:",
       "why": "Проверь, о ком говорим: yo — я, él — он, ella — она. Выбери форму для этого человека.",
       "read": "Прочитай предложение вслух.",
-      "words": "Сначала новые слова с переводом. Каждая форма — отдельная карточка. Затем карточки или все девять пар вместе.",
+      "words": "Сначала новые слова с переводом. Каждая форма — с местоимением и на отдельной карточке. Затем карточки или все пары вместе.",
       "rule": "Yo — я: говорю о себе. Él — он, ella — она: говорю об одном другом человеке. Entrenar — тренироваться: yo entreno; él entrena; ella entrena. Correr — бегать: yo corro; él corre; ella corre. Каждую форму пока учим как отдельное слово.",
       "one": "Один",
       "many": "Несколько",
@@ -44,7 +44,7 @@
       "match": "Выбери форму или окончание.",
       "newintro": "Говорим о себе и об одном игроке: ответь, собери фразу и переведи.",
       "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
-      "note": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего.",
+      "note": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего. Él пишется с ударением: él — он, el — артикль. Corro/corre могут означать «бегу/бежит» сейчас или «бегаю/бегает» вообще. El árbitro — арбитр. Pitar — давать свисток: él pita — он даёт свисток. El árbitro pita; el entrenador pita. Повторяем: el delantero — нападающий, el defensa — защитник.",
       "selectType": "Выбери форму",
       "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
       "write": "Ответь коротко или полным предложением.",
@@ -117,7 +117,7 @@
       "wrong": "Поки неправильно. Правильна відповідь:",
       "why": "Перевір, про кого говоримо: yo — я, él — він, ella — вона. Обери форму для цієї людини.",
       "read": "Прочитай речення вголос.",
-      "words": "Спочатку нові слова з перекладом. Кожна форма — окрема картка. Потім картки або всі дев’ять пар разом.",
+      "words": "Спочатку нові слова з перекладом. Кожна форма — із займенником і на окремій картці. Потім картки або всі пари разом.",
       "rule": "Yo — я: говорю про себе. Él — він, ella — вона: говорю про одну іншу людину. Entrenar — тренуватися: yo entreno; él entrena; ella entrena. Correr — бігати: yo corro; él corre; ella corre. Кожну форму поки вчимо як окреме слово.",
       "one": "Один",
       "many": "Кілька",
@@ -128,7 +128,7 @@
       "match": "Обери форму або закінчення.",
       "newintro": "Говоримо про себе й одного гравця: дай відповідь, склади фразу та переклади.",
       "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
-      "note": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця.",
+      "note": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця. Él пишемо з наголосом: él — він, el — артикль. Corro/corre можуть означати «біжу/біжить» зараз або «бігаю/бігає» загалом. El árbitro — арбітр. Pitar — давати свисток: él pita — він дає свисток. El árbitro pita; el entrenador pita. Повторюємо: el delantero — нападник, el defensa — захисник.",
       "selectType": "Обери форму",
       "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
       "write": "Дай коротку відповідь або повне речення.",
@@ -201,7 +201,7 @@
       "wrong": "Not quite. The correct answer is:",
       "why": "Check who is speaking: yo means I, él means he and ella means she. Choose the form for that person.",
       "read": "Read the sentence aloud.",
-      "words": "Learn the new words first. Each form has its own card. Then try flashcards or all nine pairs together.",
+      "words": "Learn each verb form with its pronoun on a separate card. Then try flashcards or all pairs together.",
       "rule": "Yo means I: talk about yourself. Él means he and ella means she: talk about one other person. Entrenar means to train: yo entreno; él entrena; ella entrena. Correr means to run: yo corro; él corre; ella corre. Learn each form as a separate word for now.",
       "one": "One",
       "many": "More than one",
@@ -212,7 +212,7 @@
       "match": "Choose the correct form or ending.",
       "newintro": "Talk about yourself and one player: answer, build a sentence and translate.",
       "formula": "Yo entreno. Él entrena. Yo corro. Ella corre.",
-      "note": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers.",
+      "note": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers. Él has an accent: él means he; el is an article. Corro/corre can describe running now or running regularly. El árbitro means referee. Pitar means to blow a whistle: él pita means he blows his whistle. El árbitro pita; el entrenador pita. Review: el delantero means forward; el defensa means defender.",
       "selectType": "Choose the form",
       "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
       "write": "Use a short answer or a full sentence.",
@@ -263,16 +263,22 @@
       "тренироваться"
     ],
     [
-      "entreno",
+      "yo entreno",
       "я тренуюся",
       "I train",
       "я тренируюсь"
     ],
     [
-      "entrena",
-      "він/вона тренується",
-      "he/she trains",
-      "он/она тренируется"
+      "él entrena",
+      "він тренується",
+      "he trains",
+      "он тренируется"
+    ],
+    [
+      "ella entrena",
+      "вона тренується",
+      "she trains",
+      "она тренируется"
     ],
     [
       "correr",
@@ -281,16 +287,22 @@
       "бегать"
     ],
     [
-      "corro",
-      "я бігаю",
+      "yo corro",
+      "я біжу",
       "I run",
-      "я бегаю"
+      "я бегу"
     ],
     [
-      "corre",
-      "він/вона бігає",
-      "he/she runs",
-      "он/она бегает"
+      "él corre",
+      "він біжить",
+      "he runs",
+      "он бежит"
+    ],
+    [
+      "ella corre",
+      "вона біжить",
+      "she runs",
+      "она бежит"
     ],
     [
       "el entrenamiento",
@@ -309,6 +321,18 @@
       "Що я роблю?",
       "What do I do?",
       "Что я делаю?"
+    ],
+    [
+      "el árbitro",
+      "арбітр",
+      "referee",
+      "арбитр"
+    ],
+    [
+      "él pita",
+      "він дає свисток",
+      "he blows his whistle",
+      "он даёт свисток"
     ]
   ],
   "football": [
@@ -319,16 +343,22 @@
       "тренироваться"
     ],
     [
-      "entreno",
+      "yo entreno",
       "я тренуюся",
       "I train",
       "я тренируюсь"
     ],
     [
-      "entrena",
-      "він/вона тренується",
-      "he/she trains",
-      "он/она тренируется"
+      "él entrena",
+      "він тренується",
+      "he trains",
+      "он тренируется"
+    ],
+    [
+      "ella entrena",
+      "вона тренується",
+      "she trains",
+      "она тренируется"
     ],
     [
       "correr",
@@ -337,16 +367,22 @@
       "бегать"
     ],
     [
-      "corro",
-      "я бігаю",
+      "yo corro",
+      "я біжу",
       "I run",
-      "я бегаю"
+      "я бегу"
     ],
     [
-      "corre",
-      "він/вона бігає",
-      "he/she runs",
-      "он/она бегает"
+      "él corre",
+      "він біжить",
+      "he runs",
+      "он бежит"
+    ],
+    [
+      "ella corre",
+      "вона біжить",
+      "she runs",
+      "она бежит"
     ],
     [
       "el entrenamiento",
@@ -365,6 +401,18 @@
       "Що я роблю?",
       "What do I do?",
       "Что я делаю?"
+    ],
+    [
+      "el árbitro",
+      "арбітр",
+      "referee",
+      "арбитр"
+    ],
+    [
+      "él pita",
+      "він дає свисток",
+      "he blows his whistle",
+      "он даёт свисток"
     ]
   ],
   "groups": {
@@ -408,10 +456,10 @@
       {
         "id": "fst-w2",
         "p": "¿Qué hace ella?",
-        "a": "Corre.",
+        "a": "Ella corre.",
         "type": "choice",
         "o": [
-          "Corre.",
+          "Ella corre.",
           "Marca un gol."
         ],
         "meaning": {
@@ -421,15 +469,18 @@
         },
         "visual": {
           "illustration": "practice-run"
-        }
+        },
+        "accepted": [
+          "Corre."
+        ]
       },
       {
         "id": "fst-w3",
         "p": "¿Qué hace él?",
-        "a": "Entrena.",
+        "a": "Él entrena.",
         "type": "choice",
         "o": [
-          "Entrena.",
+          "Él entrena.",
           "Recibe una tarjeta roja."
         ],
         "meaning": {
@@ -439,6 +490,45 @@
         },
         "visual": {
           "illustration": "practice-train"
+        },
+        "accepted": [
+          "Entrena."
+        ]
+      },
+      {
+        "id": "fst-w4",
+        "p": "¿Quién es?",
+        "a": "Es el árbitro.",
+        "type": "choice",
+        "o": [
+          "Es el árbitro.",
+          "Es el entrenador."
+        ],
+        "meaning": {
+          "ru": "Это арбитр.",
+          "uk": "Це арбітр.",
+          "en": "He is the referee."
+        },
+        "visual": {
+          "illustration": "practice-referee-whistle"
+        }
+      },
+      {
+        "id": "fst-w5",
+        "p": "¿Qué hace el árbitro?",
+        "a": "Él pita.",
+        "type": "choice",
+        "o": [
+          "Él pita.",
+          "Él corre."
+        ],
+        "meaning": {
+          "ru": "Он даёт свисток.",
+          "uk": "Він дає свисток.",
+          "en": "He blows his whistle."
+        },
+        "visual": {
+          "illustration": "practice-referee-whistle"
         }
       }
     ],
@@ -521,7 +611,7 @@
       },
       {
         "id": "fst-m4",
-        "p": "El jugador ___ en el campo. (entrenar)",
+        "p": "El delantero ___ en el campo. (entrenar)",
         "a": "entrena",
         "type": "choice",
         "o": [
@@ -529,18 +619,18 @@
           "entreno"
         ],
         "meaning": {
-          "ru": "Игрок тренируется на поле.",
-          "uk": "Гравець тренується на полі.",
-          "en": "The player trains on the pitch."
+          "ru": "Нападающий тренируется на поле.",
+          "uk": "Нападник тренується на полі.",
+          "en": "The forward trains on the pitch."
         },
         "visual": {
           "illustration": "practice-train"
         },
-        "sentence": "El jugador entrena en el campo."
+        "sentence": "El delantero entrena en el campo."
       },
       {
         "id": "fst-m5",
-        "p": "La jugadora ___ en el campo. (correr)",
+        "p": "El defensa ___ en el campo. (correr)",
         "a": "corre",
         "type": "choice",
         "o": [
@@ -548,14 +638,14 @@
           "corro"
         ],
         "meaning": {
-          "ru": "Футболистка бегает на поле.",
-          "uk": "Футболістка бігає на полі.",
-          "en": "The female player runs on the pitch."
+          "ru": "Защитник бежит по полю.",
+          "uk": "Захисник біжить полем.",
+          "en": "The defender runs on the pitch."
         },
         "visual": {
-          "illustration": "practice-run"
+          "illustration": "practice-run-male"
         },
-        "sentence": "La jugadora corre en el campo."
+        "sentence": "El defensa corre en el campo."
       }
     ],
     "5": [
@@ -583,7 +673,7 @@
       {
         "id": "fst-q1",
         "p": "¿Qué hago? (yo, correr)",
-        "a": "Corro.",
+        "a": "Yo corro.",
         "type": "input",
         "o": null,
         "meaning": {
@@ -592,7 +682,7 @@
           "en": "I run."
         },
         "accepted": [
-          "Yo corro.",
+          "Corro.",
           "Corro en el campo.",
           "Yo corro en el campo."
         ],
@@ -745,7 +835,7 @@
       "right": "Правильное предложение",
       "meaning": "Перевод",
       "contrast": "Yo — я: говорю о себе. Él — он, ella — она: говорю об одном другом человеке. Entrenar — тренироваться: yo entreno; él entrena; ella entrena. Correr — бегать: yo corro; él corre; ella corre. Каждую форму пока учим как отдельное слово.",
-      "explain": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего.",
+      "explain": "В этих двух глаголах форма для yo оканчивается на -o. Для él и ella форма одинаковая: entrena, corre. El entrenador — тренер; el entrenamiento — тренировка. ¿Qué hago? — Что я делаю? ¿Qué hace? — Что он/она делает? Для yo форма не зависит от пола говорящего. Él пишется с ударением: él — он, el — артикль. Corro/corre могут означать «бегу/бежит» сейчас или «бегаю/бегает» вообще. El árbitro — арбитр. Pitar — давать свисток: él pita — он даёт свисток. El árbitro pita; el entrenador pita. Повторяем: el delantero — нападающий, el defensa — защитник.",
       "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
     },
     "uk": {
@@ -759,7 +849,7 @@
       "right": "Правильне речення",
       "meaning": "Переклад",
       "contrast": "Yo — я: говорю про себе. Él — він, ella — вона: говорю про одну іншу людину. Entrenar — тренуватися: yo entreno; él entrena; ella entrena. Correr — бігати: yo corro; él corre; ella corre. Кожну форму поки вчимо як окреме слово.",
-      "explain": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця.",
+      "explain": "У цих двох дієсловах форма для yo закінчується на -o. Для él та ella форма однакова: entrena, corre. El entrenador — тренер; el entrenamiento — тренування. ¿Qué hago? — Що я роблю? ¿Qué hace? — Що він/вона робить? Форма yo не залежить від статі мовця. Él пишемо з наголосом: él — він, el — артикль. Corro/corre можуть означати «біжу/біжить» зараз або «бігаю/бігає» загалом. El árbitro — арбітр. Pitar — давати свисток: él pita — він дає свисток. El árbitro pita; el entrenador pita. Повторюємо: el delantero — нападник, el defensa — захисник.",
       "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
     },
     "en": {
@@ -773,7 +863,7 @@
       "right": "Correct sentence",
       "meaning": "Translation",
       "contrast": "Yo means I: talk about yourself. Él means he and ella means she: talk about one other person. Entrenar means to train: yo entreno; él entrena; ella entrena. Correr means to run: yo corro; él corre; ella corre. Learn each form as a separate word for now.",
-      "explain": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers.",
+      "explain": "For these two verbs, the yo form ends in -o. Él and ella share the same form: entrena, corre. El entrenador means coach; el entrenamiento means training session. ¿Qué hago? means What do I do? ¿Qué hace? means What does he/she do? The yo form is the same for male and female speakers. Él has an accent: él means he; el is an article. Corro/corre can describe running now or running regularly. El árbitro means referee. Pitar means to blow a whistle: él pita means he blows his whistle. El árbitro pita; el entrenador pita. Review: el delantero means forward; el defensa means defender.",
       "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
     }
   },
@@ -817,7 +907,13 @@
       "illustration": "practice-run"
     },
     {
-      "illustration": "practice-run"
+      "illustration": "practice-run-male"
+    },
+    {
+      "illustration": "practice-run-male"
+    },
+    {
+      "illustration": "practice-run-male"
     },
     {
       "illustration": "practice-run"
@@ -830,18 +926,28 @@
     },
     {
       "illustration": "practice-train"
+    },
+    {
+      "illustration": "practice-referee-whistle"
+    },
+    {
+      "illustration": "practice-referee-whistle"
     }
   ],
   "vocabIds": [
     "self-training-v0",
     "self-training-v1",
     "self-training-v2",
+    "self-training-ella-entrena",
     "self-training-v3",
     "self-training-v4",
     "self-training-v5",
+    "self-training-ella-corre",
     "self-training-v6",
     "self-training-v7",
-    "self-training-v8"
+    "self-training-v8",
+    "self-training-referee",
+    "self-training-el-pita"
   ],
   "completion": {
     "ru": {
@@ -860,21 +966,28 @@
   "layout": "visual",
   "startWords": [
     "entrenar",
-    "entreno",
-    "entrena",
+    "yo entreno",
+    "él entrena",
+    "ella entrena",
     "correr",
-    "corro",
-    "corre",
+    "yo corro",
+    "él corre",
+    "ella corre",
     "el entrenamiento",
     "el entrenador",
-    "¿Qué hago?"
+    "¿Qué hago?",
+    "el árbitro",
+    "él pita"
   ],
   "scenes": {},
   "ruleExamples": [
     "Yo entreno en el campo.",
     "Él entrena en el campo.",
     "Yo corro en el campo.",
-    "Ella corre en el campo."
+    "Él corre en el campo.",
+    "Ella corre en el campo.",
+    "El árbitro pita.",
+    "El entrenador pita."
   ],
   "illustrations": {
     "practice-train": {
@@ -903,10 +1016,28 @@
         "en": "A coach with a whistle and clipboard."
       },
       "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    },
+    "practice-run-male": {
+      "file": "practice-run-male.webp",
+      "alt": {
+        "ru": "Футболист бежит по полю без мяча.",
+        "uk": "Футболіст біжить полем без м’яча.",
+        "en": "A male football player runs across the pitch without a ball."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    },
+    "practice-referee-whistle": {
+      "file": "practice-referee-whistle.webp",
+      "alt": {
+        "ru": "Арбитр даёт свисток.",
+        "uk": "Арбітр дає свисток.",
+        "en": "A referee blows his whistle."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
     }
   },
   "vocabularyOverview": {},
   "vocabularyPractice": {
-    "pairsPerPage": 9
+    "pairsPerPage": 13
   }
 }

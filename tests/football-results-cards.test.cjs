@@ -3,7 +3,7 @@ const results=require('../clase/football-results.json'),cards=require('../clase/
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../clase/football-visuals.js'),'utf8'),ctx);const picture=ctx.window.EsProfeFootballVisuals.picture;
 test('new lessons reuse the short lesson contract with localized explanations and self-contained tasks',()=>{
  for(const d of [results,cards]){
-  assert.equal(d.layout,'visual');assert.equal(Object.values(d.groups).flat().length,18);
+  assert.equal(d.layout,'visual');assert.equal(Object.values(d.groups).flat().length,d===cards?20:18);
   assert.equal(d.groups[4].length,6);assert.equal(d.groups[5].length,6);assert.equal(d.vocab.length,d.vocabVisuals.length);assert.equal(d.vocabIds.length,d.vocab.length);assert.equal(d.ownPrompts.length,3);
   for(const lang of ['ru','uk','en']){assert(d.D[lang].rule.includes('él/ella')||d.D[lang].rule.includes('Él'));assert.match(d.D[lang].intro,/12/);for(const v of d.vocabVisuals)assert(picture(v,lang));}
   for(const q of Object.values(d.groups).flat()){

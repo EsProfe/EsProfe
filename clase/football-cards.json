@@ -44,7 +44,7 @@
       "match": "Выбери форму или окончание.",
       "newintro": "Ответь, собери фразу и переведи на испанский.",
       "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
-      "note": "Estar уже знаком: él está expulsado — он удалён; ella está expulsada — она удалена. Здесь меняется -o / -a. Красная карточка означает удаление с поля; одна жёлтая сама по себе — предупреждение.",
+      "note": "Estar уже знаком: él está expulsado — он удалён; ella está expulsada — она удалена. Здесь меняется -o / -a. Красная карточка означает удаление с поля; одна жёлтая сама по себе — предупреждение. Expulsar — удалять с поля; el árbitro expulsa — арбитр удаляет. Al = a + el: expulsa al jugador — удаляет игрока; expulsa al delantero — удаляет нападающего. Действие: el árbitro expulsa al jugador. Результат: el jugador está expulsado.",
       "selectType": "Выбери форму",
       "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
       "write": "Ответь коротко или полным предложением.",
@@ -128,7 +128,7 @@
       "match": "Обери форму або закінчення.",
       "newintro": "Дай відповідь, склади фразу й переклади іспанською.",
       "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
-      "note": "Estar уже знайомий: él está expulsado — він вилучений; ella está expulsada — вона вилучена. Тут змінюється -o / -a. Червона картка означає вилучення з поля; одна жовта сама по собі — попередження.",
+      "note": "Estar уже знайомий: él está expulsado — він вилучений; ella está expulsada — вона вилучена. Тут змінюється -o / -a. Червона картка означає вилучення з поля; одна жовта сама по собі — попередження. Expulsar — вилучати з поля; el árbitro expulsa — арбітр вилучає. Al = a + el: expulsa al jugador — вилучає гравця; expulsa al delantero — вилучає нападника. Дія: el árbitro expulsa al jugador. Результат: el jugador está expulsado.",
       "selectType": "Обери форму",
       "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
       "write": "Дай коротку відповідь або повне речення.",
@@ -212,7 +212,7 @@
       "match": "Choose the correct form or ending.",
       "newintro": "Answer, build a sentence and translate into Spanish.",
       "formula": "Él recibe. Ella recibe. Él está expulsado. Ella está expulsada.",
-      "note": "Use familiar estar: él está expulsado — he is sent off; ella está expulsada — she is sent off. The ending changes: -o / -a. A red card sends a player off; a single yellow card is a warning.",
+      "note": "Use familiar estar: él está expulsado — he is sent off; ella está expulsada — she is sent off. The ending changes: -o / -a. A red card sends a player off; a single yellow card is a warning. Expulsar means to send off; el árbitro expulsa means the referee sends off. Al = a + el: expulsa al jugador means sends the player off; expulsa al delantero means sends the forward off. Action: el árbitro expulsa al jugador. Result: el jugador está expulsado.",
       "selectType": "Choose the form",
       "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
       "write": "Use a short answer or a full sentence.",
@@ -291,6 +291,18 @@
       "вилучена з поля",
       "sent off (female)",
       "удалена с поля"
+    ],
+    [
+      "El árbitro expulsa al jugador.",
+      "Арбітр вилучає гравця з поля.",
+      "The referee sends the player off.",
+      "Арбитр удаляет игрока с поля."
+    ],
+    [
+      "El árbitro expulsa al delantero.",
+      "Арбітр вилучає нападника з поля.",
+      "The referee sends the forward off.",
+      "Арбитр удаляет нападающего с поля."
     ]
   ],
   "football": [
@@ -329,6 +341,18 @@
       "вилучена з поля",
       "sent off (female)",
       "удалена с поля"
+    ],
+    [
+      "El árbitro expulsa al jugador.",
+      "Арбітр вилучає гравця з поля.",
+      "The referee sends the player off.",
+      "Арбитр удаляет игрока с поля."
+    ],
+    [
+      "El árbitro expulsa al delantero.",
+      "Арбітр вилучає нападника з поля.",
+      "The referee sends the forward off.",
+      "Арбитр удаляет нападающего с поля."
     ]
   ],
   "groups": {
@@ -413,6 +437,64 @@
             "color": "red",
             "player": "female"
           }
+        }
+      },
+      {
+        "id": "fc1-w4",
+        "p": "El árbitro ___ al jugador. (expulsar)",
+        "a": "expulsa",
+        "type": "choice",
+        "o": [
+          "expulsa",
+          "expulsado"
+        ],
+        "meaning": {
+          "ru": "Арбитр удаляет игрока с поля.",
+          "uk": "Арбітр вилучає гравця з поля.",
+          "en": "The referee sends the player off."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "male",
+            "sentOff": true
+          }
+        },
+        "sentence": "El árbitro expulsa al jugador.",
+        "instruction": {
+          "ru": "Выбери действие арбитра.",
+          "uk": "Обери дію арбітра.",
+          "en": "Choose the referee’s action."
+        }
+      },
+      {
+        "id": "fc1-w5",
+        "p": "El árbitro · expulsar · al delantero",
+        "a": "El árbitro expulsa al delantero.",
+        "type": "build",
+        "o": [
+          "El",
+          "árbitro",
+          "expulsa",
+          "al",
+          "delantero."
+        ],
+        "meaning": {
+          "ru": "Арбитр удаляет нападающего с поля.",
+          "uk": "Арбітр вилучає нападника з поля.",
+          "en": "The referee sends the forward off."
+        },
+        "visual": {
+          "card": {
+            "color": "red",
+            "player": "male",
+            "sentOff": true
+          }
+        },
+        "instruction": {
+          "ru": "Собери предложение: арбитр удаляет нападающего с поля.",
+          "uk": "Склади речення: арбітр вилучає нападника з поля.",
+          "en": "Build the sentence: the referee sends the forward off."
         }
       }
     ],
@@ -749,7 +831,7 @@
       "right": "Правильное предложение",
       "meaning": "Перевод",
       "contrast": "¿Qué número tiene? — Какой у него/неё номер? Tiene el número… — У него/неё номер… Учим эту фразу целиком об одном человеке.",
-      "explain": "В учебном составе: нападающий — 9, полузащитник — 10, защитник — 11. 9 = nueve; 10 = diez; 11 = once. В свободном ответе подходят цифра, слово или полная фраза.",
+      "explain": "Estar уже знаком: él está expulsado — он удалён; ella está expulsada — она удалена. Здесь меняется -o / -a. Красная карточка означает удаление с поля; одна жёлтая сама по себе — предупреждение. Expulsar — удалять с поля; el árbitro expulsa — арбитр удаляет. Al = a + el: expulsa al jugador — удаляет игрока; expulsa al delantero — удаляет нападающего. Действие: el árbitro expulsa al jugador. Результат: el jugador está expulsado.",
       "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
     },
     "uk": {
@@ -763,7 +845,7 @@
       "right": "Правильне речення",
       "meaning": "Переклад",
       "contrast": "¿Qué número tiene? — Який у нього/неї номер? Tiene el número… — У нього/неї номер… Вчимо цю фразу цілком про одну людину.",
-      "explain": "У навчальному складі: нападник — 9, півзахисник — 10, захисник — 11. 9 = nueve; 10 = diez; 11 = once. У вільній відповіді підходять цифра, слово або повна фраза.",
+      "explain": "Estar уже знайомий: él está expulsado — він вилучений; ella está expulsada — вона вилучена. Тут змінюється -o / -a. Червона картка означає вилучення з поля; одна жовта сама по собі — попередження. Expulsar — вилучати з поля; el árbitro expulsa — арбітр вилучає. Al = a + el: expulsa al jugador — вилучає гравця; expulsa al delantero — вилучає нападника. Дія: el árbitro expulsa al jugador. Результат: el jugador está expulsado.",
       "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
     },
     "en": {
@@ -777,7 +859,7 @@
       "right": "Correct sentence",
       "meaning": "Translation",
       "contrast": "¿Qué número tiene? — What number does he/she have? Tiene el número… — He/she has number… Learn this phrase as a whole for one person.",
-      "explain": "In this fictional line-up: forward — 9, midfielder — 10, defender — 11. 9 = nueve; 10 = diez; 11 = once. Free answers may use digits, a word or a full sentence.",
+      "explain": "Use familiar estar: él está expulsado — he is sent off; ella está expulsada — she is sent off. The ending changes: -o / -a. A red card sends a player off; a single yellow card is a warning. Expulsar means to send off; el árbitro expulsa means the referee sends off. Al = a + el: expulsa al jugador means sends the player off; expulsa al delantero means sends the forward off. Action: el árbitro expulsa al jugador. Result: el jugador está expulsado.",
       "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
     }
   },
@@ -843,6 +925,20 @@
         "player": "female",
         "sentOff": true
       }
+    },
+    {
+      "card": {
+        "color": "red",
+        "player": "male",
+        "sentOff": true
+      }
+    },
+    {
+      "card": {
+        "color": "red",
+        "player": "male",
+        "sentOff": true
+      }
     }
   ],
   "vocabIds": [
@@ -851,7 +947,9 @@
     "cards-v2",
     "cards-recibe",
     "cards-v3",
-    "cards-expulsada"
+    "cards-expulsada",
+    "cards-referee-sends-player-off",
+    "cards-referee-sends-forward-off"
   ],
   "completion": {
     "ru": {
@@ -874,15 +972,22 @@
     "recibir",
     "recibe",
     "expulsado",
-    "expulsada"
+    "expulsada",
+    "El árbitro expulsa al jugador.",
+    "El árbitro expulsa al delantero."
   ],
   "scenes": {},
   "ruleExamples": [
     "Él recibe una tarjeta amarilla.",
     "Ella recibe una tarjeta roja.",
     "Él está expulsado.",
-    "Ella está expulsada."
+    "Ella está expulsada.",
+    "El árbitro expulsa al jugador.",
+    "El árbitro expulsa al delantero."
   ],
   "illustrations": {},
-  "vocabularyOverview": {}
+  "vocabularyOverview": {},
+  "vocabularyPractice": {
+    "pairsPerPage": 8
+  }
 }
