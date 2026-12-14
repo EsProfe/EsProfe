@@ -9,10 +9,10 @@ function picture(v,lang='en'){
  if(v?.match){const {blue,red}=v.match;if(![blue,red].every(n=>Number.isInteger(n)&&n>=0&&n<=9))return '';
  return `<figure class="kit-picture football-visual match-visual" role="img" aria-label="${esc(c.score+': '+c.blue+' '+blue+', '+c.red+' '+red)}"><div class="match-scene"><div class="match-heading">⚽ ${c.score}</div><div class="match-score"><div class="match-team">${shirt('#1d6aca')}<span>${c.blue}</span></div><b class="match-digits">${blue}<span>:</span>${red}</b><div class="match-team">${shirt('#e54642')}<span>${c.red}</span></div></div><div class="match-pitch" aria-hidden="true"><i></i>⚽</div></div></figure>`;
  }
- if(v?.card){const {color,player,sentOff}=v.card;if(!['yellow','red'].includes(color)||sentOff&&color!=='red')return '';
+ if(v?.card){const {color,player,sentOff,count=1}=v.card;if(![1,2].includes(count))return ''; if(!['yellow','red'].includes(color)||sentOff&&color!=='red')return '';
  const who=player==='female'?'female':player==='male'?'male':null;
  const file=who==='female'?'mood-nervous.webp':'number-nine.webp';
- return `<figure class="kit-picture football-visual discipline-visual" role="img" aria-label="${esc(c.card+': '+(color==='red'?c.redCard:c.yellow)+(who?', '+c[who]:'')+(sentOff?', '+c.out:''))}"><div class="discipline-scene${sentOff?' sent-off':''}">${who?`<img class="discipline-player" src="images/${file}" alt="${esc(c[who])}" decoding="async">`:''}<div class="referee-card ${color}" aria-hidden="true"></div>${sentOff?`<div class="pitch-exit"><span aria-hidden="true">⇥</span><strong>${c.out}</strong></div>`:''}</div></figure>`;
+ return `<figure class="kit-picture football-visual discipline-visual" role="img" aria-label="${esc(c.card+(count===2?' × 2':'')+': '+(color==='red'?c.redCard:c.yellow)+(who?', '+c[who]:'')+(sentOff?', '+c.out:''))}"><div class="discipline-scene${sentOff?' sent-off':''}">${who?`<img class="discipline-player" src="images/${file}" alt="${esc(c[who])}" decoding="async">`:''}${Array.from({length:count},()=>`<div class="referee-card ${color}" aria-hidden="true"></div>`).join('')}${sentOff?`<div class="pitch-exit"><span aria-hidden="true">⇥</span><strong>${c.out}</strong></div>`:''}</div></figure>`;
  }
  return '';
 }

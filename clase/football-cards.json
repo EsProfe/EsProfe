@@ -557,7 +557,10 @@
           "uk": "Вони отримують картки.",
           "en": "They receive cards."
         },
-        "sentence": "Ellos reciben tarjetas."
+        "sentence": "Ellos reciben tarjetas.",
+        "visual": {
+          "illustration": "cards-players-receive"
+        }
       },
       {
         "id": "fc1-m3",
@@ -619,7 +622,13 @@
           "uk": "Картки червоні.",
           "en": "The cards are red."
         },
-        "sentence": "Las tarjetas son rojas."
+        "sentence": "Las tarjetas son rojas.",
+        "visual": {
+          "card": {
+            "color": "red",
+            "count": 2
+          }
+        }
       }
     ],
     "5": [
@@ -985,7 +994,17 @@
     "El árbitro expulsa al jugador.",
     "El árbitro expulsa al delantero."
   ],
-  "illustrations": {},
+  "illustrations": {
+    "cards-players-receive": {
+      "file": "cards-players-receive.webp",
+      "alt": {
+        "ru": "Два футболиста получают предупреждение: арбитр показывает им жёлтую карточку.",
+        "uk": "Двоє футболістів отримують попередження: арбітр показує їм жовту картку.",
+        "en": "Two football players receive a warning as the referee shows them a yellow card."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    }
+  },
   "vocabularyOverview": {},
   "vocabularyPractice": {
     "pairsPerPage": 8
