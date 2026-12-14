@@ -22,10 +22,10 @@ copy.ru.teacherLessons="Уроки с преподавателем";
 copy.uk.teacherLessons="Уроки з викладачем";
 copy.en.teacherLessons="Teacher-led lessons";
 copy.es.teacherLessons="Clases con profesor";
-copy.ru.personalText="Бесплатный профиль для персонального обучения. Сохраняйте историю занятий, работайте над ошибками и идите по своему маршруту.";
-copy.uk.personalText="Безкоштовний профіль для персонального навчання. Зберігайте історію занять, працюйте над помилками й рухайтеся своїм маршрутом.";
-copy.en.personalText="A free profile for personalised learning. Save your learning history, work on mistakes and follow your own route.";
-copy.es.personalText="Un perfil gratuito para el aprendizaje personalizado. Guarda tu historial de estudio, trabaja los errores y sigue tu propio itinerario.";
+copy.ru.personalText="Пока бесплатно после регистрации: сохраняйте прогресс, возвращайтесь к урокам и повторяйте ошибки.";
+copy.uk.personalText="Поки безкоштовно після реєстрації: зберігайте прогрес, повертайтеся до уроків і повторюйте помилки.";
+copy.en.personalText="Currently free after registration: save progress, return to lessons and review mistakes.";
+copy.es.personalText="Gratis por ahora tras registrarte: guarda tu progreso, vuelve a las lecciones y repasa los errores.";
 const paletteNames={
   ru:{label:"Сравнить оформление",sol:"Испания",mar:"Средиземноморье",tierra:"Терракота"},
   uk:{label:"Порівняти оформлення",sol:"Іспанія",mar:"Середземномор’я",tierra:"Теракота"},

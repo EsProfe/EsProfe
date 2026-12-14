@@ -31,8 +31,12 @@ function markLessonCleared(level, id) {
   const ids = new Set(completedLevel(level)); ids.add(id);
   try { sessionStorage.setItem(mapKey(level), JSON.stringify([...ids])); } catch (_) {}
 }
+const GUEST_RESULTS_KEY="esprofe_guest_results_v1";
+function readGuestResults(){try{const x=JSON.parse(sessionStorage.getItem(GUEST_RESULTS_KEY)||"[]");return Array.isArray(x)?x.filter(r=>r&&['A1','A2','B1','B2'].includes(r.level)&&typeof r.id==="string"&&/^[a-z0-9][a-z0-9-]*$/.test(r.id)&&r.result&&typeof r.result==="object"):[]}catch(_){return []}}
+function recordGuestResult(level,id,result){if(!['A1','A2','B1','B2'].includes(level)||typeof id!=="string"||!/^[a-z0-9][a-z0-9-]*$/.test(id)||!result||typeof result!=="object")return;const all=readGuestResults().filter(r=>r.level!==level||r.id!==id);all.push({level,id,result,date:new Date().toISOString()});try{sessionStorage.setItem(GUEST_RESULTS_KEY,JSON.stringify(all));sessionStorage.removeItem("esprofe_guest_import_declined")}catch(_){}}
+function clearGuestResults(){try{sessionStorage.removeItem(GUEST_RESULTS_KEY)}catch(_){}}
 function markB1Cleared(id) { markLessonCleared('B1', id); }
-window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedLevel('B1').includes(id),markLessonCleared,hasLessonCleared:(level,id)=>completedLevel(level).includes(id)};
+window.EsProfeSessionProgress={setEnabled,record,reset,getState:()=>({...state}),markB1Cleared,hasB1Cleared:id=>completedLevel('B1').includes(id),recordGuestResult,readGuestResults,clearGuestResults,markLessonCleared,hasLessonCleared:(level,id)=>completedLevel(level).includes(id)};
 document.addEventListener("esprofe:languageChanged",render);
 document.addEventListener("DOMContentLoaded",render);
 })();
