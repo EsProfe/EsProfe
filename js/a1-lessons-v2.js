@@ -11,6 +11,7 @@
     weak = {},
     finalReviewItems = new Map(),
     lessonMistakes = new Map(),
+    reviewTags = new Set(),
     usedQuestionIds = new Set(),
     lastOpen = "",
     explanationPageIndex = 0,
@@ -307,6 +308,12 @@
     leaveView();
     if (!suppressTrail && stage && stage !== next) stageTrail.push(stage);
     stage = next;
+    if(document.documentElement.dataset.learningMode==="course" && window.EsProfeStudentAccount?.user && lesson) {
+      const snapshot=["explanation","examples","practice","trainer","assessment"].includes(next)
+        ? {level:currentLevel(),id:lesson.id,stage:next,practiceScore,trainerScore,practiceTotal,trainerTotal,weak:{...weak},usedQuestionIds:[...usedQuestionIds],finalReviewItems:[...finalReviewItems],lessonMistakes:[...lessonMistakes],reviewTags:[...reviewTags]}
+        : next==="result" ? null : undefined;
+      if(snapshot !== undefined)window.EsProfePersonalResume?.save(snapshot);
+    }
   }
   function stepper(active) {
     const labels = STEP_LABELS[lang()] || STEP_LABELS.ru,
@@ -934,10 +941,17 @@
     currentView = renderExamples;
     const r = root(),
       t = lesson.i18n?.[lang()] || lesson.i18n?.ru;
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid ${lesson.examplesLayout === "six" ? "b1-six-examples" : lesson.examplesLayout === "vocabulary" ? "b1-vocabulary-examples" : ""}">${(lesson.examples || []).map((x) => `<button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(x.translations?.[lang()] || x.translations?.ru || "")}${x.translations?.[lang()] || x.translations?.ru ? " · " : ""}${esc(U().listen)}</small></button>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid ${lesson.examplesLayout === "six" ? "b1-six-examples" : lesson.examplesLayout === "vocabulary" ? "b1-vocabulary-examples" : ""}">${(lesson.examples || []).map((x,index) => `<div class="personal-example-wrap"><button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(x.translations?.[lang()] || x.translations?.ru || "")}${x.translations?.[lang()] || x.translations?.ru ? " · " : ""}${esc(U().listen)}</small></button>${document.documentElement.dataset.learningMode === "course" && window.EsProfeStudentAccount?.user ? `<button type="button" class="personal-example-save" data-save-example="${index}">${esc(({ru:"☆ В словарь",uk:"☆ У словник",en:"☆ Save",es:"☆ Guardar"})[lang()] || "☆ Save")}</button>` : ""}</div>`).join("")}</div><button class="grammar-primary a1-main" id="a1Start">${U().start}</button></div>`;
     r.querySelectorAll("[data-word]").forEach(
       (b) => (b.onclick = () => speak(b.dataset.word)),
     );
+    r.querySelectorAll("[data-save-example]").forEach(button => button.onclick = () => {
+      const entry=lesson.examples?.[Number(button.dataset.saveExample)];
+      if(!entry)return;
+      const code=lang(), labels=window.EsProfePersonalWords?.labels?.[code] || window.EsProfePersonalWords?.labels?.ru;
+      const translation=entry.translations?.[code] || window.prompt(labels?.translation || "Translation", "");
+      if(translation && window.EsProfePersonalWords?.save(entry.word,translation,code))button.textContent=({ru:"✓ Сохранено",uk:"✓ Збережено",en:"✓ Saved",es:"✓ Guardado"})[code] || "✓ Saved";
+    });
     document.getElementById("a1Start").onclick = () => lesson.listening ? startListening() : lesson.flashcards ? runVocabularyDrill() : runStage("practice", 6);
   }
   function startListening() {
@@ -1138,6 +1152,7 @@
       answered = ok;
       if (ok && firstAttempt) score++;
       if (!ok) {
+        if(typeof q.tag === "string" && q.tag) reviewTags.add(q.tag);
         if (!pendingRetries.has(q.id)) {
           pendingRetries.add(q.id);
           if (currentLevel() !== "B1" || !finalReviewItems.has(q.id)) {
@@ -1296,6 +1311,7 @@
       trainer: trainerScore,
       assessment: assessmentScore,
       weakSpots: Object.fromEntries(weakTags),
+      reviewTags: [...reviewTags],
       nextLessonId: lesson.nextLessonId,
     });
     const mistakeLabels = ({ru:['Задания с ошибками','Правильный ответ','Повторить ошибки'],uk:['Завдання з помилками','Правильна відповідь','Повторити помилки'],en:['Questions missed','Correct answer','Review mistakes'],es:['Actividades con errores','Respuesta correcta','Repasar errores']})[lang()] || ['Questions missed','Correct answer','Review mistakes'];
@@ -1423,7 +1439,7 @@
     }
     show();
   }
-  async function open(id, { reviewTag, level = "A1" } = {}) {
+  async function open(id, { reviewTag, level = "A1", resume = null } = {}) {
     if (!id) return;
     leaveView();
     const token = {};
@@ -1450,6 +1466,7 @@
       weak = {};
       finalReviewItems = new Map();
       lessonMistakes = new Map();
+      reviewTags = new Set();
       if (reviewTag) {
         setView();
         const saved = window.getProgressData?.();
@@ -1458,6 +1475,16 @@
         }
         renderReview();
         if (weak[reviewTag]) runWeak(reviewTag, { focus: true });
+      } else if (resume && ["examples","practice","trainer","assessment"].includes(resume.stage) && resume.level===level && resume.id===id) {
+        renderExplanation();
+        practiceScore=Number(resume.practiceScore)||0;trainerScore=Number(resume.trainerScore)||0;
+        practiceTotal=Number(resume.practiceTotal)||6;trainerTotal=Number(resume.trainerTotal)||8;
+        weak=resume.weak && typeof resume.weak==="object" ? {...resume.weak} : {};
+        usedQuestionIds=new Set(Array.isArray(resume.usedQuestionIds)?resume.usedQuestionIds:[]);
+        finalReviewItems=new Map(Array.isArray(resume.finalReviewItems)?resume.finalReviewItems:[]);
+        lessonMistakes=new Map(Array.isArray(resume.lessonMistakes)?resume.lessonMistakes:[]);
+        reviewTags=new Set(Array.isArray(resume.reviewTags)?resume.reviewTags:[]);
+        openStage(resume.stage);
       } else renderExplanation();
     } catch (e) {
       if (lastOpen !== token) return;
@@ -1544,3 +1571,4 @@
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
+

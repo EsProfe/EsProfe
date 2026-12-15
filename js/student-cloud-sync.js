@@ -3,7 +3,7 @@
 (() => {
   let ready = false, applying = false, timer = 0, status = "local";
   const account = () => window.EsProfeStudentAccount;
-  const meaningful = state => !!(state && (Object.values(state.lessons || {}).some(lessons => Object.keys(lessons || {}).length) || Object.keys(state.reviewQueue || {}).length || state.name || state.completedLessons?.length));
+  const meaningful = state => !!(state && (Object.values(state.lessons || {}).some(lessons => Object.keys(lessons || {}).length) || Object.keys(state.reviewQueue || {}).length || Object.keys(state.spacedReview || {}).length || state.personalWords?.length || state.resume || state.name || state.completedLessons?.length));
   const stamp = state => Date.parse(state?.updatedAt || "") || 0;
   const emit = next => { status = next; document.dispatchEvent(new CustomEvent("esprofe:cloudSync", {detail:{status}})); };
   const snapshot = () => ({ progress:window.getProgressData?.() || {}, profile:window.getStudentProfile?.() || {} });
@@ -19,13 +19,18 @@
   };
   function mergeGuestProgress(current, guest) {
     const data=JSON.parse(JSON.stringify(current || {}));
-    data.lessons ||= {}; data.reviewQueue ||= {};
+    data.lessons ||= {}; data.reviewQueue ||= {}; data.spacedReview ||= {};
     for(const entry of guest) {
       const {level,id,result,date}=entry, percent=Math.max(0,Math.min(100,Number(result.percent)||0));
       data.lessons[level] ||= {};
       const previous=data.lessons[level][id];
       const weakSpots=result.weakSpots && typeof result.weakSpots==="object" && !Array.isArray(result.weakSpots) ? result.weakSpots : {};
       const attempt={...result,weakSpots,percent,date,guestSession:true};
+      for(const tag of Array.isArray(result.reviewTags)?result.reviewTags:[]){
+        if(typeof tag!=="string"||!tag||tag.length>120)continue;
+        const key=`${level}:${id}:${tag}`;
+        data.spacedReview[key] ||= {key,level,lessonId:id,tag,repetitions:0,dueAt:new Date(Date.now()+86400000).toISOString()};
+      }
       if(previous){
         const attempts=Array.isArray(previous.attempts)?[...previous.attempts]:[{...previous}];
         if(!attempts.some(x=>x.guestSession===true&&x.date===date)) attempts.push(attempt);
@@ -101,3 +106,4 @@
   document.addEventListener("visibilitychange", () => { if(document.visibilityState==="hidden") save(); });
   window.EsProfeCloudSync = Object.freeze({ restore, save, get status(){return status;} });
 })();
+

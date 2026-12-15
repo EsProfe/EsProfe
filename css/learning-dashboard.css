@@ -5,3 +5,10 @@
 .topic-menu{margin-top:6px}
 @media(max-width:700px){.a1-journey{padding:12px}.a1-spain-map{max-height:290px}.a1-map-focus{padding:7px 8px}.a1-journey-legend{font-size:9px;gap:5px 8px}}
 @media(max-width:700px){.student-profile-head,.student-profile-body{padding-left:14px;padding-right:14px}.student-profile-head{align-items:flex-start}.student-profile-body{align-items:stretch}.student-profile-body button{width:100%}.student-profile-settings{padding-left:14px;padding-right:14px}.progress-panel{padding:14px}.progress-stats{grid-template-columns:1fr}.progress-review-card{align-items:flex-start;flex-direction:column}.progress-review-card b{white-space:normal}.progress-route{align-items:stretch}.progress-route button{width:100%}}
+
+.personal-word-details{margin-top:8px;padding:8px;border:1px solid #d5e4ef;border-radius:10px;background:#fff}
+.personal-word-details summary{cursor:pointer;font-weight:700;color:#19476a}
+.personal-word-card{display:flex;flex-direction:column;gap:6px;padding-top:8px}
+.personal-word-card strong{font-size:16px}.personal-word-actions{display:flex;gap:5px;flex-wrap:wrap}
+.personal-word-actions button{font-size:12px;padding:5px 8px;border:1px solid #c7d9e8;border-radius:7px;background:#fff;color:#1760a8;cursor:pointer}
+

@@ -192,6 +192,7 @@ for (const level of ['A1', 'A2', 'B1']) test(`${level}: every wrong answer retur
   assert.equal(e.saved.length, 1); assert.equal(e.saved[0].trainer, 6);
   assert.equal(e.saved[0].assessment, 10); assert.equal(e.saved[0].percent,100);
   assert.equal(Object.keys(e.saved[0].weakSpots).length,0);
+  assert.ok(e.saved[0].reviewTags.includes('forms'));
 });
 
 test('a repeated wrong answer is retried during the stage and again at the end without changing its score', async () => {
@@ -282,3 +283,14 @@ test('passed free lessons record the city for the matching level', async () => {
     assert.deepEqual(marks, [[level, 'session-test']]);
   }
 });
+
+
+test('personal course saves the current stage and restarts it on resume',async()=>{
+  const e=await environment();let snapshot=null;e.c.EsProfeStudentAccount={user:{id:'student'}};
+  e.c.EsProfePersonalResume={save:x=>{snapshot=x;}};
+  e.clickId('a1Examples');e.clickId('a1Start');e.answer();e.advance();
+  assert.equal(snapshot.stage,'practice');assert.equal(snapshot.id,'session-test');
+  await e.c.openCourseLesson('A1','session-test',{resume:snapshot});
+  assert.ok(e.root.html.includes('1 / 6'));
+});
+

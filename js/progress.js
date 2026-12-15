@@ -80,6 +80,8 @@ function normalizeProgress(data) {
   data.grammar = data.grammar || {};
   data.lessons = data.lessons || {};
   data.reviewQueue = data.reviewQueue || {};
+  data.personalWords = Array.isArray(data.personalWords) ? data.personalWords : [];
+  data.spacedReview = data.spacedReview && typeof data.spacedReview === "object" && !Array.isArray(data.spacedReview) ? data.spacedReview : {};
 
   Object.entries(data.lessons).forEach(([level, lessons]) => {
     Object.entries(lessons || {}).forEach(([lessonId, lesson]) => {
@@ -173,8 +175,14 @@ function progressRecordLesson(level, id, result) {
     if (Number(count) <= 0) return;
     const key = `${level}:${id}:${tag}`;
     data.reviewQueue[key] = { key, level, lessonId:id, tag, mistakes:Number(count), active:true };
+    data.spacedReview[key] = { key, level, lessonId:id, tag, repetitions:0, dueAt:new Date(Date.now()+86400000).toISOString() };
   });
 
+  for(const tag of Array.isArray(result.reviewTags) ? result.reviewTags : []) {
+    if(typeof tag!=="string" || !tag || tag.length>120)continue;
+    const key=`${level}:${id}:${tag}`;
+    data.spacedReview[key]={key,level,lessonId:id,tag,repetitions:0,dueAt:new Date(Date.now()+86400000).toISOString()};
+  }
   const passed = percent >= ESPROFE_LESSON_PASS_PERCENT;
   const cleared = passed && !hasActiveLessonWeakSpots(level, id, data);
   const previous = data.lessons[level][id];
@@ -190,7 +198,13 @@ function progressRecordLesson(level, id, result) {
 
 function progressResolveWeakSpot(level, lessonId, tag) {
   const data = getProgressData();
-  delete data.reviewQueue[`${level}:${lessonId}:${tag}`];
+  const key = `${level}:${lessonId}:${tag}`, previousReview = data.reviewQueue[key], scheduled = data.spacedReview[key];
+  if (previousReview || scheduled) {
+    const n = Math.min(4, Math.max(0,Number(scheduled?.repetitions)||0)+1);
+    const days = [0,1,3,7,14][n];
+    data.spacedReview[key] = { key, level, lessonId, tag, repetitions:n, dueAt:new Date(Date.now()+days*86400000).toISOString() };
+  }
+  delete data.reviewQueue[key];
   if (data.lessons?.[level]?.[lessonId]?.weakSpots) delete data.lessons[level][lessonId].weakSpots[tag];
   const lesson = data.lessons?.[level]?.[lessonId];
   if (lesson) lesson.cleared = Number(lesson.percent || 0) >= ESPROFE_LESSON_PASS_PERCENT && !hasActiveLessonWeakSpots(level, lessonId, data);
@@ -232,6 +246,47 @@ function renderA1Journey(data,code,labels,currentId){
   return window.EsProfeJourneyMap?.render(A1_LESSON_ORDER.map(id=>[id,catalogLessonNames[id]]),{level:"A1",mode:"course",lang:code,progress:data}) || "";
 }
 
+function escapeProgressText(value) { return String(value ?? "").replace(/[&<>"\']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","\'":"&#39;"}[c])); }
+
+const personalWordLabels = {
+  ru:{title:"Мой словарь",empty:"Пока нет сохранённых слов и фраз.",show:"Показать перевод",next:"Следующее",listen:"Слушать",remove:"Удалить",count:"Слова и фразы",translation:"Введите перевод"},
+  uk:{title:"Мій словник",empty:"Поки немає збережених слів і фраз.",show:"Показати переклад",next:"Далі",listen:"Слухати",remove:"Видалити",count:"Слова і фрази",translation:"Введіть переклад"},
+  en:{title:"My vocabulary",empty:"No saved words or phrases yet.",show:"Show translation",next:"Next",listen:"Listen",remove:"Remove",count:"Words and phrases",translation:"Enter a translation"},
+  es:{title:"Mi vocabulario",empty:"Todavía no hay palabras ni frases guardadas.",show:"Mostrar traducción",next:"Siguiente",listen:"Escuchar",remove:"Eliminar",count:"Palabras y frases",translation:"Introduce una traducción"}
+};
+let personalWordIndex=0, personalWordsOpen=false;
+function savePersonalWord(word, translation, language) {
+  if(!window.EsProfeStudentAccount?.user || document.documentElement.dataset.learningMode!=="course")return false;
+  word=String(word||"").trim(); translation=String(translation||"").trim();
+  if(!word||!translation||word.length>250||translation.length>250)return false;
+  const data=getProgressData(), existing=data.personalWords.find(x=>x.word===word);
+  if(existing){existing.translations ||= {};existing.translations[language]=translation;}
+  else data.personalWords.push({word,translations:{[language]:translation},addedAt:new Date().toISOString()});
+  saveProgressData(data);return true;
+}
+function renderPersonalWords(panel,data,code) {
+  const box=panel.querySelector?.("#personalWordBox"), details=panel.querySelector?.("#personalWordDetails");
+  if(!box||!details)return;
+  const l=personalWordLabels[code]||personalWordLabels.ru,words=data.personalWords;
+  details.open=personalWordsOpen;details.addEventListener("toggle",()=>{personalWordsOpen=details.open;});
+  if(!words.length){box.textContent=l.empty;return;}
+  personalWordIndex=Math.max(0,Math.min(personalWordIndex,words.length-1));
+  const item=words[personalWordIndex],tr=item.translations?.[code]||item.translations?.ru||Object.values(item.translations||{})[0]||"";
+  box.innerHTML=`<div class="personal-word-card"><small>${personalWordIndex+1} / ${words.length}</small><strong>${escapeProgressText(item.word)}</strong><span class="personal-word-translation" hidden>${escapeProgressText(tr)}</span><div class="personal-word-actions"><button type="button" data-word-show>${l.show}</button><button type="button" data-word-listen>🔊 ${l.listen}</button><button type="button" data-word-next>${l.next}</button><button type="button" data-word-remove>${l.remove}</button></div></div>`;
+  box.querySelector("[data-word-show]")?.addEventListener("click",()=>{box.querySelector(".personal-word-translation").hidden=false;});
+  box.querySelector("[data-word-listen]")?.addEventListener("click",()=>{if(!window.speechSynthesis||typeof SpeechSynthesisUtterance!=="function")return;const u=new SpeechSynthesisUtterance(item.word);u.lang="es-ES";window.speechSynthesis.cancel();window.speechSynthesis.speak(u);});
+  box.querySelector("[data-word-next]")?.addEventListener("click",()=>{personalWordIndex=(personalWordIndex+1)%words.length;renderPersonalWords(panel,data,code);});
+  box.querySelector("[data-word-remove]")?.addEventListener("click",()=>{const current=getProgressData();current.personalWords=current.personalWords.filter(x=>x.word!==item.word);saveProgressData(current);});
+}
+window.EsProfePersonalWords={save:savePersonalWord,labels:personalWordLabels};
+
+function savePersonalResume(snapshot) {
+  if(!window.EsProfeStudentAccount?.user || document.documentElement.dataset.learningMode!=="course")return;
+  const data=getProgressData();
+  data.resume=snapshot && ["explanation","examples","practice","trainer","assessment"].includes(snapshot.stage) ? snapshot : null;
+  saveProgressData(data);
+}
+window.EsProfePersonalResume={save:savePersonalResume};
 function renderProgress() {
   const panel = document.getElementById("progressPanel");
   if (!panel) return;
@@ -242,7 +297,8 @@ function renderProgress() {
   const cleared = built.filter(id => isLessonCleared("A1", id, data)).length;
   const results = built.map(id => Number(data.lessons?.A1?.[id]?.percent || 0)).filter(v => v > 0);
   const latest = results.length ? results[results.length - 1] : 0;
-  const reviews = Object.values(data.reviewQueue).filter(x => x.active !== false && x.level === "A1" && Number(x.mistakes) > 0);
+  const reviews = Object.values(data.reviewQueue).filter(x => x.active !== false && Number(x.mistakes) > 0);
+  const due = Object.values(data.spacedReview).filter(x => x && Date.parse(x.dueAt) <= Date.now() && !data.reviewQueue[x.key]?.active);
   const step = getNextLearningStep(data);
 
   const reviewHtml = reviews.length ? reviews.map(w => {
@@ -251,12 +307,22 @@ function renderProgress() {
     return `<button type="button" class="progress-review-card" data-review-level="${w.level}" data-review-lesson="${w.lessonId}" data-review-tag="${w.tag}"><span><small>${t.lesson}: ${lesson}</small><strong>${name}</strong><em>${w.mistakes}</em></span><b>${t.reviewNow} →</b></button>`;
   }).join("") : `<span class="progress-empty">${t.noWeak}</span>`;
 
+  const spacedTitle = ({ru:"Пора повторить",uk:"Час повторити",en:"Time to review",es:"Es hora de repasar"})[code] || "Time to review";
+  const spacedHtml = due.length ? `<details class="personal-word-details"><summary>⏱ ${spacedTitle} · ${due.length}</summary>${due.slice(0,5).map((w,i) => `<button type="button" class="progress-review-card" data-scheduled-index="${i}"><span><small>${escapeProgressText(w.level)} · ${escapeProgressText(localizedLessonName(w.lessonId, code))}</small><strong>${escapeProgressText(weakNames[w.lessonId]?.[w.tag]?.[code] || w.tag)}</strong></span><b>${t.reviewNow} →</b></button>`).join("")}</details>` : "";
+  const copy = ({ru:{resume:"Продолжить урок",restart:"Текущий раздел начнётся заново",history:"История занятий"},uk:{resume:"Продовжити урок",restart:"Поточний розділ почнеться знову",history:"Історія занять"},en:{resume:"Continue lesson",restart:"The current section will restart",history:"Lesson history"},es:{resume:"Continuar lección",restart:"La sección actual empezará de nuevo",history:"Historial de lecciones"}})[code] || {resume:"Continue lesson",restart:"The current section will restart",history:"Lesson history"};
+  const resume = data.resume && ["A1","A2","B1","B2"].includes(data.resume.level) && typeof data.resume.id==="string" ? data.resume : null;
+  const resumeHtml = resume ? `<div class="progress-route"><div><strong>${copy.resume}</strong><br><span>${escapeProgressText(resume.level)} · ${escapeProgressText(localizedLessonName(resume.id,code))}<br><small>${copy.restart}</small></span></div><button type="button" id="personalResume">${copy.resume} →</button></div>` : "";
+  const history=Object.entries(data.lessons||{}).flatMap(([level,lessons])=>Object.entries(lessons||{}).flatMap(([id,entry])=>(Array.isArray(entry.attempts)?entry.attempts:[entry]).map(attempt=>({level,id,...attempt})))).filter(x=>x.date).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,5);
+  const historyHtml=history.length?`<details class="personal-word-details"><summary>🗓 ${copy.history}</summary>${history.map(x=>`<p>${escapeProgressText(x.level)} · ${escapeProgressText(localizedLessonName(x.id,code))} — ${Number(x.percent)||0}% · ${escapeProgressText(String(x.date).slice(0,10))}</p>`).join("")}</details>`:"";
   const nextName = step.subtopic === "route" ? "A1" : localizedLessonName(step.subtopic, code);
   const actionLabel = step.type === "review" ? t.reviewNow : t.continue;
   const journey = built.length ? renderA1Journey(data, code, t, step.subtopic === "route" ? built[built.length - 1] : step.subtopic) : "";
-  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${t.course}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>`;
+  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${t.course}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}${resumeHtml}${spacedHtml}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>${historyHtml}<details id="personalWordDetails" class="personal-word-details"><summary>📚 ${personalWordLabels[code]?.title || personalWordLabels.ru.title} · ${data.personalWords.length}</summary><div id="personalWordBox"></div></details>`;
+  renderPersonalWords(panel,data,code);
 
+  document.getElementById("personalResume")?.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:resumeLesson", { detail:resume })));
   document.getElementById("progressNextAction")?.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:progressAction", { detail:step })));
+  panel.querySelectorAll("[data-scheduled-index]").forEach(btn => btn.addEventListener("click", () => { const w=due[Number(btn.dataset.scheduledIndex)]; if(!w)return; const current=getProgressData(); current.reviewQueue[w.key]={key:w.key,level:w.level,lessonId:w.lessonId,tag:w.tag,mistakes:1,active:true}; saveProgressData(current); document.dispatchEvent(new CustomEvent("esprofe:reviewWeakSpot", { detail:{level:w.level,lessonId:w.lessonId,tag:w.tag} })); }));
   panel.querySelectorAll("[data-review-lesson]").forEach(btn => btn.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:reviewWeakSpot", { detail:{ level:btn.dataset.reviewLevel, lessonId:btn.dataset.reviewLesson, tag:btn.dataset.reviewTag } }))));
   panel.querySelectorAll("[data-journey-lesson]:not(:disabled)").forEach(btn => btn.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:progressAction", { detail:{ topic:"a1", subtopic:btn.dataset.journeyLesson } }))));
 }
@@ -285,3 +351,4 @@ document.addEventListener("DOMContentLoaded", renderProgress);
 document.addEventListener("esprofe:languageChanged", renderProgress);
 document.addEventListener("esprofe:progressChanged", renderProgress);
 document.addEventListener("esprofe:accountChanged", renderProgress);
+
