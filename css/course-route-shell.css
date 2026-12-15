@@ -562,3 +562,8 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .course-current-city:has(.course-city-photo-fallback) { display:inline-flex; align-items:center; gap:7px; padding:3px 8px 3px 3px; }
 .course-city-photo-fallback[data-city-photo-header] { display:inline-flex; align-items:center; justify-content:center; width:50px; height:40px; flex:0 0 50px; }
 @media (max-width:640px) { .course-city-photo-fallback[data-city-photo-header] { width:40px; height:34px; flex-basis:40px; } }
+
+.personal-example-wrap{display:flex;flex-direction:column;min-width:0;gap:4px}
+.personal-example-wrap .a1-example{width:100%;flex:1 1 auto}
+.personal-example-save{font-size:11px;padding:4px 6px;min-height:28px;border:1px solid #c5d6e5;border-radius:8px;background:#fff;color:#1760a8;cursor:pointer}
+
