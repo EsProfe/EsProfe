@@ -1,0 +1,1099 @@
+{
+  "lessonId": "football-tournament-teams-a1",
+  "version": 1,
+  "D": {
+    "ru": {
+      "lang": "Язык",
+      "preview": "Уроки с преподавателем",
+      "names": [
+        "Начало",
+        "Фразы перед матчем",
+        "План комментатора",
+        "Разминка",
+        "Первый тайм",
+        "Второй тайм",
+        "Исправляем комментарии",
+        "Ты — комментатор!",
+        "Итоги матча"
+      ],
+      "title": "Футбол 13. Турнир 1. Команды выходят на поле",
+      "intro": "Учебный матч 1 из 3. Ты — комментатор: представляй игроков и описывай кадры знакомыми фразами. Новых слов нет. Восемь эпизодов — восемь возможных голов.",
+      "goal": "20–25 минут вместе с преподавателем · без таймера",
+      "start": "Начать урок",
+      "next": "Далее",
+      "back": "Назад",
+      "check": "Проверить",
+      "continue": "Следующее задание",
+      "ready": "Готово — дальше",
+      "task": "Задание",
+      "of": "из",
+      "goals": "Голы",
+      "pick": "Выбери ответ.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Пока неверно. Правильный ответ:",
+      "why": "Сравни смысл целой фразы с кадром: кто действует, что делает и где находится.",
+      "read": "Прочитай предложение вслух.",
+      "words": "Повторяем шесть знакомых фраз с переводом. Карточки или пары — по желанию; для короткого занятия достаточно одного режима.",
+      "rule": "Сначала вспомни несколько фраз. Затем комментируй восемь эпизодов: выбери, собери или напиши целое предложение. Ошибку исправляй сразу. В конце произнеси три своих комментария преподавателю.",
+      "one": "Один",
+      "many": "Несколько",
+      "masc": "Мужской род",
+      "fem": "Женский род",
+      "unchanged": "Грамматику заново не учим. Короткий естественный ответ допустим там, где он передаёт нужный смысл; после проверки повтори полный комментарий.",
+      "warm": "Вспомни целую знакомую фразу.",
+      "match": "Прокомментируй эпизод.",
+      "newintro": "Второй тайм: продолжай рассказ о матче знакомыми фразами.",
+      "formula": "Смотрю → вспоминаю → комментирую.",
+      "note": "Ориентир для преподавателя: 3 минуты — фразы, 10 — эпизоды, 5–7 — исправления, 3–5 — устные комментарии. Это примерный темп, а не ограничение. Старые фразы из разных уроков перемешаны; знакомые рисунки — условные кадры учебного матча, а не запись реальной игры.",
+      "selectType": "Выбери форму",
+      "build": "Собери предложение: нажимай слова по порядку. Чтобы убрать слово, нажми его в ответе.",
+      "write": "Ответь коротко или полным предложением.",
+      "fix": "Исправь комментарий.",
+      "answer": "Твой ответ",
+      "own": "Скажи преподавателю три коротких комментария о матче. Затем запиши их ниже: об игроках, действии или результате.",
+      "ownnote": "Эти ответы проверяет преподаватель: автоматическая проверка свободных примеров не выполняется.",
+      "finish": "Завершить урок",
+      "result": "Матч завершён!",
+      "first": "Верно с первой попытки",
+      "attempts": "Проверено заданий",
+      "review": "Повторить ошибки",
+      "allright": "Все проверенные задания выполнены правильно!",
+      "pending": "Не все задания пройдены. Можно вернуться к любому этапу.",
+      "home": "Домашнее задание",
+      "hw": "Повтори три комментария, которые сегодня давались труднее. На следующем занятии скажи их без подсказки.",
+      "saved": "Прогресс и ошибки сохраняются в этом браузере на этом устройстве.",
+      "repeat": "Повторение ошибок",
+      "reviewdone": "Ошибки разобраны!",
+      "empty": "Сначала введи ответ.",
+      "ownempty": "Напиши три предложения перед завершением.",
+      "viewown": "Твои предложения",
+      "reset": "Пройти заново",
+      "resetask": "Начать заново и очистить ответы?",
+      "reveal": "Перевод",
+      "scorehint": "До 8 голов за первые правильные ответы в восьми эпизодах.",
+      "speech": "Скажи вслух",
+      "practice": "Практика",
+      "modelstart": "Перейти к упражнениям",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Es un equipo.",
+        "Las camisetas son amarillas."
+      ],
+      "ownRule": "Используй только знакомые слова. Преподаватель проверяет смысл, форму и произношение."
+    },
+    "uk": {
+      "lang": "Мова",
+      "preview": "Уроки з викладачем",
+      "names": [
+        "Початок",
+        "Фрази перед матчем",
+        "План коментатора",
+        "Розминка",
+        "Перший тайм",
+        "Другий тайм",
+        "Виправляємо коментарі",
+        "Ти — коментатор!",
+        "Підсумки матчу"
+      ],
+      "title": "Футбол 13. Турнір 1. Команди виходять на поле",
+      "intro": "Навчальний матч 1 із 3. Ти — коментатор: представляй гравців та описуй кадри знайомими фразами. Нових слів немає. Вісім епізодів — вісім можливих голів.",
+      "goal": "20–25 хвилин із викладачем · без таймера",
+      "start": "Почати урок",
+      "next": "Далі",
+      "back": "Назад",
+      "check": "Перевірити",
+      "continue": "Наступне завдання",
+      "ready": "Готово — далі",
+      "task": "Завдання",
+      "of": "із",
+      "goals": "Голи",
+      "pick": "Обери відповідь.",
+      "correct": "Гол! Правильно.",
+      "wrong": "Поки неправильно. Правильна відповідь:",
+      "why": "Порівняй зміст цілої фрази з кадром: хто діє, що робить і де перебуває.",
+      "read": "Прочитай речення вголос.",
+      "words": "Повторюємо шість знайомих фраз із перекладом. Картки або пари — за бажанням; для короткого заняття достатньо одного режиму.",
+      "rule": "Спочатку згадай кілька фраз. Потім коментуй вісім епізодів: обери, склади або напиши ціле речення. Помилку виправляй одразу. Наприкінці скажи три власні коментарі викладачу.",
+      "one": "Один",
+      "many": "Кілька",
+      "masc": "Чоловічий рід",
+      "fem": "Жіночий рід",
+      "unchanged": "Граматику заново не вчимо. Коротка природна відповідь допустима там, де вона передає потрібний зміст; після перевірки повтори повний коментар.",
+      "warm": "Згадай цілу знайому фразу.",
+      "match": "Прокоментуй епізод.",
+      "newintro": "Другий тайм: продовжуй розповідь про матч знайомими фразами.",
+      "formula": "Дивлюся → згадую → коментую.",
+      "note": "Орієнтир для викладача: 3 хвилини — фрази, 10 — епізоди, 5–7 — виправлення, 3–5 — усні коментарі. Це приблизний темп, а не обмеження. Старі фрази з різних уроків перемішано; знайомі малюнки — умовні кадри навчального матчу, а не запис реальної гри.",
+      "selectType": "Обери форму",
+      "build": "Склади речення: натискай слова по порядку. Щоб прибрати слово, натисни його у відповіді.",
+      "write": "Дай коротку відповідь або повне речення.",
+      "fix": "Виправ коментар.",
+      "answer": "Твоя відповідь",
+      "own": "Скажи викладачу три короткі коментарі про матч. Потім запиши їх нижче: про гравців, дію або результат.",
+      "ownnote": "Ці відповіді перевіряє викладач: автоматичної перевірки власних прикладів немає.",
+      "finish": "Завершити урок",
+      "result": "Матч завершено!",
+      "first": "Правильно з першої спроби",
+      "attempts": "Перевірено завдань",
+      "review": "Повторити помилки",
+      "allright": "Усі перевірені завдання виконано правильно!",
+      "pending": "Пройдено не всі завдання. Можна повернутися до будь-якого етапу.",
+      "home": "Домашнє завдання",
+      "hw": "Повтори три коментарі, які сьогодні давалися найважче. На наступному занятті скажи їх без підказки.",
+      "saved": "Прогрес і помилки зберігаються в цьому браузері на цьому пристрої.",
+      "repeat": "Повторення помилок",
+      "reviewdone": "Помилки опрацьовано!",
+      "empty": "Спочатку введи відповідь.",
+      "ownempty": "Напиши три речення перед завершенням.",
+      "viewown": "Твої речення",
+      "reset": "Пройти ще раз",
+      "resetask": "Почати знову та очистити відповіді?",
+      "reveal": "Переклад",
+      "scorehint": "До 8 голів за перші правильні відповіді у восьми епізодах.",
+      "speech": "Скажи вголос",
+      "practice": "Практика",
+      "modelstart": "Перейти до вправ",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Es un equipo.",
+        "Las camisetas son amarillas."
+      ],
+      "ownRule": "Використовуй лише знайомі слова. Викладач перевіряє зміст, форму та вимову."
+    },
+    "en": {
+      "lang": "Language",
+      "preview": "Teacher-led lessons",
+      "names": [
+        "Start",
+        "Phrases before the match",
+        "Commentator’s plan",
+        "Warm-up",
+        "First half",
+        "Second half",
+        "Correct the comments",
+        "You are the commentator!",
+        "Match result"
+      ],
+      "title": "Football 13. Tournament 1. Teams take the pitch",
+      "intro": "Practice match 1 of 3. You are the commentator: introduce players and describe each picture with familiar sentences. No new words. Eight episodes offer eight possible goals.",
+      "goal": "20–25 minutes with your teacher · no timer",
+      "start": "Start lesson",
+      "next": "Next",
+      "back": "Back",
+      "check": "Check answer",
+      "continue": "Next question",
+      "ready": "Ready — continue",
+      "task": "Question",
+      "of": "of",
+      "goals": "Goals",
+      "pick": "Choose an answer.",
+      "correct": "Goal! Correct.",
+      "wrong": "Not quite. The correct answer is:",
+      "why": "Match the meaning of the whole sentence to the scene: who acts, what happens and where.",
+      "read": "Read the sentence aloud.",
+      "words": "Review six familiar sentences with translations. Flashcards or pairs are optional; one mode is enough for a short lesson.",
+      "rule": "First recall a few phrases. Then comment on eight episodes: choose, build or write a whole sentence. Correct mistakes straight away. Finish by saying three comments to your teacher.",
+      "one": "One",
+      "many": "More than one",
+      "masc": "Masculine",
+      "fem": "Feminine",
+      "unchanged": "No new grammar. A natural short answer is accepted where it conveys the target meaning; after checking, repeat the full comment.",
+      "warm": "Recall the whole familiar sentence.",
+      "match": "Comment on the episode.",
+      "newintro": "Second half: continue the match commentary with familiar sentences.",
+      "formula": "Look → recall → comment.",
+      "note": "Teacher’s guide: 3 minutes for phrases, 10 for episodes, 5–7 for corrections and 3–5 for spoken comments. This is a guide, not a time limit. Familiar phrases from different lessons are mixed; reused pictures represent a fictional practice match, not a real match recording.",
+      "selectType": "Choose the form",
+      "build": "Build the sentence: click the words in order. Click a word in your answer to remove it.",
+      "write": "Use a short answer or a full sentence.",
+      "fix": "Correct the comment.",
+      "answer": "Your answer",
+      "own": "Say three short match comments to your teacher. Then write them below: about players, an action or the result.",
+      "ownnote": "Your teacher checks these answers. Original sentences are not graded automatically.",
+      "finish": "Finish lesson",
+      "result": "Full time!",
+      "first": "Correct on the first try",
+      "attempts": "Questions checked",
+      "review": "Practise mistakes",
+      "allright": "All checked questions were answered correctly!",
+      "pending": "Some questions are still unfinished. You can return to any stage.",
+      "home": "Homework",
+      "hw": "Repeat the three comments you found hardest today. Say them without hints next lesson.",
+      "saved": "Progress and mistakes are saved in this browser on this device.",
+      "repeat": "Mistake practice",
+      "reviewdone": "Mistake practice complete!",
+      "empty": "Enter an answer first.",
+      "ownempty": "Write three sentences before finishing.",
+      "viewown": "Your sentences",
+      "reset": "Start again",
+      "resetask": "Restart and clear all answers?",
+      "reveal": "Translation",
+      "scorehint": "Up to 8 goals for correct first answers in the eight episodes.",
+      "speech": "Say it aloud",
+      "practice": "Practice",
+      "modelstart": "Start the exercises",
+      "newmeaning": [
+        "",
+        "",
+        ""
+      ],
+      "modelQuestions": [
+        "Es un equipo.",
+        "Las camisetas son amarillas."
+      ],
+      "ownRule": "Use familiar words only. Your teacher checks meaning, form and pronunciation."
+    }
+  },
+  "vocab": [
+    [
+      "Es un equipo.",
+      "Це команда.",
+      "It is a team.",
+      "Это команда."
+    ],
+    [
+      "Las camisetas son amarillas.",
+      "Футболки жовті.",
+      "The shirts are yellow.",
+      "Футболки жёлтые."
+    ],
+    [
+      "El delantero tiene el número nueve.",
+      "У нападника номер дев’ять.",
+      "The forward has number nine.",
+      "У нападающего номер девять."
+    ],
+    [
+      "El portero está en la portería.",
+      "Воротар перебуває у воротах.",
+      "The goalkeeper is in goal.",
+      "Вратарь находится в воротах."
+    ],
+    [
+      "En el campo hay dos jugadores.",
+      "На полі є два гравці.",
+      "There are two players on the pitch.",
+      "На поле есть два игрока."
+    ],
+    [
+      "El equipo azul gana el partido.",
+      "Синя команда виграє.",
+      "The blue team wins.",
+      "Синяя команда выигрывает."
+    ]
+  ],
+  "football": [
+    [
+      "Es un equipo.",
+      "Це команда.",
+      "It is a team.",
+      "Это команда."
+    ],
+    [
+      "Las camisetas son amarillas.",
+      "Футболки жовті.",
+      "The shirts are yellow.",
+      "Футболки жёлтые."
+    ],
+    [
+      "El delantero tiene el número nueve.",
+      "У нападника номер дев’ять.",
+      "The forward has number nine.",
+      "У нападающего номер девять."
+    ],
+    [
+      "El portero está en la portería.",
+      "Воротар перебуває у воротах.",
+      "The goalkeeper is in goal.",
+      "Вратарь находится в воротах."
+    ],
+    [
+      "En el campo hay dos jugadores.",
+      "На полі є два гравці.",
+      "There are two players on the pitch.",
+      "На поле есть два игрока."
+    ],
+    [
+      "El equipo azul gana el partido.",
+      "Синя команда виграє.",
+      "The blue team wins.",
+      "Синяя команда выигрывает."
+    ]
+  ],
+  "groups": {
+    "3": [
+      {
+        "a": "Es una copa.",
+        "meaning": {
+          "ru": "Это кубок.",
+          "uk": "Це кубок.",
+          "en": "It is a trophy."
+        },
+        "visual": {
+          "illustration": "stadium-trophy"
+        },
+        "reviewSource": {
+          "lessonId": "football-stadium-a1",
+          "taskId": "fs1-w3"
+        },
+        "sentence": "Es una copa.",
+        "id": "ft13-3-0",
+        "type": "choice",
+        "o": [
+          "Es una copa.",
+          "Es el árbitro.",
+          "Es una botella."
+        ],
+        "pByLanguage": {
+          "ru": "Вспомни знакомый комментарий по картинке.",
+          "uk": "Згадай знайомий коментар за малюнком.",
+          "en": "Recall the familiar comment from the picture."
+        },
+        "p": "Вспомни знакомый комментарий по картинке.",
+        "instruction": {
+          "ru": "Выбери целый комментарий и произнеси его.",
+          "uk": "Обери цілий коментар і вимов його.",
+          "en": "Choose the whole comment and say it aloud."
+        }
+      },
+      {
+        "a": "Son guantes.",
+        "meaning": {
+          "ru": "Это перчатки.",
+          "uk": "Це рукавички.",
+          "en": "They are gloves."
+        },
+        "visual": {
+          "photo": "neuer",
+          "focus": "Los guantes"
+        },
+        "reviewSource": {
+          "lessonId": "football-kit-a1",
+          "taskId": "k2-w3"
+        },
+        "sentence": "Son guantes.",
+        "id": "ft13-3-1",
+        "type": "choice",
+        "o": [
+          "Son guantes.",
+          "Es una copa.",
+          "Es el árbitro."
+        ],
+        "pByLanguage": {
+          "ru": "Вспомни знакомый комментарий по картинке.",
+          "uk": "Згадай знайомий коментар за малюнком.",
+          "en": "Recall the familiar comment from the picture."
+        },
+        "p": "Вспомни знакомый комментарий по картинке.",
+        "instruction": {
+          "ru": "Выбери целый комментарий и произнеси его.",
+          "uk": "Обери цілий коментар і вимов його.",
+          "en": "Choose the whole comment and say it aloud."
+        }
+      },
+      {
+        "a": "Es el árbitro.",
+        "meaning": {
+          "ru": "Это арбитр.",
+          "uk": "Це арбітр.",
+          "en": "He is the referee."
+        },
+        "visual": {
+          "illustration": "practice-referee-whistle"
+        },
+        "reviewSource": {
+          "lessonId": "football-self-training-a1",
+          "taskId": "fst-w4"
+        },
+        "sentence": "Es el árbitro.",
+        "id": "ft13-3-2",
+        "type": "choice",
+        "o": [
+          "Es el árbitro.",
+          "Es una copa.",
+          "Es una botella."
+        ],
+        "pByLanguage": {
+          "ru": "Вспомни знакомый комментарий по картинке.",
+          "uk": "Згадай знайомий коментар за малюнком.",
+          "en": "Recall the familiar comment from the picture."
+        },
+        "p": "Вспомни знакомый комментарий по картинке.",
+        "instruction": {
+          "ru": "Выбери целый комментарий и произнеси его.",
+          "uk": "Обери цілий коментар і вимов його.",
+          "en": "Choose the whole comment and say it aloud."
+        }
+      },
+      {
+        "a": "Es un balón.",
+        "meaning": {
+          "ru": "Это мяч.",
+          "uk": "Це м’яч.",
+          "en": "It is a ball."
+        },
+        "visual": {
+          "illustration": "training-ball"
+        },
+        "reviewSource": {
+          "lessonId": "football-training-a1",
+          "taskId": "ft1-w0"
+        },
+        "sentence": "Es un balón.",
+        "id": "ft13-3-3",
+        "type": "choice",
+        "o": [
+          "Es un balón.",
+          "Es una copa.",
+          "Es el árbitro."
+        ],
+        "pByLanguage": {
+          "ru": "Вспомни знакомый комментарий по картинке.",
+          "uk": "Згадай знайомий коментар за малюнком.",
+          "en": "Recall the familiar comment from the picture."
+        },
+        "p": "Вспомни знакомый комментарий по картинке.",
+        "instruction": {
+          "ru": "Выбери целый комментарий и произнеси его.",
+          "uk": "Обери цілий коментар і вимов його.",
+          "en": "Choose the whole comment and say it aloud."
+        }
+      }
+    ],
+    "4": [
+      {
+        "a": "Es un equipo.",
+        "meaning": {
+          "ru": "Это команда.",
+          "uk": "Це команда.",
+          "en": "It is a team."
+        },
+        "visual": {
+          "photo": "team"
+        },
+        "reviewSource": {
+          "lessonId": "football-kit-a1",
+          "taskId": "k2-q4"
+        },
+        "sentence": "Es un equipo.",
+        "id": "ft13-4-0",
+        "type": "choice",
+        "o": [
+          "Es un equipo.",
+          "Es el árbitro.",
+          "Es una copa."
+        ],
+        "pByLanguage": {
+          "ru": "Представь команду на фото.",
+          "uk": "Представ команду на фото.",
+          "en": "Introduce the team in the picture."
+        },
+        "p": "Представь команду на фото.",
+        "instruction": {
+          "ru": "Эпизод 1/8 · Представь команду на фото. Выбери целый комментарий и произнеси его.",
+          "uk": "Епізод 1/8 · Представ команду на фото. Обери цілий коментар і вимов його.",
+          "en": "Episode 1/8 · Introduce the team in the picture. Choose the whole comment and say it aloud."
+        }
+      },
+      {
+        "a": "Las camisetas son amarillas.",
+        "meaning": {
+          "ru": "Футболки жёлтые.",
+          "uk": "Футболки жовті.",
+          "en": "The shirts are yellow."
+        },
+        "visual": {
+          "photo": "team"
+        },
+        "reviewSource": {
+          "lessonId": "football-numbers-a1",
+          "taskId": "fn1-m4"
+        },
+        "sentence": "Las camisetas son amarillas.",
+        "id": "ft13-4-1",
+        "type": "build",
+        "o": [
+          "Las",
+          "camisetas",
+          "son",
+          "amarillas."
+        ],
+        "pByLanguage": {
+          "ru": "Собери комментарий о цвете футболок.",
+          "uk": "Склади коментар про колір футболок.",
+          "en": "Build a comment about the colour of the shirts."
+        },
+        "p": "Собери комментарий о цвете футболок.",
+        "instruction": {
+          "ru": "Эпизод 2/8 · Собери комментарий о цвете футболок. Собери целое предложение и произнеси его.",
+          "uk": "Епізод 2/8 · Склади коментар про колір футболок. Склади ціле речення й вимов його.",
+          "en": "Episode 2/8 · Build a comment about the colour of the shirts. Build the whole sentence and say it aloud."
+        }
+      },
+      {
+        "a": "El delantero tiene el número nueve.",
+        "meaning": {
+          "ru": "У нападающего номер девять.",
+          "uk": "У нападника номер дев’ять.",
+          "en": "The forward has number nine."
+        },
+        "visual": {
+          "illustration": "number-nine"
+        },
+        "reviewSource": {
+          "lessonId": "football-numbers-a1",
+          "taskId": "fn1-m1"
+        },
+        "sentence": "El delantero tiene el número nueve.",
+        "id": "ft13-4-2",
+        "type": "input",
+        "o": null,
+        "pByLanguage": {
+          "ru": "Назови нападающего и его номер.",
+          "uk": "Назви нападника та його номер.",
+          "en": "Name the forward and his number."
+        },
+        "p": "Назови нападающего и его номер.",
+        "instruction": {
+          "ru": "Эпизод 3/8 · Назови нападающего и его номер. Скажи комментарий вслух, затем напиши предложение.",
+          "uk": "Епізод 3/8 · Назви нападника та його номер. Скажи коментар уголос, потім напиши речення.",
+          "en": "Episode 3/8 · Name the forward and his number. Say the comment aloud, then write the sentence."
+        },
+        "accepted": [
+          "El delantero tiene el número 9.",
+          "Tiene el número nueve."
+        ]
+      },
+      {
+        "a": "El centrocampista tiene el número diez.",
+        "meaning": {
+          "ru": "У полузащитника номер десять.",
+          "uk": "У півзахисника номер десять.",
+          "en": "The midfielder has number ten."
+        },
+        "visual": {
+          "illustration": "number-has"
+        },
+        "reviewSource": {
+          "lessonId": "football-numbers-a1",
+          "taskId": "fn1-m0"
+        },
+        "sentence": "El centrocampista tiene el número diez.",
+        "id": "ft13-4-3",
+        "type": "choice",
+        "o": [
+          "El centrocampista tiene el número diez.",
+          "El delantero tiene el número nueve.",
+          "Las camisetas son amarillas."
+        ],
+        "pByLanguage": {
+          "ru": "Назови полузащитника и его номер.",
+          "uk": "Назви півзахисника та його номер.",
+          "en": "Name the midfielder and his number."
+        },
+        "p": "Назови полузащитника и его номер.",
+        "instruction": {
+          "ru": "Эпизод 4/8 · Назови полузащитника и его номер. Выбери целый комментарий и произнеси его.",
+          "uk": "Епізод 4/8 · Назви півзахисника та його номер. Обери цілий коментар і вимов його.",
+          "en": "Episode 4/8 · Name the midfielder and his number. Choose the whole comment and say it aloud."
+        }
+      }
+    ],
+    "5": [
+      {
+        "a": "El portero está en la portería.",
+        "meaning": {
+          "ru": "Вратарь находится в воротах.",
+          "uk": "Воротар перебуває у воротах.",
+          "en": "The goalkeeper is in goal."
+        },
+        "visual": {
+          "scene": "training"
+        },
+        "reviewSource": {
+          "lessonId": "football-location-a1",
+          "taskId": "fl1-q2"
+        },
+        "sentence": "El portero está en la portería.",
+        "id": "ft13-5-0",
+        "type": "input",
+        "o": null,
+        "pByLanguage": {
+          "ru": "Где вратарь? Назови его в предложении.",
+          "uk": "Де воротар? Назви його в реченні.",
+          "en": "Where is the goalkeeper? Name him in the sentence."
+        },
+        "p": "Где вратарь? Назови его в предложении.",
+        "instruction": {
+          "ru": "Эпизод 5/8 · Где вратарь? Назови его в предложении. Скажи комментарий вслух, затем напиши предложение.",
+          "uk": "Епізод 5/8 · Де воротар? Назви його в реченні. Скажи коментар уголос, потім напиши речення.",
+          "en": "Episode 5/8 · Where is the goalkeeper? Name him in the sentence. Say the comment aloud, then write the sentence."
+        },
+        "accepted": [
+          "Está en la portería.",
+          "En la portería.",
+          "Neuer está en la portería."
+        ]
+      },
+      {
+        "a": "En el campo hay dos jugadores.",
+        "meaning": {
+          "ru": "На поле есть два игрока.",
+          "uk": "На полі є два гравці.",
+          "en": "There are two players on the pitch."
+        },
+        "visual": {
+          "scene": "training",
+          "focus": "field"
+        },
+        "reviewSource": {
+          "lessonId": "football-location-a1",
+          "taskId": "fl1-m5"
+        },
+        "sentence": "En el campo hay dos jugadores.",
+        "id": "ft13-5-1",
+        "type": "build",
+        "o": [
+          "En",
+          "el",
+          "campo",
+          "hay",
+          "dos",
+          "jugadores."
+        ],
+        "pByLanguage": {
+          "ru": "Собери комментарий о двух игроках на поле.",
+          "uk": "Склади коментар про двох гравців на полі.",
+          "en": "Build a comment about the two players on the pitch."
+        },
+        "p": "Собери комментарий о двух игроках на поле.",
+        "instruction": {
+          "ru": "Эпизод 6/8 · Собери комментарий о двух игроках на поле. Собери целое предложение и произнеси его.",
+          "uk": "Епізод 6/8 · Склади коментар про двох гравців на полі. Склади ціле речення й вимов його.",
+          "en": "Episode 6/8 · Build a comment about the two players on the pitch. Build the whole sentence and say it aloud."
+        }
+      },
+      {
+        "a": "La jugadora es buena.",
+        "meaning": {
+          "ru": "Футболистка хорошая.",
+          "uk": "Футболістка хороша.",
+          "en": "The female player is good."
+        },
+        "reviewSource": {
+          "lessonId": "football-adjectives-a1",
+          "taskId": "f0"
+        },
+        "sentence": "La jugadora es buena.",
+        "id": "ft13-5-2",
+        "type": "choice",
+        "o": [
+          "La jugadora es buena.",
+          "El portero está en la portería.",
+          "Él está expulsado."
+        ],
+        "translation": true,
+        "pByLanguage": {
+          "ru": "Футболистка хорошая.",
+          "uk": "Футболістка хороша.",
+          "en": "The female player is good."
+        },
+        "p": "Футболистка хорошая.",
+        "instruction": {
+          "ru": "Эпизод 7/8 · Фраза о футболистке перед матчем. Выбери перевод. Выбери целый комментарий и произнеси его.",
+          "uk": "Епізод 7/8 · Фраза про футболістку перед матчем. Обери переклад. Обери цілий коментар і вимов його.",
+          "en": "Episode 7/8 · A comment about a female player before the match. Choose the translation. Choose the whole comment and say it aloud."
+        }
+      },
+      {
+        "a": "El equipo azul gana el partido.",
+        "meaning": {
+          "ru": "Синяя команда выигрывает.",
+          "uk": "Синя команда виграє.",
+          "en": "The blue team wins."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
+        },
+        "reviewSource": {
+          "lessonId": "football-results-a1",
+          "taskId": "fr1-m0"
+        },
+        "sentence": "El equipo azul gana el partido.",
+        "id": "ft13-5-3",
+        "type": "build",
+        "o": [
+          "El",
+          "equipo",
+          "azul",
+          "gana",
+          "el",
+          "partido."
+        ],
+        "pByLanguage": {
+          "ru": "Матч окончен. Кто выиграл? Собери комментарий о синих.",
+          "uk": "Матч завершено. Хто виграв? Склади коментар про синіх.",
+          "en": "The match is over. Who won? Build a comment about the blue team."
+        },
+        "p": "Матч окончен. Кто выиграл? Собери комментарий о синих.",
+        "instruction": {
+          "ru": "Эпизод 8/8 · Матч окончен. Кто выиграл? Собери комментарий о синих. Собери целое предложение и произнеси его.",
+          "uk": "Епізод 8/8 · Матч завершено. Хто виграв? Склади коментар про синіх. Склади ціле речення й вимов його.",
+          "en": "Episode 8/8 · The match is over. Who won? Build a comment about the blue team. Build the whole sentence and say it aloud."
+        }
+      }
+    ],
+    "6": [
+      {
+        "a": "Las camisetas son amarillas.",
+        "meaning": {
+          "ru": "Футболки жёлтые.",
+          "uk": "Футболки жовті.",
+          "en": "The shirts are yellow."
+        },
+        "visual": null,
+        "reviewSource": {
+          "lessonId": "football-numbers-a1",
+          "taskId": "fn1-m4"
+        },
+        "sentence": "Las camisetas son amarillas.",
+        "id": "ft13-fix-0",
+        "type": "input",
+        "o": null,
+        "pByLanguage": {
+          "ru": "Las camisetas son amarillo. → Футболки жёлтые.",
+          "uk": "Las camisetas son amarillo. → Футболки жовті.",
+          "en": "Las camisetas son amarillo. → The shirts are yellow."
+        },
+        "p": "Las camisetas son amarillo.",
+        "instruction": {
+          "ru": "Исправь комментарий целым предложением. Сверь с кадром или переводом.",
+          "uk": "Виправ коментар цілим реченням. Звір із кадром або перекладом.",
+          "en": "Correct the whole comment. Check the picture or translation."
+        }
+      },
+      {
+        "a": "El portero está en la portería.",
+        "meaning": {
+          "ru": "Вратарь находится в воротах.",
+          "uk": "Воротар перебуває у воротах.",
+          "en": "The goalkeeper is in goal."
+        },
+        "visual": {
+          "scene": "training"
+        },
+        "reviewSource": {
+          "lessonId": "football-location-a1",
+          "taskId": "fl1-q2"
+        },
+        "sentence": "El portero está en la portería.",
+        "id": "ft13-fix-1",
+        "type": "input",
+        "o": null,
+        "pByLanguage": {
+          "ru": "El portero están en la portería.",
+          "uk": "El portero están en la portería.",
+          "en": "El portero están en la portería."
+        },
+        "p": "El portero están en la portería.",
+        "instruction": {
+          "ru": "Исправь комментарий целым предложением. Сверь с кадром или переводом.",
+          "uk": "Виправ коментар цілим реченням. Звір із кадром або перекладом.",
+          "en": "Correct the whole comment. Check the picture or translation."
+        }
+      }
+    ]
+  },
+  "X": {
+    "ru": {
+      "goal": "Ворота",
+      "drag": "Перетащи слово в ворота. На телефоне: нажми слово, затем ворота.",
+      "dropdown": "Или выбери из списка",
+      "choose": "— выбери —",
+      "selected": "В воротах",
+      "your": "Твой вариант",
+      "literal": "Буквально, с сохранением ошибки",
+      "right": "Правильное предложение",
+      "meaning": "Перевод",
+      "contrast": "Yo — я, él — он, ella — она. Jugar — играть: yo juego; él juega; ella juega. Это особые формы: учим juego и juega целиком. Marcar — забивать: yo marco; él marca; ella marca. Marcar un gol — забить гол.",
+      "explain": "Сравни смысл целой фразы с кадром: кто действует, что делает и где находится.",
+      "hint": "За правильную первую попытку в матче и упражнениях новой модели — 1 гол."
+    },
+    "uk": {
+      "goal": "Ворота",
+      "drag": "Перетягни слово у ворота. На телефоні: натисни слово, потім ворота.",
+      "dropdown": "Або обери зі списку",
+      "choose": "— обери —",
+      "selected": "У воротах",
+      "your": "Твій варіант",
+      "literal": "Буквально, зі збереженням помилки",
+      "right": "Правильне речення",
+      "meaning": "Переклад",
+      "contrast": "Yo — я, él — він, ella — вона. Jugar — грати: yo juego; él juega; ella juega. Це особливі форми: вчимо juego та juega цілком. Marcar — забивати: yo marco; él marca; ella marca. Marcar un gol — забити гол.",
+      "explain": "Порівняй зміст цілої фрази з кадром: хто діє, що робить і де перебуває.",
+      "hint": "За правильну першу спробу в матчі та вправах нової моделі — 1 гол."
+    },
+    "en": {
+      "goal": "Goal",
+      "drag": "Drag a word into the goal. On a phone: tap a word, then the goal.",
+      "dropdown": "Or choose from the list",
+      "choose": "— choose —",
+      "selected": "In the goal",
+      "your": "Your answer",
+      "literal": "Literal meaning, retaining the error where possible",
+      "right": "Correct sentence",
+      "meaning": "Translation",
+      "contrast": "Yo means I, él means he and ella means she. Jugar means to play: yo juego; él juega; ella juega. Learn the special forms juego and juega as whole words. Marcar means to score: yo marco; él marca; ella marca. Marcar un gol means to score a goal.",
+      "explain": "Match the meaning of the whole sentence to the scene: who acts, what happens and where.",
+      "hint": "Score 1 goal for a correct first attempt in Match and New pattern exercises."
+    }
+  },
+  "A": {
+    "ru": {
+      "listen": "Прослушать ещё раз",
+      "missing": "Испанский голос недоступен в этом браузере.",
+      "failed": "Не удалось воспроизвести. Нажмите «Прослушать ещё раз»."
+    },
+    "uk": {
+      "listen": "Прослухати ще раз",
+      "missing": "Іспанський голос недоступний у цьому браузері.",
+      "failed": "Не вдалося відтворити. Натисніть «Прослухати ще раз»."
+    },
+    "en": {
+      "listen": "Listen again",
+      "missing": "A Spanish voice is unavailable in this browser.",
+      "failed": "Playback failed. Press “Listen again”."
+    }
+  },
+  "subjects": {},
+  "adjectiveData": {},
+  "colors": [],
+  "ownPrompts": [
+    "El equipo …",
+    "El delantero …",
+    "El portero …"
+  ],
+  "photos": {
+    "neuer": {
+      "label": "Manuel Neuer",
+      "author": "Steindy",
+      "license": "by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer,_Germany_national_football_team_(03).jpg"
+    },
+    "team": {
+      "label": "Brasil",
+      "author": "Granada",
+      "license": "by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gruppenfoto_Brasilien_850_0016.jpg"
+    },
+    "mary": {
+      "label": "Mary Earps",
+      "author": "Sven Beyrich / EL Loko Foto",
+      "license": "by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Earps_20181118.jpg"
+    }
+  },
+  "vocabVisuals": [
+    {
+      "photo": "team"
+    },
+    {
+      "photo": "team"
+    },
+    {
+      "illustration": "number-nine"
+    },
+    {
+      "scene": "training"
+    },
+    {
+      "scene": "training",
+      "focus": "field"
+    },
+    {
+      "match": {
+        "blue": 2,
+        "red": 1
+      }
+    }
+  ],
+  "vocabIds": [
+    "ft13-phrase-0",
+    "ft13-phrase-1",
+    "ft13-phrase-2",
+    "ft13-phrase-3",
+    "ft13-phrase-4",
+    "ft13-phrase-5"
+  ],
+  "completion": {
+    "ru": {
+      "title": "Матч прокомментирован!",
+      "text": "Ты прошёл восемь эпизодов, исправил ошибки и записал свои комментарии."
+    },
+    "uk": {
+      "title": "Матч прокоментовано!",
+      "text": "Ти пройшов вісім епізодів, виправив помилки та записав власні коментарі."
+    },
+    "en": {
+      "title": "Match commentary complete!",
+      "text": "You completed eight episodes, corrected mistakes and wrote your own comments."
+    }
+  },
+  "layout": "visual",
+  "startWords": [
+    "Es un equipo.",
+    "Las camisetas son amarillas.",
+    "El delantero tiene el número nueve."
+  ],
+  "scenes": {
+    "training": {
+      "title": {
+        "ru": "Наша учебная сцена",
+        "uk": "Наша навчальна сцена",
+        "en": "Our practice scene"
+      },
+      "note": {
+        "ru": "Расположение игроков условное: отвечаем по этой схеме.",
+        "uk": "Розташування гравців умовне: відповідаємо за цією схемою.",
+        "en": "An imagined line-up: answer using this scene."
+      },
+      "places": [
+        {
+          "id": "goal",
+          "word": "la portería",
+          "actors": [
+            {
+              "name": "Neuer",
+              "photo": "neuer"
+            }
+          ]
+        },
+        {
+          "id": "field",
+          "word": "el campo",
+          "actors": [
+            {
+              "name": "Messi",
+              "photo": "messi"
+            },
+            {
+              "name": "Modrich",
+              "photo": "modric"
+            }
+          ]
+        },
+        {
+          "id": "bench",
+          "word": "el banquillo",
+          "actors": [
+            {
+              "name": "Salah",
+              "photo": "salah"
+            },
+            {
+              "name": "Carvajal",
+              "photo": "carvajal"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ruleExamples": [
+    "Es un equipo.",
+    "Las camisetas son amarillas.",
+    "El delantero tiene el número nueve.",
+    "El portero está en la portería."
+  ],
+  "illustrations": {
+    "stadium-trophy": {
+      "file": "stadium-trophy.webp",
+      "alt": {
+        "ru": "кубок",
+        "uk": "кубок",
+        "en": "cup"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-02"
+    },
+    "practice-referee-whistle": {
+      "file": "practice-referee-whistle.webp",
+      "alt": {
+        "ru": "Арбитр даёт свисток.",
+        "uk": "Арбітр дає свисток.",
+        "en": "A referee blows his whistle."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
+    },
+    "training-ball": {
+      "file": "training-ball.webp",
+      "alt": {
+        "ru": "мяч",
+        "uk": "м’яч",
+        "en": "ball"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-02"
+    },
+    "number-nine": {
+      "file": "number-nine.webp",
+      "alt": {
+        "ru": "Условный футболист в форме",
+        "uk": "Умовний футболіст у формі",
+        "en": "Fictional footballer in kit"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-05"
+    },
+    "number-has": {
+      "file": "number-ten.webp",
+      "alt": {
+        "ru": "Условный футболист в форме",
+        "uk": "Умовний футболіст у формі",
+        "en": "Fictional footballer in kit"
+      },
+      "source": "Generated for EsProfe with imagegen, 2026-11-05"
+    }
+  },
+  "vocabularyOverview": {},
+  "vocabularyPractice": {
+    "pairsPerPage": 6
+  },
+  "reviewVocabIds": [
+    "ft13-phrase-0",
+    "ft13-phrase-1",
+    "ft13-phrase-2",
+    "ft13-phrase-3",
+    "ft13-phrase-4",
+    "ft13-phrase-5"
+  ],
+  "reviewTournament": {
+    "part": 1,
+    "parts": 3,
+    "estimatedMinutes": [
+      20,
+      25
+    ],
+    "matchEpisodes": 8,
+    "newVocabulary": false,
+    "sourceLessons": [
+      "football-adjectives-a1",
+      "football-kit-a1",
+      "football-location-a1",
+      "football-numbers-a1",
+      "football-results-a1",
+      "football-self-training-a1",
+      "football-stadium-a1",
+      "football-training-a1"
+    ],
+    "optionalVocabularyPractice": true
+  }
+}

@@ -30,11 +30,12 @@ test('World Cup translation uses a localized source prompt and hides its picture
  const engine=fs.readFileSync(path.join(__dirname,'../clase/lesson.js'),'utf8');assert(engine.includes("item.translation?'':picture(item.visual)"));
 });
 
-test('all current football lessons give each half at least six tasks',()=>{
+test('standard football lessons retain six tasks per half and review tournaments have eight episodes',()=>{
  const {lessons}=require('../clase/lesson-catalog.js');
  for(const [i,{file}] of lessons.entries()){
   const d=require('../clase/'+file);
-  assert.deepEqual([d.groups[4].length,d.groups[5].length],i===0?[14,15]:[6,6],file);
-  if(i>0)for(const lang of ['ru','uk','en'])assert.match(d.D[lang].intro,/\b12\b/,file);
+  const tournament=['football-tournament-teams-a1','football-tournament-actions-a1','football-tournament-final-a1'].includes(d.lessonId);
+  assert.deepEqual([d.groups[4].length,d.groups[5].length],i===0?[14,15]:tournament?[4,4]:[6,6],file);
+  if(i>0&&!tournament)for(const lang of ['ru','uk','en'])assert.match(d.D[lang].intro,/\b12\b/,file);
  }
 });

@@ -59,4 +59,8 @@ Repository: `EsProfe/EsProfe`
 
 ### Football lessons 11 and 12
 
-The teacher catalog now contains 12 lessons. `football-self-training-a1` introduces entreno/entrena and corro/corre; `football-play-score-a1` introduces juego/juega and marco/marca. Their verb cards explicitly include yo, él and ella on separate cards, with all matching pairs together, localized RU/UK/EN explanations, 20 assessed tasks and the shared progress/reporting flow. The Spanish lesson titles are also present in the catalog.
+Lessons 11 and 12 use the shared teacher catalog. `football-self-training-a1` introduces entreno/entrena and corro/corre; `football-play-score-a1` introduces juego/juega and marco/marca. Their verb cards explicitly include yo, él and ella on separate cards, with all matching pairs together, localized RU/UK/EN explanations, 20 assessed tasks and the shared progress/reporting flow. The Spanish lesson titles are also present in the catalog.
+
+### Football review tournament (lessons 13–15)
+
+The teacher catalog contains 15 lessons. Three standalone commentator matches recycle phrases from lessons 1–12 without new vocabulary. Each has six review phrase cards, four warm-ups, eight scored episodes, two corrections and three teacher-checked comments. Plan for 20–25 minutes including correction and discussion; there is no timer. See [the teacher guide](docs/FOOTBALL_TOURNAMENT.md).
