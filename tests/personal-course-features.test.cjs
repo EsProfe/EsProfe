@@ -30,3 +30,18 @@ test('mistakes corrected during a lesson are still queued for later review',()=>
  const data=c.getProgressData();assert.ok(data.spacedReview['A1:first:grammar']);assert.equal(data.reviewQueue['A1:first:grammar'],undefined);
 });
 
+test('known cards return later and forgotten cards remain due without leaking to another account',()=>{
+ const c=setup(),now=Date.parse('2026-12-17T12:00:00Z');
+ c.EsProfePersonalWords.save('hola','привет','ru');
+ c.EsProfePersonalWords.save('casa','дом','ru');
+ assert.equal(c.EsProfePersonalWords.grade('hola',true,now),true);
+ let p=c.getProgressData();assert.equal(p.personalWords[0].reviewStreak,1);
+ assert.deepEqual(Array.from(c.EsProfePersonalWords.due(p,now),x=>x.word),['casa']);
+ assert.deepEqual(Array.from(c.EsProfePersonalWords.due(p,now+86400000),x=>x.word),['hola','casa']);
+ c.EsProfePersonalWords.grade('hola',false,now);
+ p=c.getProgressData();assert.equal(p.personalWords[0].reviewStreak,0);
+ assert.equal(c.EsProfePersonalWords.due(p,now).length,2);
+ c.EsProfeStudentAccount.user={id:'student-b'};assert.equal(c.EsProfePersonalWords.grade('hola',true,now),false);
+});
+
+
