@@ -110,6 +110,19 @@ test('language changes keep examples, question and answered state; one answer sc
   assert.equal(e.answers.length, 1); e.advance(); assert.match(e.root.html, /2 \/ 6/);
 });
 
+test('personal weak spot needs three correct related answers and repeats wrong ones', async () => {
+  const e=await environment();e.c.EsProfeStudentAccount={user:{id:'student'}};
+  await e.c.openA1Lesson('session-test',{reviewTag:'forms'});
+  assert.match(e.root.html,/1 \/ 3/);
+  const seen=new Set();
+  for(let i=0;i<3;i++){
+    seen.add(/prompt-(\d+)-/.exec(e.root.html)[1]);
+    if(i===0){e.answer(false);assert.equal(e.resolved.length,0);e.advance();assert.match(e.root.html,/1 \/ 3/);}
+    e.answer(true);assert.equal(e.resolved.length,0);e.advance();
+  }
+  assert.equal(e.resolved.length,1);assert.equal(seen.size,3);
+});
+
 test('result survives translation without another saved attempt', async () => {
   const e = await environment(); e.clickId('a1Examples'); e.clickId('a1Start');
   for (let i = 0; i < 24; i++) { if (i === 7) e.change('uk'); e.answer(); e.advance(); }
@@ -148,9 +161,9 @@ test('review retains its question across translations and resolves the tag once'
   const number = /prompt-(\d+)-/.exec(e.root.html)[1];
   e.change('uk'); assert.match(e.root.html, new RegExp(`prompt-${number}-uk`));
   const oldButton = e.answer(); oldButton.onclick(); e.change('en');
-  assert.deepEqual(e.resolved, ['forms']);
+  assert.deepEqual(e.resolved, []);
   assert.ok(e.nodes.filter(x => 'data-weak-index' in x.attrs).every(x => x.disabled));
-  e.advance(); assert.match(e.root.html, /review-en/); assert.equal(e.saved.length, 0);
+  e.advance(); assert.deepEqual(e.resolved, ['forms']); assert.match(e.root.html, /review-en/); assert.equal(e.saved.length, 0);
 });
 
 test('a vocabulary mistake returns later, retains its first-attempt score and translates feedback', async () => {
@@ -293,4 +306,5 @@ test('personal course saves the current stage and restarts it on resume',async()
   await e.c.openCourseLesson('A1','session-test',{resume:snapshot});
   assert.ok(e.root.html.includes('1 / 6'));
 });
+
 
