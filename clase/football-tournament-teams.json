@@ -267,7 +267,7 @@
     ],
     [
       "El delantero tiene el número nueve.",
-      "У нападника номер дев’ять.",
+      "Нападник має номер дев’ять.",
       "The forward has number nine.",
       "У нападающего номер девять."
     ],
@@ -305,7 +305,7 @@
     ],
     [
       "El delantero tiene el número nueve.",
-      "У нападника номер дев’ять.",
+      "Нападник має номер дев’ять.",
       "The forward has number nine.",
       "У нападающего номер девять."
     ],
@@ -542,7 +542,7 @@
         "a": "El delantero tiene el número nueve.",
         "meaning": {
           "ru": "У нападающего номер девять.",
-          "uk": "У нападника номер дев’ять.",
+          "uk": "Нападник має номер дев’ять.",
           "en": "The forward has number nine."
         },
         "visual": {
@@ -557,20 +557,21 @@
         "type": "input",
         "o": null,
         "pByLanguage": {
-          "ru": "Назови нападающего и его номер.",
-          "uk": "Назви нападника та його номер.",
-          "en": "Name the forward and his number."
+          "ru": "У нападающего номер девять.",
+          "uk": "Нападник має номер дев’ять.",
+          "en": "The forward has number nine."
         },
-        "p": "Назови нападающего и его номер.",
+        "p": "У нападающего номер девять.",
         "instruction": {
-          "ru": "Эпизод 3/8 · Назови нападающего и его номер. Скажи комментарий вслух, затем напиши предложение.",
-          "uk": "Епізод 3/8 · Назви нападника та його номер. Скажи коментар уголос, потім напиши речення.",
-          "en": "Episode 3/8 · Name the forward and his number. Say the comment aloud, then write the sentence."
+          "ru": "Эпизод 3/8 · Переведи на испанский целое предложение.",
+          "uk": "Епізод 3/8 · Переклади іспанською ціле речення.",
+          "en": "Episode 3/8 · Translate the whole sentence into Spanish."
         },
         "accepted": [
           "El delantero tiene el número 9.",
           "Tiene el número nueve."
-        ]
+        ],
+        "translation": true
       },
       {
         "a": "El centrocampista tiene el número diez.",
