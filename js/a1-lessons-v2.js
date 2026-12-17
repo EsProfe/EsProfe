@@ -1380,35 +1380,46 @@
     const pool = (lesson.questionBank || []).filter((q) => q.tag === tag),
       r = root();
     if (!pool.length) return renderReview();
-    const q = shuffle(pool)[0];
-    let answered = null;
-    const ordered = q.type === "ordering" ? orderingState(q) : null;
+    const personal = document.documentElement.dataset.learningMode === "course" && !!window.EsProfeStudentAccount?.user;
+    const shuffled = shuffle(pool), target = personal ? 3 : 1;
+    const questions = Array.from({length:target}, (_,i)=>shuffled[i % shuffled.length]);
+    let index = 0, q = questions[0], answered = null;
+    let ordered = q.type === "ordering" ? orderingState(q) : null;
     function finish(value) {
       if (answered !== null) return;
       const ok = value === correctAnswer(q);
       answered = ok;
-      if (ok) {
-        delete weak[tag];
-        window.EsProfeLearningProgress?.clearWeakSpot?.(currentLevel(), lesson.id, tag);
-      }
       show();
-      schedule(renderReview, 800);
+      if (!ok) {
+        schedule(() => { answered=null;ordered=q.type === "ordering" ? orderingState(q) : null;show(); },1200);
+        return;
+      }
+      schedule(() => {
+        index++;
+        if(index >= questions.length) {
+          delete weak[tag];
+          window.EsProfeLearningProgress?.clearWeakSpot?.(currentLevel(),lesson.id,tag);
+          return renderReview();
+        }
+        q=questions[index];answered=null;ordered=q.type === "ordering" ? orderingState(q) : null;show();
+      },800);
     }
     function show() {
       currentView = show;
       const opts = shuffle(localizedOptions(q)), rule = ruleForTag(tag);
       if (ordered) {
-        r.innerHTML = `<div class="a1-lesson" id="a1TargetedReview" tabindex="-1"><div class="a1-review-focus">🔁 ${esc(U().reviewing)}: ${esc(rule[0])}</div>${stepper("review")}<article class="a1-review-card"><h3>${esc(rule[0])}</h3><p>${esc(rule[1])}</p></article><div class="a1-question-card"><h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2>${orderingMarkup(ordered, answered)}<p id="a1Feedback"></p></div></div>`;
+        r.innerHTML = `<div class="a1-lesson" id="a1TargetedReview" tabindex="-1"><div class="a1-review-focus">🔁 ${esc(U().reviewing)}: ${esc(rule[0])}</div>${stepper("review")}<div class="a1-counter">${index + 1} / ${questions.length}</div><article class="a1-review-card"><h3>${esc(rule[0])}</h3><p>${esc(rule[1])}</p></article><div class="a1-question-card"><h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2>${orderingMarkup(ordered, answered)}<p id="a1Feedback"></p></div></div>`;
         if (answered === null) bindOrdering(r, ordered, show, finish);
-        else document.getElementById("a1Feedback").textContent = answered ? `✅ ${U().fixed}` : `❌ ${U().notFixed}`;
+        else document.getElementById("a1Feedback").textContent = answered ? `✅ ${index + 1 === questions.length ? U().fixed : U().correct}` : `❌ ${U().notFixed}`;
         return;
       }
       const audio = q.audio ? `<button type="button" class="a1-audio" id="a1Listen">🔊 ${esc(U().listen)}</button>` : "";
-      r.innerHTML = `<div class="a1-lesson" id="a1TargetedReview" tabindex="-1"><div class="a1-review-focus">🔁 ${esc(U().reviewing)}: ${esc(rule[0])}</div>${stepper("review")}<article class="a1-review-card"><h3>${esc(rule[0])}</h3><p>${esc(rule[1])}</p></article><div class="a1-question-card">${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><div class="a1-options">${opts.map((o, n) => `<button type="button" data-weak-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p></div></div>`;
+      r.innerHTML = `<div class="a1-lesson" id="a1TargetedReview" tabindex="-1"><div class="a1-review-focus">🔁 ${esc(U().reviewing)}: ${esc(rule[0])}</div>${stepper("review")}<div class="a1-counter">${index + 1} / ${questions.length}</div><article class="a1-review-card"><h3>${esc(rule[0])}</h3><p>${esc(rule[1])}</p></article><div class="a1-question-card">${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><div class="a1-options">${opts.map((o, n) => `<button type="button" data-weak-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p></div></div>`;
       if (focus) {
         const target = document.getElementById("a1TargetedReview");
         target?.scrollIntoView?.({ behavior:"smooth", block:"start" });
         target?.classList?.add("a1-review-focus-pulse");
+        focus = false;
       }
       document.getElementById("a1Listen")?.addEventListener("click", () => speak(q.audio));
       if (q.audio && answered === null) schedule(() => speak(q.audio), 0);
@@ -1416,26 +1427,10 @@
         (b) =>
           (b.onclick = () => {
             if (answered !== null) return;
-            const ok = opts[+b.dataset.weakIndex] === correctAnswer(q);
-            answered = ok;
-            document.getElementById("a1Feedback").textContent = ok
-              ? `✅ ${U().fixed}`
-              : `❌ ${U().notFixed}`;
-            r.querySelectorAll("[data-weak-index]").forEach(
-              (x) => (x.disabled = true),
-            );
-            if (ok) {
-              delete weak[tag];
-              window.EsProfeLearningProgress?.clearWeakSpot?.(
-                currentLevel(),
-                lesson.id,
-                tag,
-              );
-            }
-            schedule(renderReview, 800);
+            finish(opts[+b.dataset.weakIndex]);
           }),
       );
-      if (answered !== null) document.getElementById("a1Feedback").textContent = answered ? `✅ ${U().fixed}` : `❌ ${U().notFixed}`;
+      if (answered !== null) document.getElementById("a1Feedback").textContent = answered ? `✅ ${index + 1 === questions.length ? U().fixed : U().correct}` : `❌ ${U().notFixed}`;
     }
     show();
   }
