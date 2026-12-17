@@ -22,7 +22,7 @@ test('every target comes from a real earlier task and together the tournament re
    for(const lang of ['ru','uk','en']){assert(q.meaning[lang]);assert(q.instruction[lang]);}
    if(q.type==='choice'){assert(q.o.includes(q.a));assert.equal(new Set(q.o).size,q.o.length);assert(q.o.every(a=>a.endsWith('.')&&a.includes(' ')),q.id);}
    if(q.type==='build')assert.equal(q.o.join(' '),q.a);
-   if(q.translation){assert(!q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
+   if(q.translation){assert(q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
   }
   for(const w of d.vocab)assert(flat(d).some(q=>q.a===w[0]));
  }

@@ -312,7 +312,7 @@ test('new lessons reject wrong agreement and provide a localized World Cup quest
   const state={...completedState(),stage:group,modelSeen:true,positions:{3:0,4:0,5:0,6:0,[group]:index},records:{},drafts:{},tokens:{}};const s=await lessonSetup(state,lessonId);s.root.querySelector('#ep-answer').value=answer;s.root.querySelector('#ep-check').onclick();assert.equal(Object.values(JSON.parse(s.storage.get(s.key)).records)[0].ok,false,answer);
  }
  for(const lang of ['ru','uk','en']){
-  const state={...completedState(),lang,stage:5,modelSeen:true,positions:{3:0,4:0,5:0,6:0},records:{},drafts:{},tokens:{}};const s=await lessonSetup(state,'football-stadium-a1');const d=require('../clase/football-stadium.json');assert(s.root.innerHTML.includes(d.groups[5][0].pByLanguage[lang]));assert(s.root.innerHTML.includes(d.groups[5][0].instruction[lang]));assert(!s.root.innerHTML.match(/<section class="photo-task">([\s\S]*?)<\/section>/)?.[1].includes('<img'),'translation must not reveal the answer through an image');
+  const state={...completedState(),lang,stage:5,modelSeen:true,positions:{3:0,4:0,5:0,6:0},records:{},drafts:{},tokens:{}};const s=await lessonSetup(state,'football-stadium-a1');const d=require('../clase/football-stadium.json');assert(s.root.innerHTML.includes(d.groups[5][0].pByLanguage[lang]));assert(s.root.innerHTML.includes(d.groups[5][0].instruction[lang]));assert(s.root.innerHTML.match(/<section class="photo-task">([\s\S]*?)<\/section>/)?.[1].includes('<img'),'translation keeps its illustration');
  }
 });
 
@@ -371,11 +371,22 @@ test('new first-person football lessons reject wrong persons, including irregula
    }
    for(const [index,item] of d.groups[5].entries())if(item.translation){
     const s=await lessonSetup({...completedState(),lang,stage:5,modelSeen:true,positions:{3:0,4:0,5:index,6:0},records:{},drafts:{},tokens:{}},lessonId);
-    assert(s.root.innerHTML.includes(item.meaning[lang]));assert(!s.root.innerHTML.includes('images/'),'translation has no visual answer hint');
+    assert(s.root.innerHTML.includes(item.meaning[lang]));assert(s.root.innerHTML.includes('images/'),'translation keeps its illustration');assert(!s.root.innerHTML.includes('>'+item.a+'<'),'Spanish answer stays hidden before checking');
    }
   }
   for(const [index,answer] of [[4,lessonId==='football-self-training-a1'?'Corre en el campo.':'Juega al fútbol.'],[5,lessonId==='football-self-training-a1'?'Entreno en el campo.':'Yo marco un gol.']]){
    const item=d.groups[5][index];const s=await lessonSetup({...completedState(),stage:5,modelSeen:true,positions:{3:0,4:0,5:index,6:0},records:{},drafts:{},tokens:{}},lessonId);s.root.querySelector('#ep-answer').value=answer;s.root.querySelector('#ep-check').onclick();assert.equal(JSON.parse(s.storage.get(s.key)).records[item.id].ok,false,item.id+': '+answer);
   }
+ }
+});
+
+test('lesson 11 translation pictures remain visible before and after checking, with the answer hidden until checked',async()=>{
+ const d=require('../clase/football-self-training.json');
+ for(const lang of ['ru','uk','en'])for(const index of [4,5]){
+  const item=d.groups[5][index];const s=await lessonSetup({...completedState(),lang,stage:5,modelSeen:true,positions:{3:0,4:0,5:index,6:0},records:{},drafts:{},tokens:{}},'football-self-training-a1');
+  const file=d.illustrations[item.visual.illustration].file;
+  assert(s.root.innerHTML.includes('images/'+file));assert(!s.root.innerHTML.includes('>'+item.a+'<'));
+  s.root.querySelector('#ep-answer').value=item.a;s.root.querySelector('#ep-check').onclick();
+  assert(s.root.innerHTML.includes('images/'+file));assert(s.root.innerHTML.includes(item.a));assert(s.root.querySelector('#ep-task-next'));
  }
 });

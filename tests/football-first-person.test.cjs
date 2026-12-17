@@ -11,7 +11,7 @@ test('lessons 11 and 12 provide separate vocabulary forms, explicit pronouns and
   for(const q of Object.values(d.groups).flat()){
    for(const lang of ['ru','uk','en'])assert(q.meaning[lang]);
    if(q.type==='build')assert.equal(q.o.join(' '),q.a);
-   if(q.translation){assert(!q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
+   if(q.translation){assert(q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
   }
   const c={window:{EsProfeLessonIllustrations:d.illustrations}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../clase/kit-visuals.js'),'utf8'),c);for(const v of d.vocabVisuals)assert(c.window.EsProfeKitVisuals.picture(v).includes('<img'));
  }

@@ -756,6 +756,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "practice-run-male"
         }
       },
       {
@@ -780,6 +783,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "practice-train"
         }
       }
     ],

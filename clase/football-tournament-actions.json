@@ -497,7 +497,10 @@
         },
         "accepted": [
           "Entreno en el campo."
-        ]
+        ],
+        "visual": {
+          "illustration": "practice-train"
+        }
       },
       {
         "a": "El defensa corre en el campo.",
@@ -740,6 +743,12 @@
           "ru": "Эпизод 8/8 · Матч окончен. Переведи итог для красных. Собери целое предложение и произнеси его.",
           "uk": "Епізод 8/8 · Матч завершено. Переклади підсумок для червоних. Склади ціле речення й вимов його.",
           "en": "Episode 8/8 · The match is over. Translate the result for the red team. Build the whole sentence and say it aloud."
+        },
+        "visual": {
+          "match": {
+            "blue": 2,
+            "red": 1
+          }
         }
       }
     ],
@@ -769,6 +778,9 @@
           "ru": "Исправь комментарий целым предложением. Сверь с кадром или переводом.",
           "uk": "Виправ коментар цілим реченням. Звір із кадром або перекладом.",
           "en": "Correct the whole comment. Check the picture or translation."
+        },
+        "visual": {
+          "illustration": "practice-train"
         }
       },
       {

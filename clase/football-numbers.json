@@ -468,6 +468,10 @@
           "ru": "Выбери правильную форму.",
           "uk": "Обери правильну форму.",
           "en": "Choose the correct form."
+        },
+        "visual": {
+          "illustration": "number-nine",
+          "repeat": 2
         }
       },
       {
@@ -489,6 +493,9 @@
           "ru": "Выбери правильную форму.",
           "uk": "Обери правильну форму.",
           "en": "Choose the correct form."
+        },
+        "visual": {
+          "photo": "team"
         }
       },
       {
@@ -510,6 +517,9 @@
           "ru": "Выбери правильную форму.",
           "uk": "Обери правильну форму.",
           "en": "Choose the correct form."
+        },
+        "visual": {
+          "photo": "team"
         }
       }
     ],
@@ -643,6 +653,9 @@
           "ru": "У игроков жёлтые футболки.",
           "uk": "У гравців жовті футболки.",
           "en": "The players have yellow shirts."
+        },
+        "visual": {
+          "photo": "team"
         }
       },
       {
@@ -667,6 +680,10 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "number-nine",
+          "repeat": 2
         }
       }
     ],
@@ -793,7 +810,14 @@
     "El centrocampista …",
     "El defensor …"
   ],
-  "photos": {},
+  "photos": {
+    "team": {
+      "label": "Brasil",
+      "author": "Granada",
+      "license": "by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gruppenfoto_Brasilien_850_0016.jpg"
+    }
+  },
   "vocabVisuals": [
     {
       "illustration": "number-label"

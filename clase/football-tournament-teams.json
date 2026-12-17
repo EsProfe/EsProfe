@@ -711,6 +711,9 @@
           "ru": "Эпизод 7/8 · Фраза о футболистке перед матчем. Выбери перевод. Выбери целый комментарий и произнеси его.",
           "uk": "Епізод 7/8 · Фраза про футболістку перед матчем. Обери переклад. Обери цілий коментар і вимов його.",
           "en": "Episode 7/8 · A comment about a female player before the match. Choose the translation. Choose the whole comment and say it aloud."
+        },
+        "visual": {
+          "illustration": "practice-girl-score"
         }
       },
       {
@@ -762,7 +765,9 @@
           "uk": "Футболки жовті.",
           "en": "The shirts are yellow."
         },
-        "visual": null,
+        "visual": {
+          "photo": "team"
+        },
         "reviewSource": {
           "lessonId": "football-numbers-a1",
           "taskId": "fn1-m4"
@@ -1061,6 +1066,15 @@
         "en": "Fictional footballer in kit"
       },
       "source": "Generated for EsProfe with imagegen, 2026-11-05"
+    },
+    "practice-girl-score": {
+      "file": "practice-girl-score.webp",
+      "alt": {
+        "ru": "Футболистка забивает мяч в ворота.",
+        "uk": "Футболістка забиває м’яч у ворота.",
+        "en": "A female player scores a goal."
+      },
+      "source": "Generated for EsProfe with imagegen; optimized WebP, 2026-12-14"
     }
   },
   "vocabularyOverview": {},

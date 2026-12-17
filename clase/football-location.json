@@ -683,6 +683,11 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "scene": "training",
+          "focus": "goal",
+          "hideLabels": true
         }
       }
     ],

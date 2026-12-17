@@ -731,6 +731,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "action-pass"
         }
       },
       {
@@ -755,6 +758,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "practice-girl-score"
         }
       }
     ],

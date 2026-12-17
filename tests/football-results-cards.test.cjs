@@ -11,7 +11,7 @@ test('new lessons reuse the short lesson contract with localized explanations an
     if(q.visual.illustration){const meta=d.illustrations[q.visual.illustration];assert(meta?.alt[lang]);const f=path.join(__dirname,'../clase/images',meta.file);assert(fs.statSync(f).size>1000);assert.equal(fs.readFileSync(f).toString('ascii',0,4),'RIFF');}
     else assert(picture(q.visual,lang));
    }
-   if(q.translation){assert(!q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
+   if(q.translation){assert(q.visual);assert.deepEqual(q.pByLanguage,q.meaning);}
    for(const lang of ['ru','uk','en'])assert(q.meaning[lang]);
    if(q.type==='build')assert.equal(q.o.join(' '),q.a);
    if(q.type==='choice')assert(q.o.includes(q.a));

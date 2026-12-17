@@ -24,10 +24,10 @@ test('stadium adds only two review questions while preserving the original asses
  const photo=d.photos.team;assert(photo.author&&photo.source&&photo.license);assert(fs.existsSync(path.join(__dirname,'../clase/images/team.webp')));
 });
 
-test('World Cup translation uses a localized source prompt and hides its picture',()=>{
+test('World Cup translation uses a localized source prompt and keeps its picture',()=>{
  const q=lessons[1].groups[5].find(q=>q.id==='fs1-q0');assert.equal(q.translation,true);
  assert(q.pByLanguage.uk.includes('чемпіонат світу з футболу'));for(const lang of ['ru','uk','en'])assert(q.pByLanguage[lang]);
- const engine=fs.readFileSync(path.join(__dirname,'../clase/lesson.js'),'utf8');assert(engine.includes("item.translation?'':picture(item.visual)"));
+ const engine=fs.readFileSync(path.join(__dirname,'../clase/lesson.js'),'utf8');assert(!engine.includes("item.translation?'':picture(item.visual)"));assert(q.visual);
 });
 
 test('standard football lessons retain six tasks per half and review tournaments have eight episodes',()=>{

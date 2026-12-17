@@ -772,6 +772,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "photo": "team"
         }
       }
     ],

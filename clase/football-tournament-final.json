@@ -659,6 +659,9 @@
           "ru": "Эпизод 5/8 · Вернёмся к игре. Переведи фразу о футболистке. Выбери целый комментарий и произнеси его.",
           "uk": "Епізод 5/8 · Повернімося до гри. Переклади фразу про футболістку. Обери цілий коментар і вимов його.",
           "en": "Episode 5/8 · Back to the game. Translate the comment about a female player. Choose the whole comment and say it aloud."
+        },
+        "visual": {
+          "illustration": "practice-girl-score"
         }
       },
       {

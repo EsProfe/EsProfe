@@ -504,6 +504,10 @@
           "ru": "Выбери правильную форму.",
           "uk": "Обери правильну форму.",
           "en": "Choose the correct form."
+        },
+        "visual": {
+          "illustration": "action-pass",
+          "repeat": 2
         }
       }
     ],
@@ -615,6 +619,10 @@
           "ru": "Игроки пасуют мяч.",
           "uk": "Гравці пасують м’яч.",
           "en": "The players pass the ball."
+        },
+        "visual": {
+          "illustration": "action-pass",
+          "repeat": 2
         }
       },
       {
@@ -642,6 +650,9 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "action-pass"
         }
       }
     ],

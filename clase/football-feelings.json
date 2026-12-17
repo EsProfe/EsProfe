@@ -482,6 +482,10 @@
           "ru": "Выбери правильную форму.",
           "uk": "Обери правильну форму.",
           "en": "Choose the correct form."
+        },
+        "visual": {
+          "illustration": "mood-tired",
+          "repeat": 2
         }
       },
       {
@@ -611,6 +615,10 @@
           "ru": "Вратари устали.",
           "uk": "Воротарки втомилися.",
           "en": "The female goalkeepers are tired."
+        },
+        "visual": {
+          "illustration": "mood-tired",
+          "repeat": 2
         }
       },
       {
@@ -637,6 +645,10 @@
           "ru": "Переведи на испанский.",
           "uk": "Переклади іспанською.",
           "en": "Translate into Spanish."
+        },
+        "visual": {
+          "illustration": "mood-happy",
+          "repeat": 2
         }
       }
     ],
