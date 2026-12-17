@@ -264,21 +264,42 @@ function savePersonalWord(word, translation, language) {
   else data.personalWords.push({word,translations:{[language]:translation},addedAt:new Date().toISOString()});
   saveProgressData(data);return true;
 }
+function duePersonalWords(data, now=Date.now()) {
+  return (data.personalWords || []).filter(w=>!w.reviewDueAt || !Number.isFinite(Date.parse(w.reviewDueAt)) || Date.parse(w.reviewDueAt)<=now);
+}
+function gradePersonalWord(word, remembered, now=Date.now()) {
+  if(!window.EsProfeStudentAccount?.user || document.documentElement.dataset.learningMode!=="course") return false;
+  const data=getProgressData(),item=data.personalWords.find(x=>x.word===word);
+  if(!item) return false;
+  if(remembered) {
+    const next=Math.min(5,Math.max(0,Number(item.reviewStreak)||0)+1), intervals=[0,1,3,7,14,30];
+    item.reviewStreak=next;item.reviewDueAt=new Date(now+intervals[next]*86400000).toISOString();
+    personalWordIndex=0;
+  } else {
+    item.reviewStreak=0;item.reviewDueAt=null;
+    const due=duePersonalWords(data,now);
+    personalWordIndex=due.length>1 ? (due.findIndex(x=>x.word===word)+1)%due.length : 0;
+  }
+  saveProgressData(data);return true;
+}
 function renderPersonalWords(panel,data,code) {
   const box=panel.querySelector?.("#personalWordBox"), details=panel.querySelector?.("#personalWordDetails");
   if(!box||!details)return;
-  const l=personalWordLabels[code]||personalWordLabels.ru,words=data.personalWords;
+  const l=personalWordLabels[code]||personalWordLabels.ru,words=duePersonalWords(data);
+  const x=({ru:{due:"Осталось повторить",done:"На сегодня карточек нет. Выученные вернутся позже.",again:"Повторить ещё",known:"Помню"},uk:{due:"Залишилось повторити",done:"На сьогодні карток немає. Вивчені повернуться пізніше.",again:"Повторити ще",known:"Пам’ятаю"},en:{due:"Cards to review",done:"No cards due today. Learned cards will return later.",again:"Review again",known:"I remember"},es:{due:"Tarjetas pendientes",done:"No hay tarjetas pendientes. Las aprendidas volverán más tarde.",again:"Repetir",known:"Lo recuerdo"}})[code]||{due:"Cards to review",done:"No cards due today.",again:"Review again",known:"I remember"};
   details.open=personalWordsOpen;details.addEventListener("toggle",()=>{personalWordsOpen=details.open;});
-  if(!words.length){box.textContent=l.empty;return;}
+  if(!words.length){box.textContent=data.personalWords.length?x.done:l.empty;return;}
   personalWordIndex=Math.max(0,Math.min(personalWordIndex,words.length-1));
   const item=words[personalWordIndex],tr=item.translations?.[code]||item.translations?.ru||Object.values(item.translations||{})[0]||"";
-  box.innerHTML=`<div class="personal-word-card"><small>${personalWordIndex+1} / ${words.length}</small><strong>${escapeProgressText(item.word)}</strong><span class="personal-word-translation" hidden>${escapeProgressText(tr)}</span><div class="personal-word-actions"><button type="button" data-word-show>${l.show}</button><button type="button" data-word-listen>🔊 ${l.listen}</button><button type="button" data-word-next>${l.next}</button><button type="button" data-word-remove>${l.remove}</button></div></div>`;
-  box.querySelector("[data-word-show]")?.addEventListener("click",()=>{box.querySelector(".personal-word-translation").hidden=false;});
+  box.innerHTML=`<div class="personal-word-card"><small>${x.due}: ${words.length}</small><strong>${escapeProgressText(item.word)}</strong><span class="personal-word-translation" hidden>${escapeProgressText(tr)}</span><div class="personal-word-actions"><button type="button" data-word-show>${l.show}</button><button type="button" data-word-listen>🔊 ${l.listen}</button><button type="button" data-word-again hidden>${x.again}</button><button type="button" data-word-known hidden>${x.known}</button><button type="button" data-word-next>${l.next}</button><button type="button" data-word-remove>${l.remove}</button></div></div>`;
+  box.querySelector("[data-word-show]")?.addEventListener("click",()=>{box.querySelector(".personal-word-translation").hidden=false;box.querySelector("[data-word-again]").hidden=false;box.querySelector("[data-word-known]").hidden=false;});
   box.querySelector("[data-word-listen]")?.addEventListener("click",()=>{if(!window.speechSynthesis||typeof SpeechSynthesisUtterance!=="function")return;const u=new SpeechSynthesisUtterance(item.word);u.lang="es-ES";window.speechSynthesis.cancel();window.speechSynthesis.speak(u);});
+  box.querySelector("[data-word-known]")?.addEventListener("click",()=>gradePersonalWord(item.word,true));
+  box.querySelector("[data-word-again]")?.addEventListener("click",()=>gradePersonalWord(item.word,false));
   box.querySelector("[data-word-next]")?.addEventListener("click",()=>{personalWordIndex=(personalWordIndex+1)%words.length;renderPersonalWords(panel,data,code);});
   box.querySelector("[data-word-remove]")?.addEventListener("click",()=>{const current=getProgressData();current.personalWords=current.personalWords.filter(x=>x.word!==item.word);saveProgressData(current);});
 }
-window.EsProfePersonalWords={save:savePersonalWord,labels:personalWordLabels};
+window.EsProfePersonalWords={save:savePersonalWord,grade:gradePersonalWord,due:duePersonalWords,labels:personalWordLabels};
 
 function savePersonalResume(snapshot) {
   if(!window.EsProfeStudentAccount?.user || document.documentElement.dataset.learningMode!=="course")return;
@@ -319,7 +340,7 @@ function renderProgress() {
   const nextName = step.subtopic === "route" ? level : (level === "A1" ? localizedLessonName(step.subtopic,code) : (catalog?.lessons?.[step.subtopic]?.[code] || catalog?.lessons?.[step.subtopic]?.ru || [step.subtopic])[0]);
   const actionLabel = step.type === "review" ? t.reviewNow : t.continue;
   const journey = level === "A1" && built.length ? renderA1Journey(data, code, t, step.subtopic === "route" ? built[built.length - 1] : step.subtopic) : "";
-  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${escapeProgressText(level)}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}${resumeHtml}${spacedHtml}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>${historyHtml}<details id="personalWordDetails" class="personal-word-details"><summary>📚 ${personalWordLabels[code]?.title || personalWordLabels.ru.title} · ${data.personalWords.length}</summary><div id="personalWordBox"></div></details>`;
+  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${escapeProgressText(level)}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}${resumeHtml}${spacedHtml}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>${historyHtml}<details id="personalWordDetails" class="personal-word-details"><summary>📚 ${personalWordLabels[code]?.title || personalWordLabels.ru.title} · ${spacedTitle}: ${duePersonalWords(data).length}</summary><div id="personalWordBox"></div></details>`;
   renderPersonalWords(panel,data,code);
 
   document.getElementById("personalResume")?.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:resumeLesson", { detail:resume })));
