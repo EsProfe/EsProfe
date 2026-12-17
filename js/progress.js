@@ -293,13 +293,15 @@ function renderProgress() {
   const code = document.getElementById("language")?.value || "ru";
   const t = progressLabels[code] || progressLabels.ru;
   const data = getProgressData();
-  const built = A1_LESSON_ORDER;
-  const cleared = built.filter(id => isLessonCleared("A1", id, data)).length;
-  const results = built.map(id => Number(data.lessons?.A1?.[id]?.percent || 0)).filter(v => v > 0);
+  const level = document.documentElement.dataset.personalLevel || "A1";
+  const catalog = window.EsProfePersonalCatalogs?.[level];
+  const built = level === "A1" ? A1_LESSON_ORDER : Object.entries(catalog?.lessons || {}).filter(([,entry])=>entry.status==="ready").map(([id])=>id);
+  const cleared = built.filter(id => isLessonCleared(level, id, data)).length;
+  const results = built.map(id => Number(data.lessons?.[level]?.[id]?.percent || 0)).filter(v => v > 0);
   const latest = results.length ? results[results.length - 1] : 0;
   const reviews = Object.values(data.reviewQueue).filter(x => x.active !== false && Number(x.mistakes) > 0);
   const due = Object.values(data.spacedReview).filter(x => x && Date.parse(x.dueAt) <= Date.now() && !data.reviewQueue[x.key]?.active);
-  const step = getNextLearningStep(data);
+  const step = level === "A1" ? getNextLearningStep(data) : { type:"study", topic:level, subtopic:built.find(id=>!isLessonCleared(level,id,data)) || "route" };
 
   const reviewHtml = reviews.length ? reviews.map(w => {
     const lesson = localizedLessonName(w.lessonId, code);
@@ -314,14 +316,14 @@ function renderProgress() {
   const resumeHtml = resume ? `<div class="progress-route"><div><strong>${copy.resume}</strong><br><span>${escapeProgressText(resume.level)} · ${escapeProgressText(localizedLessonName(resume.id,code))}<br><small>${copy.restart}</small></span></div><button type="button" id="personalResume">${copy.resume} →</button></div>` : "";
   const history=Object.entries(data.lessons||{}).flatMap(([level,lessons])=>Object.entries(lessons||{}).flatMap(([id,entry])=>(Array.isArray(entry.attempts)?entry.attempts:[entry]).map(attempt=>({level,id,...attempt})))).filter(x=>x.date).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,5);
   const historyHtml=history.length?`<details class="personal-word-details"><summary>🗓 ${copy.history}</summary>${history.map(x=>`<p>${escapeProgressText(x.level)} · ${escapeProgressText(localizedLessonName(x.id,code))} — ${Number(x.percent)||0}% · ${escapeProgressText(String(x.date).slice(0,10))}</p>`).join("")}</details>`:"";
-  const nextName = step.subtopic === "route" ? "A1" : localizedLessonName(step.subtopic, code);
+  const nextName = step.subtopic === "route" ? level : (level === "A1" ? localizedLessonName(step.subtopic,code) : (catalog?.lessons?.[step.subtopic]?.[code] || catalog?.lessons?.[step.subtopic]?.ru || [step.subtopic])[0]);
   const actionLabel = step.type === "review" ? t.reviewNow : t.continue;
-  const journey = built.length ? renderA1Journey(data, code, t, step.subtopic === "route" ? built[built.length - 1] : step.subtopic) : "";
-  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${t.course}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}${resumeHtml}${spacedHtml}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>${historyHtml}<details id="personalWordDetails" class="personal-word-details"><summary>📚 ${personalWordLabels[code]?.title || personalWordLabels.ru.title} · ${data.personalWords.length}</summary><div id="personalWordBox"></div></details>`;
+  const journey = level === "A1" && built.length ? renderA1Journey(data, code, t, step.subtopic === "route" ? built[built.length - 1] : step.subtopic) : "";
+  panel.innerHTML = `<div class="progress-top"><div class="progress-title">📊 ${t.title}</div><strong>${latest}%</strong></div><div class="progress-bar"><span style="width:${latest}%"></span></div><div class="progress-stats"><span>🎓 ${escapeProgressText(level)}: ${latest}%</span><span>✅ ${t.passed}: ${cleared}/${built.length}</span><span>🔴 ${t.weak}: ${reviews.length}</span></div>${journey}${resumeHtml}${spacedHtml}<div class="progress-review-now"><strong>🔁 ${t.review}</strong>${reviewHtml}</div><div class="progress-route"><div><strong>${t.recommendation}</strong><br><span>${nextName}</span></div><button type="button" id="progressNextAction">${actionLabel} →</button></div>${historyHtml}<details id="personalWordDetails" class="personal-word-details"><summary>📚 ${personalWordLabels[code]?.title || personalWordLabels.ru.title} · ${data.personalWords.length}</summary><div id="personalWordBox"></div></details>`;
   renderPersonalWords(panel,data,code);
 
   document.getElementById("personalResume")?.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:resumeLesson", { detail:resume })));
-  document.getElementById("progressNextAction")?.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:progressAction", { detail:step })));
+  document.getElementById("progressNextAction")?.addEventListener("click", () => { if(level !== "A1" && step.subtopic !== "route") document.dispatchEvent(new CustomEvent("esprofe:personalCourseContinue",{detail:{level,id:step.subtopic}})); else if(level === "A1") document.dispatchEvent(new CustomEvent("esprofe:progressAction",{detail:step})); });
   panel.querySelectorAll("[data-scheduled-index]").forEach(btn => btn.addEventListener("click", () => { const w=due[Number(btn.dataset.scheduledIndex)]; if(!w)return; const current=getProgressData(); current.reviewQueue[w.key]={key:w.key,level:w.level,lessonId:w.lessonId,tag:w.tag,mistakes:1,active:true}; saveProgressData(current); document.dispatchEvent(new CustomEvent("esprofe:reviewWeakSpot", { detail:{level:w.level,lessonId:w.lessonId,tag:w.tag} })); }));
   panel.querySelectorAll("[data-review-lesson]").forEach(btn => btn.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:reviewWeakSpot", { detail:{ level:btn.dataset.reviewLevel, lessonId:btn.dataset.reviewLesson, tag:btn.dataset.reviewTag } }))));
   panel.querySelectorAll("[data-journey-lesson]:not(:disabled)").forEach(btn => btn.addEventListener("click", () => document.dispatchEvent(new CustomEvent("esprofe:progressAction", { detail:{ topic:"a1", subtopic:btn.dataset.journeyLesson } }))));
