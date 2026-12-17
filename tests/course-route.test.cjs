@@ -21,5 +21,16 @@ const context={window,document,console,CustomEvent:class{constructor(type,option
  let prompted = false; window.EsProfeStudentAccount = { user:null, open:()=>{prompted=true} };
  await window.EsProfeCourseRoutes.A2({mode:'course'}); assert.equal(prompted,true);
  await assert.rejects(window.EsProfeCourseRoutes.A2({mode:'free'}),/mode does not match/);
+ window.EsProfeStudentAccount={user:{id:'student'}};
+ window.EsProfeCourseCatalogs.B1={catalog:async()=>({...data,level:'B1'})};
+ window.EsProfeCourseRoute.register('B1');
+ cleared.clear();passed.clear();queue={};opened=[];
+ await window.EsProfeCourseRoutes.B1({mode:'course'});
+ assert.deepEqual(buttons.map(b=>b.dataset.courseTopic),['one']);
+ assert.equal(document.documentElement.dataset.personalLevel,'B1');
+ buttons[0].click();assert.deepEqual(opened.pop(),['B1','one']);
+ cleared.add('one');await window.EsProfeCourseRoutes.B1({mode:'course'});
+ assert.deepEqual(buttons.map(b=>b.dataset.courseTopic),['one','two']);
  console.log('Free and sequential routes, review, authentication and mode isolation passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
