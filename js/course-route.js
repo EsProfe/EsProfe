@@ -26,6 +26,7 @@
       if (data.level !== level) throw new Error('Catalog level mismatch');
       const locale = language(), labels = text[locale] || text.ru;
       const entries = Object.entries(data.lessons || {});
+      if(mode === 'course') { document.documentElement.dataset.personalLevel=level; window.EsProfePersonalCatalogs=window.EsProfePersonalCatalogs||{}; window.EsProfePersonalCatalogs[level]=data; window.renderStudentProfile?.(); window.renderProgress?.(); }
       const progress = window.getProgressData?.();
       const ready = entry => entry?.status === 'ready';
       function state(id,index,entry) {
