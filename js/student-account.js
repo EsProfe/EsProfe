@@ -35,16 +35,24 @@
     const {error}=await client.auth.resetPasswordForEmail(String(email||"").trim(),{redirectTo:window.location.origin+window.location.pathname});
     if(error)throw error;
   }
+  let recoveryShownFor=null;
+  function showRecoveryWhenReady(id) {
+    if(!id || recoveryShownFor===id)return;
+    recoveryShownFor=id;
+    const show=()=>openPasswordRecovery();
+    if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",show,{once:true});
+    else setTimeout(show,0);
+  }
+  if(client)client.auth.onAuthStateChange((event,session)=>{
+    if(event==="PASSWORD_RECOVERY" && session?.user){markRecovery(session.user.id);showRecoveryWhenReady(session.user.id);}
+    if(event==="SIGNED_OUT"){markRecovery(null);recoveryShownFor=null;}
+    setTimeout(()=>setUser(session?.user),0);
+  });
   async function init() {
     if(initialized)return user;initialized=true;if(!client)return null;
-    client.auth.onAuthStateChange((event,session)=>setTimeout(()=>{
-      setUser(session?.user);
-      if(event==="PASSWORD_RECOVERY" && session?.user){markRecovery(session.user.id);openPasswordRecovery();}
-      if(event==="SIGNED_OUT")markRecovery(null);
-    },0));
     const {data,error}=await client.auth.getSession();if(error)throw error;
     setUser(data.session?.user);
-    if(isMarkedRecovery(data.session?.user?.id))setTimeout(openPasswordRecovery,0);
+    if(isMarkedRecovery(data.session?.user?.id))showRecoveryWhenReady(data.session.user.id);
     return user;
   }
   async function signIn(email,password) { if(!client)throw failure("unavailable"); const {data,error}=await client.auth.signInWithPassword({email,password}); if(error)throw error; setUser(data.user); await ensureProfile(data.user); document.dispatchEvent(new CustomEvent("esprofe:accountReady")); return user; }
@@ -63,7 +71,7 @@
       event.preventDefault();
       if(form.elements.password.value!==form.elements.confirm.value){status.textContent=r.mismatch;return;}
       const submit=form.querySelector("button[type=submit]");submit.disabled=true;
-      try{const {error}=await client.auth.updateUser({password:form.elements.password.value});if(error)throw error;markRecovery(null);form.reset();node.innerHTML=`<form method="dialog"><button class="student-account-close" aria-label="${labels.close}">×</button></form><p role="status">${r.updated}</p>`;document.dispatchEvent(new CustomEvent("esprofe:accountReady"));}
+      try{const {error}=await client.auth.updateUser({password:form.elements.password.value});if(error)throw error;markRecovery(null);recoveryShownFor=null;form.reset();node.innerHTML=`<form method="dialog"><button class="student-account-close" aria-label="${labels.close}">×</button></form><p role="status">${r.updated}</p>`;document.dispatchEvent(new CustomEvent("esprofe:accountReady"));}
       catch(_){status.textContent=r.error;submit.disabled=false;}
     });
     if(!node.open)node.showModal();
