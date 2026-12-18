@@ -567,3 +567,14 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 .personal-example-wrap .a1-example{width:100%;flex:1 1 auto}
 .personal-example-save{font-size:11px;padding:4px 6px;min-height:28px;border:1px solid #c5d6e5;border-radius:8px;background:#fff;color:#1760a8;cursor:pointer}
 
+
+/* Compact shared examples and keep B1 layouts aligned. */
+.a1-lesson .a1-example-grid.a1-balanced-examples { grid-template-columns: repeat(var(--example-columns), minmax(0, 1fr)); gap: 6px; }
+.a1-lesson .a1-balanced-examples .personal-example-wrap { gap: 3px; }
+.a1-lesson .a1-balanced-examples .a1-example { min-height: 0; padding: 6px; gap: 3px; }
+.a1-lesson .a1-balanced-examples .a1-example strong { font-size: 15px; line-height: 1.2; }
+.a1-lesson .a1-balanced-examples .personal-example-save { min-height: 25px; padding: 3px 5px; }
+@media (max-width: 720px) { .a1-lesson .a1-example-grid.a1-balanced-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 360px) { .a1-lesson .a1-example-grid.a1-balanced-examples { grid-template-columns: 1fr; } }
+.a1-example-navigation { display:flex; align-items:center; gap:8px; margin-top:8px; }
+.a1-example-navigation .a1-main { margin:0; }
