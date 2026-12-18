@@ -870,6 +870,17 @@
     if (!t) return;
     const homeworkLabel = ({ru:'Домашняя работа',uk:'Домашнє завдання',en:'Homework',es:'Tarea'})[lang()] || 'Homework';
     const homeworkShortcut = currentLevel() === 'B1' && lesson.questionBank?.length ? `<button type="button" class="grammar-primary b1-homework-shortcut" id="b1HomeworkStart">${esc(homeworkLabel)}</button>` : '';
+    if (lesson.id === "numbers" && t.numberTables) {
+      const labels = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
+      const keys = ['zero20', 'tens', 'hundreds'];
+      const index = explanationPageIndex = Math.max(0, Math.min(explanationPageIndex, 2));
+      const rows = t.numberTables[keys[index]] || [];
+      const notes = index === 0 ? [t.rules?.[3]] : index === 1 ? [t.rules?.[1]] : [t.rules?.[2], t.rules?.[4]];
+      r.innerHTML = `<div class="a1-lesson a1-numbers-pages">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><section class="a1-numbers-table"><h3>${esc(t.rules?.[index]?.[0] || '')}</h3><div class="a1-numbers-page-rows">${rows.map(([left,right]) => `<p><b>${esc(left)}</b><span>${esc(right)}</span></p>`).join('')}</div></section><div class="a1-numbers-notes">${notes.filter(Boolean).map(([h,p]) => `<p><strong>${esc(h)}:</strong> ${esc(p)}</p>`).join('')}</div><div class="a1-result-actions"><button type="button" id="numbersPrev" ${index === 0 ? 'disabled' : ''}>${esc(labels[0])}</button><span>${index+1} / 3</span><button type="button" class="grammar-primary" id="numbersNext">${esc(index < 2 ? labels[1] : labels[2])}</button></div></div>`;
+      document.getElementById('numbersPrev').onclick = () => { if (explanationPageIndex > 0) { explanationPageIndex--; renderExplanation(); } };
+      document.getElementById('numbersNext').onclick = () => { if (explanationPageIndex < 2) { explanationPageIndex++; renderExplanation(); } else renderExamples(); };
+      return;
+    }
     if (lesson.id === "alphabet-pronunciation" && lesson.supplements) {
       const k = lesson.supplements.kSound?.i18n?.[lang()] || lesson.supplements.kSound?.i18n?.ru;
       const st = lesson.supplements.stress?.i18n?.[lang()] || lesson.supplements.stress?.i18n?.ru;
@@ -1572,5 +1583,6 @@
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
+
 
 
