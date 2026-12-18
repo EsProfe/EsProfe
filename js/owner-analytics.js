@@ -9,6 +9,13 @@
     es:{statistics:"Estadísticas",consent:"¿Permites recopilar estadísticas de tus visitas y actividad en EsProfe? Si inicias sesión, estos datos se vinculan a tu cuenta. También se registra el sitio web de origen. Estos datos ayudan a analizar y mejorar la plataforma y el aprendizaje. Puedes rechazar y seguir aprendiendo.",allow:"Permitir",decline:"Rechazar",today:"Hoy",week:"7 días",month:"30 días",all:"Todos",registered:"Alumnos",guests:"Invitados",level:"Nivel",lesson:"ID de lección",apply:"Mostrar",visits:"Visitas",users:"Alumnos únicos",registrations:"Registros",online:"En línea ahora",views:"Aperturas de lecciones",guestSessions:"Sesiones de invitados",lessons:"Lecciones populares",people:"Visitantes en línea",unavailable:"Datos no disponibles. Comprueba la conexión y los permisos.",empty:"No hay datos en este período",first:"Solo se incluyen datos desde la activación y con consentimiento del visitante.",close:"Cerrar",back:"Volver",onlineHint:"Actividad en los últimos 5 minutos",consentSettings:"Ajustes de estadísticas"}
   };
   const t = () => labels[language()] || labels.ru;
+  const myLabels={
+    ru:{title:"Моя активность",description:"Здесь показана ваша активность на EsProfe после включения статистики. При отказе новые посещения не записываются.",lessons:"Просмотренные уроки",times:"открытий"},
+    uk:{title:"Моя активність",description:"Тут показана ваша активність на EsProfe після ввімкнення статистики. У разі відмови нові відвідування не записуються.",lessons:"Переглянуті уроки",times:"відкриттів"},
+    en:{title:"My activity",description:"Your activity on EsProfe is shown from the time analytics was enabled. New visits are not recorded if you decline.",lessons:"Lessons viewed",times:"views"},
+    es:{title:"Mi actividad",description:"Aquí aparece tu actividad en EsProfe desde que activaste las estadísticas. Si las rechazas, no se registran nuevas visitas.",lessons:"Lecciones vistas",times:"aperturas"}
+  };
+  const myT=()=>myLabels[language()]||myLabels.ru;
   const escape = value => String(value ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const api = () => window.EsProfeStudentAccount?.analytics;
   let current = {level:null,lesson:null}, timer = null, isOwner = false, lookupVersion = 0;
@@ -33,14 +40,21 @@
   function injectButtons(){
     const nav=document.querySelector(".platform-nav");if(!nav)return;
     let stats=document.getElementById("ownerAnalyticsButton");
+    if(!isOwner && stats){stats.remove();stats=null;}
     if(isOwner && !stats){stats=document.createElement("button");stats.id="ownerAnalyticsButton";stats.className="platform-nav-button";stats.onclick=openPanel;nav.appendChild(stats);}
-    if(stats){stats.hidden=!isOwner;stats.textContent="📊 "+t().statistics;}
+    if(stats)stats.textContent="📊 "+t().statistics;
+    let mine=document.getElementById("studentAnalyticsButton");
+    const signedIn=!!window.EsProfeStudentAccount?.user;
+    if(!signedIn && mine){mine.remove();mine=null;}
+    if(signedIn && !mine){mine=document.createElement("button");mine.id="studentAnalyticsButton";mine.className="platform-nav-button";mine.onclick=openMyPanel;nav.appendChild(mine);}
+    if(mine)mine.textContent="📈 "+myT().title;
     let privacy=document.getElementById("analyticsSettingsButton");
     if(!privacy){privacy=document.createElement("button");privacy.id="analyticsSettingsButton";privacy.className="platform-nav-button";privacy.onclick=privacySettings;nav.appendChild(privacy);}
     privacy.textContent="⚙️ "+t().consentSettings;
   }
   async function refreshOwner(){
     const version=++lookupVersion;isOwner=false;injectButtons();
+    for(const id of ["ownerAnalyticsDialog","studentAnalyticsDialog"]){const dialog=document.getElementById(id);if(dialog?.open){dialog.close();dialog.innerHTML="";}}
     if(!window.EsProfeStudentAccount?.user || !api())return;
     try { const result=await api().isOwner(); if(version===lookupVersion && result===true)isOwner=true; } catch (_) {}
     if(version===lookupVersion)injectButtons();
@@ -60,6 +74,36 @@
     const l=t();dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(l.statistics)}</h2><p>${escape(l.first)}</p><div><select id="oaPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <select id="oaLevel"><option value="">${escape(l.all)} · ${escape(l.level)}</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select> <select id="oaAudience"><option value="all">${escape(l.all)}</option><option value="registered">${escape(l.registered)}</option><option value="guest">${escape(l.guests)}</option></select> <input id="oaLesson" placeholder="${escape(l.lesson)}" maxlength="80"> <button id="oaApply" type="button">${escape(l.apply)}</button></div><div id="oaResult" aria-live="polite"></div>`;
     dialog.querySelector("#oaApply").onclick=()=>loadReport(dialog);
     dialog.showModal();loadReport(dialog);
+  }
+  function openMyPanel(){
+    if(!window.EsProfeStudentAccount?.user)return;
+    let dialog=document.getElementById("studentAnalyticsDialog");
+    if(!dialog){dialog=document.createElement("dialog");dialog.id="studentAnalyticsDialog";document.body.appendChild(dialog);}
+    const l=t(),mine=myT();
+    dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(mine.title)}</h2><p>${escape(mine.description)}</p><select id="myPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <button id="myApply" type="button">${escape(l.apply)}</button><div id="myResult" aria-live="polite"></div>`;
+    dialog.querySelector("#myApply").onclick=()=>loadMyReport(dialog);
+    dialog.showModal();loadMyReport(dialog);
+  }
+  async function loadMyReport(dialog){
+    const l=t(),mine=myT(),out=dialog.querySelector("#myResult"),days=Number(dialog.querySelector("#myPeriod").value);
+    const accountId=window.EsProfeStudentAccount?.user?.id;
+    out.textContent="…";
+    try {
+      const data=await api().myReport({p_from:madridDayStart(days).toISOString(),p_to:new Date().toISOString()});
+      if(!data || typeof data!=="object" || window.EsProfeStudentAccount?.user?.id!==accountId)throw Error("unavailable");
+      const lessons=await Promise.all((data.lessons||[]).map(async x=>{
+        const catalog=x.level==="A1"?window.EsProfeA1Catalog:window.EsProfeCourseCatalogs?.[x.level];
+        try{const entry=await catalog?.entry?.(x.lesson);return {...x,title:(entry?.[language()]||entry?.ru||[x.lesson])[0]};}
+        catch(_){return {...x,title:x.lesson};}
+      }));
+      if(window.EsProfeStudentAccount?.user?.id!==accountId)return;
+      out.innerHTML=`<div class="oa-cards"><div><strong>${escape(data.visits)}</strong><span>${escape(l.visits)}</span></div><div><strong>${escape(data.lesson_views)}</strong><span>${escape(l.views)}</span></div></div><h3>${escape(mine.lessons)}</h3><div id="myLessons"></div>`;
+      const list=out.querySelector("#myLessons");let offset=0;
+      function draw(){list.innerHTML=(lessons.length?lessons.slice(offset,offset+5).map(x=>`<p>${escape(x.level)} · ${escape(x.title)} — ${escape(x.views)} ${escape(mine.times)} · ${escape(new Date(x.last_view).toLocaleDateString(language()))}</p>`).join(""):`<p>${escape(l.empty)}</p>`)+(lessons.length>5?`<div><button type="button" data-prev ${offset===0?"disabled":""}>←</button> ${offset+1}–${Math.min(offset+5,lessons.length)} / ${lessons.length} <button type="button" data-next ${offset+5>=lessons.length?"disabled":""}>→</button></div>`:"");
+        list.querySelector("[data-prev]")?.addEventListener("click",()=>{offset=Math.max(0,offset-5);draw();});
+        list.querySelector("[data-next]")?.addEventListener("click",()=>{offset=Math.min(lessons.length-1,offset+5);draw();});}
+      draw();
+    }catch(_){if(window.EsProfeStudentAccount?.user?.id===accountId)out.textContent=l.unavailable;}
   }
   async function loadReport(dialog){
     const l=t(),out=dialog.querySelector("#oaResult"),days=Number(dialog.querySelector("#oaPeriod").value);
@@ -97,3 +141,4 @@
   document.addEventListener("esprofe:languageChanged",injectButtons);
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
 })();
+
