@@ -343,3 +343,18 @@ test('numbers explanation has three navigable pages in both learning modes', asy
     e.clickId('numbersNext'); e.clickId('numbersNext'); assert.match(e.root.html, /Послушай/);
   }
 });
+
+
+test('long example sets paginate without losing dictionary indices', async () => {
+  const e = await environment();
+  e.lesson.examples.splice(0, e.lesson.examples.length, ...Array.from({length: 12}, (_, i) => ({word: `word-${i}`})));
+  e.clickId('a1Examples');
+  assert.match(e.root.html, /word-9/);
+  assert.doesNotMatch(e.root.html, /word-10/);
+  e.clickId('exampleNext');
+  assert.match(e.root.html, /word-10/);
+  assert.match(e.root.html, /word-11/);
+  e.clickId('examplePrev');
+  assert.match(e.root.html, /word-0/);
+});
+
