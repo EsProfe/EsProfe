@@ -1547,7 +1547,7 @@
 .a1-tener-extra b, .a1-tener-extra small { min-width: 0; font-family: inherit; font-size: inherit; line-height: inherit; }
 .a1-tener-extra b { grid-column: 2; color: #123b7a; font-weight: 700; }
 .a1-tener-extra small { grid-column: 3; color: #526174; font-weight: 500; }
-@media (max-width: 760px) { .a1-tener-extra { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
+@media (max-width: 760px) { .a1-tener-extra { grid-template-columns: 1fr; } }
 @media (max-width: 620px) { .a1-tener-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .a1-tener-extra section > div { grid-template-columns: 24px minmax(0, 1.2fr) minmax(0, 1fr); font-size: .88rem; column-gap: 6px; } }
 
 
