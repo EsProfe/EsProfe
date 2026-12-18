@@ -2081,8 +2081,8 @@
 /* Three compact pages for the A1 numbers lesson. */
 .a1-numbers-pages .a1-numbers-table { margin: 8px 0; padding: 10px 12px; }
 .a1-numbers-pages .a1-numbers-table h3 { margin: 0 0 6px; }
-.a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
+.a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(var(--number-rows), auto); grid-auto-flow: column; gap: 0 16px; }
 .a1-numbers-pages .a1-numbers-table p { padding: 3px 0; font-size: .9rem; line-height: 1.25; }
 .a1-numbers-notes p { margin: 5px 0; font-size: .84rem; line-height: 1.3; }
-@media (max-width: 720px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 430px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(var(--number-rows-narrow), auto); } }
+@media (max-width: 430px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
