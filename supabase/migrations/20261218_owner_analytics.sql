@@ -29,7 +29,8 @@ create index if not exists ea_events_session on esprofe_analytics_private.events
 alter table esprofe_analytics_private.admins enable row level security;
 alter table esprofe_analytics_private.sessions enable row level security;
 alter table esprofe_analytics_private.events enable row level security;
-revoke all on all tables in schema esprofe_analytics_private from public, anon, authenticated;
+revoke all on esprofe_analytics_private.admins, esprofe_analytics_private.sessions,
+  esprofe_analytics_private.events from public, anon, authenticated;
 
 -- The allowlist supports multiple accounts. No account is trusted unless Supabase
 -- Auth identifies its actual user id and confirms ownership of the email address.
