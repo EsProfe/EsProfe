@@ -85,4 +85,10 @@ test('recovery event requests a matching new password without creating a new pro
   assert.equal(s.updates[0].password,'new-password');
   assert.match(s.dialog.html,/Password updated/);assert.equal(s.profiles.size,0);
 });
+test('a recovery event arriving before account initialization is not lost',async()=>{
+  const s=setup({guest:true});s.recover();
+  assert.match(s.dialog.html,/New password/);
+  await s.account.init();
+  assert.match(s.dialog.html,/New password/);assert.equal(s.account.user.id,owner.id);
+});
 
