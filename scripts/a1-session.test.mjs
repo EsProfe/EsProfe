@@ -56,7 +56,8 @@ async function environment(vocabulary = false, level = "A1") {
     addEventListener(name, fn) { if (!listeners.has(name)) listeners.set(name, []); listeners.get(name).push(fn); },
     dispatchEvent(event) { for (const fn of listeners.get(event.type) || []) fn(event); }
   };
-  const lesson = vocabulary === 'alphabet' ? JSON.parse(await readFile(new URL('../data/a1-lessons.json', import.meta.url),'utf8'))['alphabet-pronunciation'] : fixture(vocabulary);
+  const lesson = vocabulary === 'numbers' ? JSON.parse(await readFile(new URL('../data/a1-numbers.json', import.meta.url),'utf8')).numbers : vocabulary === 'alphabet' ? JSON.parse(await readFile(new URL('../data/a1-lessons.json', import.meta.url),'utf8'))['alphabet-pronunciation'] : fixture(vocabulary);
+  if (vocabulary === 'numbers') lesson.id = 'numbers';
   if(vocabulary === 'alphabet') lesson.id='alphabet-pronunciation';
   const c = vm.createContext({ document, console,
     setTimeout: (fn, delay) => { const id = ++nextTimer; timers.set(id, { fn, delay }); return id; },
@@ -325,5 +326,20 @@ test('opening a personal lesson cannot refresh the old route over it', async () 
     await Promise.resolve();
     assert.match(e.root.html, /title-ru/, level);
     assert.ok(saved && cancelled, level);
+  }
+});
+
+
+
+test('numbers explanation has three navigable pages in both learning modes', async () => {
+  for (const mode of ['free', 'course']) {
+    const e = await environment('numbers');
+    e.c.document.documentElement.dataset.learningMode = mode;
+    await e.c.openA1Lesson('numbers');
+    assert.match(e.root.html, /1 \/ 3/); assert.match(e.root.html, /0 — cero/); assert.doesNotMatch(e.root.html, /21 — veintiuno/);
+    e.clickId('numbersNext'); assert.match(e.root.html, /2 \/ 3/); assert.match(e.root.html, /21 — veintiuno/);
+    e.clickId('numbersNext'); assert.match(e.root.html, /3 \/ 3/); assert.match(e.root.html, /100 — cien/);
+    e.clickId('numbersPrev'); assert.match(e.root.html, /2 \/ 3/);
+    e.clickId('numbersNext'); e.clickId('numbersNext'); assert.match(e.root.html, /Послушай/);
   }
 });

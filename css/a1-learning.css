@@ -2076,3 +2076,13 @@
 .a1-tener-picture-3 img,.a1-tener-picture-4 img,.a1-tener-picture-5 img{top:-134%}
 .a1-tener-pictures figcaption{padding:7px 5px 9px;color:#334d66;font-size:.95rem;font-weight:650;line-height:1.25;text-align:center}
 @media(max-width:620px){.a1-tener-pictures{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.a1-tener-pictures figcaption{font-size:.875rem}}
+
+
+/* Three compact pages for the A1 numbers lesson. */
+.a1-numbers-pages .a1-numbers-table { margin: 8px 0; padding: 10px 12px; }
+.a1-numbers-pages .a1-numbers-table h3 { margin: 0 0 6px; }
+.a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
+.a1-numbers-pages .a1-numbers-table p { padding: 3px 0; font-size: .9rem; line-height: 1.25; }
+.a1-numbers-notes p { margin: 5px 0; font-size: .84rem; line-height: 1.3; }
+@media (max-width: 720px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 430px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: 1fr; } }
