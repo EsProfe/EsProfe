@@ -43,7 +43,7 @@ async function environment(vocabulary = false, level = "A1") {
       }
     },
     get innerHTML() { return this.html; },
-    querySelector: () => null,
+    querySelector: selector => selector === ".a1-route" && root.html.includes('class="a1-route"') ? root : null,
     querySelectorAll(selector) {
       const attribute = /^\[([\w-]+)\]/.exec(selector)?.[1];
       return attribute ? nodes.filter(x => attribute in x.attrs) : [];
@@ -308,3 +308,22 @@ test('personal course saves the current stage and restarts it on resume',async()
 });
 
 
+
+
+test('opening a personal lesson cannot refresh the old route over it', async () => {
+  for (const level of ['A1', 'A2', 'B1']) {
+    const e = await environment(false, level);
+    let cancelled = 0, saved = 0;
+    e.root.innerHTML = '<div class="a1-route">route</div>';
+    e.c.EsProfeStudentAccount = { user: { id: 'student' } };
+    e.c.EsProfeA1Curriculum = { cancel: () => cancelled++ };
+    e.c.EsProfePersonalResume = { save: () => {
+      saved++;
+      if (e.root.querySelector('.a1-route')) Promise.resolve().then(() => { e.root.innerHTML = '<div class="a1-route">route</div>'; });
+    }};
+    await e.c.openCourseLesson(level, 'session-test');
+    await Promise.resolve();
+    assert.match(e.root.html, /title-ru/, level);
+    assert.ok(saved && cancelled, level);
+  }
+});

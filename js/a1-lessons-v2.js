@@ -856,6 +856,12 @@
   }
   function renderExplanation() {
     if (!lesson) return;
+    // Remove the previous route before saving the resume state: that save emits
+    // progressChanged, which otherwise starts an asynchronous route refresh that
+    // can overwrite the lesson after it has opened.
+    const view = root();
+    if (view?.querySelector(".a1-route")) view.innerHTML = "";
+    window.EsProfeA1Curriculum?.cancel();
     remember("explanation");
     currentView = renderExplanation;
     setView();
@@ -1566,4 +1572,5 @@
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
+
 
