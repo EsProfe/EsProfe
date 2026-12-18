@@ -2086,3 +2086,10 @@
 .a1-numbers-notes p { margin: 5px 0; font-size: .84rem; line-height: 1.3; }
 @media (max-width: 720px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(var(--number-rows-narrow), auto); } }
 @media (max-width: 430px) { .a1-numbers-pages .a1-numbers-table > .a1-numbers-page-rows { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
+
+/* Two compact rows of listening examples in the numbers lesson. */
+.a1-example-grid.a1-numbers-examples { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.a1-numbers-examples .a1-example { width: 100%; padding: 8px; gap: 4px; }
+.a1-numbers-examples .a1-example strong { font-size: 1rem; line-height: 1.25; }
+@media (max-width: 720px) { .a1-example-grid.a1-numbers-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 360px) { .a1-example-grid.a1-numbers-examples { grid-template-columns: 1fr; } }
