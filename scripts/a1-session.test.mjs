@@ -84,7 +84,7 @@ async function environment(vocabulary = false, level = "A1") {
   function answer(correct = true) {
     const options = nodes.filter(x => ['data-option-index', 'data-vocab', 'data-weak-index', 'data-final-index'].some(k => k in x.attrs));
     let expected = `yes-${language.value}`;
-    if (root.html.includes('data-vocab')) {
+    if (root.html.includes('data-vocab') || (root.html.includes('data-final-index') && /<h2>(word|ru|uk|en|es)-\d+<\/h2>/.test(root.html))) {
       const prompt = /<h2>([^<]*)<\/h2>/.exec(root.html)[1];
       const index = prompt.split('-').at(-1);
       expected = prompt.startsWith('word-') ? `${language.value}-${index}` : `word-${index}`;
@@ -175,8 +175,12 @@ test('a vocabulary mistake returns later, retains its first-attempt score and tr
   e.advance();
   for (let i = 0; i < 30; i++) { e.answer(); e.advance(); }
   for (let i = 0; i < 18; i++) { e.answer(); e.advance(); }
+  assert.match(e.root.html, /Повторення помилок/);
+  assert.equal(e.saved.length, 0);
+  e.answer();e.advance();
   assert.equal(e.saved.length, 1); assert.equal(e.saved[0].practice, 29);
-  assert.equal(e.saved[0].weakSpots.vocabulary, 1); assert.match(e.root.html, /29\/30/);
+  assert.equal(e.saved[0].weakSpots.vocabulary, undefined); assert.match(e.root.html, /29\/30/);
+  assert.ok(e.saved[0].reviewTags.includes('vocabulary'));
 });
 
 for (const level of ['A1', 'A2', 'B1']) test(`${level}: every wrong answer returns after other questions and scores the first attempt`, async () => {
@@ -197,7 +201,7 @@ for (const level of ['A1', 'A2', 'B1']) test(`${level}: every wrong answer retur
   }
   assert.equal(shown.length,10); assert.match(e.root.html, /assessment-ru/);
   for (let i=0; i<10; i++) { e.answer(); e.advance(); }
-  if (level === 'B1') {
+  {
     assert.match(e.root.html, /Повторение ошибок/); assert.equal(e.saved.length, 0);
     const finalIds = [];
     for (let i=0; i<2; i++) { finalIds.push(/prompt-(\d+)-ru/.exec(e.root.html)?.[1]); e.answer(); e.advance(); }
@@ -240,8 +244,8 @@ test('five distinct mistakes sharing a topic are all repeated, not collapsed to 
   assert.equal(shown,11);assert.match(e.root.html,/trainer-ru/);
 });
 
-test('B1 final review preserves every distinct failed question even with the same tag', async () => {
-  const e=await environment(false,'B1'); e.clickId('a1Examples'); e.clickId('a1Start');
+for(const level of ['A1','A2','B1']) test(`${level}: final review preserves every distinct failed question even with the same tag`, async () => {
+  const e=await environment(false,level); e.clickId('a1Examples'); e.clickId('a1Start');
   const failed=new Set();let shown=0;
   while(!e.root.html.includes('trainer-ru') && shown<20){
     const id=/prompt-(\d+)-ru/.exec(e.root.html)?.[1];assert.ok(id);
