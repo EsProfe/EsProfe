@@ -358,3 +358,16 @@ test('long example sets paginate without losing dictionary indices', async () =>
   assert.match(e.root.html, /word-0/);
 });
 
+
+
+test('Spanish prompts use Spanish without changing the English version', async () => {
+  const e = await environment(false, 'A2');
+  e.lesson.id = 'a2-01';
+  e.lesson.questionBank.splice(0, e.lesson.questionBank.length, {id:'a2-src-01-base-022', tag:'forms', type:'translation', prompt:{es:'Traduce: We have eaten at home this week.', en:'Translate: We have eaten at home this week.'}, options:['Esta semana hemos comido en casa.','Esta semana hemos comado en casa.','Esta semana he comido en casa.'], answer:'Esta semana hemos comido en casa.'});
+  await e.c.openCourseLesson('A2', 'a2-01');
+  e.change('es'); e.clickId('a1Examples'); e.clickId('a1Start');
+  assert.match(e.root.html, /esta semana, nosotros \(comer\) en casa/i);
+  assert.doesNotMatch(e.root.html, /We have eaten/);
+  e.change('en');
+  assert.match(e.root.html, /We have eaten at home/);
+});
