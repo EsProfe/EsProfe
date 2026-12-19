@@ -11,7 +11,7 @@
   const t = () => labels[language()] || labels.ru;
   const escape = value => String(value ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const api = () => window.EsProfeStudentAccount?.analytics;
-  let current = {level:null,lesson:null}, timer = null, isOwner = false, lookupVersion = 0;
+  let current = {level:null,lesson:null}, timer = null, isOwner = false, lookupVersion = 0, ownerId = null, reportVersion = 0;
   function getSession(){
     let id=sessionStorage.getItem(sessionKey);
     if(!id){id=crypto.randomUUID();sessionStorage.setItem(sessionKey,id);}
@@ -30,20 +30,36 @@
     dialog.querySelectorAll("[data-consent]").forEach(b=>b.onclick=()=>{localStorage.setItem(consentKey,b.dataset.consent);dialog.close();if(b.dataset.consent==="yes")record(true);else sessionStorage.removeItem(sessionKey);});
     dialog.showModal();
   }
+  function labelButton(button, icon, label) {
+    button.setAttribute("aria-label",label);
+    button.title=label;
+    button.innerHTML=`<span aria-hidden="true">${icon}</span><span>${escape(label)}</span>`;
+  }
   function injectButtons(){
     const nav=document.querySelector(".platform-nav");if(!nav)return;
     let stats=document.getElementById("ownerAnalyticsButton");
-    if(isOwner && !stats){stats=document.createElement("button");stats.id="ownerAnalyticsButton";stats.className="platform-nav-button";stats.onclick=openPanel;nav.appendChild(stats);}
-    if(stats){stats.hidden=!isOwner;stats.textContent="📊 "+t().statistics;}
+    if(isOwner && !stats){stats=document.createElement("button");stats.type="button";stats.id="ownerAnalyticsButton";stats.className="platform-nav-button";stats.onclick=openPanel;nav.appendChild(stats);}
+    if(stats){stats.hidden=!isOwner;labelButton(stats,"📊",t().statistics);}
     let privacy=document.getElementById("analyticsSettingsButton");
-    if(!privacy){privacy=document.createElement("button");privacy.id="analyticsSettingsButton";privacy.className="platform-nav-button";privacy.onclick=privacySettings;nav.appendChild(privacy);}
-    privacy.textContent="⚙️ "+t().consentSettings;
+    if(!privacy){privacy=document.createElement("button");privacy.type="button";privacy.id="analyticsSettingsButton";privacy.className="platform-nav-button";privacy.onclick=privacySettings;nav.appendChild(privacy);}
+    labelButton(privacy,"⚙️",t().consentSettings);
+  }
+  function clearReport(){
+    reportVersion++;
+    const dialog=document.getElementById("ownerAnalyticsDialog");
+    if(dialog){if(dialog.open)dialog.close();dialog.innerHTML="";}
   }
   async function refreshOwner(){
-    const version=++lookupVersion;isOwner=false;injectButtons();
-    if(!window.EsProfeStudentAccount?.user || !api())return;
-    try { const result=await api().isOwner(); if(version===lookupVersion && result===true)isOwner=true; } catch (_) {}
-    if(version===lookupVersion)injectButtons();
+    const version=++lookupVersion, id=window.EsProfeStudentAccount?.user?.id || null;
+    if(id!==ownerId || !id){isOwner=false;ownerId=null;clearReport();}
+    injectButtons();
+    if(!id || !api())return;
+    let allowed=false;
+    try { allowed=await api().isOwner()===true; } catch (_) {}
+    if(version!==lookupVersion || window.EsProfeStudentAccount?.user?.id!==id)return;
+    isOwner=allowed;ownerId=allowed?id:null;
+    if(!allowed)clearReport();
+    injectButtons();
   }
   function madridDayStart(days=1,now=new Date()){
     const fmt=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"});
@@ -54,19 +70,20 @@
     return new Date(instant);
   }
   function openPanel(){
-    if(!isOwner)return;
+    if(!isOwner || ownerId!==window.EsProfeStudentAccount?.user?.id)return;
     let dialog=document.getElementById("ownerAnalyticsDialog");
     if(!dialog){dialog=document.createElement("dialog");dialog.id="ownerAnalyticsDialog";document.body.appendChild(dialog);}
-    const l=t();dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(l.statistics)}</h2><p>${escape(l.first)}</p><div><select id="oaPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <select id="oaLevel"><option value="">${escape(l.all)} · ${escape(l.level)}</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select> <select id="oaAudience"><option value="all">${escape(l.all)}</option><option value="registered">${escape(l.registered)}</option><option value="guest">${escape(l.guests)}</option></select> <input id="oaLesson" placeholder="${escape(l.lesson)}" maxlength="80"> <button id="oaApply" type="button">${escape(l.apply)}</button></div><div id="oaResult" aria-live="polite"></div>`;
+    const l=t();dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(l.statistics)}</h2><p>${escape(l.first)}</p><div id="oaFilters"><select id="oaPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <select id="oaLevel"><option value="">${escape(l.all)} · ${escape(l.level)}</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select> <select id="oaAudience"><option value="all">${escape(l.all)}</option><option value="registered">${escape(l.registered)}</option><option value="guest">${escape(l.guests)}</option></select> <input id="oaLesson" placeholder="${escape(l.lesson)}" maxlength="80"> <button id="oaApply" type="button">${escape(l.apply)}</button></div><div id="oaResult" aria-live="polite"></div>`;
     dialog.querySelector("#oaApply").onclick=()=>loadReport(dialog);
     dialog.showModal();loadReport(dialog);
   }
   async function loadReport(dialog){
-    const l=t(),out=dialog.querySelector("#oaResult"),days=Number(dialog.querySelector("#oaPeriod").value);
+    const version=++reportVersion, l=t(),out=dialog.querySelector("#oaResult"),days=Number(dialog.querySelector("#oaPeriod").value);
     const from=madridDayStart(days);
     out.textContent="…";
     try {
       const data=await api().report({p_from:from.toISOString(),p_to:new Date().toISOString(),p_level:dialog.querySelector("#oaLevel").value||null,p_lesson:dialog.querySelector("#oaLesson").value.trim()||null,p_audience:dialog.querySelector("#oaAudience").value});
+      if(version!==reportVersion || !isOwner || ownerId!==window.EsProfeStudentAccount?.user?.id || !dialog.open)return;
       if(!data || typeof data!=="object")throw Error("missing");
       const extra=({ru:{accounts:"Всего аккаунтов",sources:"Источники переходов",recent:"Ученики за период",direct:"Прямой / неизвестный"},uk:{accounts:"Усього акаунтів",sources:"Джерела переходів",recent:"Учні за період",direct:"Прямий / невідомий"},en:{accounts:"Total accounts",sources:"Traffic sources",recent:"Students during period",direct:"Direct / unknown"},es:{accounts:"Total de cuentas",sources:"Fuentes de tráfico",recent:"Alumnos en el periodo",direct:"Directo / desconocido"}})[language()]||{accounts:"Total accounts",sources:"Traffic sources",recent:"Students during period",direct:"Direct / unknown"};
       const onlineLabels=({ru:["Активные сеансы","Ученики онлайн"],uk:["Активні сеанси","Учні онлайн"],en:["Active sessions","Students online"],es:["Sesiones activas","Alumnos en línea"]})[language()]||["Active sessions","Students online"];
@@ -83,7 +100,7 @@
       list("#oaSources",data.sources||[],x=>`<p>${escape(x.source==="direct"?extra.direct:x.source)} — ${escape(x.visits)}</p>`);
       list("#oaOnline",data.people||[],x=>`<p>${escape(x.email||l.guests)} · ${escape(x.level||"—")} · ${escape(x.lesson||"—")}</p>`);
       list("#oaRecent",data.recent||[],x=>`<p>${escape(x.email)} · ${escape(new Date(x.last_seen).toLocaleString(language()))}</p>`);
-    } catch (_) { out.textContent=l.unavailable; }
+    } catch (_) { if(version===reportVersion && dialog.open)out.textContent=l.unavailable; }
   }
   function start(){
     injectButtons();refreshOwner();
@@ -94,6 +111,9 @@
   document.addEventListener("esprofe:lessonOpened",e=>{current={level:e.detail?.level||null,lesson:e.detail?.id||null};record(true);});
   document.addEventListener("esprofe:accountChanged",()=>{sessionStorage.removeItem(sessionKey);refreshOwner();record(true);});
   for(const name of ["esprofe:courseBack","esprofe:a1Back"])document.addEventListener(name,()=>{current={level:null,lesson:null};record(false);});
+  document.addEventListener("esprofe:accountReady",refreshOwner);
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible" && !isOwner)refreshOwner();});
+  window.addEventListener?.("online",()=>{if(!isOwner)refreshOwner();});
   document.addEventListener("esprofe:languageChanged",injectButtons);
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
 })();

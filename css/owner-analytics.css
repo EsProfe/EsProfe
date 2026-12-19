@@ -15,3 +15,28 @@
 .oa-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .oa-lists section{background:#f7fafc;border:1px solid #e2ebf2;border-radius:8px;padding:7px;min-width:0;overflow-wrap:anywhere}
 @media(max-width:650px){.oa-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.oa-lists{grid-template-columns:1fr}#ownerAnalyticsDialog{max-height:90vh}}
+
+
+/* These entries remain readable even when the compact navigation uses icon-only buttons. */
+#ownerAnalyticsButton[hidden]{display:none}
+#ownerAnalyticsButton,#analyticsSettingsButton{gap:6px;min-width:0;white-space:normal}
+#ownerAnalyticsDialog{box-sizing:border-box;overflow:auto;max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);margin:auto}
+#oaFilters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+#oaFilters select,#oaFilters input,#oaFilters button{min-width:0;min-height:36px}
+@media(max-width:850px){
+  .platform-nav>#ownerAnalyticsButton,.platform-nav>#analyticsSettingsButton{grid-column:span 2;display:flex;align-items:center;justify-content:center;gap:5px;font-size:12px;line-height:1.2;padding:6px 4px;min-height:40px}
+  .platform-nav>#ownerAnalyticsButton[hidden]{display:none}
+  .platform-nav>#ownerAnalyticsButton span:last-child,.platform-nav>#analyticsSettingsButton span:last-child{display:inline;font-size:12px;overflow-wrap:anywhere}
+  .platform-nav>#analyticsSettingsButton{grid-column:span 3}
+}
+@media(max-width:650px){
+  #ownerAnalyticsDialog{width:calc(100vw - 16px);padding:10px;max-height:calc(100dvh - 16px)}
+  #ownerAnalyticsDialog h2{font-size:19px}
+  #oaFilters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #oaFilters select,#oaFilters input,#oaFilters button{width:100%;max-width:none}
+  #oaFilters button{grid-column:1/-1}
+  .oa-cards{gap:5px;margin:8px 0}
+  .oa-cards div{padding:6px}
+  .oa-cards strong{font-size:19px}
+  .oa-lists{gap:5px}
+}

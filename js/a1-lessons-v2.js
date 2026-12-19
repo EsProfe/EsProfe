@@ -309,12 +309,28 @@
     leaveView();
     if (!suppressTrail && stage && stage !== next) stageTrail.push(stage);
     stage = next;
+    saveResume(next);
+  }
+  function saveResume(next) {
     if(document.documentElement.dataset.learningMode==="course" && window.EsProfeStudentAccount?.user && lesson) {
       const snapshot=["explanation","examples","practice","trainer","assessment"].includes(next)
         ? {level:currentLevel(),id:lesson.id,stage:next,practiceScore,trainerScore,practiceTotal,trainerTotal,weak:{...weak},usedQuestionIds:[...usedQuestionIds],finalReviewItems:[...finalReviewItems],lessonMistakes:[...lessonMistakes],reviewTags:[...reviewTags]}
         : next==="result" ? null : undefined;
       if(snapshot !== undefined)window.EsProfePersonalResume?.save(snapshot);
     }
+  }
+  // Keep the full set of missed questions independently of in-stage retries.
+  // Question IDs deduplicate repeated mistakes, not their grammar tags.
+  function rememberMistake(q, value, trackWeak = true) {
+    if (finalReviewItems.has(q.id)) return;
+    if (trackWeak && typeof q.tag === "string" && q.tag) {
+      reviewTags.add(q.tag);
+      weak[q.tag] = (weak[q.tag] || 0) + 1;
+    }
+    const entry = { question: q, wrongAnswer: value, trackWeak };
+    finalReviewItems.set(q.id, entry);
+    if (!lessonMistakes.has(q.id)) lessonMistakes.set(q.id, entry);
+    saveResume(stage);
   }
   function stepper(active) {
     const labels = STEP_LABELS[lang()] || STEP_LABELS.ru,
@@ -735,7 +751,7 @@
     const k = lesson?.supplements?.kSound,
       box = document.getElementById("kExercise");
     if (!k || !box || !Array.isArray(k.items) || !k.items.length) return;
-    // A wrong spelling returns after three other words (or at the end when
+    // A wrong spelling returns after one or two other words (or at the end when
     // fewer remain). The exercise finishes only after every word is fixed.
     const items = shuffle(k.items);
     const queue = items.map((q) => ({ q, first: true }));
@@ -774,7 +790,9 @@
               .forEach((x) => (x.disabled = true));
             if (!ok) {
               retries++;
-              queue.splice(Math.min(3, queue.length), 0, { q, first: false });
+              const index=k.items.indexOf(q);
+              rememberMistake({id:`spelling:${index}`, prompt:q.display, options:q.options, answer:q.answer, audio:q.word}, b.dataset.kAnswer, false);
+              queue.splice(Math.min(1 + Math.floor(Math.random()*2), queue.length), 0, { q, first: false });
             }
             speak(q.word);
             schedule(() => {
@@ -1020,6 +1038,14 @@
     r.querySelectorAll('[data-listening-index]').forEach(button => button.onclick = () => {
       if (!state.played || state.answer !== null) return;
       state.answer=Number(button.dataset.listeningIndex);
+      if(state.answer!==index) {
+        const question={id:`listening-example:${index}`,audio:words[index],prompt:{ru:"Послушай и выбери перевод",uk:"Послухай та обери переклад",en:"Listen and choose the translation",es:"Escucha y elige la frase"},optionsByLang:{},answers:{}};
+        for(const locale of ["ru","uk","en","es"]){
+          const values=locale==="es"?words:data.notes?.[locale]||data.notes?.ru||[];
+          question.optionsByLang[locale]=values;question.answers[locale]=values[index];
+        }
+        rememberMistake(question,options[state.answer],false);
+      }
       window.speechSynthesis?.cancel?.();
       renderListening();
       schedule(next,2000);
@@ -1063,8 +1089,15 @@
         answered = options[+b.dataset.vocab] === answer;
         if (answered && item.first) firstCorrect++;
         if (!answered) {
-          weak.vocabulary = (weak.vocabulary || 0) + 1;
-          queue.splice(Math.min(3, queue.length), 0, { ...item, first: false });
+          const question = {id:`vocab:${lesson.flashcards.indexOf(card)}:${item.forward ? "forward" : "reverse"}`, tag:"vocabulary", prompt:{}, optionsByLang:{}, answers:{}, audio:card[0]};
+          const otherCards=shuffle(cards.filter(x=>x!==card));
+          for (const [locale, col] of Object.entries({ru:1,uk:2,en:3,es:4})) {
+            question.prompt[locale] = item.forward ? card[0] : card[col];
+            question.answers[locale] = item.forward ? card[col] : card[0];
+            question.optionsByLang[locale] = [...new Set([question.answers[locale],...otherCards.map(x=>item.forward ? x[col] : x[0])])].slice(0,3);
+          }
+          rememberMistake(question, options[+b.dataset.vocab]);
+          queue.splice(Math.min(1 + Math.floor(Math.random()*2), queue.length), 0, { ...item, first: false });
           retries++;
         }
         window.EsProfeLearningProgress?.recordPracticeAnswer?.(answered);
@@ -1161,7 +1194,7 @@
       );
     items.forEach((q) => usedQuestionIds.add(q.id));
     const firstAttemptTotal = items.length;
-    const seenAttempts = new Set(), pendingRetries = new Set();
+    const seenAttempts = new Set();
     if (kind === "practice") practiceTotal = firstAttemptTotal;
     if (kind === "trainer") trainerTotal = firstAttemptTotal;
     let i = 0, score = 0, answered = null, ordered = null, cachedOptions = null, optionsAt = -1, optionsLanguage = "", stageRendered = false, renderedLanguage = null;
@@ -1180,7 +1213,7 @@
           return runStage("assessment", 10);
         }
         assessmentScore = score;
-        if (currentLevel() === "B1" && finalReviewItems.size) return runFinalReview(firstAttemptTotal);
+        if (finalReviewItems.size) return runFinalReview(firstAttemptTotal);
         return renderResult(firstAttemptTotal);
       }
       const q = items[i];
@@ -1221,24 +1254,10 @@
       answered = ok;
       if (ok && firstAttempt) score++;
       if (!ok) {
-        if(typeof q.tag === "string" && q.tag) reviewTags.add(q.tag);
-        if (!pendingRetries.has(q.id)) {
-          pendingRetries.add(q.id);
-          if (currentLevel() !== "B1" || !finalReviewItems.has(q.id)) {
-            weak[q.tag] = (weak[q.tag] || 0) + 1;
-            if (currentLevel() === "B1") {
-              const entry = { question: q, wrongAnswer: value };
-              finalReviewItems.set(q.id, entry);
-              if (!lessonMistakes.has(q.id)) lessonMistakes.set(q.id, entry);
-            }
-          }
-        }
+        rememberMistake(q, value);
         // Retry this exact question after one or two other questions where possible.
         const gap = 1 + Math.floor(Math.random() * 2);
         items.splice(Math.min(i + 1 + gap, items.length), 0, q);
-      } else if (pendingRetries.delete(q.id) && currentLevel() !== "B1") {
-        weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
-        if (!weak[q.tag]) delete weak[q.tag];
       }
       window.EsProfeLearningProgress?.recordPracticeAnswer?.(ok);
       if (q.type === "ordering") show(); else feedback(q);
@@ -1275,8 +1294,10 @@
       if (answered) {
         if (!optional) {
           finalReviewItems.delete(q.id);
-          weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
-          if (!weak[q.tag]) delete weak[q.tag];
+          if (questions[index].trackWeak !== false && q.tag) {
+            weak[q.tag] = Math.max(0, (weak[q.tag] || 0) - 1);
+            if (!weak[q.tag]) delete weak[q.tag];
+          }
         }
         show();
         schedule(next, 800);
@@ -1384,9 +1405,9 @@
       nextLessonId: lesson.nextLessonId,
     });
     const mistakeLabels = ({ru:['Задания с ошибками','Правильный ответ','Повторить ошибки'],uk:['Завдання з помилками','Правильна відповідь','Повторити помилки'],en:['Questions missed','Correct answer','Review mistakes'],es:['Actividades con errores','Respuesta correcta','Repasar errores']})[lang()] || ['Questions missed','Correct answer','Review mistakes'];
-    const mistakes = currentLevel() === "B1" ? [...lessonMistakes.values()] : [];
+    const mistakes = [...lessonMistakes.values()];
     const mistakeSummary = mistakes.length ? `<section class="b1-mistake-summary"><h3>${esc(mistakeLabels[0])} · ${mistakes.length}</h3><div class="b1-mistake-items">${mistakes.map(({question:q})=>`<div><span>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</span><small>${esc(mistakeLabels[1])}: ${esc(correctAnswer(q))}</small></div>`).join("")}</div></section>` : "";
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div>${mistakeSummary}<div class="a1-result-actions">${currentLevel() === "B1" && (lesson.homework?.items?.length || lesson.questionBank?.length) ? `<button class="grammar-primary" id="b1Homework">${esc(({ru:"Домашняя работа",uk:"Домашнє завдання",en:"Homework",es:"Tarea"})[lang()] || "Homework")}</button>` : ""}${mistakes.length ? `<button class="grammar-primary" id="b1ReviewMistakes">${esc(mistakeLabels[2])}</button>` : weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div></div></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div><div class="a1-result-actions">${currentLevel() === "B1" && (lesson.homework?.items?.length || lesson.questionBank?.length) ? `<button class="grammar-primary" id="b1Homework">${esc(({ru:"Домашняя работа",uk:"Домашнє завдання",en:"Homework",es:"Tarea"})[lang()] || "Homework")}</button>` : ""}${mistakes.length ? `<button class="grammar-primary" id="b1ReviewMistakes">${esc(mistakeLabels[2])}</button>` : weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div>${mistakeSummary}</div></div>`;
     if (currentLevel() === "B1" && window.EsProfeJourneyMap && window.EsProfeCourseCatalogs?.B1) {
       const resultNode = r.querySelector(".a1-result");
       const mapNode = document.createElement("div");
@@ -1636,6 +1657,3 @@
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
-
-
-
