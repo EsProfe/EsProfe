@@ -954,6 +954,14 @@
     vocabCards.forEach((card)=>card.onclick=()=>{if(!lesson.activeRecall)card.classList.toggle("is-flipped");speak(card.querySelector("b")?.textContent||"")});
     if (currentLevel() === "A1") window.EsProfeA1CountryReference?.render?.(lesson, r);
   }
+  const spanishExampleExplanations = {
+    "Esta semana he visitado Valencia.": "Durante esta semana estuve en Valencia.",
+    "Hoy hemos comido paella.": "Hoy comimos paella.",
+    "¿Has visto el mar?": "¿Llegaste a ver el mar?"
+  };
+  function exampleTranslation(x) {
+    return x.translations?.[lang()] || (lang() === "es" ? spanishExampleExplanations[x.word] || x.word : "") || "";
+  }
   function renderExamples() {
     remember("examples");
     currentView = renderExamples;
@@ -965,7 +973,7 @@
     examplePageIndex = Math.max(0, Math.min(examplePageIndex, pages - 1));
     const start = examplePageIndex * pageSize, visibleExamples = allExamples.slice(start, start + pageSize);
     const nav = ({ru:["Назад","Далее"],uk:["Назад","Далі"],en:["Back","Next"],es:["Atrás","Siguiente"]})[lang()] || ["Back","Next"];
-    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid a1-balanced-examples ${lesson.id === "numbers" ? "a1-numbers-examples" : ""} ${lesson.examplesLayout === "six" ? "b1-six-examples" : lesson.examplesLayout === "vocabulary" ? "b1-vocabulary-examples" : ""}" style="--example-columns: ${Math.max(1, Math.min(5, Math.ceil(visibleExamples.length / 2)))}">${visibleExamples.map((x,index) => `<div class="personal-example-wrap"><button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(x.translations?.[lang()] || x.translations?.ru || "")}${x.translations?.[lang()] || x.translations?.ru ? " · " : ""}${esc(U().listen)}</small></button>${document.documentElement.dataset.learningMode === "course" && window.EsProfeStudentAccount?.user ? `<button type="button" class="personal-example-save" data-save-example="${start + index}">${esc(({ru:"☆ В словарь",uk:"☆ У словник",en:"☆ Save",es:"☆ Guardar"})[lang()] || "☆ Save")}</button>` : ""}</div>`).join("")}</div><div class="a1-example-navigation">${pages > 1 ? `<button type="button" id="examplePrev" ${examplePageIndex === 0 ? "disabled" : ""}>${esc(nav[0])}</button><span>${examplePageIndex + 1} / ${pages}</span>` : ""}${examplePageIndex < pages - 1 ? `<button type="button" class="grammar-primary" id="exampleNext">${esc(nav[1])}</button>` : `<button class="grammar-primary a1-main" id="a1Start">${U().start}</button>`}</div></div>`;
+    r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.examplesTitle)}</div><h2>${esc(t.examplesTitle)}</h2><p>${esc(t.goal)}</p><div class="a1-example-grid a1-balanced-examples ${lesson.id === "numbers" ? "a1-numbers-examples" : ""} ${lesson.examplesLayout === "six" ? "b1-six-examples" : lesson.examplesLayout === "vocabulary" ? "b1-vocabulary-examples" : ""}" style="--example-columns: ${Math.max(1, Math.min(5, Math.ceil(visibleExamples.length / 2)))}">${visibleExamples.map((x,index) => `<div class="personal-example-wrap"><button type="button" class="a1-example" data-word="${esc(x.word)}"><strong>${esc(x.word)}</strong><small>${esc(exampleTranslation(x))}${exampleTranslation(x) ? " · " : ""}${esc(U().listen)}</small></button>${document.documentElement.dataset.learningMode === "course" && window.EsProfeStudentAccount?.user ? `<button type="button" class="personal-example-save" data-save-example="${start + index}">${esc(({ru:"☆ В словарь",uk:"☆ У словник",en:"☆ Save",es:"☆ Guardar"})[lang()] || "☆ Save")}</button>` : ""}</div>`).join("")}</div><div class="a1-example-navigation">${pages > 1 ? `<button type="button" id="examplePrev" ${examplePageIndex === 0 ? "disabled" : ""}>${esc(nav[0])}</button><span>${examplePageIndex + 1} / ${pages}</span>` : ""}${examplePageIndex < pages - 1 ? `<button type="button" class="grammar-primary" id="exampleNext">${esc(nav[1])}</button>` : `<button class="grammar-primary a1-main" id="a1Start">${U().start}</button>`}</div></div>`;
     document.getElementById("examplePrev")?.addEventListener("click", () => { if(examplePageIndex > 0) { examplePageIndex--; renderExamples(); } });
     document.getElementById("exampleNext")?.addEventListener("click", () => { if(examplePageIndex < pages - 1) { examplePageIndex++; renderExamples(); } });
     r.querySelectorAll("[data-word]").forEach(
