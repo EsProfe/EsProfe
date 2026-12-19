@@ -1066,9 +1066,43 @@
     }
     next();
   }
+  // Spanish-only prompts for exercises that previously depended on English.
+  const spanishPromptOverrides = {
+  "daily-routine:dr02": "Elige la expresión para la primera parte del día.",
+  "reflexive-practice:rx08": "Elige la frase correcta para decir que regresas a casa después.",
+  "weather-seasons:we16": "Elige la frase correcta para expresar que hoy cae lluvia.",
+  "weather-seasons:we17": "¿Qué estación viene después de la primavera?",
+  "mixed-review:mr1": "Conoces a una compañera. ¿Cómo te presentas si tu nombre es Leyla?",
+  "mixed-review:mr5": "Elige la frase correcta para indicar que vuelves a casa después del trabajo.",
+  "mixed-review:mr9": "Elige la frase correcta: vas al aeropuerto utilizando el autobús.",
+  "mixed-review:mr17": "Elige la frase correcta: la temperatura es baja hoy.",
+  "vocabulary-check:vc10": "¿Qué verbo significa tomar la primera comida del día?",
+  "weak-spots:ws11": "Elige la frase correcta para expresar que este piso te agrada.",
+  "weak-spots:ws14": "Elige la frase correcta: te desplazas caminando.",
+  "weak-spots:ws15": "Elige la frase correcta: ellos utilizan el tranvía.",
+  "weak-spots:ws17": "Elige la indicación correcta para doblar en la esquina.",
+  "a2-01:a2-src-01-base-021": "Elige la frase correcta: hoy, yo (trabajar) en casa.",
+  "a2-01:a2-src-01-base-022": "Elige la frase correcta: esta semana, nosotros (comer) en casa.",
+  "a2-01:a2-src-01-base-023": "Elige la frase correcta: hoy, tú (estudiar) español.",
+  "a2-01:a2-src-01-base-024": "Elige la frase correcta: este mes, ellos (vivir) en Alicante.",
+  "a2-01:a2-src-01-extra-001": "Ordena: hoy, yo no (trabajar).",
+  "a2-01:a2-src-01-extra-002": "Ordena: nosotros todavía no (comer).",
+  "a2-02:a2-src-02-extra-001": "Elige la frase correcta: hoy, yo (abrir) la ventana.",
+  "a2-02:a2-src-02-extra-002": "Elige la frase correcta: esta semana, nosotros (ver) una película.",
+  "a2-02:a2-src-02-extra-003": "Elige la frase correcta: hoy, ella (escribir) una carta.",
+  "a2-02:a2-src-02-extra-004": "Elige la pregunta correcta: ¿tú ya (devolver) el libro?",
+  "a2-02:a2-src-02-inline-001": "Ordena: yo no (ver) la película.",
+  "a2-02:a2-src-02-inline-002": "Ordena: nosotros todavía no (abrir) la puerta."
+};
+  function localizeSpanishPrompts(lessonId, bank) {
+    return (bank || []).map(q => {
+      const prompt = spanishPromptOverrides[`${lessonId}:${q.id}`];
+      return prompt ? { ...q, prompt: { ...q.prompt, es: prompt } } : q;
+    });
+  }
   function localizedOptions(q) {
     const raw = q.optionsByLang?.[lang()] ?? q.optionsByLang?.ru ?? q.options;
-    return Array.isArray(raw) ? raw : [];
+    return Array.isArray(raw) ? (q.type === "ordering" ? raw : [...new Set(raw)]) : [];
   }
   function correctAnswer(q) {
     return q.answers?.[lang()] ?? q.answers?.ru ?? q.answer ?? "";
@@ -1079,7 +1113,7 @@
   function orderingMarkup(state, answered) {
     const labels = {ru:['Соберите предложение','Очистить'],uk:['Складіть речення','Очистити'],en:['Build the sentence','Clear'],es:['Ordena la frase','Borrar']}[lang()] || ['Build the sentence','Clear'];
     const selected = state.selected.map(i => state.choices[i]).join(' ');
-    return `<p class="a1-task-hint">${esc(labels[0])}</p><p class="a1-order-answer" aria-live="polite">${esc(selected || '…')}</p><div class="a1-options a1-ordering-words">${state.choices.map((word, i) => `<button type="button" class="a1-option" data-order-index="${i}" ${answered !== null || state.selected.includes(i) ? 'disabled' : ''}>${esc(word)}</button>`).join('')}</div><button type="button" data-order-clear ${answered !== null || !state.selected.length ? 'disabled' : ''}>${esc(labels[1])}</button>`;
+    return `<p class="a1-task-hint">${esc(labels[0])}</p><p class="a1-order-answer" aria-live="polite">${esc(selected || '…')}</p><div class="a1-options a1-ordering-words">${state.choices.map((word, i) => `<button type="button" class="a1-option" lang="es" translate="no" data-order-index="${i}" ${answered !== null || state.selected.includes(i) ? 'disabled' : ''}>${esc(word)}</button>`).join('')}</div><button type="button" data-order-clear ${answered !== null || !state.selected.length ? 'disabled' : ''}>${esc(labels[1])}</button>`;
   }
   function bindOrdering(rootNode, state, show, onAnswer) {
     rootNode.querySelectorAll('[data-order-index]').forEach(button => {
@@ -1159,7 +1193,7 @@
       const taskHint = q.speakOut
         ? ({ru:"Прослушайте реплику, выберите ответ и произнесите весь диалог вслух.",uk:"Прослухайте репліку, оберіть відповідь і промовте весь діалог уголос.",en:"Listen to the line, choose a reply and say the whole dialogue aloud.",es:"Escucha la frase, elige una respuesta y di todo el diálogo en voz alta."})[lang()]
         : ({ru:"Выберите один правильный вариант.",uk:"Оберіть один правильний варіант.",en:"Choose one correct answer.",es:"Elige una respuesta correcta."})[lang()];
-      const questionContent = `<div class="a1-counter">${i + 1} / ${items.length}</div>${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><p class="a1-task-hint">${esc(taskHint||"")}</p><div class="a1-options">${opts.map((o, n) => `<button type="button" class="a1-option" data-option-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p>`;
+      const questionContent = `<div class="a1-counter">${i + 1} / ${items.length}</div>${audio}<h2>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</h2><p class="a1-task-hint">${esc(taskHint||"")}</p><div class="a1-options">${opts.map((o, n) => `<button type="button" class="a1-option" ${q.optionsByLang && lang() !== "es" ? "" : 'lang="es" translate="no"'} data-option-index="${n}" ${answered !== null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><p id="a1Feedback"></p>`;
       const existingCard = stageRendered && renderedLanguage === lang() && r.querySelector?.(".a1-question-card");
       if (existingCard) existingCard.innerHTML = questionContent;
       else r.innerHTML = `<div class="a1-lesson">${stepper(kind)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(title)}</div><div class="a1-question-card">${questionContent}</div></div>`;
@@ -1473,7 +1507,7 @@
       const [x, meta] = await Promise.all([catalog.lesson(id), catalog.entry?.(id) || Promise.resolve(null)]);
       if (lastOpen !== token) return;
       if (!x || (x.level && x.level !== level)) throw new Error(`Lesson not found: ${level}/${id}`);
-      lesson = { ...x, level, routeCity: meta?.city || "", routeCityImage: meta?.cityImage || meta?.image || "" };
+      lesson = { ...x, level, questionBank: localizeSpanishPrompts(id, x.questionBank), routeCity: meta?.city || "", routeCityImage: meta?.cityImage || meta?.image || "" };
       if (typeof CustomEvent === "function") document.dispatchEvent(new CustomEvent("esprofe:lessonOpened", { detail: { level, id } }));
       explanationPageIndex = 0;
       listeningState = null;
