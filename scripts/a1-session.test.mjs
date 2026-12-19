@@ -371,3 +371,16 @@ test('Spanish prompts use Spanish without changing the English version', async (
   e.change('en');
   assert.match(e.root.html, /We have eaten at home/);
 });
+
+
+test('examples show the selected language without Russian fallback', async () => {
+  const e = await environment();
+  e.lesson.examples[0].translations = {ru:'Русский перевод',en:'English meaning'};
+  e.change('es'); e.clickId('a1Examples');
+  assert.doesNotMatch(e.root.html, /Русский перевод/);
+  assert.match(e.root.html, /hola/);
+  e.change('uk'); assert.doesNotMatch(e.root.html, /Русский перевод/);
+  e.change('ru'); assert.match(e.root.html, /Русский перевод/);
+  e.change('es'); e.lesson.examples[0].translations.es = 'Explicación en español';
+  e.change('ru'); e.change('es'); assert.match(e.root.html, /Explicación en español/);
+});
