@@ -107,7 +107,8 @@ test('personal recommendation opens saved review in the common A1 engine',async(
 test('the alphabet listening drill schedules wrong spellings for correction', async () => {
   const lessons = await source('js/a1-lessons-v2.js');
   assert.match(lessons, /const queue = items\.map\(\(q\) => \(\{ q, first: true \}\)\)/);
-  assert.match(lessons, /queue\.splice\(Math\.min\(3, queue\.length\), 0, \{ q, first: false \}\)/);
+  assert.match(lessons, /queue\.splice\(Math\.min\(1 \+ Math\.floor\(Math\.random\(\)\*2\), queue\.length\), 0, \{ q, first: false \}\)/);
+  assert.match(lessons, /rememberMistake\(\{id:`spelling:/);
   assert.match(lessons, /if \(!queue\.length\)/);
 });
 
