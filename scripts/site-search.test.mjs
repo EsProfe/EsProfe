@@ -31,7 +31,7 @@ async function environment() {
     readyState: 'complete', getElementById: id => ({ siteSearch: input, siteSearchResults: box, language }[id]),
     querySelector: () => label, addEventListener: (name, fn) => listeners.set(name, fn)
   };
-  const c = vm.createContext({ document, console,
+  const c = vm.createContext({ document, console, location: {href:''},
     setTimeout: fn => { const id = ++timerId; timers.set(id, fn); return id; }, clearTimeout: id => timers.delete(id),
     EsProfeCourseCatalog: { search: query => { const d = deferred(); requests.push({ query, ...d }); return d.promise; },
       localized: (title, l) => title[l] }, EsProfePlatform: { openLesson: async id => opened.push(id) }
@@ -110,4 +110,14 @@ test('matching fragments highlight safely and clicking a fragment opens its less
   e.box.handlers.click({ target: { closest: selector => selector === '[data-search-hit]' ? {dataset:{searchHit:'0'}} : null } });
   await settle(); assert.deepEqual(e.opened, ['family']);
   assert.equal(selected.query, 'cafe'); assert.equal(selected.hit.text, 'El café <bueno>');
+});
+
+test('teacher search results open the correct lesson in the selected language', async () => {
+  const e=await environment();e.language.value='uk';e.type('delantero');e.flush();
+  const result=e.result('Футбол');Object.assign(result[0],{id:'football-adjectives-a1',level:'teacher',matches:[{section:'vocabulary',text:'el delantero · нападник'}]});
+  e.requests[0].resolve(result);await settle();
+  assert.match(e.box.innerHTML,/Уроки з викладачем/);assert.match(e.box.innerHTML,/<mark class="search-highlight">delantero<\/mark>/);
+  e.box.handlers.click({target:{closest:selector=>selector==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();
+  assert.equal(e.context.location.href,'/clase/?lesson=football-adjectives-a1&lang=uk&search=delantero&section=vocabulary');
+  assert.deepEqual(e.opened,[]);
 });
