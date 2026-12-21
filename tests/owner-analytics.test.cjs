@@ -1,14 +1,14 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const source=fs.readFileSync('js/owner-analytics.js','utf8').replace('  function openPanel(){','  window.__testMadridStart=madridDayStart; function openPanel(){');
-function boot({consent='yes',owner=false}={}){
+function boot({consent='yes',owner=false,lang='ru'}={}){
   const handlers={},nodes={},calls=[],local=new Map(),session=new Map();
   if(consent)local.set('esprofe.analytics.consent.v1',consent);
   const nav={appendChild(node){nodes[node.id]=node;}};
   const document={readyState:'loading',visibilityState:'visible',body:{appendChild(n){nodes[n.id]=n;}},
-    getElementById(id){return id==='language'?{value:'ru'}:nodes[id]||null;},
+    getElementById(id){return id==='language'?{value:lang}:nodes[id]||null;},
     querySelector(selector){return selector==='.platform-nav'?nav:null;},
-    createElement(){return {id:'',hidden:false,textContent:'',innerHTML:'',className:'',setAttribute(k,v){this[k]=v},showModal(){this.open=true},close(){this.open=false},querySelectorAll(){return []}};},
+    createElement(){return {id:'',hidden:false,textContent:'',innerHTML:'',className:'',setAttribute(k,v){this[k]=v},showModal(){this.open=true},close(){this.open=false},querySelectorAll(selector){if(selector==='[data-consent]'){this.choices=['yes','no'].map(consent=>({dataset:{consent}}));return this.choices;}return []}};},
     addEventListener(type,fn){(handlers[type]||=[]).push(fn);}};
   const window={EsProfeStudentAccount:{user:{id:'s'},analytics:{
     isOwner:async()=>owner,record:async args=>{calls.push(args)},report:async()=>({})
@@ -16,7 +16,7 @@ function boot({consent='yes',owner=false}={}){
   const ctx={document,window,localStorage:{getItem:k=>local.get(k)||null,setItem:(k,v)=>local.set(k,v)},sessionStorage:{getItem:k=>session.get(k)||null,setItem:(k,v)=>session.set(k,v),removeItem:k=>session.delete(k)},crypto:{randomUUID:()=> 'e3e32e31-432a-48a5-babc-c00771b54ae3'},Intl,Date,console,setInterval:()=>1};
   vm.runInNewContext(source,ctx);
   const dispatch=(type,detail)=>{for(const fn of handlers[type]||[])fn({detail});};
-  return {dispatch,nodes,calls,local,window};
+  return {dispatch,nodes,calls,local,window,setLanguage(value){lang=value;dispatch('esprofe:languageChanged');}};
 }
 test('no events are sent without consent and ordinary students do not see the owner button',async()=>{
  const x=boot({consent:'no'});x.dispatch('DOMContentLoaded');await new Promise(r=>setImmediate(r));
@@ -52,4 +52,39 @@ test('mobile CSS restores actual text, gives the controls space and explicitly h
  assert.match(css,/@media\(max-width:850px\)/);
  assert.match(css,/#ownerAnalyticsButton span:last-child[^{}]*\{display:inline;font-size:12px/);
  assert.match(css,/#ownerAnalyticsButton\[hidden\]\{display:none\}/);
+});
+
+test('welcome is localized, offers a free account and keeps equally available consent choices',()=>{
+ const expected={ru:['бесплатный аккаунт','отслеживайте свой прогресс','Конечно, разрешить','Нет, спасибо'],uk:['безкоштовний акаунт','відстежуйте свій прогрес','Звісно, дозволити','Ні, дякую'],en:['free account','track your progress','Of course, allow','No, thanks'],es:['cuenta gratuita','sigue tu progreso','Sí, claro','No, gracias']};
+ const x=boot({consent:null});x.dispatch('DOMContentLoaded');
+ const dialog=x.nodes.analyticsConsent;
+ assert.equal(dialog.open,true);
+ for(const [lang,strings] of Object.entries(expected)){
+   x.setLanguage(lang);
+   assert.match(dialog.innerHTML,/¡Bienvenido a EsProfe!/);
+   for(const s of strings)assert.ok(dialog.innerHTML.includes(s),lang+': '+s);
+   assert.equal(dialog.choices.length,2);
+ }
+ assert.equal(x.calls.length,0);
+});
+test('both decisions persist; a refusal suppresses tracking and can be changed in settings',()=>{
+ const x=boot({consent:null});x.dispatch('DOMContentLoaded');
+ const dialog=x.nodes.analyticsConsent;
+ dialog.choices.find(b=>b.dataset.consent==='no').onclick();
+ assert.equal(dialog.open,false);
+ assert.equal(x.local.get('esprofe.analytics.consent.v1'),'no');
+ x.dispatch('esprofe:lessonOpened',{level:'A1',id:'articles'});
+ assert.equal(x.calls.length,0);
+ const revisit=boot({consent:x.local.get('esprofe.analytics.consent.v1')});revisit.dispatch('DOMContentLoaded');
+ assert.equal(revisit.nodes.analyticsConsent,undefined);
+ revisit.nodes.analyticsSettingsButton.onclick();
+ revisit.nodes.analyticsConsent.choices.find(b=>b.dataset.consent==='yes').onclick();
+ assert.equal(revisit.local.get('esprofe.analytics.consent.v1'),'yes');
+ assert.equal(revisit.calls.length,1);
+ const accepted=boot({consent:'yes'});accepted.dispatch('DOMContentLoaded');
+ assert.equal(accepted.nodes.analyticsConsent,undefined);
+ accepted.nodes.analyticsSettingsButton.onclick();
+ accepted.nodes.analyticsConsent.choices.find(b=>b.dataset.consent==='no').onclick();
+ accepted.dispatch('esprofe:lessonOpened',{level:'A2',id:'perfecto'});
+ assert.equal(accepted.calls.length,1);
 });

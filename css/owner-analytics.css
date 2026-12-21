@@ -8,7 +8,16 @@
 #ownerAnalyticsDialog select,#ownerAnalyticsDialog input{padding:5px;border:1px solid #c6d6e5;border-radius:7px;max-width:160px}
 #ownerAnalyticsDialog button,#analyticsConsent button{background:#1768d8;color:white;border:0;border-radius:7px;padding:6px 10px;cursor:pointer}
 #ownerAnalyticsDialog button:disabled{opacity:.45}
-#analyticsConsent{max-width:min(520px,90vw);padding:20px}
+#analyticsConsent{box-sizing:border-box;width:min(440px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;margin:auto;padding:16px}
+.analytics-consent-heading{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.analytics-consent-heading img{flex:none;object-fit:contain;border-radius:8px}
+#analyticsConsent h2{margin:0;font-size:21px;line-height:1.2}
+#analyticsConsent p{margin:8px 0}
+#analyticsConsent .analytics-consent-tagline{font-weight:600;color:#164b80}
+.analytics-consent-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+#analyticsConsent .analytics-consent-actions button{min-height:44px;font:inherit;font-weight:600;padding:8px;white-space:normal;overflow-wrap:anywhere}
+#analyticsConsent button:focus-visible{outline:2px solid #142e45;outline-offset:3px}
+@media(max-width:360px){#analyticsConsent{padding:12px}#analyticsConsent h2{font-size:19px}}
 .oa-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0}
 .oa-cards div{display:flex;flex-direction:column;background:#eef5fc;border-radius:9px;padding:7px}
 .oa-cards strong{font-size:21px;color:#1768d8}
