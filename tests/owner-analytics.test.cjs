@@ -55,7 +55,7 @@ test('mobile CSS restores actual text, gives the controls space and explicitly h
 });
 
 test('welcome is localized, offers a free account and keeps equally available consent choices',()=>{
- const expected={ru:['бесплатный аккаунт','отслеживайте свой прогресс','Конечно, разрешить','Нет, спасибо'],uk:['безкоштовний акаунт','відстежуйте свій прогрес','Звісно, дозволити','Ні, дякую'],en:['free account','track your progress','Of course, allow','No, thanks'],es:['cuenta gratuita','sigue tu progreso','Sí, claro','No, gracias']};
+ const expected={ru:['бесплатный аккаунт','отслеживайте свой прогресс','Конечно, разрешить','Пока нет, спасибо'],uk:['безкоштовний акаунт','відстежуйте свій прогрес','Звісно, дозволити','Поки ні, дякую'],en:['free account','track your progress','Of course, allow','Not now, thanks'],es:['cuenta gratuita','sigue tu progreso','Sí, claro','Por ahora no, gracias']};
  const x=boot({consent:null});x.dispatch('DOMContentLoaded');
  const dialog=x.nodes.analyticsConsent;
  assert.equal(dialog.open,true);
