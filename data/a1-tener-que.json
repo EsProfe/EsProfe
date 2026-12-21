@@ -470,6 +470,142 @@
         ],
         "answer": "tiene"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "tener-que-hw01",
+        "tag": "form",
+        "prompt": {
+          "ru": "(yo) ___ (tener) que llamar al médico.",
+          "uk": "(yo) ___ (tener) que llamar al médico.",
+          "en": "(yo) ___ (tener) que llamar al médico.",
+          "es": "(yo) ___ (tener) que llamar al médico."
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tiene",
+          "tenéis"
+        ]
+      },
+      {
+        "id": "tener-que-hw02",
+        "tag": "form",
+        "prompt": {
+          "ru": "(tú) ___ (tener) que limpiar la cocina.",
+          "uk": "(tú) ___ (tener) que limpiar la cocina.",
+          "en": "(tú) ___ (tener) que limpiar la cocina.",
+          "es": "(tú) ___ (tener) que limpiar la cocina."
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tenemos",
+          "tienen"
+        ]
+      },
+      {
+        "id": "tener-que-hw03",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ella) ___ (tener) que abrir la tienda.",
+          "uk": "(ella) ___ (tener) que abrir la tienda.",
+          "en": "(ella) ___ (tener) que abrir la tienda.",
+          "es": "(ella) ___ (tener) que abrir la tienda."
+        },
+        "answer": "tiene",
+        "options": [
+          "tiene",
+          "tenéis",
+          "tengo"
+        ]
+      },
+      {
+        "id": "tener-que-hw04",
+        "tag": "form",
+        "prompt": {
+          "ru": "(vosotros) ___ (tener) que estudiar.",
+          "uk": "(vosotros) ___ (tener) que estudiar.",
+          "en": "(vosotros) ___ (tener) que estudiar.",
+          "es": "(vosotros) ___ (tener) que estudiar."
+        },
+        "answer": "tenéis",
+        "options": [
+          "tenéis",
+          "tengo",
+          "tiene"
+        ]
+      },
+      {
+        "id": "tener-que-hw05",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ellos) ___ (tener) que comprar pan.",
+          "uk": "(ellos) ___ (tener) que comprar pan.",
+          "en": "(ellos) ___ (tener) que comprar pan.",
+          "es": "(ellos) ___ (tener) que comprar pan."
+        },
+        "answer": "tienen",
+        "options": [
+          "tienen",
+          "tienes",
+          "tenemos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "médico",
+        "translations": {
+          "ru": "врач",
+          "uk": "лікар",
+          "en": "doctor",
+          "es": "profesional de medicina"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ia01",
+        "tag": "form",
+        "prompt": {
+          "ru": "Yo ___ a estudiar.",
+          "uk": "Yo ___ a estudiar.",
+          "en": "Yo ___ a estudiar.",
+          "es": "Yo ___ a estudiar."
+        },
+        "options": [
+          "voy",
+          "vas",
+          "van"
+        ],
+        "answer": "voy"
+      },
+      {
+        "id": "ia02",
+        "tag": "person",
+        "prompt": {
+          "ru": "Nosotros ___ a cenar.",
+          "uk": "Nosotros ___ a cenar.",
+          "en": "Nosotros ___ a cenar.",
+          "es": "Nosotros ___ a cenar."
+        },
+        "options": [
+          "vamos",
+          "vais",
+          "van"
+        ],
+        "answer": "vamos"
+      }
     ]
   }
 }

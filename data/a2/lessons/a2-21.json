@@ -605,6 +605,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 3/4</h2><div class=\"rule\"><b>Cómo se forma</b><p>En los verbos regulares cambian las terminaciones: hablar → hable; comer → coma; vivir → viva. Todas las formas personales aparecen en la pantalla siguiente. Normalmente se parte de la forma yo del presente de indicativo: se elimina la terminación -o y se añaden las terminaciones del subjuntivo. Los cambios de la raíz de yo suelen conservarse: tengo → tenga, vengo → venga, introduzco → introduzca. Hay excepciones, como ser → sea e ir → vaya; algunos verbos presentan cambios de raíz según la persona.</p></div><div class=\"rule\"><b>Relación con el imperativo</b><p>Las formas afirmativas de usted, ustedes y nosotros y todas las formas negativas del imperativo coinciden con el subjuntivo. Estudiaremos otros usos más adelante.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 4/4</h2><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>yo</span><b>hable</b></div><div class=\"conjugation-row\"><span>tú</span><b>hables</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>hable</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>hablemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>habléis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>hablen</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>yo</span><b>coma</b></div><div class=\"conjugation-row\"><span>tú</span><b>comas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>coma</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>comamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>comáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>coman</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>yo</span><b>viva</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>viva</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>vivamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>viváis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>vivan</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-21-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que (tú) ___ (escuchar) con atención.",
+          "uk": "Quiero que (tú) ___ (escuchar) con atención.",
+          "en": "Quiero que (tú) ___ (escuchar) con atención.",
+          "es": "Quiero que (tú) ___ (escuchar) con atención."
+        },
+        "answer": "escuches",
+        "options": [
+          "escuches",
+          "escuchas",
+          "escuchar"
+        ]
+      },
+      {
+        "id": "a2-21-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Espero que (ellos) ___ (llegar) pronto.",
+          "uk": "Espero que (ellos) ___ (llegar) pronto.",
+          "en": "Espero que (ellos) ___ (llegar) pronto.",
+          "es": "Espero que (ellos) ___ (llegar) pronto."
+        },
+        "answer": "lleguen",
+        "options": [
+          "lleguen",
+          "llegan",
+          "llegar"
+        ]
+      },
+      {
+        "id": "a2-21-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Es importante que (nosotros) ___ (comer) bien.",
+          "uk": "Es importante que (nosotros) ___ (comer) bien.",
+          "en": "Es importante que (nosotros) ___ (comer) bien.",
+          "es": "Es importante que (nosotros) ___ (comer) bien."
+        },
+        "answer": "comamos",
+        "options": [
+          "comamos",
+          "comemos",
+          "comer"
+        ]
+      },
+      {
+        "id": "a2-21-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Deseo que (ella) ___ (vivir) feliz.",
+          "uk": "Deseo que (ella) ___ (vivir) feliz.",
+          "en": "Deseo que (ella) ___ (vivir) feliz.",
+          "es": "Deseo que (ella) ___ (vivir) feliz."
+        },
+        "answer": "viva",
+        "options": [
+          "viva",
+          "vive",
+          "vivir"
+        ]
+      },
+      {
+        "id": "a2-21-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Necesito que (vosotros) ___ (hablar) más despacio.",
+          "uk": "Necesito que (vosotros) ___ (hablar) más despacio.",
+          "en": "Necesito que (vosotros) ___ (hablar) más despacio.",
+          "es": "Necesito que (vosotros) ___ (hablar) más despacio."
+        },
+        "answer": "habléis",
+        "options": [
+          "habléis",
+          "habláis",
+          "hablar"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "atención",
+        "translations": {
+          "ru": "внимание",
+          "uk": "увага",
+          "en": "attention",
+          "es": "concentración"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Si ___ tiempo, te llamo. (tener, yo)",
+          "uk": "Si ___ tiempo, te llamo. (tener, yo)",
+          "en": "Si ___ tiempo, te llamo. (tener, yo)",
+          "es": "Si ___ tiempo, te llamo. (tener, yo)"
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tendré",
+          "tenía"
+        ],
+        "id": "a2-20-2f3b8fb57069",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Si mañana ___ sol, iremos. (hacer)",
+          "uk": "Si mañana ___ sol, iremos. (hacer)",
+          "en": "Si mañana ___ sol, iremos. (hacer)",
+          "es": "Si mañana ___ sol, iremos. (hacer)"
+        },
+        "answer": "hace",
+        "options": [
+          "hace",
+          "hará",
+          "hacía"
+        ],
+        "id": "a2-20-f2dbb9169e13",
+        "tag": "topic"
+      }
+    ]
   }
 }

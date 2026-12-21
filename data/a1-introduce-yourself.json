@@ -466,6 +466,142 @@
         ],
         "answer": "¡Hasta luego!"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "introduce-yourself-hw01",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "Hola, me ___ Carmen.",
+          "uk": "Hola, me ___ Carmen.",
+          "en": "Hola, me ___ Carmen.",
+          "es": "Hola, me ___ Carmen."
+        },
+        "answer": "llamo",
+        "options": [
+          "llamo",
+          "llama",
+          "llamas"
+        ]
+      },
+      {
+        "id": "introduce-yourself-hw02",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "Soy ___ Ucrania.",
+          "uk": "Soy ___ Ucrania.",
+          "en": "Soy ___ Ucrania.",
+          "es": "Soy ___ Ucrania."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "en",
+          "a"
+        ]
+      },
+      {
+        "id": "introduce-yourself-hw03",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "___ 32 años. (tener, yo)",
+          "uk": "___ 32 años. (tener, yo)",
+          "en": "___ 32 años. (tener, yo)",
+          "es": "___ 32 años. (tener, yo)"
+        },
+        "answer": "Tengo",
+        "options": [
+          "Tengo",
+          "Tiene",
+          "Tienes"
+        ]
+      },
+      {
+        "id": "introduce-yourself-hw04",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "___ en Valencia. (vivir, yo)",
+          "uk": "___ en Valencia. (vivir, yo)",
+          "en": "___ en Valencia. (vivir, yo)",
+          "es": "___ en Valencia. (vivir, yo)"
+        },
+        "answer": "Vivo",
+        "options": [
+          "Vivo",
+          "Vive",
+          "Vives"
+        ]
+      },
+      {
+        "id": "introduce-yourself-hw05",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "Trabajo ___ profesora.",
+          "uk": "Trabajo ___ profesora.",
+          "en": "Trabajo ___ profesora.",
+          "es": "Trabajo ___ profesora."
+        },
+        "answer": "como",
+        "options": [
+          "como",
+          "a",
+          "en"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "años",
+        "translations": {
+          "ru": "годы",
+          "uk": "роки",
+          "en": "years",
+          "es": "plural de año"
+        }
+      },
+      {
+        "word": "vivir",
+        "translations": {
+          "ru": "жить",
+          "uk": "жити",
+          "en": "live",
+          "es": "residir"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ft2",
+        "tag": "gustar",
+        "prompt": {
+          "ru": "Мне нравится читать: Me ___ leer.",
+          "uk": "Мені подобається читати: Me ___ leer.",
+          "en": "I like reading: Me ___ leer.",
+          "es": "Me ___ leer."
+        },
+        "options": [
+          "gusta",
+          "gustan",
+          "gusto"
+        ],
+        "answer": "gusta"
+      },
+      {
+        "id": "ft3",
+        "tag": "plan",
+        "prompt": {
+          "ru": "В эти выходные хочу пойти в кино.",
+          "uk": "Цими вихідними хочу піти в кіно.",
+          "en": "This weekend I want to go to the cinema.",
+          "es": "Elige la frase correcta."
+        },
+        "options": [
+          "Este fin de semana quiero ir al cine.",
+          "Este fin de semana quiero voy al cine.",
+          "Este fin de semana gusta ir al cine."
+        ],
+        "answer": "Este fin de semana quiero ir al cine."
+      }
     ]
   }
 }

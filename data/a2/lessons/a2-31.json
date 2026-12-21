@@ -798,6 +798,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Comprar un billete y preguntar por la salida y el transbordo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Billete</b><p>Quisiera un billete a Toledo, por favor. ¿Solo ida o ida y vuelta?</p></div><div class=\"rule\"><b>Salida</b><p>¿A qué hora sale el tren? Sale a las diez.</p></div><div class=\"rule\"><b>Transbordo</b><p>¿Es directo o hay que hacer transbordo? Hay que cambiar en Madrid.</p></div><div class=\"rule\"><b>Andén</b><p>¿De qué andén sale? Del andén dos.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-31-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero ir y volver el mismo día. Un billete de ida y ___, por favor.",
+          "uk": "Quiero ir y volver el mismo día. Un billete de ida y ___, por favor.",
+          "en": "Quiero ir y volver el mismo día. Un billete de ida y ___, por favor.",
+          "es": "Quiero ir y volver el mismo día. Un billete de ida y ___, por favor."
+        },
+        "answer": "vuelta",
+        "options": [
+          "vuelta",
+          "salida",
+          "andén"
+        ]
+      },
+      {
+        "id": "a2-31-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Desde qué ___ sale el tren a Madrid?",
+          "uk": "¿Desde qué ___ sale el tren a Madrid?",
+          "en": "¿Desde qué ___ sale el tren a Madrid?",
+          "es": "¿Desde qué ___ sale el tren a Madrid?"
+        },
+        "answer": "andén",
+        "options": [
+          "andén",
+          "talla",
+          "menú"
+        ]
+      },
+      {
+        "id": "a2-31-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tengo que cambiar de tren. ¿Dónde hago el ___?",
+          "uk": "Tengo que cambiar de tren. ¿Dónde hago el ___?",
+          "en": "Tengo que cambiar de tren. ¿Dónde hago el ___?",
+          "es": "Tengo que cambiar de tren. ¿Dónde hago el ___?"
+        },
+        "answer": "transbordo",
+        "options": [
+          "transbordo",
+          "alquiler",
+          "pedido"
+        ]
+      },
+      {
+        "id": "a2-31-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El tren llega 15 minutos más tarde. Tiene un ___.",
+          "uk": "El tren llega 15 minutos más tarde. Tiene un ___.",
+          "en": "El tren llega 15 minutos más tarde. Tiene un ___.",
+          "es": "El tren llega 15 minutos más tarde. Tiene un ___."
+        },
+        "answer": "retraso",
+        "options": [
+          "retraso",
+          "descuento",
+          "recibo"
+        ]
+      },
+      {
+        "id": "a2-31-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿A qué hora ___ el próximo autobús? (salir)",
+          "uk": "¿A qué hora ___ el próximo autobús? (salir)",
+          "en": "¿A qué hora ___ el próximo autobús? (salir)",
+          "es": "¿A qué hora ___ el próximo autobús? (salir)"
+        },
+        "answer": "sale",
+        "options": [
+          "sale",
+          "sales",
+          "salen"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "billete",
+        "translations": {
+          "ru": "билет",
+          "uk": "квиток",
+          "en": "ticket",
+          "es": "documento para viajar"
+        }
+      },
+      {
+        "word": "favor",
+        "translations": {
+          "ru": "пожалуйста (por favor)",
+          "uk": "будь ласка (por favor)",
+          "en": "please (por favor)",
+          "es": "fórmula de cortesía"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "¿Te ___ pasear? — Хочешь прогуляться?",
+          "uk": "¿Te ___ pasear? — Хочеш прогулятися?",
+          "en": "¿Te ___ pasear? — Would you like to go for a walk?",
+          "es": "¿Te ___ pasear?"
+        },
+        "answer": "apetece",
+        "options": [
+          "apetece",
+          "apetezco",
+          "apetecen"
+        ],
+        "id": "a2-29-6f38f5ed7d49",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿A qué ___ quedamos? — Во сколько встречаемся?",
+          "uk": "¿A qué ___ quedamos? — О котрій зустрічаємося?",
+          "en": "¿A qué ___ quedamos? — What time shall we meet?",
+          "es": "¿A qué ___ quedamos?"
+        },
+        "answer": "hora",
+        "options": [
+          "hora",
+          "talla",
+          "precio"
+        ],
+        "id": "a2-29-026127b42031",
+        "tag": "topic"
+      }
+    ]
   }
 }

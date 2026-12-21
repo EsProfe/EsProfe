@@ -805,6 +805,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Preguntar por un alquiler y comunicar una avería.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Alquiler</b><p>¿Cuánto cuesta el alquiler al mes?</p></div><div class=\"rule\"><b>Consulta</b><p>¿Los gastos están incluidos?</p></div><div class=\"rule\"><b>Avería</b><p>No funciona el agua caliente.</p></div><div class=\"rule\"><b>Petición</b><p>¿Puede venir a revisarlo?</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-32-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Cuánto cuesta el alquiler ___ mes?",
+          "uk": "¿Cuánto cuesta el alquiler ___ mes?",
+          "en": "¿Cuánto cuesta el alquiler ___ mes?",
+          "es": "¿Cuánto cuesta el alquiler ___ mes?"
+        },
+        "answer": "al",
+        "options": [
+          "al",
+          "a el",
+          "en el"
+        ]
+      },
+      {
+        "id": "a2-32-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hay agua en el suelo. Tenemos una ___ de agua.",
+          "uk": "Hay agua en el suelo. Tenemos una ___ de agua.",
+          "en": "Hay agua en el suelo. Tenemos una ___ de agua.",
+          "es": "Hay agua en el suelo. Tenemos una ___ de agua."
+        },
+        "answer": "fuga",
+        "options": [
+          "fuga",
+          "cita",
+          "talla"
+        ]
+      },
+      {
+        "id": "a2-32-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No sale agua caliente. El ___ no funciona.",
+          "uk": "No sale agua caliente. El ___ no funciona.",
+          "en": "No sale agua caliente. El ___ no funciona.",
+          "es": "No sale agua caliente. El ___ no funciona."
+        },
+        "answer": "calentador",
+        "options": [
+          "calentador",
+          "andén",
+          "probador"
+        ]
+      },
+      {
+        "id": "a2-32-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿El precio incluye los ___ de luz y agua?",
+          "uk": "¿El precio incluye los ___ de luz y agua?",
+          "en": "¿El precio incluye los ___ de luz y agua?",
+          "es": "¿El precio incluye los ___ de luz y agua?"
+        },
+        "answer": "gastos",
+        "options": [
+          "gastos",
+          "platos",
+          "billetes"
+        ]
+      },
+      {
+        "id": "a2-32-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero visitar el piso. ¿Cuándo puedo ___ una cita?",
+          "uk": "Quiero visitar el piso. ¿Cuándo puedo ___ una cita?",
+          "en": "Quiero visitar el piso. ¿Cuándo puedo ___ una cita?",
+          "es": "Quiero visitar el piso. ¿Cuándo puedo ___ una cita?"
+        },
+        "answer": "concertar",
+        "options": [
+          "concertar",
+          "comer",
+          "vestir"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "alquiler",
+        "translations": {
+          "ru": "аренда",
+          "uk": "оренда",
+          "en": "rent",
+          "es": "pago por usar una vivienda"
+        }
+      },
+      {
+        "word": "agua",
+        "translations": {
+          "ru": "вода",
+          "uk": "вода",
+          "en": "water",
+          "es": "líquido transparente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Quisiera un ___ a Toledo. — Мне билет до Толедо.",
+          "uk": "Quisiera un ___ a Toledo. — Мені квиток до Толедо.",
+          "en": "Quisiera un ___ a Toledo. — I would like a ticket to Toledo.",
+          "es": "Quisiera un ___ a Toledo."
+        },
+        "answer": "billete",
+        "options": [
+          "billete",
+          "probador",
+          "tenedor"
+        ],
+        "id": "a2-30-80f7b5a756f7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿A qué hora ___ el tren? — Во сколько отправляется поезд?",
+          "uk": "¿A qué hora ___ el tren? — О котрій відправляється потяг?",
+          "en": "¿A qué hora ___ el tren? — What time does the train leave?",
+          "es": "¿A qué hora ___ el tren?"
+        },
+        "answer": "sale",
+        "options": [
+          "sale",
+          "sales",
+          "salen"
+        ],
+        "id": "a2-30-e2b301252915",
+        "tag": "topic"
+      }
+    ]
   }
 }

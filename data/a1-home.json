@@ -553,6 +553,142 @@
         "answer": "primer"
       }
     ],
-    "activeRecall": true
+    "activeRecall": true,
+    "homeworkBank": [
+      {
+        "id": "home-hw01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Me ducho en el ___.",
+          "uk": "Me ducho en el ___.",
+          "en": "Me ducho en el ___.",
+          "es": "Me ducho en el ___."
+        },
+        "answer": "baño",
+        "options": [
+          "baño",
+          "garaje",
+          "salón"
+        ]
+      },
+      {
+        "id": "home-hw02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "La nevera está en la ___.",
+          "uk": "La nevera está en la ___.",
+          "en": "La nevera está en la ___.",
+          "es": "La nevera está en la ___."
+        },
+        "answer": "cocina",
+        "options": [
+          "cocina",
+          "cama",
+          "pared"
+        ]
+      },
+      {
+        "id": "home-hw03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Guardo mi ropa en el ___.",
+          "uk": "Guardo mi ropa en el ___.",
+          "en": "Guardo mi ropa en el ___.",
+          "es": "Guardo mi ropa en el ___."
+        },
+        "answer": "armario",
+        "options": [
+          "armario",
+          "lavabo",
+          "techo"
+        ]
+      },
+      {
+        "id": "home-hw04",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Entro en casa por la ___.",
+          "uk": "Entro en casa por la ___.",
+          "en": "Entro en casa por la ___.",
+          "es": "Entro en casa por la ___."
+        },
+        "answer": "puerta",
+        "options": [
+          "puerta",
+          "mesa",
+          "silla"
+        ]
+      },
+      {
+        "id": "home-hw05",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Me siento en el ___ para ver la tele.",
+          "uk": "Me siento en el ___ para ver la tele.",
+          "en": "Me siento en el ___ para ver la tele.",
+          "es": "Me siento en el ___ para ver la tele."
+        },
+        "answer": "sofá",
+        "options": [
+          "sofá",
+          "espejo",
+          "armario"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "baño",
+        "translations": {
+          "ru": "ванная",
+          "uk": "ванна кімната",
+          "en": "bathroom",
+          "es": "habitación para aseo"
+        }
+      },
+      {
+        "word": "cocina",
+        "translations": {
+          "ru": "кухня",
+          "uk": "кухня",
+          "en": "kitchen",
+          "es": "lugar donde se cocina"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "answer": "abuela",
+        "id": "fa01",
+        "options": [
+          "abuela",
+          "hermana",
+          "hija"
+        ],
+        "prompt": {
+          "en": "Mi ___ is my mother’s mother.",
+          "es": "Mi ___ es la madre de mi madre.",
+          "ru": "Mi ___ es la madre de mi madre.",
+          "uk": "Mi ___ es la madre de mi madre."
+        },
+        "tag": "vocabulary"
+      },
+      {
+        "answer": "hermanos",
+        "id": "fa02",
+        "options": [
+          "hermanos",
+          "hermano",
+          "hermanas?"
+        ],
+        "prompt": {
+          "en": "I have two ___.",
+          "es": "Tengo dos ___.",
+          "ru": "Tengo dos ___.",
+          "uk": "Tengo dos ___."
+        },
+        "tag": "possessive"
+      }
+    ]
   }
 }

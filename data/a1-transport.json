@@ -1,1 +1,629 @@
-{"transport":{"level":"A1","moduleId":"a1-vocabulary","nextLessonId":"daily-routine-vocab","ruleTags":{"vocabulary":0,"ticket":1,"route":2,"question":3},"i18n":{"ru":{"title":"Транспорт","goal":"Цель: назвать транспорт, купить билет и спросить, куда он идёт.","intro":"В Испании часто спрашивают: ¿Dónde está la parada? и ¿Este autobús va al centro?","rules":[["Основные слова","el autobús — автобус\nel tren — поезд\nel metro — метро\nel tranvía — трамвай\nel taxi — такси\nel coche — автомобиль\nla bicicleta — велосипед\nla moto — мотоцикл\nel avión — самолёт\nel barco — корабль\nla estación — станция, вокзал\nla parada — остановка\nel billete — билет\nel abono de transporte — проездной\nel horario — расписание"],["Фразы и выражения","IR EN + транспорт: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + способ: ir a pie — идти пешком; ir a caballo — ехать верхом."],["Билет","Un billete para Alicante, por favor. — Билет до Аликанте, пожалуйста."],["Вопрос","¿Dónde está la parada de autobús? — Где автобусная остановка?"]],"examplesTitle":"Послушай модели","practiceTitle":"Выбери слово","trainerTitle":"Тренировка","assessmentTitle":"Проверь себя","resultTitle":"Результат","reviewTitle":"Что повторить","nextTitle":"Следующий урок: повседневные действия"},"uk":{"title":"Транспорт","goal":"Мета: назвати транспорт, купити квиток і запитати, куди він їде.","intro":"В Іспанії часто запитують: ¿Dónde está la parada? та ¿Este autobús va al centro?","rules":[["Основні слова","el autobús — автобус\nel tren — поїзд\nel metro — метро\nel tranvía — трамвай\nel taxi — таксі\nel coche — автомобіль\nla bicicleta — велосипед\nla moto — мотоцикл\nel avión — літак\nel barco — корабель\nla estación — станція, вокзал\nla parada — зупинка\nel billete — квиток\nel abono de transporte — проїзний\nel horario — розклад"],["Фрази й вирази","IR EN + транспорт: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + спосіб: ir a pie — іти пішки; ir a caballo — їхати верхи."],["Квиток","Un billete para Alicante, por favor. — Квиток до Аліканте, будь ласка."],["Питання","¿Dónde está la parada de autobús? — Де автобусна зупинка?"]],"examplesTitle":"Послухай моделі","practiceTitle":"Обери слово","trainerTitle":"Тренування","assessmentTitle":"Перевір себе","resultTitle":"Результат","reviewTitle":"Що повторити","nextTitle":"Наступний урок: повсякденні дії"},"en":{"title":"Transport","goal":"Goal: name transport, buy a ticket and ask where it goes.","intro":"In Spain you often ask: ¿Dónde está la parada? and ¿Este autobús va al centro?","rules":[["Core words","el autobús — bus\nel tren — train\nel metro — underground\nel tranvía — tram\nel taxi — taxi\nel coche — car\nla bicicleta — bicycle\nla moto — motorbike\nel avión — plane\nel barco — boat\nla estación — station\nla parada — stop\nel billete — ticket\nel abono de transporte — travel pass\nel horario — timetable"],["Phrases and expressions","IR EN + transport: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + way of travelling: ir a pie — go on foot; ir a caballo — go on horseback."],["Ticket","Un billete para Alicante, por favor. — A ticket to Alicante, please."],["Question","¿Dónde está la parada de autobús? — Where is the bus stop?"]],"examplesTitle":"Listen to the patterns","practiceTitle":"Choose the word","trainerTitle":"Trainer","assessmentTitle":"Check yourself","resultTitle":"Result","reviewTitle":"What to review","nextTitle":"Next lesson: daily activities"},"es":{"title":"El transporte","goal":"Objetivo: nombrar transportes, comprar un billete y preguntar adónde va.","intro":"En España se pregunta mucho: ¿Dónde está la parada? y ¿Este autobús va al centro?","rules":[["Palabras básicas","el autobús\nel tren\nel metro\nel tranvía\nel taxi\nel coche\nla bicicleta\nla moto\nel avión\nel barco\nla estación\nla parada\nel billete\nel abono de transporte\nel horario"],["Frases y expresiones","IR EN + medio de transporte: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + forma de viajar: ir a pie; ir a caballo."],["Billete","Un billete para Alicante, por favor."],["Pregunta","¿Dónde está la parada de autobús?"]],"examplesTitle":"Escucha los modelos","practiceTitle":"Elige la palabra","trainerTitle":"Entrenador","assessmentTitle":"Compruébalo","resultTitle":"Resultado","reviewTitle":"Qué repasar","nextTitle":"Siguiente lección: actividades diarias"}},"flashcards":[["el autobús","автобус","автобус","bus","autobús","🚌"],["el tren","поезд","поїзд","train","tren","🚆"],["el metro","метро","метро","underground","metro","🚇"],["el tranvía","трамвай","трамвай","tram","tranvía","🚊"],["el taxi","такси","таксі","taxi","taxi","🚕"],["el coche","автомобиль","автомобіль","car","coche","🚗"],["la bicicleta","велосипед","велосипед","bicycle","bicicleta","🚲"],["la moto","мотоцикл","мотоцикл","motorbike","moto","🏍️"],["el avión","самолёт","літак","plane","avión","✈️"],["el barco","корабль","корабель","boat","barco","⛴️"],["la estación","станция, вокзал","станція, вокзал","station","estación","🚉"],["la parada","остановка","зупинка","stop","parada","🚏"],["el billete","билет","квиток","ticket","billete","🎫"],["el abono de transporte","проездной","проїзний","travel pass","abono de transporte","🪪"],["el horario","расписание","розклад","timetable","horario","🕐"]],"examples":[{"word":"Voy en tren a Alicante.","tag":"route"},{"word":"Vamos a pie al parque.","tag":"route"},{"word":"¿Este autobús va al centro?","tag":"route"},{"word":"Sí, va al centro.","tag":"route"},{"word":"Un billete para Alicante, por favor.","tag":"ticket"},{"word":"¿Dónde está la parada de autobús?","tag":"question"}],"questionBank":[{"id":"tr01","tag":"vocabulary","prompt":{"ru":"El ___ va por las vías.","uk":"El ___ їде рейками.","en":"The ___ runs on rails.","es":"El ___ va por las vías."},"options":["tren","taxi","barco"],"answer":"tren"},{"id":"tr02","tag":"vocabulary","prompt":{"ru":"La ___ tiene dos ruedas y pedales.","uk":"La ___ має два колеса й педалі.","en":"The ___ has two wheels and pedals.","es":"La ___ tiene dos ruedas y pedales."},"options":["bicicleta","moto","parada"],"answer":"bicicleta"},{"id":"tr03","tag":"vocabulary","prompt":{"ru":"El ___ es el transporte que vuela.","uk":"El ___ — транспорт, який літає.","en":"The ___ flies.","es":"El ___ es el transporte que vuela."},"options":["avión","metro","tranvía"],"answer":"avión"},{"id":"tr04","tag":"ticket","prompt":{"ru":"Билет до Аликанте, пожалуйста.","uk":"Квиток до Аліканте, будь ласка.","en":"A ticket to Alicante, please.","es":"Un billete para Alicante, por favor."},"options":["Un billete para Alicante, por favor.","Un billete de Alicante, por favor.","Una parada para Alicante, por favor."],"answer":"Un billete para Alicante, por favor."},{"id":"tr05","tag":"route","prompt":{"ru":"Этот автобус идёт в центр?","uk":"Цей автобус їде до центру?","en":"Does this bus go to the centre?","es":"¿Este autobús va al centro?"},"options":["¿Este autobús va al centro?","¿Este autobús es al centro?","¿Este autobús está al centro?"],"answer":"¿Este autobús va al centro?"},{"id":"tr06","tag":"question","prompt":{"ru":"Где автобусная остановка?","uk":"Де автобусна зупинка?","en":"Where is the bus stop?","es":"¿Dónde está la parada de autobús?"},"options":["¿Dónde está la parada de autobús?","¿Dónde va la parada de autobús?","¿Qué está la parada de autobús?"],"answer":"¿Dónde está la parada de autobús?"},{"id":"tr07","tag":"vocabulary","prompt":{"ru":"El ___ muestra las horas de salida.","uk":"El ___ показує час відправлення.","en":"The ___ shows departure times.","es":"El ___ muestra las horas de salida."},"options":["horario","billete","abono"],"answer":"horario"},{"id":"tr08","tag":"vocabulary","prompt":{"ru":"Un ___ de transporte sirve para muchos viajes.","uk":"Проїзний діє для багатьох поїздок.","en":"A travel ___ is valid for many journeys.","es":"Un ___ de transporte sirve para muchos viajes."},"options":["abono","taxi","barco"],"answer":"abono"},{"id":"tr09","tag":"route","prompt":{"ru":"Да, он идёт в центр.","uk":"Так, він їде до центру.","en":"Yes, it goes to the centre.","es":"Sí, va al centro."},"options":["Sí, va al centro.","Sí, está al centro.","Sí, llega el centro."],"answer":"Sí, va al centro."},{"id":"tr10","tag":"vocabulary","prompt":{"ru":"El ___ va por debajo de la ciudad.","uk":"El ___ їде під містом.","en":"The ___ runs under the city.","es":"El ___ va por debajo de la ciudad."},"options":["metro","barco","coche"],"answer":"metro"},{"id":"tr11","tag":"route","prompt":{"ru":"Выбери предлог: Voy ___ tren a Alicante. — Я еду в Аликанте на поезде.","uk":"Обери прийменник: Voy ___ tren a Alicante. — Я їду до Аліканте поїздом.","en":"Choose the preposition: Voy ___ tren a Alicante. — I am going to Alicante by train.","es":"Elige la preposición: Voy ___ tren a Alicante."},"options":["en","a","de"],"answer":"en"},{"id":"tr12","tag":"route","prompt":{"ru":"Выбери предлог: Vamos ___ pie al parque. — Мы идём в парк пешком.","uk":"Обери прийменник: Vamos ___ pie al parque. — Ми йдемо до парку пішки.","en":"Choose the preposition: Vamos ___ pie al parque. — We are going to the park on foot.","es":"Elige la preposición: Vamos ___ pie al parque."},"options":["a","en","de"],"answer":"a"},{"id":"tr13","tag":"route","prompt":{"ru":"Выбери правильную фразу: «ехать верхом».","uk":"Обери правильну фразу: «їхати верхи».","en":"Choose the correct phrase: “go on horseback”.","es":"Elige la frase correcta."},"options":["ir a caballo","ir en caballo","ir de caballo"],"answer":"ir a caballo"}]}}
+{
+  "transport": {
+    "level": "A1",
+    "moduleId": "a1-vocabulary",
+    "nextLessonId": "daily-routine-vocab",
+    "ruleTags": {
+      "vocabulary": 0,
+      "ticket": 1,
+      "route": 2,
+      "question": 3
+    },
+    "i18n": {
+      "ru": {
+        "title": "Транспорт",
+        "goal": "Цель: назвать транспорт, купить билет и спросить, куда он идёт.",
+        "intro": "В Испании часто спрашивают: ¿Dónde está la parada? и ¿Este autobús va al centro?",
+        "rules": [
+          [
+            "Основные слова",
+            "el autobús — автобус\nel tren — поезд\nel metro — метро\nel tranvía — трамвай\nel taxi — такси\nel coche — автомобиль\nla bicicleta — велосипед\nla moto — мотоцикл\nel avión — самолёт\nel barco — корабль\nla estación — станция, вокзал\nla parada — остановка\nel billete — билет\nel abono de transporte — проездной\nel horario — расписание"
+          ],
+          [
+            "Фразы и выражения",
+            "IR EN + транспорт: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + способ: ir a pie — идти пешком; ir a caballo — ехать верхом."
+          ],
+          [
+            "Билет",
+            "Un billete para Alicante, por favor. — Билет до Аликанте, пожалуйста."
+          ],
+          [
+            "Вопрос",
+            "¿Dónde está la parada de autobús? — Где автобусная остановка?"
+          ]
+        ],
+        "examplesTitle": "Послушай модели",
+        "practiceTitle": "Выбери слово",
+        "trainerTitle": "Тренировка",
+        "assessmentTitle": "Проверь себя",
+        "resultTitle": "Результат",
+        "reviewTitle": "Что повторить",
+        "nextTitle": "Следующий урок: повседневные действия"
+      },
+      "uk": {
+        "title": "Транспорт",
+        "goal": "Мета: назвати транспорт, купити квиток і запитати, куди він їде.",
+        "intro": "В Іспанії часто запитують: ¿Dónde está la parada? та ¿Este autobús va al centro?",
+        "rules": [
+          [
+            "Основні слова",
+            "el autobús — автобус\nel tren — поїзд\nel metro — метро\nel tranvía — трамвай\nel taxi — таксі\nel coche — автомобіль\nla bicicleta — велосипед\nla moto — мотоцикл\nel avión — літак\nel barco — корабель\nla estación — станція, вокзал\nla parada — зупинка\nel billete — квиток\nel abono de transporte — проїзний\nel horario — розклад"
+          ],
+          [
+            "Фрази й вирази",
+            "IR EN + транспорт: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + спосіб: ir a pie — іти пішки; ir a caballo — їхати верхи."
+          ],
+          [
+            "Квиток",
+            "Un billete para Alicante, por favor. — Квиток до Аліканте, будь ласка."
+          ],
+          [
+            "Питання",
+            "¿Dónde está la parada de autobús? — Де автобусна зупинка?"
+          ]
+        ],
+        "examplesTitle": "Послухай моделі",
+        "practiceTitle": "Обери слово",
+        "trainerTitle": "Тренування",
+        "assessmentTitle": "Перевір себе",
+        "resultTitle": "Результат",
+        "reviewTitle": "Що повторити",
+        "nextTitle": "Наступний урок: повсякденні дії"
+      },
+      "en": {
+        "title": "Transport",
+        "goal": "Goal: name transport, buy a ticket and ask where it goes.",
+        "intro": "In Spain you often ask: ¿Dónde está la parada? and ¿Este autobús va al centro?",
+        "rules": [
+          [
+            "Core words",
+            "el autobús — bus\nel tren — train\nel metro — underground\nel tranvía — tram\nel taxi — taxi\nel coche — car\nla bicicleta — bicycle\nla moto — motorbike\nel avión — plane\nel barco — boat\nla estación — station\nla parada — stop\nel billete — ticket\nel abono de transporte — travel pass\nel horario — timetable"
+          ],
+          [
+            "Phrases and expressions",
+            "IR EN + transport: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + way of travelling: ir a pie — go on foot; ir a caballo — go on horseback."
+          ],
+          [
+            "Ticket",
+            "Un billete para Alicante, por favor. — A ticket to Alicante, please."
+          ],
+          [
+            "Question",
+            "¿Dónde está la parada de autobús? — Where is the bus stop?"
+          ]
+        ],
+        "examplesTitle": "Listen to the patterns",
+        "practiceTitle": "Choose the word",
+        "trainerTitle": "Trainer",
+        "assessmentTitle": "Check yourself",
+        "resultTitle": "Result",
+        "reviewTitle": "What to review",
+        "nextTitle": "Next lesson: daily activities"
+      },
+      "es": {
+        "title": "El transporte",
+        "goal": "Objetivo: nombrar transportes, comprar un billete y preguntar adónde va.",
+        "intro": "En España se pregunta mucho: ¿Dónde está la parada? y ¿Este autobús va al centro?",
+        "rules": [
+          [
+            "Palabras básicas",
+            "el autobús\nel tren\nel metro\nel tranvía\nel taxi\nel coche\nla bicicleta\nla moto\nel avión\nel barco\nla estación\nla parada\nel billete\nel abono de transporte\nel horario"
+          ],
+          [
+            "Frases y expresiones",
+            "IR EN + medio de transporte: ir en tren, en autobús, en coche, en avión, en barco, en tranvía.\nIR A + forma de viajar: ir a pie; ir a caballo."
+          ],
+          [
+            "Billete",
+            "Un billete para Alicante, por favor."
+          ],
+          [
+            "Pregunta",
+            "¿Dónde está la parada de autobús?"
+          ]
+        ],
+        "examplesTitle": "Escucha los modelos",
+        "practiceTitle": "Elige la palabra",
+        "trainerTitle": "Entrenador",
+        "assessmentTitle": "Compruébalo",
+        "resultTitle": "Resultado",
+        "reviewTitle": "Qué repasar",
+        "nextTitle": "Siguiente lección: actividades diarias"
+      }
+    },
+    "flashcards": [
+      [
+        "el autobús",
+        "автобус",
+        "автобус",
+        "bus",
+        "autobús",
+        "🚌"
+      ],
+      [
+        "el tren",
+        "поезд",
+        "поїзд",
+        "train",
+        "tren",
+        "🚆"
+      ],
+      [
+        "el metro",
+        "метро",
+        "метро",
+        "underground",
+        "metro",
+        "🚇"
+      ],
+      [
+        "el tranvía",
+        "трамвай",
+        "трамвай",
+        "tram",
+        "tranvía",
+        "🚊"
+      ],
+      [
+        "el taxi",
+        "такси",
+        "таксі",
+        "taxi",
+        "taxi",
+        "🚕"
+      ],
+      [
+        "el coche",
+        "автомобиль",
+        "автомобіль",
+        "car",
+        "coche",
+        "🚗"
+      ],
+      [
+        "la bicicleta",
+        "велосипед",
+        "велосипед",
+        "bicycle",
+        "bicicleta",
+        "🚲"
+      ],
+      [
+        "la moto",
+        "мотоцикл",
+        "мотоцикл",
+        "motorbike",
+        "moto",
+        "🏍️"
+      ],
+      [
+        "el avión",
+        "самолёт",
+        "літак",
+        "plane",
+        "avión",
+        "✈️"
+      ],
+      [
+        "el barco",
+        "корабль",
+        "корабель",
+        "boat",
+        "barco",
+        "⛴️"
+      ],
+      [
+        "la estación",
+        "станция, вокзал",
+        "станція, вокзал",
+        "station",
+        "estación",
+        "🚉"
+      ],
+      [
+        "la parada",
+        "остановка",
+        "зупинка",
+        "stop",
+        "parada",
+        "🚏"
+      ],
+      [
+        "el billete",
+        "билет",
+        "квиток",
+        "ticket",
+        "billete",
+        "🎫"
+      ],
+      [
+        "el abono de transporte",
+        "проездной",
+        "проїзний",
+        "travel pass",
+        "abono de transporte",
+        "🪪"
+      ],
+      [
+        "el horario",
+        "расписание",
+        "розклад",
+        "timetable",
+        "horario",
+        "🕐"
+      ]
+    ],
+    "examples": [
+      {
+        "word": "Voy en tren a Alicante.",
+        "tag": "route"
+      },
+      {
+        "word": "Vamos a pie al parque.",
+        "tag": "route"
+      },
+      {
+        "word": "¿Este autobús va al centro?",
+        "tag": "route"
+      },
+      {
+        "word": "Sí, va al centro.",
+        "tag": "route"
+      },
+      {
+        "word": "Un billete para Alicante, por favor.",
+        "tag": "ticket"
+      },
+      {
+        "word": "¿Dónde está la parada de autobús?",
+        "tag": "question"
+      }
+    ],
+    "questionBank": [
+      {
+        "id": "tr01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El ___ va por las vías.",
+          "uk": "El ___ їде рейками.",
+          "en": "The ___ runs on rails.",
+          "es": "El ___ va por las vías."
+        },
+        "options": [
+          "tren",
+          "taxi",
+          "barco"
+        ],
+        "answer": "tren"
+      },
+      {
+        "id": "tr02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "La ___ tiene dos ruedas y pedales.",
+          "uk": "La ___ має два колеса й педалі.",
+          "en": "The ___ has two wheels and pedals.",
+          "es": "La ___ tiene dos ruedas y pedales."
+        },
+        "options": [
+          "bicicleta",
+          "moto",
+          "parada"
+        ],
+        "answer": "bicicleta"
+      },
+      {
+        "id": "tr03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El ___ es el transporte que vuela.",
+          "uk": "El ___ — транспорт, який літає.",
+          "en": "The ___ flies.",
+          "es": "El ___ es el transporte que vuela."
+        },
+        "options": [
+          "avión",
+          "metro",
+          "tranvía"
+        ],
+        "answer": "avión"
+      },
+      {
+        "id": "tr04",
+        "tag": "ticket",
+        "prompt": {
+          "ru": "Билет до Аликанте, пожалуйста.",
+          "uk": "Квиток до Аліканте, будь ласка.",
+          "en": "A ticket to Alicante, please.",
+          "es": "Un billete para Alicante, por favor."
+        },
+        "options": [
+          "Un billete para Alicante, por favor.",
+          "Un billete de Alicante, por favor.",
+          "Una parada para Alicante, por favor."
+        ],
+        "answer": "Un billete para Alicante, por favor."
+      },
+      {
+        "id": "tr05",
+        "tag": "route",
+        "prompt": {
+          "ru": "Этот автобус идёт в центр?",
+          "uk": "Цей автобус їде до центру?",
+          "en": "Does this bus go to the centre?",
+          "es": "¿Este autobús va al centro?"
+        },
+        "options": [
+          "¿Este autobús va al centro?",
+          "¿Este autobús es al centro?",
+          "¿Este autobús está al centro?"
+        ],
+        "answer": "¿Este autobús va al centro?"
+      },
+      {
+        "id": "tr06",
+        "tag": "question",
+        "prompt": {
+          "ru": "Где автобусная остановка?",
+          "uk": "Де автобусна зупинка?",
+          "en": "Where is the bus stop?",
+          "es": "¿Dónde está la parada de autobús?"
+        },
+        "options": [
+          "¿Dónde está la parada de autobús?",
+          "¿Dónde va la parada de autobús?",
+          "¿Qué está la parada de autobús?"
+        ],
+        "answer": "¿Dónde está la parada de autobús?"
+      },
+      {
+        "id": "tr07",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El ___ muestra las horas de salida.",
+          "uk": "El ___ показує час відправлення.",
+          "en": "The ___ shows departure times.",
+          "es": "El ___ muestra las horas de salida."
+        },
+        "options": [
+          "horario",
+          "billete",
+          "abono"
+        ],
+        "answer": "horario"
+      },
+      {
+        "id": "tr08",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Un ___ de transporte sirve para muchos viajes.",
+          "uk": "Проїзний діє для багатьох поїздок.",
+          "en": "A travel ___ is valid for many journeys.",
+          "es": "Un ___ de transporte sirve para muchos viajes."
+        },
+        "options": [
+          "abono",
+          "taxi",
+          "barco"
+        ],
+        "answer": "abono"
+      },
+      {
+        "id": "tr09",
+        "tag": "route",
+        "prompt": {
+          "ru": "Да, он идёт в центр.",
+          "uk": "Так, він їде до центру.",
+          "en": "Yes, it goes to the centre.",
+          "es": "Sí, va al centro."
+        },
+        "options": [
+          "Sí, va al centro.",
+          "Sí, está al centro.",
+          "Sí, llega el centro."
+        ],
+        "answer": "Sí, va al centro."
+      },
+      {
+        "id": "tr10",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El ___ va por debajo de la ciudad.",
+          "uk": "El ___ їде під містом.",
+          "en": "The ___ runs under the city.",
+          "es": "El ___ va por debajo de la ciudad."
+        },
+        "options": [
+          "metro",
+          "barco",
+          "coche"
+        ],
+        "answer": "metro"
+      },
+      {
+        "id": "tr11",
+        "tag": "route",
+        "prompt": {
+          "ru": "Выбери предлог: Voy ___ tren a Alicante. — Я еду в Аликанте на поезде.",
+          "uk": "Обери прийменник: Voy ___ tren a Alicante. — Я їду до Аліканте поїздом.",
+          "en": "Choose the preposition: Voy ___ tren a Alicante. — I am going to Alicante by train.",
+          "es": "Elige la preposición: Voy ___ tren a Alicante."
+        },
+        "options": [
+          "en",
+          "a",
+          "de"
+        ],
+        "answer": "en"
+      },
+      {
+        "id": "tr12",
+        "tag": "route",
+        "prompt": {
+          "ru": "Выбери предлог: Vamos ___ pie al parque. — Мы идём в парк пешком.",
+          "uk": "Обери прийменник: Vamos ___ pie al parque. — Ми йдемо до парку пішки.",
+          "en": "Choose the preposition: Vamos ___ pie al parque. — We are going to the park on foot.",
+          "es": "Elige la preposición: Vamos ___ pie al parque."
+        },
+        "options": [
+          "a",
+          "en",
+          "de"
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "tr13",
+        "tag": "route",
+        "prompt": {
+          "ru": "Выбери правильную фразу: «ехать верхом».",
+          "uk": "Обери правильну фразу: «їхати верхи».",
+          "en": "Choose the correct phrase: “go on horseback”.",
+          "es": "Elige la frase correcta."
+        },
+        "options": [
+          "ir a caballo",
+          "ir en caballo",
+          "ir de caballo"
+        ],
+        "answer": "ir a caballo"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "transport-hw01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El avión despega del ___.",
+          "uk": "El avión despega del ___.",
+          "en": "El avión despega del ___.",
+          "es": "El avión despega del ___."
+        },
+        "answer": "aeropuerto",
+        "options": [
+          "aeropuerto",
+          "puerto",
+          "parque"
+        ]
+      },
+      {
+        "id": "transport-hw02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Espero el autobús en la ___.",
+          "uk": "Espero el autobús en la ___.",
+          "en": "Espero el autobús en la ___.",
+          "es": "Espero el autobús en la ___."
+        },
+        "answer": "parada",
+        "options": [
+          "parada",
+          "cocina",
+          "playa"
+        ]
+      },
+      {
+        "id": "transport-hw03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El barco sale del ___.",
+          "uk": "El barco sale del ___.",
+          "en": "El barco sale del ___.",
+          "es": "El barco sale del ___."
+        },
+        "answer": "puerto",
+        "options": [
+          "puerto",
+          "aeropuerto",
+          "garaje"
+        ]
+      },
+      {
+        "id": "transport-hw04",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Compro un ___ para viajar en tren.",
+          "uk": "Compro un ___ para viajar en tren.",
+          "en": "Compro un ___ para viajar en tren.",
+          "es": "Compro un ___ para viajar en tren."
+        },
+        "answer": "billete",
+        "options": [
+          "billete",
+          "menú",
+          "café"
+        ]
+      },
+      {
+        "id": "transport-hw05",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Voy a pie: no uso ningún medio de ___.",
+          "uk": "Voy a pie: no uso ningún medio de ___.",
+          "en": "Voy a pie: no uso ningún medio de ___.",
+          "es": "Voy a pie: no uso ningún medio de ___."
+        },
+        "answer": "transporte",
+        "options": [
+          "transporte",
+          "comida",
+          "ropa"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "aeropuerto",
+        "translations": {
+          "ru": "аэропорт",
+          "uk": "аеропорт",
+          "en": "airport",
+          "es": "lugar de salida y llegada de aviones"
+        }
+      },
+      {
+        "word": "autobús",
+        "translations": {
+          "ru": "автобус",
+          "uk": "автобус",
+          "en": "bus",
+          "es": "vehículo de transporte colectivo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "cp01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Где можно взять книгу?",
+          "uk": "Де можна взяти книгу?",
+          "en": "Where can you borrow a book?",
+          "es": "¿Dónde puedes coger un libro?"
+        },
+        "options": [
+          "En la biblioteca.",
+          "En la farmacia.",
+          "En el banco."
+        ],
+        "answer": "En la biblioteca."
+      },
+      {
+        "id": "cp02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Нужно купить лекарство.",
+          "uk": "Потрібно купити ліки.",
+          "en": "You need to buy medicine.",
+          "es": "Necesitas comprar medicina."
+        },
+        "options": [
+          "Voy a la farmacia.",
+          "Voy al mercado.",
+          "Voy al museo."
+        ],
+        "answer": "Voy a la farmacia."
+      }
+    ]
+  }
+}

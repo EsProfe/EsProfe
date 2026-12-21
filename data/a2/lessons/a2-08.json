@@ -566,6 +566,142 @@
       "es": [
         "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>La elección del tiempo depende de cómo el hablante presenta la situación.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hábito</b><p>De niño, iba al parque cada día. Imperfecto expresa una costumbre.</p></div><div class=\"rule\"><b>Hecho</b><p>Ayer fui al parque. Indefinido presenta un hecho terminado.</p></div><div class=\"rule\"><b>Fondo y hecho</b><p>Leía cuando sonó el teléfono. Leía presenta la acción en desarrollo; sonó, el hecho que ocurrió.</p></div><div class=\"rule\"><b>Descripción y acción</b><p>Hacía frío, así que cerré la ventana. Descripción: imperfecto; acción: indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-08-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Mientras (yo) ___ (preparar) la cena, llamó Ana.",
+          "uk": "Mientras (yo) ___ (preparar) la cena, llamó Ana.",
+          "en": "Mientras (yo) ___ (preparar) la cena, llamó Ana.",
+          "es": "Mientras (yo) ___ (preparar) la cena, llamó Ana."
+        },
+        "answer": "preparaba",
+        "options": [
+          "preparaba",
+          "prepararé",
+          "preparo"
+        ]
+      },
+      {
+        "id": "a2-08-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer (ella) ___ (abrir) la puerta y salió.",
+          "uk": "Ayer (ella) ___ (abrir) la puerta y salió.",
+          "en": "Ayer (ella) ___ (abrir) la puerta y salió.",
+          "es": "Ayer (ella) ___ (abrir) la puerta y salió."
+        },
+        "answer": "abrió",
+        "options": [
+          "abrió",
+          "abre",
+          "abrirá"
+        ]
+      },
+      {
+        "id": "a2-08-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando (nosotros) ___ (ser) niños, íbamos al campo.",
+          "uk": "Cuando (nosotros) ___ (ser) niños, íbamos al campo.",
+          "en": "Cuando (nosotros) ___ (ser) niños, íbamos al campo.",
+          "es": "Cuando (nosotros) ___ (ser) niños, íbamos al campo."
+        },
+        "answer": "éramos",
+        "options": [
+          "éramos",
+          "seremos",
+          "somos"
+        ]
+      },
+      {
+        "id": "a2-08-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El tren llegó cuando (yo) ___ (leer) el periódico.",
+          "uk": "El tren llegó cuando (yo) ___ (leer) el periódico.",
+          "en": "El tren llegó cuando (yo) ___ (leer) el periódico.",
+          "es": "El tren llegó cuando (yo) ___ (leer) el periódico."
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leeré",
+          "leo"
+        ]
+      },
+      {
+        "id": "a2-08-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Eran las ocho cuando (ellos) ___ (entrar) en el hotel.",
+          "uk": "Eran las ocho cuando (ellos) ___ (entrar) en el hotel.",
+          "en": "Eran las ocho cuando (ellos) ___ (entrar) en el hotel.",
+          "es": "Eran las ocho cuando (ellos) ___ (entrar) en el hotel."
+        },
+        "answer": "entraron",
+        "options": [
+          "entraron",
+          "entrarán",
+          "entráis"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "cena",
+        "translations": {
+          "ru": "ужин",
+          "uk": "вечеря",
+          "en": "dinner",
+          "es": "comida de la noche"
+        }
+      },
+      {
+        "word": "abrir",
+        "translations": {
+          "ru": "открывать",
+          "uk": "відкривати",
+          "en": "open",
+          "es": "hacer que algo deje de estar cerrado"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "uk": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "en": "De pequeño, yo ___ en el parque cada día. (jugar)",
+          "es": "De pequeño, yo ___ en el parque cada día. (jugar)"
+        },
+        "answer": "jugaba",
+        "options": [
+          "jugaba",
+          "jugaron",
+          "juegas"
+        ],
+        "id": "a2-07-56102a912881",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "uk": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "en": "Antes tú ___ en casa cada tarde. (estudiar)",
+          "es": "Antes tú ___ en casa cada tarde. (estudiar)"
+        },
+        "answer": "estudiabas",
+        "options": [
+          "estudiabas",
+          "estudiaron",
+          "estudiáis"
+        ],
+        "id": "a2-07-d9f52ee183be",
+        "tag": "topic"
+      }
+    ]
   }
 }

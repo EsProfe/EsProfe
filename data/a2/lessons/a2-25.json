@@ -600,6 +600,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Repasa las construcciones y comprueba lo aprendido con ejercicios variados.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Pasados</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Futuro y peticiones</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronombres y comparaciones</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligación y condiciones</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-25-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hasta ahora (yo) ___ (leer) dos capítulos.",
+          "uk": "Hasta ahora (yo) ___ (leer) dos capítulos.",
+          "en": "Hasta ahora (yo) ___ (leer) dos capítulos.",
+          "es": "Hasta ahora (yo) ___ (leer) dos capítulos."
+        },
+        "answer": "he leído",
+        "options": [
+          "he leído",
+          "leerá",
+          "leeremos"
+        ]
+      },
+      {
+        "id": "a2-25-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En 2018 (ella) ___ (terminar) la carrera.",
+          "uk": "En 2018 (ella) ___ (terminar) la carrera.",
+          "en": "En 2018 (ella) ___ (terminar) la carrera.",
+          "es": "En 2018 (ella) ___ (terminar) la carrera."
+        },
+        "answer": "terminó",
+        "options": [
+          "terminó",
+          "terminará",
+          "terminaste"
+        ]
+      },
+      {
+        "id": "a2-25-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De niño, (tú) ___ (ir) al río cada verano.",
+          "uk": "De niño, (tú) ___ (ir) al río cada verano.",
+          "en": "De niño, (tú) ___ (ir) al río cada verano.",
+          "es": "De niño, (tú) ___ (ir) al río cada verano."
+        },
+        "answer": "ibas",
+        "options": [
+          "ibas",
+          "irás",
+          "vas"
+        ]
+      },
+      {
+        "id": "a2-25-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Espero que (ellos) ___ (llegar) a tiempo.",
+          "uk": "Espero que (ellos) ___ (llegar) a tiempo.",
+          "en": "Espero que (ellos) ___ (llegar) a tiempo.",
+          "es": "Espero que (ellos) ___ (llegar) a tiempo."
+        },
+        "answer": "lleguen",
+        "options": [
+          "lleguen",
+          "llegan",
+          "llegar"
+        ]
+      },
+      {
+        "id": "a2-25-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Las entradas son de Ana. Son ___.",
+          "uk": "Las entradas son de Ana. Son ___.",
+          "en": "Las entradas son de Ana. Son ___.",
+          "es": "Las entradas son de Ana. Son ___."
+        },
+        "answer": "suyas",
+        "options": [
+          "suyas",
+          "suyos",
+          "suya"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "leer",
+        "translations": {
+          "ru": "читать",
+          "uk": "читати",
+          "en": "read",
+          "es": "interpretar un texto"
+        }
+      },
+      {
+        "word": "capítulos",
+        "translations": {
+          "ru": "главы",
+          "uk": "розділи",
+          "en": "chapters",
+          "es": "partes de un libro"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Este libro es ___. (yo) — Эта книга моя.",
+          "uk": "Este libro es ___. (yo) — Ця книга моя.",
+          "en": "Este libro es ___. (yo) — This book is mine.",
+          "es": "Este libro es ___. (yo)"
+        },
+        "answer": "mío",
+        "options": [
+          "mío",
+          "mía",
+          "tuyo"
+        ],
+        "id": "a2-34-7458af8851a9",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La mochila es ___. (tú) — Рюкзак твой.",
+          "uk": "La mochila es ___. (tú) — Рюкзак твій.",
+          "en": "La mochila es ___. (tú) — The backpack is yours.",
+          "es": "La mochila es ___. (tú)"
+        },
+        "answer": "tuya",
+        "options": [
+          "tuya",
+          "tuyo",
+          "suyo"
+        ],
+        "id": "a2-34-63440070caba",
+        "tag": "topic"
+      }
+    ]
   }
 }

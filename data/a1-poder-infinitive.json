@@ -473,6 +473,142 @@
         ],
         "answer": "pueden"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "poder-infinitive-hw01",
+        "tag": "form",
+        "prompt": {
+          "ru": "(yo) ___ (poder) pagar con tarjeta.",
+          "uk": "(yo) ___ (poder) pagar con tarjeta.",
+          "en": "(yo) ___ (poder) pagar con tarjeta.",
+          "es": "(yo) ___ (poder) pagar con tarjeta."
+        },
+        "answer": "puedo",
+        "options": [
+          "puedo",
+          "puede",
+          "podéis"
+        ]
+      },
+      {
+        "id": "poder-infinitive-hw02",
+        "tag": "form",
+        "prompt": {
+          "ru": "(tú) ___ (poder) hablar despacio.",
+          "uk": "(tú) ___ (poder) hablar despacio.",
+          "en": "(tú) ___ (poder) hablar despacio.",
+          "es": "(tú) ___ (poder) hablar despacio."
+        },
+        "answer": "puedes",
+        "options": [
+          "puedes",
+          "podemos",
+          "pueden"
+        ]
+      },
+      {
+        "id": "poder-infinitive-hw03",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ella) ___ (poder) venir el viernes.",
+          "uk": "(ella) ___ (poder) venir el viernes.",
+          "en": "(ella) ___ (poder) venir el viernes.",
+          "es": "(ella) ___ (poder) venir el viernes."
+        },
+        "answer": "puede",
+        "options": [
+          "puede",
+          "podéis",
+          "puedo"
+        ]
+      },
+      {
+        "id": "poder-infinitive-hw04",
+        "tag": "form",
+        "prompt": {
+          "ru": "(nosotros) ___ (poder) leer el texto.",
+          "uk": "(nosotros) ___ (poder) leer el texto.",
+          "en": "(nosotros) ___ (poder) leer el texto.",
+          "es": "(nosotros) ___ (poder) leer el texto."
+        },
+        "answer": "podemos",
+        "options": [
+          "podemos",
+          "pueden",
+          "puedes"
+        ]
+      },
+      {
+        "id": "poder-infinitive-hw05",
+        "tag": "form",
+        "prompt": {
+          "ru": "(vosotros) ___ (poder) abrir la puerta.",
+          "uk": "(vosotros) ___ (poder) abrir la puerta.",
+          "en": "(vosotros) ___ (poder) abrir la puerta.",
+          "es": "(vosotros) ___ (poder) abrir la puerta."
+        },
+        "answer": "podéis",
+        "options": [
+          "podéis",
+          "puedo",
+          "puede"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tarjeta",
+        "translations": {
+          "ru": "карта",
+          "uk": "картка",
+          "en": "card",
+          "es": "medio de pago; cartulina"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "qi01",
+        "tag": "form",
+        "prompt": {
+          "ru": "Yo ___ aprender español.",
+          "uk": "Yo ___ aprender español.",
+          "en": "Yo ___ aprender español.",
+          "es": "Yo ___ aprender español."
+        },
+        "options": [
+          "quiero",
+          "quieres",
+          "quieren"
+        ],
+        "answer": "quiero"
+      },
+      {
+        "id": "qi02",
+        "tag": "person",
+        "prompt": {
+          "ru": "Nosotros ___ aprender español.",
+          "uk": "Nosotros ___ aprender español.",
+          "en": "Nosotros ___ aprender español.",
+          "es": "Nosotros ___ aprender español."
+        },
+        "options": [
+          "queremos",
+          "queréis",
+          "quieren"
+        ],
+        "answer": "queremos"
+      }
     ]
   }
 }

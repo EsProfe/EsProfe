@@ -473,6 +473,142 @@
         ],
         "answer": "Carlos va a comprar pan."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "ir-a-infinitive-hw01",
+        "tag": "form",
+        "prompt": {
+          "ru": "(yo) ___ (ir) a comprar un regalo.",
+          "uk": "(yo) ___ (ir) a comprar un regalo.",
+          "en": "(yo) ___ (ir) a comprar un regalo.",
+          "es": "(yo) ___ (ir) a comprar un regalo."
+        },
+        "answer": "voy",
+        "options": [
+          "voy",
+          "va",
+          "vais"
+        ]
+      },
+      {
+        "id": "ir-a-infinitive-hw02",
+        "tag": "form",
+        "prompt": {
+          "ru": "(tú) ___ (ir) a leer el libro.",
+          "uk": "(tú) ___ (ir) a leer el libro.",
+          "en": "(tú) ___ (ir) a leer el libro.",
+          "es": "(tú) ___ (ir) a leer el libro."
+        },
+        "answer": "vas",
+        "options": [
+          "vas",
+          "vamos",
+          "van"
+        ]
+      },
+      {
+        "id": "ir-a-infinitive-hw03",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ella) ___ (ir) a viajar a Granada.",
+          "uk": "(ella) ___ (ir) a viajar a Granada.",
+          "en": "(ella) ___ (ir) a viajar a Granada.",
+          "es": "(ella) ___ (ir) a viajar a Granada."
+        },
+        "answer": "va",
+        "options": [
+          "va",
+          "vais",
+          "voy"
+        ]
+      },
+      {
+        "id": "ir-a-infinitive-hw04",
+        "tag": "form",
+        "prompt": {
+          "ru": "(nosotros) ___ (ir) a visitar a Ana.",
+          "uk": "(nosotros) ___ (ir) a visitar a Ana.",
+          "en": "(nosotros) ___ (ir) a visitar a Ana.",
+          "es": "(nosotros) ___ (ir) a visitar a Ana."
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "van",
+          "vas"
+        ]
+      },
+      {
+        "id": "ir-a-infinitive-hw05",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ellos) ___ (ir) a cenar juntos.",
+          "uk": "(ellos) ___ (ir) a cenar juntos.",
+          "en": "(ellos) ___ (ir) a cenar juntos.",
+          "es": "(ellos) ___ (ir) a cenar juntos."
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "vas",
+          "vamos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "regalo",
+        "translations": {
+          "ru": "подарок",
+          "uk": "подарунок",
+          "en": "gift",
+          "es": "obsequio"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "answer": "encanta",
+        "id": "ei01",
+        "options": [
+          "encanta",
+          "encantan",
+          "encanto"
+        ],
+        "prompt": {
+          "en": "Me ___ viajar.",
+          "es": "Me ___ viajar.",
+          "ru": "Me ___ viajar.",
+          "uk": "Me ___ viajar."
+        },
+        "tag": "singular"
+      },
+      {
+        "answer": "encantan",
+        "id": "ei02",
+        "options": [
+          "encantan",
+          "encanta",
+          "encantamos"
+        ],
+        "prompt": {
+          "en": "Me ___ las playas.",
+          "es": "Me ___ las playas.",
+          "ru": "Me ___ las playas.",
+          "uk": "Me ___ las playas."
+        },
+        "tag": "plural"
+      }
     ]
   }
 }

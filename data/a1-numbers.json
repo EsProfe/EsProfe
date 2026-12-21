@@ -1307,6 +1307,142 @@
           "dos cientos"
         ]
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "numbers-hw01",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "17 = ___",
+          "uk": "17 = ___",
+          "en": "17 = ___",
+          "es": "17 = ___"
+        },
+        "answer": "diecisiete",
+        "options": [
+          "diecisiete",
+          "setenta",
+          "dieciséis"
+        ]
+      },
+      {
+        "id": "numbers-hw02",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "26 = ___",
+          "uk": "26 = ___",
+          "en": "26 = ___",
+          "es": "26 = ___"
+        },
+        "answer": "veintiséis",
+        "options": [
+          "veintiséis",
+          "veintisiete",
+          "sesenta"
+        ]
+      },
+      {
+        "id": "numbers-hw03",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "42 = ___",
+          "uk": "42 = ___",
+          "en": "42 = ___",
+          "es": "42 = ___"
+        },
+        "answer": "cuarenta y dos",
+        "options": [
+          "cuarenta y dos",
+          "veinticuatro",
+          "catorce"
+        ]
+      },
+      {
+        "id": "numbers-hw04",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "78 = ___",
+          "uk": "78 = ___",
+          "en": "78 = ___",
+          "es": "78 = ___"
+        },
+        "answer": "setenta y ocho",
+        "options": [
+          "setenta y ocho",
+          "ochenta y siete",
+          "sesenta y ocho"
+        ]
+      },
+      {
+        "id": "numbers-hw05",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "300 = ___",
+          "uk": "300 = ___",
+          "en": "300 = ___",
+          "es": "300 = ___"
+        },
+        "answer": "trescientos",
+        "options": [
+          "trescientos",
+          "treinta",
+          "trescientas mil"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "diecisiete",
+        "translations": {
+          "ru": "семнадцать",
+          "uk": "сімнадцять",
+          "en": "seventeen",
+          "es": "17"
+        }
+      },
+      {
+        "word": "veintiséis",
+        "translations": {
+          "ru": "двадцать шесть",
+          "uk": "двадцять шість",
+          "en": "twenty-six",
+          "es": "26"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "i1",
+        "tag": "name",
+        "prompt": {
+          "ru": "Вы хотите спросить имя нового знакомого на tú. Что сказать?",
+          "uk": "Ви хочете запитати ім'я нового знайомого на tú. Що сказати?",
+          "en": "You want to ask a new acquaintance's name using tú. What do you say?",
+          "es": "Quieres preguntar el nombre de una persona tratándola de tú. ¿Qué dices?"
+        },
+        "options": [
+          "¿Cómo te llamas?",
+          "¿Dónde vives?",
+          "¿De dónde eres?"
+        ],
+        "answer": "¿Cómo te llamas?"
+      },
+      {
+        "id": "i2",
+        "tag": "name",
+        "prompt": {
+          "ru": "Какая фраза естественно означает «Меня зовут Lucía»?",
+          "uk": "Яка фраза природно означає «Мене звати Lucía»?",
+          "en": "Which phrase naturally means 'My name is Lucía'?",
+          "es": "¿Qué frase sirve para decir tu nombre si eres Lucía?"
+        },
+        "options": [
+          "Me llamo Lucía",
+          "Vivo Lucía",
+          "Soy de Lucía"
+        ],
+        "answer": "Me llamo Lucía"
+      }
     ]
   }
 }

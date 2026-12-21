@@ -666,6 +666,203 @@
           "es": "La cafetería de la plaza."
         }
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "reading-hw01",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Hola, Bea. Estoy en el parque. — Luis». ¿Quién escribe?",
+          "uk": "«Hola, Bea. Estoy en el parque. — Luis». ¿Quién escribe?",
+          "en": "«Hola, Bea. Estoy en el parque. — Luis». ¿Quién escribe?",
+          "es": "«Hola, Bea. Estoy en el parque. — Luis». ¿Quién escribe?"
+        },
+        "answer": "Luis",
+        "options": [
+          "Luis",
+          "Bea",
+          "Ana"
+        ]
+      },
+      {
+        "id": "reading-hw02",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Abierto de 10:00 a 18:00». ¿A qué hora abre?",
+          "uk": "«Abierto de 10:00 a 18:00». ¿A qué hora abre?",
+          "en": "«Abierto de 10:00 a 18:00». ¿A qué hora abre?",
+          "es": "«Abierto de 10:00 a 18:00». ¿A qué hora abre?"
+        },
+        "answer": "10:00",
+        "options": [
+          "10:00",
+          "18:00",
+          "09:00"
+        ]
+      },
+      {
+        "id": "reading-hw03",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Cerrado los martes». ¿Qué día no abre?",
+          "uk": "«Cerrado los martes». ¿Qué día no abre?",
+          "en": "«Cerrado los martes». ¿Qué día no abre?",
+          "es": "«Cerrado los martes». ¿Qué día no abre?"
+        },
+        "answer": "Martes",
+        "options": [
+          "Martes",
+          "Lunes",
+          "Miércoles"
+        ]
+      },
+      {
+        "id": "reading-hw04",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Te espero en el museo». ¿Dónde está la cita?",
+          "uk": "«Te espero en el museo». ¿Dónde está la cita?",
+          "en": "«Te espero en el museo». ¿Dónde está la cita?",
+          "es": "«Te espero en el museo». ¿Dónde está la cita?"
+        },
+        "answer": "En el museo",
+        "options": [
+          "En el museo",
+          "En el banco",
+          "En la escuela"
+        ]
+      },
+      {
+        "id": "reading-hw05",
+        "tag": "message",
+        "prompt": {
+          "ru": "«El precio es de seis euros». ¿Cuánto cuesta?",
+          "uk": "«El precio es de seis euros». ¿Cuánto cuesta?",
+          "en": "«El precio es de seis euros». ¿Cuánto cuesta?",
+          "es": "«El precio es de seis euros». ¿Cuánto cuesta?"
+        },
+        "answer": "6 euros",
+        "options": [
+          "6 euros",
+          "7 euros",
+          "16 euros"
+        ]
+      },
+      {
+        "id": "reading-hw06",
+        "tag": "message",
+        "prompt": {
+          "ru": "«La clase empieza a las nueve». ¿A qué hora empieza?",
+          "uk": "«La clase empieza a las nueve». ¿A qué hora empieza?",
+          "en": "«La clase empieza a las nueve». ¿A qué hora empieza?",
+          "es": "«La clase empieza a las nueve». ¿A qué hora empieza?"
+        },
+        "answer": "9:00",
+        "options": [
+          "9:00",
+          "8:00",
+          "10:00"
+        ]
+      },
+      {
+        "id": "reading-hw07",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Hoy no hay clase». ¿Hay clase hoy?",
+          "uk": "«Hoy no hay clase». ¿Hay clase hoy?",
+          "en": "«Hoy no hay clase». ¿Hay clase hoy?",
+          "es": "«Hoy no hay clase». ¿Hay clase hoy?"
+        },
+        "answer": "No",
+        "options": [
+          "No",
+          "Sí",
+          "A las cinco"
+        ]
+      },
+      {
+        "id": "reading-hw08",
+        "tag": "message",
+        "prompt": {
+          "ru": "«Compra leche, por favor». ¿Qué hay que comprar?",
+          "uk": "«Compra leche, por favor». ¿Qué hay que comprar?",
+          "en": "«Compra leche, por favor». ¿Qué hay que comprar?",
+          "es": "«Compra leche, por favor». ¿Qué hay que comprar?"
+        },
+        "answer": "Leche",
+        "options": [
+          "Leche",
+          "Pan",
+          "Arroz"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "parque",
+        "translations": {
+          "ru": "парк",
+          "uk": "парк",
+          "en": "park",
+          "es": "espacio público con vegetación"
+        }
+      },
+      {
+        "word": "martes",
+        "translations": {
+          "ru": "вторник",
+          "uk": "вівторок",
+          "en": "Tuesday",
+          "es": "día posterior al lunes"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "sp1",
+        "tag": "invite",
+        "prompt": {
+          "ru": "«Встретимся в субботу?»",
+          "uk": "«Зустрінемося в суботу?»",
+          "en": "“Shall we meet on Saturday?”",
+          "es": "Elige la frase correcta."
+        },
+        "options": [
+          "¿Quedamos el sábado?",
+          "¿Estamos el sábado?",
+          "¿Tenemos sábado?"
+        ],
+        "answer": "¿Quedamos el sábado?"
+      },
+      {
+        "id": "sp2",
+        "tag": "invite",
+        "prompt": {
+          "ru": "«Хочешь выпить кофе?»",
+          "uk": "«Хочеш випити кави?»",
+          "en": "“Would you like to have a coffee?”",
+          "es": "Elige la pregunta correcta."
+        },
+        "options": [
+          "¿Te apetece tomar un café?",
+          "¿Te gusta tomar café es?",
+          "¿Tienes café tomar?"
+        ],
+        "answer": "¿Te apetece tomar un café?"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "re1",
+      "re2",
+      "re3",
+      "re4",
+      "re6",
+      "re7",
+      "re8",
+      "re9",
+      "re10",
+      "re11",
+      "re12"
     ]
   }
 }

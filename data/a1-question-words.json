@@ -670,6 +670,142 @@
         ],
         "answer": "¿Dónde vives?"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "question-words-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "¿___ está el hotel? — En la plaza.",
+          "uk": "¿___ está el hotel? — En la plaza.",
+          "en": "¿___ está el hotel? — En la plaza.",
+          "es": "¿___ está el hotel? — En la plaza."
+        },
+        "answer": "Dónde",
+        "options": [
+          "Dónde",
+          "Cuándo",
+          "Quién"
+        ]
+      },
+      {
+        "id": "question-words-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "¿___ llega el tren? — A las seis.",
+          "uk": "¿___ llega el tren? — A las seis.",
+          "en": "¿___ llega el tren? — A las seis.",
+          "es": "¿___ llega el tren? — A las seis."
+        },
+        "answer": "Cuándo",
+        "options": [
+          "Cuándo",
+          "Quién",
+          "Cuál"
+        ]
+      },
+      {
+        "id": "question-words-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "¿___ es esa mujer? — Mi hermana.",
+          "uk": "¿___ es esa mujer? — Mi hermana.",
+          "en": "¿___ es esa mujer? — Mi hermana.",
+          "es": "¿___ es esa mujer? — Mi hermana."
+        },
+        "answer": "Quién",
+        "options": [
+          "Quién",
+          "Dónde",
+          "Cuándo"
+        ]
+      },
+      {
+        "id": "question-words-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "¿___ años tienes? — Veinte.",
+          "uk": "¿___ años tienes? — Veinte.",
+          "en": "¿___ años tienes? — Veinte.",
+          "es": "¿___ años tienes? — Veinte."
+        },
+        "answer": "Cuántos",
+        "options": [
+          "Cuántos",
+          "Cuánto",
+          "Cuántas"
+        ]
+      },
+      {
+        "id": "question-words-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "¿___ estás? — Muy bien.",
+          "uk": "¿___ estás? — Muy bien.",
+          "en": "¿___ estás? — Muy bien.",
+          "es": "¿___ estás? — Muy bien."
+        },
+        "answer": "Cómo",
+        "options": [
+          "Cómo",
+          "Dónde",
+          "Cuándo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "hotel",
+        "translations": {
+          "ru": "гостиница",
+          "uk": "готель",
+          "en": "hotel",
+          "es": "alojamiento para viajeros"
+        }
+      },
+      {
+        "word": "plaza",
+        "translations": {
+          "ru": "площадь",
+          "uk": "площа",
+          "en": "square",
+          "es": "espacio público abierto"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "bq1",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Преврати в вопрос: Hablas español.",
+          "uk": "Перетвори на питання: Hablas español.",
+          "en": "Turn it into a question: Hablas español.",
+          "es": "Convierte en pregunta: Hablas español."
+        },
+        "options": [
+          "¿Hablas español?",
+          "¿Haces hablar español?",
+          "Hablas español."
+        ],
+        "answer": "¿Hablas español?"
+      },
+      {
+        "id": "bq2",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Выбери правильный вопрос.",
+          "uk": "Обери правильне питання.",
+          "en": "Choose the correct question.",
+          "es": "Elige la pregunta correcta."
+        },
+        "options": [
+          "¿Trabajas aquí?",
+          "¿Haces trabajas aquí?",
+          "¿Trabajas aquí."
+        ],
+        "answer": "¿Trabajas aquí?"
+      }
     ]
   }
 }

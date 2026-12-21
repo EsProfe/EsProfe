@@ -668,6 +668,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>La elección depende de la información que queremos dar.</p><div class=\"rule\"><b>Ser: características</b><p>El edificio es antiguo. Ana es médica.</p></div><div class=\"rule\"><b>Estar: estado y ubicación</b><p>La puerta está abierta. El museo está en el centro.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>La elección depende de la información que queremos dar.</p><div class=\"rule\"><b>Hay: existencia</b><p>Hay expresa existencia: Hay un museo en el centro.<br>Singular: con un sustantivo contable se usa frecuentemente un / una: Hay un museo; hay una tienda.<br>Plural: a menudo sin artículo — Hay museos. También son posibles unos / unas: Hay unas tiendas — hay varias tiendas.<br>Los sustantivos incontables pueden aparecer sin artículo: Hay agua.</p></div><div class=\"rule\"><b>Compara</b><p>Hay un museo. El museo está en el centro. La ciudad es tranquila.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-17-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El museo ___ en la plaza.",
+          "uk": "El museo ___ en la plaza.",
+          "en": "El museo ___ en la plaza.",
+          "es": "El museo ___ en la plaza."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ]
+      },
+      {
+        "id": "a2-17-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En el barrio ___ tres panaderías.",
+          "uk": "En el barrio ___ tres panaderías.",
+          "en": "En el barrio ___ tres panaderías.",
+          "es": "En el barrio ___ tres panaderías."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "están",
+          "son"
+        ]
+      },
+      {
+        "id": "a2-17-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Las ventanas ___ cerradas ahora.",
+          "uk": "Las ventanas ___ cerradas ahora.",
+          "en": "Las ventanas ___ cerradas ahora.",
+          "es": "Las ventanas ___ cerradas ahora."
+        },
+        "answer": "están",
+        "options": [
+          "están",
+          "son",
+          "hay"
+        ]
+      },
+      {
+        "id": "a2-17-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Clara ___ arquitecta.",
+          "uk": "Clara ___ arquitecta.",
+          "en": "Clara ___ arquitecta.",
+          "es": "Clara ___ arquitecta."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ]
+      },
+      {
+        "id": "a2-17-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Los platos ___ de cerámica.",
+          "uk": "Los platos ___ de cerámica.",
+          "en": "Los platos ___ de cerámica.",
+          "es": "Los platos ___ de cerámica."
+        },
+        "answer": "son",
+        "options": [
+          "son",
+          "están",
+          "hay"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "plaza",
+        "translations": {
+          "ru": "площадь",
+          "uk": "площа",
+          "en": "square",
+          "es": "espacio público abierto"
+        }
+      },
+      {
+        "word": "panaderías",
+        "translations": {
+          "ru": "булочные",
+          "uk": "пекарні",
+          "en": "bakeries",
+          "es": "tiendas de pan"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Yo ___ estudiar.",
+          "uk": "Yo ___ estudiar.",
+          "en": "Yo ___ estudiar.",
+          "es": "Yo ___ estudiar."
+        },
+        "answer": "tengo que",
+        "options": [
+          "tengo que",
+          "tiene que",
+          "hay que"
+        ],
+        "id": "a2-16-044588e5887a",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ trabajar. (tener que)",
+          "uk": "Tú ___ trabajar. (tener que)",
+          "en": "Tú ___ trabajar. (tener que)",
+          "es": "Tú ___ trabajar. (tener que)"
+        },
+        "answer": "tienes que",
+        "options": [
+          "tienes que",
+          "tengo que",
+          "tienen que"
+        ],
+        "id": "a2-16-b6a505bda989",
+        "tag": "topic"
+      }
+    ]
   }
 }

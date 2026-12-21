@@ -534,6 +534,146 @@
         },
         "answer": "Подлежащее + глагол + дополнение"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "basic-word-order-hw01",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Соберите предложение в нейтральном порядке (подлежащее — глагол — дополнение). Начните с Lucía.",
+          "uk": "Складіть речення в нейтральному порядку (підмет — дієслово — додаток). Почніть із Lucía.",
+          "en": "Build a sentence in neutral order (subject–verb–object). Start with Lucía.",
+          "es": "Ordena la frase (sujeto, verbo, complemento). Empieza por Lucía."
+        },
+        "answer": "Lucía lee el periódico.",
+        "options": [
+          "Lucía",
+          "lee",
+          "el",
+          "periódico."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "basic-word-order-hw02",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Нейтральный порядок (подлежащее, глагол, дополнение): Pedro / compra / pan.",
+          "uk": "Нейтральний порядок (підмет, дієслово, додаток): Pedro / compra / pan.",
+          "en": "Neutral order (subject, verb, object): Pedro / compra / pan.",
+          "es": "Orden neutro (sujeto, verbo, complemento): Pedro / compra / pan."
+        },
+        "answer": "Pedro compra pan.",
+        "options": [
+          "Pedro compra pan.",
+          "Pedro pan compra.",
+          "Compra pan Pedro."
+        ]
+      },
+      {
+        "id": "basic-word-order-hw03",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Соберите предложение в нейтральном порядке (подлежащее — глагол — дополнение). Начните с Marta.",
+          "uk": "Складіть речення в нейтральному порядку (підмет — дієслово — додаток). Почніть із Marta.",
+          "en": "Build a sentence in neutral order (subject–verb–object). Start with Marta.",
+          "es": "Ordena la frase (sujeto, verbo, complemento). Empieza por Marta."
+        },
+        "answer": "Marta tiene una bicicleta.",
+        "options": [
+          "Marta",
+          "tiene",
+          "una",
+          "bicicleta."
+        ],
+        "type": "ordering"
+      },
+      {
+        "id": "basic-word-order-hw04",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Нейтральный порядок (подлежащее, глагол, дополнение): Los niños / comen / fruta.",
+          "uk": "Нейтральний порядок (підмет, дієслово, додаток): Los niños / comen / fruta.",
+          "en": "Neutral order (subject, verb, object): Los niños / comen / fruta.",
+          "es": "Orden neutro (sujeto, verbo, complemento): Los niños / comen / fruta."
+        },
+        "answer": "Los niños comen fruta.",
+        "options": [
+          "Los niños comen fruta.",
+          "Fruta los niños comen.",
+          "Comen fruta los niños."
+        ]
+      },
+      {
+        "id": "basic-word-order-hw05",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Нейтральный порядок (подлежащее, глагол, дополнение): Sara / escucha / música.",
+          "uk": "Нейтральний порядок (підмет, дієслово, додаток): Sara / escucha / música.",
+          "en": "Neutral order (subject, verb, object): Sara / escucha / música.",
+          "es": "Orden neutro (sujeto, verbo, complemento): Sara / escucha / música."
+        },
+        "answer": "Sara escucha música.",
+        "options": [
+          "Sara escucha música.",
+          "Escucha Sara música.",
+          "Música escucha Sara."
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "periódico",
+        "translations": {
+          "ru": "газета",
+          "uk": "газета",
+          "en": "newspaper",
+          "es": "publicación de noticias"
+        }
+      },
+      {
+        "word": "compra",
+        "translations": {
+          "ru": "покупки",
+          "uk": "покупки",
+          "en": "shopping",
+          "es": "acción de comprar"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "sp1",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Какое местоимение означает «я»?",
+          "uk": "Який займенник означає «я»?",
+          "en": "Which pronoun means “I”?",
+          "es": "¿Qué pronombre corresponde a la primera persona singular?"
+        },
+        "options": [
+          "yo",
+          "tú",
+          "él"
+        ],
+        "answer": "yo"
+      },
+      {
+        "id": "sp2",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Выбери местоимение: ___ eres María.",
+          "uk": "Обери займенник: ___ eres María.",
+          "en": "Choose the pronoun: ___ eres María.",
+          "es": "Elige el pronombre: ___ eres María."
+        },
+        "options": [
+          "Tú",
+          "Ella",
+          "Yo"
+        ],
+        "answer": "Tú"
+      }
     ]
   }
 }

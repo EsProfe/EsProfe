@@ -585,6 +585,145 @@
         ],
         "answer": "¿Llueve?"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "weather-seasons-hw01",
+        "tag": "weather",
+        "prompt": {
+          "ru": "El termómetro marca 35 grados. Hace ___.",
+          "uk": "El termómetro marca 35 grados. Hace ___.",
+          "en": "El termómetro marca 35 grados. Hace ___.",
+          "es": "El termómetro marca 35 grados. Hace ___."
+        },
+        "answer": "calor",
+        "options": [
+          "calor",
+          "frío",
+          "nieve"
+        ]
+      },
+      {
+        "id": "weather-seasons-hw02",
+        "tag": "weather",
+        "prompt": {
+          "ru": "Caen copos blancos del cielo. ___.",
+          "uk": "Caen copos blancos del cielo. ___.",
+          "en": "Caen copos blancos del cielo. ___.",
+          "es": "Caen copos blancos del cielo. ___."
+        },
+        "answer": "Nieva",
+        "options": [
+          "Nieva",
+          "Llueve",
+          "Hace sol"
+        ]
+      },
+      {
+        "id": "weather-seasons-hw03",
+        "tag": "weather",
+        "prompt": {
+          "ru": "El cielo está cubierto de nubes. Está ___.",
+          "uk": "El cielo está cubierto de nubes. Está ___.",
+          "en": "El cielo está cubierto de nubes. Está ___.",
+          "es": "El cielo está cubierto de nubes. Está ___."
+        },
+        "answer": "nublado",
+        "options": [
+          "nublado",
+          "despejado",
+          "soleado"
+        ]
+      },
+      {
+        "id": "weather-seasons-hw04",
+        "tag": "weather",
+        "prompt": {
+          "ru": "Después de primavera viene el ___.",
+          "uk": "Después de primavera viene el ___.",
+          "en": "Después de primavera viene el ___.",
+          "es": "Después de primavera viene el ___."
+        },
+        "answer": "verano",
+        "options": [
+          "verano",
+          "invierno",
+          "otoño"
+        ]
+      },
+      {
+        "id": "weather-seasons-hw05",
+        "tag": "weather",
+        "prompt": {
+          "ru": "La temperatura es de cero grados. Hace ___.",
+          "uk": "La temperatura es de cero grados. Hace ___.",
+          "en": "La temperatura es de cero grados. Hace ___.",
+          "es": "La temperatura es de cero grados. Hace ___."
+        },
+        "answer": "frío",
+        "options": [
+          "frío",
+          "calor",
+          "viento fuerte"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "calor",
+        "translations": {
+          "ru": "жара",
+          "uk": "спека",
+          "en": "heat",
+          "es": "temperatura alta"
+        }
+      },
+      {
+        "word": "nublado",
+        "translations": {
+          "ru": "облачно",
+          "uk": "хмарно",
+          "en": "cloudy",
+          "es": "cubierto de nubes"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "jb01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Кто работает в больнице?",
+          "uk": "Хто працює в лікарні?",
+          "en": "Who works in a hospital?",
+          "es": "¿Quién trabaja en un hospital?"
+        },
+        "options": [
+          "El médico.",
+          "El camarero.",
+          "El peluquero."
+        ],
+        "answer": "El médico."
+      },
+      {
+        "id": "jb02",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Выбери фразу: «Ана преподаватель».",
+          "uk": "Обери фразу: «Ана викладачка».",
+          "en": "Choose: “Ana is a teacher.”",
+          "es": "Elige la frase correcta."
+        },
+        "options": [
+          "Ana es profesora.",
+          "Ana es una profesora.",
+          "Ana está profesora."
+        ],
+        "answer": "Ana es profesora."
+      }
+    ],
+    "homeworkExcludedIds": [
+      "we02"
     ]
   }
 }

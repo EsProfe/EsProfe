@@ -618,6 +618,142 @@
           "tres horas"
         ]
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "date-time-hw01",
+        "tag": "days",
+        "prompt": {
+          "ru": "Lunes, martes, ___, jueves.",
+          "uk": "Lunes, martes, ___, jueves.",
+          "en": "Lunes, martes, ___, jueves.",
+          "es": "Lunes, martes, ___, jueves."
+        },
+        "answer": "miércoles",
+        "options": [
+          "miércoles",
+          "viernes",
+          "domingo"
+        ]
+      },
+      {
+        "id": "date-time-hw02",
+        "tag": "days",
+        "prompt": {
+          "ru": "Enero, febrero, ___, abril.",
+          "uk": "Enero, febrero, ___, abril.",
+          "en": "Enero, febrero, ___, abril.",
+          "es": "Enero, febrero, ___, abril."
+        },
+        "answer": "marzo",
+        "options": [
+          "marzo",
+          "mayo",
+          "junio"
+        ]
+      },
+      {
+        "id": "date-time-hw03",
+        "tag": "days",
+        "prompt": {
+          "ru": "07:15 — Son las siete y ___.",
+          "uk": "07:15 — Son las siete y ___.",
+          "en": "07:15 — Son las siete y ___.",
+          "es": "07:15 — Son las siete y ___."
+        },
+        "answer": "cuarto",
+        "options": [
+          "cuarto",
+          "media",
+          "cinco"
+        ]
+      },
+      {
+        "id": "date-time-hw04",
+        "tag": "days",
+        "prompt": {
+          "ru": "13:30 — Es la una y ___.",
+          "uk": "13:30 — Es la una y ___.",
+          "en": "13:30 — Es la una y ___.",
+          "es": "13:30 — Es la una y ___."
+        },
+        "answer": "media",
+        "options": [
+          "media",
+          "cuarto",
+          "diez"
+        ]
+      },
+      {
+        "id": "date-time-hw05",
+        "tag": "days",
+        "prompt": {
+          "ru": "12/10 — El doce de ___.",
+          "uk": "12/10 — El doce de ___.",
+          "en": "12/10 — El doce de ___.",
+          "es": "12/10 — El doce de ___."
+        },
+        "answer": "octubre",
+        "options": [
+          "octubre",
+          "diciembre",
+          "noviembre"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "martes",
+        "translations": {
+          "ru": "вторник",
+          "uk": "вівторок",
+          "en": "Tuesday",
+          "es": "día posterior al lunes"
+        }
+      },
+      {
+        "word": "jueves",
+        "translations": {
+          "ru": "четверг",
+          "uk": "четвер",
+          "en": "Thursday",
+          "es": "día después del miércoles"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "n1",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "Как по-испански 8?",
+          "uk": "Як іспанською 8?",
+          "en": "How do you say 8 in Spanish?",
+          "es": "¿Cómo se escribe el número 8?"
+        },
+        "options": [
+          "ocho",
+          "once",
+          "cinco"
+        ],
+        "answer": "ocho"
+      },
+      {
+        "id": "n2",
+        "tag": "zero20",
+        "prompt": {
+          "ru": "Какое число означает quince?",
+          "uk": "Яке число означає quince?",
+          "en": "Which number is quince?",
+          "es": "¿Qué número es quince?"
+        },
+        "options": [
+          "15",
+          "14",
+          "50"
+        ],
+        "answer": "15"
+      }
     ]
   }
 }

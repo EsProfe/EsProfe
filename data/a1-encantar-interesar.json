@@ -470,6 +470,142 @@
       "person": 0,
       "plural": 2,
       "singular": 1
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "encantar-interesar-hw01",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "Me ___ los museos. (encantar)",
+          "uk": "Me ___ los museos. (encantar)",
+          "en": "Me ___ los museos. (encantar)",
+          "es": "Me ___ los museos. (encantar)"
+        },
+        "answer": "encantan",
+        "options": [
+          "encantan",
+          "encanta",
+          "encanto"
+        ]
+      },
+      {
+        "id": "encantar-interesar-hw02",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "Nos ___ la música. (encantar)",
+          "uk": "Nos ___ la música. (encantar)",
+          "en": "Nos ___ la música. (encantar)",
+          "es": "Nos ___ la música. (encantar)"
+        },
+        "answer": "encanta",
+        "options": [
+          "encanta",
+          "encantan",
+          "encantamos"
+        ]
+      },
+      {
+        "id": "encantar-interesar-hw03",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "A Pablo ___ interesa la historia.",
+          "uk": "A Pablo ___ interesa la historia.",
+          "en": "A Pablo ___ interesa la historia.",
+          "es": "A Pablo ___ interesa la historia."
+        },
+        "answer": "le",
+        "options": [
+          "le",
+          "les",
+          "te"
+        ]
+      },
+      {
+        "id": "encantar-interesar-hw04",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "¿Te ___ estos libros? (interesar)",
+          "uk": "¿Te ___ estos libros? (interesar)",
+          "en": "¿Te ___ estos libros? (interesar)",
+          "es": "¿Te ___ estos libros? (interesar)"
+        },
+        "answer": "interesan",
+        "options": [
+          "interesan",
+          "interesa",
+          "interesas"
+        ]
+      },
+      {
+        "id": "encantar-interesar-hw05",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "A ellas ___ encanta bailar.",
+          "uk": "A ellas ___ encanta bailar.",
+          "en": "A ellas ___ encanta bailar.",
+          "es": "A ellas ___ encanta bailar."
+        },
+        "answer": "les",
+        "options": [
+          "les",
+          "le",
+          "nos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "museos",
+        "translations": {
+          "ru": "музеи",
+          "uk": "музеї",
+          "en": "museums",
+          "es": "lugares de exposición cultural"
+        }
+      },
+      {
+        "word": "música",
+        "translations": {
+          "ru": "музыка",
+          "uk": "музика",
+          "en": "music",
+          "es": "arte de combinar sonidos"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "gu01",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Me ___ el café.",
+          "uk": "Me ___ el café.",
+          "en": "Me ___ el café.",
+          "es": "Me ___ el café."
+        },
+        "options": [
+          "gusta",
+          "gustan",
+          "gusto"
+        ],
+        "answer": "gusta"
+      },
+      {
+        "id": "gu02",
+        "tag": "plural",
+        "prompt": {
+          "ru": "Me ___ los libros.",
+          "uk": "Me ___ los libros.",
+          "en": "Me ___ los libros.",
+          "es": "Me ___ los libros."
+        },
+        "options": [
+          "gustan",
+          "gusta",
+          "gustamos"
+        ],
+        "answer": "gustan"
+      }
+    ]
   }
 }

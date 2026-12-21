@@ -350,6 +350,142 @@
         ],
         "answer": "ayudamos"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "present-ar-hw01",
+        "tag": "method",
+        "prompt": {
+          "ru": "(yo) ___ (cantar) en casa.",
+          "uk": "(yo) ___ (cantar) en casa.",
+          "en": "(yo) ___ (cantar) en casa.",
+          "es": "(yo) ___ (cantar) en casa."
+        },
+        "answer": "canto",
+        "options": [
+          "canto",
+          "canta",
+          "cantáis"
+        ]
+      },
+      {
+        "id": "present-ar-hw02",
+        "tag": "method",
+        "prompt": {
+          "ru": "(tú) ___ (comprar) pan.",
+          "uk": "(tú) ___ (comprar) pan.",
+          "en": "(tú) ___ (comprar) pan.",
+          "es": "(tú) ___ (comprar) pan."
+        },
+        "answer": "compras",
+        "options": [
+          "compras",
+          "compramos",
+          "compran"
+        ]
+      },
+      {
+        "id": "present-ar-hw03",
+        "tag": "method",
+        "prompt": {
+          "ru": "(ella) ___ (bailar) los sábados.",
+          "uk": "(ella) ___ (bailar) los sábados.",
+          "en": "(ella) ___ (bailar) los sábados.",
+          "es": "(ella) ___ (bailar) los sábados."
+        },
+        "answer": "baila",
+        "options": [
+          "baila",
+          "bailáis",
+          "bailo"
+        ]
+      },
+      {
+        "id": "present-ar-hw04",
+        "tag": "method",
+        "prompt": {
+          "ru": "(nosotros) ___ (caminar) al parque.",
+          "uk": "(nosotros) ___ (caminar) al parque.",
+          "en": "(nosotros) ___ (caminar) al parque.",
+          "es": "(nosotros) ___ (caminar) al parque."
+        },
+        "answer": "caminamos",
+        "options": [
+          "caminamos",
+          "caminan",
+          "caminas"
+        ]
+      },
+      {
+        "id": "present-ar-hw05",
+        "tag": "method",
+        "prompt": {
+          "ru": "(vosotros) ___ (escuchar) música.",
+          "uk": "(vosotros) ___ (escuchar) música.",
+          "en": "(vosotros) ___ (escuchar) música.",
+          "es": "(vosotros) ___ (escuchar) música."
+        },
+        "answer": "escucháis",
+        "options": [
+          "escucháis",
+          "escucho",
+          "escucha"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "cantar",
+        "translations": {
+          "ru": "петь",
+          "uk": "співати",
+          "en": "sing",
+          "es": "producir música con la voz"
+        }
+      },
+      {
+        "word": "casa",
+        "translations": {
+          "ru": "дом",
+          "uk": "дім",
+          "en": "house; home",
+          "es": "vivienda"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "seh1",
+        "tag": "ser",
+        "prompt": {
+          "ru": "Ana ___ profesora.",
+          "uk": "Ana ___ profesora.",
+          "en": "Ana ___ profesora.",
+          "es": "Ana ___ profesora."
+        },
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "answer": "es"
+      },
+      {
+        "id": "seh2",
+        "tag": "ser",
+        "prompt": {
+          "ru": "Carlos ___ de España.",
+          "uk": "Carlos ___ de España.",
+          "en": "Carlos ___ de España.",
+          "es": "Carlos ___ de España."
+        },
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "answer": "es"
+      }
     ]
   },
   "present-er": {
@@ -702,6 +838,142 @@
           "comprenden"
         ],
         "answer": "comprendemos"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "present-er-hw01",
+        "tag": "method",
+        "prompt": {
+          "ru": "(yo) ___ (beber) agua.",
+          "uk": "(yo) ___ (beber) agua.",
+          "en": "(yo) ___ (beber) agua.",
+          "es": "(yo) ___ (beber) agua."
+        },
+        "answer": "bebo",
+        "options": [
+          "bebo",
+          "bebe",
+          "bebéis"
+        ]
+      },
+      {
+        "id": "present-er-hw02",
+        "tag": "method",
+        "prompt": {
+          "ru": "(tú) ___ (leer) un libro.",
+          "uk": "(tú) ___ (leer) un libro.",
+          "en": "(tú) ___ (leer) un libro.",
+          "es": "(tú) ___ (leer) un libro."
+        },
+        "answer": "lees",
+        "options": [
+          "lees",
+          "leemos",
+          "leen"
+        ]
+      },
+      {
+        "id": "present-er-hw03",
+        "tag": "method",
+        "prompt": {
+          "ru": "(ella) ___ (vender) fruta.",
+          "uk": "(ella) ___ (vender) fruta.",
+          "en": "(ella) ___ (vender) fruta.",
+          "es": "(ella) ___ (vender) fruta."
+        },
+        "answer": "vende",
+        "options": [
+          "vende",
+          "vendéis",
+          "vendo"
+        ]
+      },
+      {
+        "id": "present-er-hw04",
+        "tag": "method",
+        "prompt": {
+          "ru": "(nosotros) ___ (aprender) español.",
+          "uk": "(nosotros) ___ (aprender) español.",
+          "en": "(nosotros) ___ (aprender) español.",
+          "es": "(nosotros) ___ (aprender) español."
+        },
+        "answer": "aprendemos",
+        "options": [
+          "aprendemos",
+          "aprenden",
+          "aprendes"
+        ]
+      },
+      {
+        "id": "present-er-hw05",
+        "tag": "method",
+        "prompt": {
+          "ru": "(ellos) ___ (comer) en casa.",
+          "uk": "(ellos) ___ (comer) en casa.",
+          "en": "(ellos) ___ (comer) en casa.",
+          "es": "(ellos) ___ (comer) en casa."
+        },
+        "answer": "comen",
+        "options": [
+          "comen",
+          "comes",
+          "comemos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "beber",
+        "translations": {
+          "ru": "пить",
+          "uk": "пити",
+          "en": "drink",
+          "es": "tomar un líquido"
+        }
+      },
+      {
+        "word": "agua",
+        "translations": {
+          "ru": "вода",
+          "uk": "вода",
+          "en": "water",
+          "es": "líquido transparente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ar1",
+        "tag": "method",
+        "prompt": {
+          "ru": "Какая основа у hablar?",
+          "uk": "Яка основа у hablar?",
+          "en": "What is the stem of hablar?",
+          "es": "¿Cuál es la raíz de hablar?"
+        },
+        "options": [
+          "habl-",
+          "habla-",
+          "hablar-"
+        ],
+        "answer": "habl-"
+      },
+      {
+        "id": "ar2",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Yo ___ español. (hablar)",
+          "uk": "Yo ___ español. (hablar)",
+          "en": "Yo ___ español. (hablar)",
+          "es": "Yo ___ español. (hablar)"
+        },
+        "options": [
+          "hablo",
+          "hablas",
+          "habla"
+        ],
+        "answer": "hablo"
       }
     ]
   },
@@ -1083,6 +1355,142 @@
           "es": "nosotros y vosotros"
         },
         "answer": "nosotros и vosotros"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "present-ir-hw01",
+        "tag": "method",
+        "prompt": {
+          "ru": "(yo) ___ (escribir) una carta.",
+          "uk": "(yo) ___ (escribir) una carta.",
+          "en": "(yo) ___ (escribir) una carta.",
+          "es": "(yo) ___ (escribir) una carta."
+        },
+        "answer": "escribo",
+        "options": [
+          "escribo",
+          "escribe",
+          "escribís"
+        ]
+      },
+      {
+        "id": "present-ir-hw02",
+        "tag": "method",
+        "prompt": {
+          "ru": "(tú) ___ (abrir) la puerta.",
+          "uk": "(tú) ___ (abrir) la puerta.",
+          "en": "(tú) ___ (abrir) la puerta.",
+          "es": "(tú) ___ (abrir) la puerta."
+        },
+        "answer": "abres",
+        "options": [
+          "abres",
+          "abrimos",
+          "abren"
+        ]
+      },
+      {
+        "id": "present-ir-hw03",
+        "tag": "method",
+        "prompt": {
+          "ru": "(ella) ___ (recibir) un mensaje.",
+          "uk": "(ella) ___ (recibir) un mensaje.",
+          "en": "(ella) ___ (recibir) un mensaje.",
+          "es": "(ella) ___ (recibir) un mensaje."
+        },
+        "answer": "recibe",
+        "options": [
+          "recibe",
+          "recibís",
+          "recibo"
+        ]
+      },
+      {
+        "id": "present-ir-hw04",
+        "tag": "method",
+        "prompt": {
+          "ru": "(nosotros) ___ (vivir) en Cádiz.",
+          "uk": "(nosotros) ___ (vivir) en Cádiz.",
+          "en": "(nosotros) ___ (vivir) en Cádiz.",
+          "es": "(nosotros) ___ (vivir) en Cádiz."
+        },
+        "answer": "vivimos",
+        "options": [
+          "vivimos",
+          "viven",
+          "vives"
+        ]
+      },
+      {
+        "id": "present-ir-hw05",
+        "tag": "method",
+        "prompt": {
+          "ru": "(vosotros) ___ (subir) al autobús.",
+          "uk": "(vosotros) ___ (subir) al autobús.",
+          "en": "(vosotros) ___ (subir) al autobús.",
+          "es": "(vosotros) ___ (subir) al autobús."
+        },
+        "answer": "subís",
+        "options": [
+          "subís",
+          "subo",
+          "sube"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "escribir",
+        "translations": {
+          "ru": "писать",
+          "uk": "писати",
+          "en": "write",
+          "es": "representar palabras por escrito"
+        }
+      },
+      {
+        "word": "carta",
+        "translations": {
+          "ru": "письмо; меню",
+          "uk": "лист; меню",
+          "en": "letter; menu",
+          "es": "mensaje escrito; lista de platos"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "er1",
+        "tag": "method",
+        "prompt": {
+          "ru": "Какая основа у comer?",
+          "uk": "Яка основа у comer?",
+          "en": "What is the stem of comer?",
+          "es": "¿Cuál es la raíz de comer?"
+        },
+        "options": [
+          "com-",
+          "come-",
+          "comer-"
+        ],
+        "answer": "com-"
+      },
+      {
+        "id": "er2",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Yo ___ aquí. (comer)",
+          "uk": "Yo ___ aquí. (comer)",
+          "en": "Yo ___ aquí. (comer)",
+          "es": "Yo ___ aquí. (comer)"
+        },
+        "options": [
+          "como",
+          "comes",
+          "come"
+        ],
+        "answer": "como"
       }
     ]
   },
@@ -1468,6 +1876,142 @@
           "comprendo"
         ],
         "answer": "comprende"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "present-mixed-regular-hw01",
+        "tag": "groups",
+        "prompt": {
+          "ru": "(tú) ___ (mirar) la tele.",
+          "uk": "(tú) ___ (mirar) la tele.",
+          "en": "(tú) ___ (mirar) la tele.",
+          "es": "(tú) ___ (mirar) la tele."
+        },
+        "answer": "miras",
+        "options": [
+          "miras",
+          "miramos",
+          "miran"
+        ]
+      },
+      {
+        "id": "present-mixed-regular-hw02",
+        "tag": "groups",
+        "prompt": {
+          "ru": "(nosotros) ___ (vender) libros.",
+          "uk": "(nosotros) ___ (vender) libros.",
+          "en": "(nosotros) ___ (vender) libros.",
+          "es": "(nosotros) ___ (vender) libros."
+        },
+        "answer": "vendemos",
+        "options": [
+          "vendemos",
+          "venden",
+          "vendes"
+        ]
+      },
+      {
+        "id": "present-mixed-regular-hw03",
+        "tag": "groups",
+        "prompt": {
+          "ru": "(ellos) ___ (escribir) correos.",
+          "uk": "(ellos) ___ (escribir) correos.",
+          "en": "(ellos) ___ (escribir) correos.",
+          "es": "(ellos) ___ (escribir) correos."
+        },
+        "answer": "escriben",
+        "options": [
+          "escriben",
+          "escribes",
+          "escribimos"
+        ]
+      },
+      {
+        "id": "present-mixed-regular-hw04",
+        "tag": "groups",
+        "prompt": {
+          "ru": "(ella) ___ (beber) agua.",
+          "uk": "(ella) ___ (beber) agua.",
+          "en": "(ella) ___ (beber) agua.",
+          "es": "(ella) ___ (beber) agua."
+        },
+        "answer": "bebe",
+        "options": [
+          "bebe",
+          "bebéis",
+          "bebo"
+        ]
+      },
+      {
+        "id": "present-mixed-regular-hw05",
+        "tag": "groups",
+        "prompt": {
+          "ru": "(yo) ___ (visitar) museos.",
+          "uk": "(yo) ___ (visitar) museos.",
+          "en": "(yo) ___ (visitar) museos.",
+          "es": "(yo) ___ (visitar) museos."
+        },
+        "answer": "visito",
+        "options": [
+          "visito",
+          "visita",
+          "visitáis"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "escribir",
+        "translations": {
+          "ru": "писать",
+          "uk": "писати",
+          "en": "write",
+          "es": "representar palabras por escrito"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ir1",
+        "tag": "method",
+        "prompt": {
+          "ru": "Какая основа у vivir?",
+          "uk": "Яка основа у vivir?",
+          "en": "What is the stem of vivir?",
+          "es": "¿Cuál es la raíz de vivir?"
+        },
+        "options": [
+          "viv-",
+          "vive-",
+          "vivir-"
+        ],
+        "answer": "viv-"
+      },
+      {
+        "id": "ir2",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Yo ___ en Elche. (vivir)",
+          "uk": "Yo ___ en Elche. (vivir)",
+          "en": "Yo ___ en Elche. (vivir)",
+          "es": "Yo ___ en Elche. (vivir)"
+        },
+        "options": [
+          "vivo",
+          "vives",
+          "vive"
+        ],
+        "answer": "vivo"
       }
     ]
   },
@@ -1913,6 +2457,142 @@
           "coméis"
         ],
         "answer": "tengo"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "present-regular-trainer-hw01",
+        "tag": "process",
+        "prompt": {
+          "ru": "(ellos) ___ (llegar) a las nueve.",
+          "uk": "(ellos) ___ (llegar) a las nueve.",
+          "en": "(ellos) ___ (llegar) a las nueve.",
+          "es": "(ellos) ___ (llegar) a las nueve."
+        },
+        "answer": "llegan",
+        "options": [
+          "llegan",
+          "llegas",
+          "llegamos"
+        ]
+      },
+      {
+        "id": "present-regular-trainer-hw02",
+        "tag": "process",
+        "prompt": {
+          "ru": "(vosotros) ___ (leer) el periódico.",
+          "uk": "(vosotros) ___ (leer) el periódico.",
+          "en": "(vosotros) ___ (leer) el periódico.",
+          "es": "(vosotros) ___ (leer) el periódico."
+        },
+        "answer": "leéis",
+        "options": [
+          "leéis",
+          "leo",
+          "lee"
+        ]
+      },
+      {
+        "id": "present-regular-trainer-hw03",
+        "tag": "process",
+        "prompt": {
+          "ru": "(nosotros) ___ (abrir) la ventana.",
+          "uk": "(nosotros) ___ (abrir) la ventana.",
+          "en": "(nosotros) ___ (abrir) la ventana.",
+          "es": "(nosotros) ___ (abrir) la ventana."
+        },
+        "answer": "abrimos",
+        "options": [
+          "abrimos",
+          "abren",
+          "abres"
+        ]
+      },
+      {
+        "id": "present-regular-trainer-hw04",
+        "tag": "process",
+        "prompt": {
+          "ru": "(ella) ___ (preguntar) el precio.",
+          "uk": "(ella) ___ (preguntar) el precio.",
+          "en": "(ella) ___ (preguntar) el precio.",
+          "es": "(ella) ___ (preguntar) el precio."
+        },
+        "answer": "pregunta",
+        "options": [
+          "pregunta",
+          "preguntáis",
+          "pregunto"
+        ]
+      },
+      {
+        "id": "present-regular-trainer-hw05",
+        "tag": "process",
+        "prompt": {
+          "ru": "(yo) ___ (recibir) cartas.",
+          "uk": "(yo) ___ (recibir) cartas.",
+          "en": "(yo) ___ (recibir) cartas.",
+          "es": "(yo) ___ (recibir) cartas."
+        },
+        "answer": "recibo",
+        "options": [
+          "recibo",
+          "recibe",
+          "recibís"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "llegar",
+        "translations": {
+          "ru": "прибывать",
+          "uk": "прибувати",
+          "en": "arrive",
+          "es": "alcanzar un lugar"
+        }
+      },
+      {
+        "word": "leer",
+        "translations": {
+          "ru": "читать",
+          "uk": "читати",
+          "en": "read",
+          "es": "interpretar un texto"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "mx1",
+        "tag": "groups",
+        "prompt": {
+          "ru": "К какой группе относится trabajar?",
+          "uk": "До якої групи належить trabajar?",
+          "en": "Which group does trabajar belong to?",
+          "es": "¿A qué grupo pertenece trabajar?"
+        },
+        "options": [
+          "-AR",
+          "-ER",
+          "-IR"
+        ],
+        "answer": "-AR"
+      },
+      {
+        "id": "mx2",
+        "tag": "groups",
+        "prompt": {
+          "ru": "К какой группе относится aprender?",
+          "uk": "До якої групи належить aprender?",
+          "en": "Which group does aprender belong to?",
+          "es": "¿A qué grupo pertenece aprender?"
+        },
+        "options": [
+          "-ER",
+          "-AR",
+          "-IR"
+        ],
+        "answer": "-ER"
       }
     ]
   }

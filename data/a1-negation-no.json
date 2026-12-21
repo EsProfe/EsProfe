@@ -506,6 +506,142 @@
         ],
         "answer": "no"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "negation-no-hw01",
+        "tag": "position",
+        "prompt": {
+          "ru": "Отрицательная форма: Vivo en Madrid. → ___",
+          "uk": "Заперечна форма: Vivo en Madrid. → ___",
+          "en": "Negative form: Vivo en Madrid. → ___",
+          "es": "Forma negativa: Vivo en Madrid. → ___"
+        },
+        "answer": "No vivo en Madrid.",
+        "options": [
+          "No vivo en Madrid.",
+          "Vivo no en Madrid.",
+          "Vivo en no Madrid."
+        ]
+      },
+      {
+        "id": "negation-no-hw02",
+        "tag": "position",
+        "prompt": {
+          "ru": "Отрицательная форма: Ella trabaja aquí. → ___",
+          "uk": "Заперечна форма: Ella trabaja aquí. → ___",
+          "en": "Negative form: Ella trabaja aquí. → ___",
+          "es": "Forma negativa: Ella trabaja aquí. → ___"
+        },
+        "answer": "Ella no trabaja aquí.",
+        "options": [
+          "Ella no trabaja aquí.",
+          "Ella trabaja no aquí.",
+          "No ella trabaja aquí."
+        ]
+      },
+      {
+        "id": "negation-no-hw03",
+        "tag": "position",
+        "prompt": {
+          "ru": "Отрицательная форма: Tenemos coche. → ___",
+          "uk": "Заперечна форма: Tenemos coche. → ___",
+          "en": "Negative form: Tenemos coche. → ___",
+          "es": "Forma negativa: Tenemos coche. → ___"
+        },
+        "answer": "No tenemos coche.",
+        "options": [
+          "No tenemos coche.",
+          "Tenemos no coche.",
+          "Tenemos coche no."
+        ]
+      },
+      {
+        "id": "negation-no-hw04",
+        "tag": "position",
+        "prompt": {
+          "ru": "Отрицательная форма: Pablo estudia inglés. → ___",
+          "uk": "Заперечна форма: Pablo estudia inglés. → ___",
+          "en": "Negative form: Pablo estudia inglés. → ___",
+          "es": "Forma negativa: Pablo estudia inglés. → ___"
+        },
+        "answer": "Pablo no estudia inglés.",
+        "options": [
+          "Pablo no estudia inglés.",
+          "Pablo estudia no inglés.",
+          "No Pablo estudia inglés."
+        ]
+      },
+      {
+        "id": "negation-no-hw05",
+        "tag": "position",
+        "prompt": {
+          "ru": "Отрицательная форма: Comen pescado. → ___",
+          "uk": "Заперечна форма: Comen pescado. → ___",
+          "en": "Negative form: Comen pescado. → ___",
+          "es": "Forma negativa: Comen pescado. → ___"
+        },
+        "answer": "No comen pescado.",
+        "options": [
+          "No comen pescado.",
+          "Comen no pescado.",
+          "Comen pescado no."
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "coche",
+        "translations": {
+          "ru": "автомобиль",
+          "uk": "автомобіль",
+          "en": "car",
+          "es": "automóvil"
+        }
+      },
+      {
+        "word": "pescado",
+        "translations": {
+          "ru": "рыба (как пища)",
+          "uk": "риба (як їжа)",
+          "en": "fish (food)",
+          "es": "pez destinado a alimento"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "wo1",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Выбери нейтральный порядок слов.",
+          "uk": "Обери нейтральний порядок слів.",
+          "en": "Choose the neutral word order.",
+          "es": "Elige el orden neutro."
+        },
+        "options": [
+          "Ana estudia español.",
+          "Español Ana estudia.",
+          "Estudia Ana español."
+        ],
+        "answer": "Ana estudia español."
+      },
+      {
+        "id": "wo2",
+        "tag": "svo",
+        "prompt": {
+          "ru": "Составь: Pablo / compra / un libro.",
+          "uk": "Склади: Pablo / compra / un libro.",
+          "en": "Build: Pablo / compra / un libro.",
+          "es": "Ordena: Pablo / compra / un libro."
+        },
+        "options": [
+          "Pablo compra un libro.",
+          "Un libro Pablo compra.",
+          "Compra un libro Pablo."
+        ],
+        "answer": "Pablo compra un libro."
+      }
     ]
   }
 }

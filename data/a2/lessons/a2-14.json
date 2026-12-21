@@ -562,6 +562,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>En el imperativo afirmativo, los pronombres se añaden al final del verbo y se escriben unidos a él.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Un pronombre</b><p>Mira el puente → Míralo. Compra la entrada → Cómprala. Para un grupo: mirad → miradlo.</p></div><div class=\"rule\"><b>Dos pronombres</b><p>Primero el destinatario, después el objeto: da + me + lo → dámelo. Ante lo, la, los, las, le / les cambia a se.</p></div><div class=\"rule\"><b>La tilde</b><p>Al añadir pronombres puede ser necesaria una tilde: mira → míralo; da → dámelo.</p></div><div class=\"rule\"><b>Ejemplo</b><p>Da el mapa a Ana → Dáselo. Estudiaremos el imperativo negativo más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-14-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: abre la ventana. → ___",
+          "uk": "Tú: abre la ventana. → ___",
+          "en": "Tú: abre la ventana. → ___",
+          "es": "Tú: abre la ventana. → ___"
+        },
+        "answer": "Ábrela",
+        "options": [
+          "Ábrela",
+          "Abre la",
+          "Abrela"
+        ]
+      },
+      {
+        "id": "a2-14-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: compra los billetes. → ___",
+          "uk": "Tú: compra los billetes. → ___",
+          "en": "Tú: compra los billetes. → ___",
+          "es": "Tú: compra los billetes. → ___"
+        },
+        "answer": "Cómpralos",
+        "options": [
+          "Cómpralos",
+          "Compra los",
+          "Compralos"
+        ]
+      },
+      {
+        "id": "a2-14-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: escribe la dirección. → ___",
+          "uk": "Tú: escribe la dirección. → ___",
+          "en": "Tú: escribe la dirección. → ___",
+          "es": "Tú: escribe la dirección. → ___"
+        },
+        "answer": "Escríbela",
+        "options": [
+          "Escríbela",
+          "Escribe la",
+          "Escribela"
+        ]
+      },
+      {
+        "id": "a2-14-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: lee el mensaje. → ___",
+          "uk": "Tú: lee el mensaje. → ___",
+          "en": "Tú: lee el mensaje. → ___",
+          "es": "Tú: lee el mensaje. → ___"
+        },
+        "answer": "Léelo",
+        "options": [
+          "Léelo",
+          "Lee lo",
+          "Leelo"
+        ]
+      },
+      {
+        "id": "a2-14-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: da el libro a Ana. → ___",
+          "uk": "Tú: da el libro a Ana. → ___",
+          "en": "Tú: da el libro a Ana. → ___",
+          "es": "Tú: da el libro a Ana. → ___"
+        },
+        "answer": "Dáselo",
+        "options": [
+          "Dáselo",
+          "Da se lo",
+          "Daleslo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "ventana",
+        "translations": {
+          "ru": "окно",
+          "uk": "вікно",
+          "en": "window",
+          "es": "abertura en la pared"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Doy el mapa a Ana. → ___ doy.",
+          "uk": "Doy el mapa a Ana. → ___ doy.",
+          "en": "Doy el mapa a Ana. → ___ doy.",
+          "es": "Doy el mapa a Ana. → ___ doy."
+        },
+        "answer": "Se lo",
+        "options": [
+          "Se lo",
+          "Le lo",
+          "Lo se"
+        ],
+        "id": "a2-13-37ef59043fae",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Doy la entrada a Luis. → ___ doy.",
+          "uk": "Doy la entrada a Luis. → ___ doy.",
+          "en": "Doy la entrada a Luis. → ___ doy.",
+          "es": "Doy la entrada a Luis. → ___ doy."
+        },
+        "answer": "Se la",
+        "options": [
+          "Se la",
+          "Le la",
+          "La se"
+        ],
+        "id": "a2-13-77dc68e7549d",
+        "tag": "topic"
+      }
+    ]
   }
 }

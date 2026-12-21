@@ -453,6 +453,142 @@
         ],
         "answer": "entre"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "location-prepositions-hw01",
+        "tag": "position",
+        "prompt": {
+          "ru": "El gato está en la parte inferior de la silla: ___ la silla.",
+          "uk": "El gato está en la parte inferior de la silla: ___ la silla.",
+          "en": "El gato está en la parte inferior de la silla: ___ la silla.",
+          "es": "El gato está en la parte inferior de la silla: ___ la silla."
+        },
+        "answer": "debajo de",
+        "options": [
+          "debajo de",
+          "encima de",
+          "delante de"
+        ]
+      },
+      {
+        "id": "location-prepositions-hw02",
+        "tag": "position",
+        "prompt": {
+          "ru": "El libro está sobre la mesa: ___ la mesa.",
+          "uk": "El libro está sobre la mesa: ___ la mesa.",
+          "en": "El libro está sobre la mesa: ___ la mesa.",
+          "es": "El libro está sobre la mesa: ___ la mesa."
+        },
+        "answer": "encima de",
+        "options": [
+          "encima de",
+          "debajo de",
+          "lejos de"
+        ]
+      },
+      {
+        "id": "location-prepositions-hw03",
+        "tag": "position",
+        "prompt": {
+          "ru": "La escuela está a poca distancia del parque: ___ parque.",
+          "uk": "La escuela está a poca distancia del parque: ___ parque.",
+          "en": "La escuela está a poca distancia del parque: ___ parque.",
+          "es": "La escuela está a poca distancia del parque: ___ parque."
+        },
+        "answer": "cerca del",
+        "options": [
+          "cerca del",
+          "lejos del",
+          "dentro del"
+        ]
+      },
+      {
+        "id": "location-prepositions-hw04",
+        "tag": "position",
+        "prompt": {
+          "ru": "El hotel está en medio de dos bancos: ___ los bancos.",
+          "uk": "El hotel está en medio de dos bancos: ___ los bancos.",
+          "en": "El hotel está en medio de dos bancos: ___ los bancos.",
+          "es": "El hotel está en medio de dos bancos: ___ los bancos."
+        },
+        "answer": "entre",
+        "options": [
+          "entre",
+          "debajo de",
+          "lejos de"
+        ]
+      },
+      {
+        "id": "location-prepositions-hw05",
+        "tag": "position",
+        "prompt": {
+          "ru": "El coche está en la parte posterior de la casa: ___ la casa.",
+          "uk": "El coche está en la parte posterior de la casa: ___ la casa.",
+          "en": "El coche está en la parte posterior de la casa: ___ la casa.",
+          "es": "El coche está en la parte posterior de la casa: ___ la casa."
+        },
+        "answer": "detrás de",
+        "options": [
+          "detrás de",
+          "delante de",
+          "encima de"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "gato",
+        "translations": {
+          "ru": "кот",
+          "uk": "кіт",
+          "en": "cat",
+          "es": "animal doméstico felino"
+        }
+      },
+      {
+        "word": "silla",
+        "translations": {
+          "ru": "стул",
+          "uk": "стілець",
+          "en": "chair",
+          "es": "asiento con respaldo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "pr01",
+        "tag": "place",
+        "prompt": {
+          "ru": "Estoy ___ casa.",
+          "uk": "Estoy ___ casa.",
+          "en": "Estoy ___ casa.",
+          "es": "Estoy ___ casa."
+        },
+        "options": [
+          "en",
+          "a",
+          "de"
+        ],
+        "answer": "en"
+      },
+      {
+        "id": "pr02",
+        "tag": "place",
+        "prompt": {
+          "ru": "El libro está ___ la mesa.",
+          "uk": "El libro está ___ la mesa.",
+          "en": "El libro está ___ la mesa.",
+          "es": "El libro está ___ la mesa."
+        },
+        "options": [
+          "en",
+          "con",
+          "para"
+        ],
+        "answer": "en"
+      }
     ]
   }
 }

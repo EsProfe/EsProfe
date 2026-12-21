@@ -804,6 +804,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Describir cómo te encuentras y pedir una cita.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Cita</b><p>Quisiera pedir una cita, por favor.</p></div><div class=\"rule\"><b>Síntoma</b><p>Me duele la garganta desde ayer.</p></div><div class=\"rule\"><b>Cómo te encuentras</b><p>Tengo fiebre y estoy cansado / cansada.</p></div><div class=\"rule\"><b>Fecha</b><p>¿Tiene una cita para mañana?</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-33-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tengo 39 grados de temperatura. Tengo ___.",
+          "uk": "Tengo 39 grados de temperatura. Tengo ___.",
+          "en": "Tengo 39 grados de temperatura. Tengo ___.",
+          "es": "Tengo 39 grados de temperatura. Tengo ___."
+        },
+        "answer": "fiebre",
+        "options": [
+          "fiebre",
+          "hambre",
+          "talla"
+        ]
+      },
+      {
+        "id": "a2-33-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Me ___ los oídos. (doler)",
+          "uk": "Me ___ los oídos. (doler)",
+          "en": "Me ___ los oídos. (doler)",
+          "es": "Me ___ los oídos. (doler)"
+        },
+        "answer": "duelen",
+        "options": [
+          "duelen",
+          "duele",
+          "duelo"
+        ]
+      },
+      {
+        "id": "a2-33-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quisiera pedir cita con el ___.",
+          "uk": "Quisiera pedir cita con el ___.",
+          "en": "Quisiera pedir cita con el ___.",
+          "es": "Quisiera pedir cita con el ___."
+        },
+        "answer": "médico",
+        "options": [
+          "médico",
+          "camarero",
+          "conductor"
+        ]
+      },
+      {
+        "id": "a2-33-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Me duele la garganta ___ el lunes.",
+          "uk": "Me duele la garganta ___ el lunes.",
+          "en": "Me duele la garganta ___ el lunes.",
+          "es": "Me duele la garganta ___ el lunes."
+        },
+        "answer": "desde",
+        "options": [
+          "desde",
+          "para",
+          "contra"
+        ]
+      },
+      {
+        "id": "a2-33-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "— ¿Desde cuándo te encuentras mal? — Desde ___.",
+          "uk": "— ¿Desde cuándo te encuentras mal? — Desde ___.",
+          "en": "— ¿Desde cuándo te encuentras mal? — Desde ___.",
+          "es": "— ¿Desde cuándo te encuentras mal? — Desde ___."
+        },
+        "answer": "ayer",
+        "options": [
+          "ayer",
+          "mañana",
+          "la próxima semana"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "fiebre",
+        "translations": {
+          "ru": "температура, жар",
+          "uk": "гарячка",
+          "en": "fever",
+          "es": "temperatura corporal elevada"
+        }
+      },
+      {
+        "word": "oídos",
+        "translations": {
+          "ru": "уши",
+          "uk": "вуха",
+          "en": "ears",
+          "es": "órganos de la audición"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "¿Cuánto cuesta el ___ al mes? — Сколько стоит аренда в месяц?",
+          "uk": "¿Cuánto cuesta el ___ al mes? — Скільки коштує оренда на місяць?",
+          "en": "¿Cuánto cuesta el ___ al mes? — How much is the monthly rent?",
+          "es": "¿Cuánto cuesta el ___ al mes?"
+        },
+        "answer": "alquiler",
+        "options": [
+          "alquiler",
+          "andén",
+          "plato"
+        ],
+        "id": "a2-31-3715438ad264",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Los gastos están ___? — Коммунальные расходы включены?",
+          "uk": "¿Los gastos están ___? — Комунальні витрати включені?",
+          "en": "¿Los gastos están ___? — Are utilities included?",
+          "es": "¿Los gastos están ___?"
+        },
+        "answer": "incluidos",
+        "options": [
+          "incluidos",
+          "incluido",
+          "incluida"
+        ],
+        "id": "a2-31-86cce1f66848",
+        "tag": "topic"
+      }
+    ]
   }
 }

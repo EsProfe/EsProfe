@@ -571,6 +571,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.</p><div class=\"rule\"><b>Verbos especiales</b><p>ser → sea; ir → vaya; estar → esté; saber → sepa; dar → dé.</p></div><div class=\"rule\"><b>Ejemplo</b><p>Petición, esperanza, duda y emoción: Te pido que hagas la tarea. Espero que vengas mañana. Dudo que tenga tiempo. Me alegra que estés bien. Otras construcciones se estudiarán en niveles posteriores.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>Algunos verbos cambian de raíz o tienen formas especiales. Empezamos con los más frecuentes.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener</h3><div class=\"conjugation-row\"><span>yo</span><b>tenga</b></div><div class=\"conjugation-row\"><span>tú</span><b>tengas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tenga</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tengamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tengáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tengan</b></div></section><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>sea</b></div><div class=\"conjugation-row\"><span>tú</span><b>seas</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>sea</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>seamos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>seáis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>sean</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-22-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Espero que (ella) ___ (venir) mañana.",
+          "uk": "Espero que (ella) ___ (venir) mañana.",
+          "en": "Espero que (ella) ___ (venir) mañana.",
+          "es": "Espero que (ella) ___ (venir) mañana."
+        },
+        "answer": "venga",
+        "options": [
+          "venga",
+          "viene",
+          "venir"
+        ]
+      },
+      {
+        "id": "a2-22-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero que (tú) ___ (hacer) la compra.",
+          "uk": "Quiero que (tú) ___ (hacer) la compra.",
+          "en": "Quiero que (tú) ___ (hacer) la compra.",
+          "es": "Quiero que (tú) ___ (hacer) la compra."
+        },
+        "answer": "hagas",
+        "options": [
+          "hagas",
+          "haces",
+          "hacer"
+        ]
+      },
+      {
+        "id": "a2-22-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Es importante que (nosotros) ___ (ir) juntos.",
+          "uk": "Es importante que (nosotros) ___ (ir) juntos.",
+          "en": "Es importante que (nosotros) ___ (ir) juntos.",
+          "es": "Es importante que (nosotros) ___ (ir) juntos."
+        },
+        "answer": "vayamos",
+        "options": [
+          "vayamos",
+          "vamos",
+          "ir"
+        ]
+      },
+      {
+        "id": "a2-22-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Dudo que (ellos) ___ (saber) la respuesta.",
+          "uk": "Dudo que (ellos) ___ (saber) la respuesta.",
+          "en": "Dudo que (ellos) ___ (saber) la respuesta.",
+          "es": "Dudo que (ellos) ___ (saber) la respuesta."
+        },
+        "answer": "sepan",
+        "options": [
+          "sepan",
+          "saben",
+          "saber"
+        ]
+      },
+      {
+        "id": "a2-22-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ojalá (yo) ___ (poder) viajar pronto.",
+          "uk": "Ojalá (yo) ___ (poder) viajar pronto.",
+          "en": "Ojalá (yo) ___ (poder) viajar pronto.",
+          "es": "Ojalá (yo) ___ (poder) viajar pronto."
+        },
+        "answer": "pueda",
+        "options": [
+          "pueda",
+          "puedo",
+          "poder"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Quiero que tú ___ despacio. (hablar)",
+          "uk": "Quiero que tú ___ despacio. (hablar)",
+          "en": "Quiero que tú ___ despacio. (hablar)",
+          "es": "Quiero que tú ___ despacio. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "hablar"
+        ],
+        "id": "a2-21-541b8ede7a4e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Quiero que él ___ despacio. (hablar)",
+          "uk": "Quiero que él ___ despacio. (hablar)",
+          "en": "Quiero que él ___ despacio. (hablar)",
+          "es": "Quiero que él ___ despacio. (hablar)"
+        },
+        "answer": "hable",
+        "options": [
+          "hable",
+          "habla",
+          "hablar"
+        ],
+        "id": "a2-21-1bb83ed8eeb4",
+        "tag": "topic"
+      }
+    ]
   }
 }

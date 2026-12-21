@@ -382,6 +382,142 @@
         ],
         "answer": "Soy de Elche."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "ser-present-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(yo) ___ (ser) de Perú.",
+          "uk": "(yo) ___ (ser) de Perú.",
+          "en": "(yo) ___ (ser) de Perú.",
+          "es": "(yo) ___ (ser) de Perú."
+        },
+        "answer": "soy",
+        "options": [
+          "soy",
+          "es",
+          "sois"
+        ]
+      },
+      {
+        "id": "ser-present-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(tú) ___ (ser) de Chile.",
+          "uk": "(tú) ___ (ser) de Chile.",
+          "en": "(tú) ___ (ser) de Chile.",
+          "es": "(tú) ___ (ser) de Chile."
+        },
+        "answer": "eres",
+        "options": [
+          "eres",
+          "somos",
+          "son"
+        ]
+      },
+      {
+        "id": "ser-present-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(ella) ___ (ser) estudiante.",
+          "uk": "(ella) ___ (ser) estudiante.",
+          "en": "(ella) ___ (ser) estudiante.",
+          "es": "(ella) ___ (ser) estudiante."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "sois",
+          "soy"
+        ]
+      },
+      {
+        "id": "ser-present-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(nosotros) ___ (ser) amigos.",
+          "uk": "(nosotros) ___ (ser) amigos.",
+          "en": "(nosotros) ___ (ser) amigos.",
+          "es": "(nosotros) ___ (ser) amigos."
+        },
+        "answer": "somos",
+        "options": [
+          "somos",
+          "son",
+          "eres"
+        ]
+      },
+      {
+        "id": "ser-present-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(vosotros) ___ (ser) de Valencia.",
+          "uk": "(vosotros) ___ (ser) de Valencia.",
+          "en": "(vosotros) ___ (ser) de Valencia.",
+          "es": "(vosotros) ___ (ser) de Valencia."
+        },
+        "answer": "sois",
+        "options": [
+          "sois",
+          "soy",
+          "es"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "estudiante",
+        "translations": {
+          "ru": "учащийся",
+          "uk": "учень, студент",
+          "en": "student",
+          "es": "persona que estudia"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "qw1",
+        "tag": "use",
+        "prompt": {
+          "ru": "___ vives? — спроси, где человек живёт.",
+          "uk": "___ vives? — запитай, де людина живе.",
+          "en": "___ vives? — ask where someone lives.",
+          "es": "___ vives? — pregunta por el lugar."
+        },
+        "options": [
+          "¿Dónde",
+          "¿Cuándo",
+          "¿Quién"
+        ],
+        "answer": "¿Dónde"
+      },
+      {
+        "id": "qw2",
+        "tag": "patterns",
+        "prompt": {
+          "ru": "Как правильно спросить имя?",
+          "uk": "Як правильно запитати ім’я?",
+          "en": "How do you correctly ask someone's name?",
+          "es": "¿Cómo se pregunta correctamente el nombre?"
+        },
+        "options": [
+          "¿Cómo te llamas?",
+          "¿Dónde te llamas?",
+          "¿Qué te vives?"
+        ],
+        "answer": "¿Cómo te llamas?"
+      }
     ]
   },
   "ser-basic-uses": {
@@ -771,6 +907,142 @@
         ],
         "answer": "Pedro es médico."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "ser-basic-uses-hw01",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Marta ___ enfermera.",
+          "uk": "Marta ___ enfermera.",
+          "en": "Marta ___ enfermera.",
+          "es": "Marta ___ enfermera."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-basic-uses-hw02",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Nosotros ___ de Chile.",
+          "uk": "Nosotros ___ de Chile.",
+          "en": "Nosotros ___ de Chile.",
+          "es": "Nosotros ___ de Chile."
+        },
+        "answer": "somos",
+        "options": [
+          "somos",
+          "estamos",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-basic-uses-hw03",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Estos cuadernos ___ de papel.",
+          "uk": "Estos cuadernos ___ de papel.",
+          "en": "Estos cuadernos ___ de papel.",
+          "es": "Estos cuadernos ___ de papel."
+        },
+        "answer": "son",
+        "options": [
+          "son",
+          "están",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-basic-uses-hw04",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Yo ___ Carlos.",
+          "uk": "Yo ___ Carlos.",
+          "en": "Yo ___ Carlos.",
+          "es": "Yo ___ Carlos."
+        },
+        "answer": "soy",
+        "options": [
+          "soy",
+          "estoy",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-basic-uses-hw05",
+        "tag": "identity",
+        "prompt": {
+          "ru": "La mesa ___ de madera.",
+          "uk": "La mesa ___ de madera.",
+          "en": "La mesa ___ de madera.",
+          "es": "La mesa ___ de madera."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "enfermera",
+        "translations": {
+          "ru": "медсестра",
+          "uk": "медсестра",
+          "en": "nurse",
+          "es": "profesional de enfermería"
+        }
+      },
+      {
+        "word": "cuadernos",
+        "translations": {
+          "ru": "тетради",
+          "uk": "зошити",
+          "en": "notebooks",
+          "es": "libretas para escribir"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "srp1",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Yo ___ Ana.",
+          "uk": "Yo ___ Ana.",
+          "en": "Yo ___ Ana.",
+          "es": "Yo ___ Ana."
+        },
+        "options": [
+          "soy",
+          "eres",
+          "es"
+        ],
+        "answer": "soy"
+      },
+      {
+        "id": "srp2",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Tú ___ estudiante.",
+          "uk": "Tú ___ estudiante.",
+          "en": "Tú ___ estudiante.",
+          "es": "Tú ___ estudiante."
+        },
+        "options": [
+          "eres",
+          "soy",
+          "son"
+        ],
+        "answer": "eres"
+      }
     ]
   },
   "estar-present": {
@@ -1155,6 +1427,142 @@
           "Hay en casa nosotros."
         ],
         "answer": "Estamos en casa."
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "estar-present-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(yo) ___ (estar) en la biblioteca.",
+          "uk": "(yo) ___ (estar) en la biblioteca.",
+          "en": "(yo) ___ (estar) en la biblioteca.",
+          "es": "(yo) ___ (estar) en la biblioteca."
+        },
+        "answer": "estoy",
+        "options": [
+          "estoy",
+          "está",
+          "estáis"
+        ]
+      },
+      {
+        "id": "estar-present-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(tú) ___ (estar) en la plaza.",
+          "uk": "(tú) ___ (estar) en la plaza.",
+          "en": "(tú) ___ (estar) en la plaza.",
+          "es": "(tú) ___ (estar) en la plaza."
+        },
+        "answer": "estás",
+        "options": [
+          "estás",
+          "estamos",
+          "están"
+        ]
+      },
+      {
+        "id": "estar-present-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(ella) ___ (estar) contenta.",
+          "uk": "(ella) ___ (estar) contenta.",
+          "en": "(ella) ___ (estar) contenta.",
+          "es": "(ella) ___ (estar) contenta."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "estáis",
+          "estoy"
+        ]
+      },
+      {
+        "id": "estar-present-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(vosotros) ___ (estar) en casa.",
+          "uk": "(vosotros) ___ (estar) en casa.",
+          "en": "(vosotros) ___ (estar) en casa.",
+          "es": "(vosotros) ___ (estar) en casa."
+        },
+        "answer": "estáis",
+        "options": [
+          "estáis",
+          "estoy",
+          "está"
+        ]
+      },
+      {
+        "id": "estar-present-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(ellos) ___ (estar) en el parque.",
+          "uk": "(ellos) ___ (estar) en el parque.",
+          "en": "(ellos) ___ (estar) en el parque.",
+          "es": "(ellos) ___ (estar) en el parque."
+        },
+        "answer": "están",
+        "options": [
+          "están",
+          "estás",
+          "estamos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "biblioteca",
+        "translations": {
+          "ru": "библиотека",
+          "uk": "бібліотека",
+          "en": "library",
+          "es": "lugar donde se consultan libros"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "sbu1",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Как сказать «Я — Елена»?",
+          "uk": "Як сказати «Я — Олена»?",
+          "en": "How do you say “I am Elena”?",
+          "es": "¿Cómo se identifica Elena?"
+        },
+        "options": [
+          "Soy Elena.",
+          "Estoy Elena.",
+          "Hay Elena."
+        ],
+        "answer": "Soy Elena."
+      },
+      {
+        "id": "sbu2",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Esto ___ un libro.",
+          "uk": "Esto ___ un libro.",
+          "en": "Esto ___ un libro.",
+          "es": "Esto ___ un libro."
+        },
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "answer": "es"
       }
     ]
   },
@@ -1544,6 +1952,142 @@
           "Hay un Pablo."
         ],
         "answer": "Pablo está enfermo."
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "estar-basic-uses-hw01",
+        "tag": "location",
+        "prompt": {
+          "ru": "La caja ___ debajo de la mesa.",
+          "uk": "La caja ___ debajo de la mesa.",
+          "en": "La caja ___ debajo de la mesa.",
+          "es": "La caja ___ debajo de la mesa."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ]
+      },
+      {
+        "id": "estar-basic-uses-hw02",
+        "tag": "location",
+        "prompt": {
+          "ru": "Mis padres ___ en casa.",
+          "uk": "Mis padres ___ en casa.",
+          "en": "Mis padres ___ en casa.",
+          "es": "Mis padres ___ en casa."
+        },
+        "answer": "están",
+        "options": [
+          "están",
+          "son",
+          "hay"
+        ]
+      },
+      {
+        "id": "estar-basic-uses-hw03",
+        "tag": "location",
+        "prompt": {
+          "ru": "Yo ___ cansado ahora.",
+          "uk": "Yo ___ cansado ahora.",
+          "en": "Yo ___ cansado ahora.",
+          "es": "Yo ___ cansado ahora."
+        },
+        "answer": "estoy",
+        "options": [
+          "estoy",
+          "soy",
+          "hay"
+        ]
+      },
+      {
+        "id": "estar-basic-uses-hw04",
+        "tag": "location",
+        "prompt": {
+          "ru": "Nosotras ___ en el parque.",
+          "uk": "Nosotras ___ en el parque.",
+          "en": "Nosotras ___ en el parque.",
+          "es": "Nosotras ___ en el parque."
+        },
+        "answer": "estamos",
+        "options": [
+          "estamos",
+          "somos",
+          "hay"
+        ]
+      },
+      {
+        "id": "estar-basic-uses-hw05",
+        "tag": "location",
+        "prompt": {
+          "ru": "La ventana ___ abierta.",
+          "uk": "La ventana ___ abierta.",
+          "en": "La ventana ___ abierta.",
+          "es": "La ventana ___ abierta."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "caja",
+        "translations": {
+          "ru": "коробка; касса",
+          "uk": "коробка; каса",
+          "en": "box; checkout",
+          "es": "recipiente; lugar donde se paga"
+        }
+      },
+      {
+        "word": "mesa",
+        "translations": {
+          "ru": "стол",
+          "uk": "стіл",
+          "en": "table",
+          "es": "mueble con superficie horizontal"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "etp1",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Yo ___ bien.",
+          "uk": "Yo ___ bien.",
+          "en": "Yo ___ bien.",
+          "es": "Yo ___ bien."
+        },
+        "options": [
+          "estoy",
+          "estás",
+          "está"
+        ],
+        "answer": "estoy"
+      },
+      {
+        "id": "etp2",
+        "tag": "singular",
+        "prompt": {
+          "ru": "Tú ___ en casa.",
+          "uk": "Tú ___ en casa.",
+          "en": "Tú ___ en casa.",
+          "es": "Tú ___ en casa."
+        },
+        "options": [
+          "estás",
+          "estoy",
+          "están"
+        ],
+        "answer": "estás"
       }
     ]
   },
@@ -1957,6 +2501,142 @@
           "No café hay no."
         ],
         "answer": "No hay café."
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "hay-hw01",
+        "tag": "form",
+        "prompt": {
+          "ru": "En el jardín ___ tres árboles.",
+          "uk": "En el jardín ___ tres árboles.",
+          "en": "En el jardín ___ tres árboles.",
+          "es": "En el jardín ___ tres árboles."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "han",
+          "hayan"
+        ]
+      },
+      {
+        "id": "hay-hw02",
+        "tag": "form",
+        "prompt": {
+          "ru": "En la mochila ___ un cuaderno.",
+          "uk": "En la mochila ___ un cuaderno.",
+          "en": "En la mochila ___ un cuaderno.",
+          "es": "En la mochila ___ un cuaderno."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "hays",
+          "han"
+        ]
+      },
+      {
+        "id": "hay-hw03",
+        "tag": "form",
+        "prompt": {
+          "ru": "En esta calle no ___ bancos.",
+          "uk": "En esta calle no ___ bancos.",
+          "en": "En esta calle no ___ bancos.",
+          "es": "En esta calle no ___ bancos."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "han",
+          "hayan"
+        ]
+      },
+      {
+        "id": "hay-hw04",
+        "tag": "form",
+        "prompt": {
+          "ru": "¿___ una farmacia cerca?",
+          "uk": "¿___ una farmacia cerca?",
+          "en": "¿___ una farmacia cerca?",
+          "es": "¿___ una farmacia cerca?"
+        },
+        "answer": "Hay",
+        "options": [
+          "Hay",
+          "Han",
+          "Hayn"
+        ]
+      },
+      {
+        "id": "hay-hw05",
+        "tag": "form",
+        "prompt": {
+          "ru": "En el vaso ___ agua.",
+          "uk": "En el vaso ___ agua.",
+          "en": "En el vaso ___ agua.",
+          "es": "En el vaso ___ agua."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "han",
+          "hayan"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "árboles",
+        "translations": {
+          "ru": "деревья",
+          "uk": "дерева",
+          "en": "trees",
+          "es": "plural de árbol"
+        }
+      },
+      {
+        "word": "mochila",
+        "translations": {
+          "ru": "рюкзак",
+          "uk": "рюкзак",
+          "en": "backpack",
+          "es": "bolsa que se lleva a la espalda"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ebu1",
+        "tag": "location",
+        "prompt": {
+          "ru": "Ana ___ en casa.",
+          "uk": "Ana ___ en casa.",
+          "en": "Ana ___ en casa.",
+          "es": "Ana ___ en casa."
+        },
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ],
+        "answer": "está"
+      },
+      {
+        "id": "ebu2",
+        "tag": "location",
+        "prompt": {
+          "ru": "El libro ___ en la mesa.",
+          "uk": "El libro ___ en la mesa.",
+          "en": "El libro ___ en la mesa.",
+          "es": "El libro ___ en la mesa."
+        },
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ],
+        "answer": "está"
       }
     ]
   },
@@ -2402,6 +3082,142 @@
           "es": "ser — identidad; estar — lugar/estado; hay — existencia"
         },
         "answer": "ser — идентичность; estar — место/состояние; hay — наличие"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "ser-estar-hay-hw01",
+        "tag": "ser",
+        "prompt": {
+          "ru": "El teatro ___ en el centro.",
+          "uk": "El teatro ___ en el centro.",
+          "en": "El teatro ___ en el centro.",
+          "es": "El teatro ___ en el centro."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-estar-hay-hw02",
+        "tag": "ser",
+        "prompt": {
+          "ru": "En el centro ___ un teatro.",
+          "uk": "En el centro ___ un teatro.",
+          "en": "En el centro ___ un teatro.",
+          "es": "En el centro ___ un teatro."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "está",
+          "es"
+        ]
+      },
+      {
+        "id": "ser-estar-hay-hw03",
+        "tag": "ser",
+        "prompt": {
+          "ru": "Mi padre ___ cocinero.",
+          "uk": "Mi padre ___ cocinero.",
+          "en": "Mi padre ___ cocinero.",
+          "es": "Mi padre ___ cocinero."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-estar-hay-hw04",
+        "tag": "ser",
+        "prompt": {
+          "ru": "Los niños ___ contentos hoy.",
+          "uk": "Los niños ___ contentos hoy.",
+          "en": "Los niños ___ contentos hoy.",
+          "es": "Los niños ___ contentos hoy."
+        },
+        "answer": "están",
+        "options": [
+          "están",
+          "son",
+          "hay"
+        ]
+      },
+      {
+        "id": "ser-estar-hay-hw05",
+        "tag": "ser",
+        "prompt": {
+          "ru": "La silla ___ de madera.",
+          "uk": "La silla ___ de madera.",
+          "en": "La silla ___ de madera.",
+          "es": "La silla ___ de madera."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "teatro",
+        "translations": {
+          "ru": "театр",
+          "uk": "театр",
+          "en": "theatre",
+          "es": "lugar para representaciones"
+        }
+      },
+      {
+        "word": "centro",
+        "translations": {
+          "ru": "центр",
+          "uk": "центр",
+          "en": "centre",
+          "es": "parte central"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "hay1",
+        "tag": "form",
+        "prompt": {
+          "ru": "В комнате есть один стол.",
+          "uk": "У кімнаті є один стіл.",
+          "en": "There is one table in the room.",
+          "es": "En la habitación existe una mesa."
+        },
+        "options": [
+          "Hay una mesa.",
+          "Está una mesa.",
+          "Hayn una mesa."
+        ],
+        "answer": "Hay una mesa."
+      },
+      {
+        "id": "hay2",
+        "tag": "form",
+        "prompt": {
+          "ru": "В комнате есть два стола.",
+          "uk": "У кімнаті є два столи.",
+          "en": "There are two tables in the room.",
+          "es": "En la habitación existen dos mesas."
+        },
+        "options": [
+          "Hay dos mesas.",
+          "Han dos mesas.",
+          "Hayn dos mesas."
+        ],
+        "answer": "Hay dos mesas."
       }
     ]
   }

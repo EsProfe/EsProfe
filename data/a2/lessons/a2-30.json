@@ -493,6 +493,142 @@
         "<div class=\"content\"><h2>Quedar · 2/3</h2><div class=\"rule\"><b>Aceptar</b><p>Sí, me va bien. / Sí, me viene bien. Ambas expresiones se usan para aceptar una hora propuesta. Perfecto, hasta mañana.</p></div><div class=\"rule\"><b>Cambiar planes</b><p>Lo siento, no puedo a las seis. ¿Podemos quedar a las siete?</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Quedar · 3/3</h2><div class=\"rule\"><p><b>¿Te apetece tomar un café?</b></p><p><b>¿Dónde quedamos?</b></p><p><b>Hoy no me va bien.</b></p><p><b>¿Podemos quedar a las siete?</b></p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-30-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "— ¿___ quedamos? — A las siete.",
+          "uk": "— ¿___ quedamos? — A las siete.",
+          "en": "— ¿___ quedamos? — A las siete.",
+          "es": "— ¿___ quedamos? — A las siete."
+        },
+        "answer": "A qué hora",
+        "options": [
+          "A qué hora",
+          "Cuánto pesa",
+          "Qué talla"
+        ]
+      },
+      {
+        "id": "a2-30-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "— ¿Dónde quedamos? — ___ la entrada del cine.",
+          "uk": "— ¿Dónde quedamos? — ___ la entrada del cine.",
+          "en": "— ¿Dónde quedamos? — ___ la entrada del cine.",
+          "es": "— ¿Dónde quedamos? — ___ la entrada del cine."
+        },
+        "answer": "En",
+        "options": [
+          "En",
+          "De",
+          "Desde ayer"
+        ]
+      },
+      {
+        "id": "a2-30-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "— ¿Te apetece ir al teatro? — Sí, me ___.",
+          "uk": "— ¿Te apetece ir al teatro? — Sí, me ___.",
+          "en": "— ¿Te apetece ir al teatro? — Sí, me ___.",
+          "es": "— ¿Te apetece ir al teatro? — Sí, me ___."
+        },
+        "answer": "apetece",
+        "options": [
+          "apetece",
+          "apetecen",
+          "apetezco"
+        ]
+      },
+      {
+        "id": "a2-30-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No puedo el lunes. ¿___ el martes?",
+          "uk": "No puedo el lunes. ¿___ el martes?",
+          "en": "No puedo el lunes. ¿___ el martes?",
+          "es": "No puedo el lunes. ¿___ el martes?"
+        },
+        "answer": "Qué tal",
+        "options": [
+          "Qué tal",
+          "Cuánto cuesta",
+          "De dónde"
+        ]
+      },
+      {
+        "id": "a2-30-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La cita es a las seis, pero llegaré diez minutos ___.",
+          "uk": "La cita es a las seis, pero llegaré diez minutos ___.",
+          "en": "La cita es a las seis, pero llegaré diez minutos ___.",
+          "es": "La cita es a las seis, pero llegaré diez minutos ___."
+        },
+        "answer": "tarde",
+        "options": [
+          "tarde",
+          "talla",
+          "caro"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "entrada",
+        "translations": {
+          "ru": "вход",
+          "uk": "вхід",
+          "en": "entrance",
+          "es": "acceso a un lugar"
+        }
+      },
+      {
+        "word": "cine",
+        "translations": {
+          "ru": "кинотеатр",
+          "uk": "кінотеатр",
+          "en": "cinema",
+          "es": "lugar para ver películas"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "¿Qué ___ la ensalada? — Что входит в салат?",
+          "uk": "¿Qué ___ la ensalada? — Що входить до салату?",
+          "en": "¿Qué ___ la ensalada? — What is in the salad?",
+          "es": "¿Qué ___ la ensalada?"
+        },
+        "answer": "lleva",
+        "options": [
+          "lleva",
+          "llevan",
+          "llevo"
+        ],
+        "id": "a2-28-4059047af241",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Para mí, ___ cebolla, por favor. — Мне без лука, пожалуйста.",
+          "uk": "Para mí, ___ cebolla, por favor. — Мені без цибулі, будь ласка.",
+          "en": "Para mí, ___ cebolla, por favor. — No onion for me, please.",
+          "es": "Para mí, ___ cebolla, por favor."
+        },
+        "answer": "sin",
+        "options": [
+          "sin",
+          "con",
+          "desde"
+        ],
+        "id": "a2-28-6bdf7ec903bc",
+        "tag": "topic"
+      }
+    ]
   }
 }

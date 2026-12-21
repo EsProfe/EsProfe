@@ -372,6 +372,142 @@
         ],
         "answer": "levantarse"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "reflexive-pronouns-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(yo) ___ ducho.",
+          "uk": "(yo) ___ ducho.",
+          "en": "(yo) ___ ducho.",
+          "es": "(yo) ___ ducho."
+        },
+        "answer": "me",
+        "options": [
+          "me",
+          "te",
+          "se"
+        ]
+      },
+      {
+        "id": "reflexive-pronouns-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(tú) ___ peinas.",
+          "uk": "(tú) ___ peinas.",
+          "en": "(tú) ___ peinas.",
+          "es": "(tú) ___ peinas."
+        },
+        "answer": "te",
+        "options": [
+          "te",
+          "me",
+          "nos"
+        ]
+      },
+      {
+        "id": "reflexive-pronouns-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(ella) ___ llama Clara.",
+          "uk": "(ella) ___ llama Clara.",
+          "en": "(ella) ___ llama Clara.",
+          "es": "(ella) ___ llama Clara."
+        },
+        "answer": "se",
+        "options": [
+          "se",
+          "te",
+          "me"
+        ]
+      },
+      {
+        "id": "reflexive-pronouns-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(nosotros) ___ levantamos.",
+          "uk": "(nosotros) ___ levantamos.",
+          "en": "(nosotros) ___ levantamos.",
+          "es": "(nosotros) ___ levantamos."
+        },
+        "answer": "nos",
+        "options": [
+          "nos",
+          "os",
+          "se"
+        ]
+      },
+      {
+        "id": "reflexive-pronouns-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(vosotros) ___ acostáis.",
+          "uk": "(vosotros) ___ acostáis.",
+          "en": "(vosotros) ___ acostáis.",
+          "es": "(vosotros) ___ acostáis."
+        },
+        "answer": "os",
+        "options": [
+          "os",
+          "nos",
+          "te"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "ducha",
+        "translations": {
+          "ru": "душ",
+          "uk": "душ",
+          "en": "shower",
+          "es": "agua para lavarse"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "im1",
+        "tag": "yo",
+        "prompt": {
+          "ru": "Выбери правильные формы yo.",
+          "uk": "Обери правильні форми yo.",
+          "en": "Choose the correct yo forms.",
+          "es": "Elige las formas correctas de yo."
+        },
+        "options": [
+          "tengo, hago, vengo, digo",
+          "tieno, haco, vieno, dico",
+          "tiene, hace, viene, dice"
+        ],
+        "answer": "tengo, hago, vengo, digo"
+      },
+      {
+        "id": "im2",
+        "tag": "full",
+        "prompt": {
+          "ru": "Yo ___ al trabajo cada día. (ir)",
+          "uk": "Yo ___ al trabajo cada día. (ir)",
+          "en": "Yo ___ al trabajo cada día. (ir)",
+          "es": "Yo ___ al trabajo cada día. (ir)"
+        },
+        "options": [
+          "voy",
+          "va",
+          "vengo"
+        ],
+        "answer": "voy"
+      }
     ]
   },
   "reflexive-present": {
@@ -870,6 +1006,142 @@
           "¿A qué hora acostáis os?"
         ],
         "answer": "¿A qué hora os acostáis?"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "reflexive-present-hw01",
+        "tag": "structure",
+        "prompt": {
+          "ru": "(yo) ___ (levantarse) a las seis.",
+          "uk": "(yo) ___ (levantarse) a las seis.",
+          "en": "(yo) ___ (levantarse) a las seis.",
+          "es": "(yo) ___ (levantarse) a las seis."
+        },
+        "answer": "me levanto",
+        "options": [
+          "me levanto",
+          "se levanta",
+          "os levantáis"
+        ]
+      },
+      {
+        "id": "reflexive-present-hw02",
+        "tag": "structure",
+        "prompt": {
+          "ru": "(tú) ___ (ducharse) por la tarde.",
+          "uk": "(tú) ___ (ducharse) por la tarde.",
+          "en": "(tú) ___ (ducharse) por la tarde.",
+          "es": "(tú) ___ (ducharse) por la tarde."
+        },
+        "answer": "te duchas",
+        "options": [
+          "te duchas",
+          "nos duchamos",
+          "se duchan"
+        ]
+      },
+      {
+        "id": "reflexive-present-hw03",
+        "tag": "structure",
+        "prompt": {
+          "ru": "(ella) ___ (peinarse) antes de salir.",
+          "uk": "(ella) ___ (peinarse) antes de salir.",
+          "en": "(ella) ___ (peinarse) antes de salir.",
+          "es": "(ella) ___ (peinarse) antes de salir."
+        },
+        "answer": "se peina",
+        "options": [
+          "se peina",
+          "os peináis",
+          "me peino"
+        ]
+      },
+      {
+        "id": "reflexive-present-hw04",
+        "tag": "structure",
+        "prompt": {
+          "ru": "(nosotros) ___ (llamarse) Ana y Marta.",
+          "uk": "(nosotros) ___ (llamarse) Ana y Marta.",
+          "en": "(nosotros) ___ (llamarse) Ana y Marta.",
+          "es": "(nosotros) ___ (llamarse) Ana y Marta."
+        },
+        "answer": "nos llamamos",
+        "options": [
+          "nos llamamos",
+          "se llaman",
+          "te llamas"
+        ]
+      },
+      {
+        "id": "reflexive-present-hw05",
+        "tag": "structure",
+        "prompt": {
+          "ru": "(ellos) ___ (acostarse) a las diez.",
+          "uk": "(ellos) ___ (acostarse) a las diez.",
+          "en": "(ellos) ___ (acostarse) a las diez.",
+          "es": "(ellos) ___ (acostarse) a las diez."
+        },
+        "answer": "se acuestan",
+        "options": [
+          "se acuestan",
+          "te acuestas",
+          "nos acostamos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "levantarse",
+        "translations": {
+          "ru": "вставать",
+          "uk": "вставати",
+          "en": "get up",
+          "es": "ponerse de pie o salir de la cama"
+        }
+      },
+      {
+        "word": "peinarse",
+        "translations": {
+          "ru": "причёсываться",
+          "uk": "зачісуватися",
+          "en": "comb one's hair",
+          "es": "arreglarse el pelo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "rp01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Yo ___ llamo Ana.",
+          "uk": "Yo ___ llamo Ana.",
+          "en": "Yo ___ llamo Ana.",
+          "es": "Yo ___ llamo Ana."
+        },
+        "options": [
+          "me",
+          "te",
+          "se"
+        ],
+        "answer": "me"
+      },
+      {
+        "id": "rp02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Tú ___ llamas Pablo.",
+          "uk": "Tú ___ llamas Pablo.",
+          "en": "Tú ___ llamas Pablo.",
+          "es": "Tú ___ llamas Pablo."
+        },
+        "options": [
+          "te",
+          "me",
+          "nos"
+        ],
+        "answer": "te"
       }
     ]
   },
@@ -1394,6 +1666,145 @@
         ],
         "answer": "Me levanto, me ducho y desayuno."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "daily-routine-hw01",
+        "tag": "time",
+        "prompt": {
+          "ru": "Me levanto ___ las seis.",
+          "uk": "Me levanto ___ las seis.",
+          "en": "Me levanto ___ las seis.",
+          "es": "Me levanto ___ las seis."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "en",
+          "por"
+        ]
+      },
+      {
+        "id": "daily-routine-hw02",
+        "tag": "time",
+        "prompt": {
+          "ru": "Desayuno ___ la mañana.",
+          "uk": "Desayuno ___ la mañana.",
+          "en": "Desayuno ___ la mañana.",
+          "es": "Desayuno ___ la mañana."
+        },
+        "answer": "por",
+        "options": [
+          "por",
+          "a",
+          "en las"
+        ]
+      },
+      {
+        "id": "daily-routine-hw03",
+        "tag": "time",
+        "prompt": {
+          "ru": "Ceno ___ las nueve de la noche.",
+          "uk": "Ceno ___ las nueve de la noche.",
+          "en": "Ceno ___ las nueve de la noche.",
+          "es": "Ceno ___ las nueve de la noche."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "por",
+          "de"
+        ]
+      },
+      {
+        "id": "daily-routine-hw04",
+        "tag": "time",
+        "prompt": {
+          "ru": "Tengo sueño. Me voy a la ___.",
+          "uk": "Tengo sueño. Me voy a la ___.",
+          "en": "Tengo sueño. Me voy a la ___.",
+          "es": "Tengo sueño. Me voy a la ___."
+        },
+        "answer": "cama",
+        "options": [
+          "cama",
+          "mesa",
+          "ducha"
+        ]
+      },
+      {
+        "id": "daily-routine-hw05",
+        "tag": "time",
+        "prompt": {
+          "ru": "Antes de dormir, me ___ los dientes. (yo, lavar)",
+          "uk": "Antes de dormir, me ___ los dientes. (yo, lavar)",
+          "en": "Antes de dormir, me ___ los dientes. (yo, lavar)",
+          "es": "Antes de dormir, me ___ los dientes. (yo, lavar)"
+        },
+        "answer": "lavo",
+        "options": [
+          "lavo",
+          "lava",
+          "lavan"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      },
+      {
+        "word": "sueño",
+        "translations": {
+          "ru": "сон, сонливость",
+          "uk": "сон, сонливість",
+          "en": "sleep; sleepiness",
+          "es": "necesidad de dormir"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "rv01",
+        "tag": "structure",
+        "prompt": {
+          "ru": "Yo ___ a las siete.",
+          "uk": "Yo ___ a las siete.",
+          "en": "Yo ___ a las siete.",
+          "es": "Yo ___ a las siete."
+        },
+        "options": [
+          "me levanto",
+          "levanto me",
+          "se levanto"
+        ],
+        "answer": "me levanto"
+      },
+      {
+        "id": "rv02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Tú ___ temprano.",
+          "uk": "Tú ___ temprano.",
+          "en": "Tú ___ temprano.",
+          "es": "Tú ___ temprano."
+        },
+        "options": [
+          "te levantas",
+          "te levantan",
+          "nos levantamos"
+        ],
+        "answer": "te levantas"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "dr02"
     ]
   },
   "reflexive-practice": {
@@ -1888,6 +2299,142 @@
           "¿A qué hora te duchan?"
         ],
         "answer": "¿A qué hora te duchas?"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "reflexive-practice-hw01",
+        "tag": "person",
+        "prompt": {
+          "ru": "(yo) ___ (ducharse) a las ocho.",
+          "uk": "(yo) ___ (ducharse) a las ocho.",
+          "en": "(yo) ___ (ducharse) a las ocho.",
+          "es": "(yo) ___ (ducharse) a las ocho."
+        },
+        "answer": "me ducho",
+        "options": [
+          "me ducho",
+          "se ducha",
+          "os ducháis"
+        ]
+      },
+      {
+        "id": "reflexive-practice-hw02",
+        "tag": "person",
+        "prompt": {
+          "ru": "(vosotros) ___ (levantarse) temprano.",
+          "uk": "(vosotros) ___ (levantarse) temprano.",
+          "en": "(vosotros) ___ (levantarse) temprano.",
+          "es": "(vosotros) ___ (levantarse) temprano."
+        },
+        "answer": "os levantáis",
+        "options": [
+          "os levantáis",
+          "me levanto",
+          "se levanta"
+        ]
+      },
+      {
+        "id": "reflexive-practice-hw03",
+        "tag": "person",
+        "prompt": {
+          "ru": "(nosotros) ___ (peinarse) por la mañana.",
+          "uk": "(nosotros) ___ (peinarse) por la mañana.",
+          "en": "(nosotros) ___ (peinarse) por la mañana.",
+          "es": "(nosotros) ___ (peinarse) por la mañana."
+        },
+        "answer": "nos peinamos",
+        "options": [
+          "nos peinamos",
+          "se peinan",
+          "te peinas"
+        ]
+      },
+      {
+        "id": "reflexive-practice-hw04",
+        "tag": "person",
+        "prompt": {
+          "ru": "(ella) ___ (acostarse) a las once.",
+          "uk": "(ella) ___ (acostarse) a las once.",
+          "en": "(ella) ___ (acostarse) a las once.",
+          "es": "(ella) ___ (acostarse) a las once."
+        },
+        "answer": "se acuesta",
+        "options": [
+          "se acuesta",
+          "os acostáis",
+          "me acuesto"
+        ]
+      },
+      {
+        "id": "reflexive-practice-hw05",
+        "tag": "person",
+        "prompt": {
+          "ru": "(ellos) ___ (llamarse) Sara y Lola.",
+          "uk": "(ellos) ___ (llamarse) Sara y Lola.",
+          "en": "(ellos) ___ (llamarse) Sara y Lola.",
+          "es": "(ellos) ___ (llamarse) Sara y Lola."
+        },
+        "answer": "se llaman",
+        "options": [
+          "se llaman",
+          "te llamas",
+          "nos llamamos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "temprano",
+        "translations": {
+          "ru": "рано",
+          "uk": "рано",
+          "en": "early",
+          "es": "antes de la hora habitual"
+        }
+      },
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "dr01",
+        "tag": "time",
+        "prompt": {
+          "ru": "Me levanto ___ siete.",
+          "uk": "Me levanto ___ siete.",
+          "en": "Me levanto ___ siete.",
+          "es": "Me levanto ___ siete."
+        },
+        "options": [
+          "a las",
+          "en las",
+          "por las"
+        ],
+        "answer": "a las"
+      },
+      {
+        "id": "dr03",
+        "tag": "sequence",
+        "prompt": {
+          "ru": "Выбери естественный порядок.",
+          "uk": "Обери природний порядок.",
+          "en": "Choose the natural sequence.",
+          "es": "Elige la secuencia natural."
+        },
+        "options": [
+          "Primero desayuno; después trabajo.",
+          "Después desayuno; primero trabajo.",
+          "Primero me desayuno; después me trabajo."
+        ],
+        "answer": "Primero desayuno; después trabajo."
       }
     ]
   }

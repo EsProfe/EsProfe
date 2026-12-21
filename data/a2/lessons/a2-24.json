@@ -478,6 +478,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Decir a quién pertenece algo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Para expresar posesión</b><p>Después de ser: El libro es mío. Sin artículo indicamos a quién pertenece.</p></div><div class=\"rule\"><b>Formas y concordancia</b><p>mío / mía / míos / mías<br>tuyo / tuya / tuyos / tuyas<br>suyo / suya / suyos / suyas<br>nuestro / nuestra / nuestros / nuestras<br>vuestro / vuestra / vuestros / vuestras<br>El género y el número concuerdan con lo poseído o la persona mencionada, no con el poseedor.</p></div><div class=\"rule\"><b>Para evitar repeticiones</b><p>Artículo + mío, tuyo, etc. permite omitir un sustantivo ya mencionado: Tu niño estudia en el colegio y el mío no. El mío = mi niño.</p></div><div class=\"rule\"><b>Después del sustantivo</b><p>Un amigo mío — uno de mis amigos; mi amigo. Mío va después del sustantivo. Estudiaremos estas construcciones con más detalle en B1. Suyo puede referirse a él, ella, usted o ellos; aclara con de él, de ella, de usted o de ellos.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-24-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Estos zapatos son ___. (yo)",
+          "uk": "Estos zapatos son ___. (yo)",
+          "en": "Estos zapatos son ___. (yo)",
+          "es": "Estos zapatos son ___. (yo)"
+        },
+        "answer": "míos",
+        "options": [
+          "míos",
+          "mías",
+          "mío"
+        ]
+      },
+      {
+        "id": "a2-24-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "La bicicleta es ___. (nosotros)",
+          "uk": "La bicicleta es ___. (nosotros)",
+          "en": "La bicicleta es ___. (nosotros)",
+          "es": "La bicicleta es ___. (nosotros)"
+        },
+        "answer": "nuestra",
+        "options": [
+          "nuestra",
+          "nuestro",
+          "nuestras"
+        ]
+      },
+      {
+        "id": "a2-24-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Las llaves son ___. (tú)",
+          "uk": "Las llaves son ___. (tú)",
+          "en": "Las llaves son ___. (tú)",
+          "es": "Las llaves son ___. (tú)"
+        },
+        "answer": "tuyas",
+        "options": [
+          "tuyas",
+          "tuyo",
+          "tuyos"
+        ]
+      },
+      {
+        "id": "a2-24-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El paraguas es ___. (vosotros)",
+          "uk": "El paraguas es ___. (vosotros)",
+          "en": "El paraguas es ___. (vosotros)",
+          "es": "El paraguas es ___. (vosotros)"
+        },
+        "answer": "vuestro",
+        "options": [
+          "vuestro",
+          "vuestra",
+          "vuestros"
+        ]
+      },
+      {
+        "id": "a2-24-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Los libros son ___. (ella)",
+          "uk": "Los libros son ___. (ella)",
+          "en": "Los libros son ___. (ella)",
+          "es": "Los libros son ___. (ella)"
+        },
+        "answer": "suyos",
+        "options": [
+          "suyos",
+          "suya",
+          "suyo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "zapatos",
+        "translations": {
+          "ru": "туфли, обувь",
+          "uk": "туфлі, взуття",
+          "en": "shoes",
+          "es": "calzado"
+        }
+      },
+      {
+        "word": "bicicleta",
+        "translations": {
+          "ru": "велосипед",
+          "uk": "велосипед",
+          "en": "bicycle",
+          "es": "vehículo de dos ruedas con pedales"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Tú: no ___ tan rápido. (hablar)",
+          "uk": "Tú: no ___ tan rápido. (hablar)",
+          "en": "Tú: no ___ tan rápido. (hablar)",
+          "es": "Tú: no ___ tan rápido. (hablar)"
+        },
+        "answer": "hables",
+        "options": [
+          "hables",
+          "hablas",
+          "habléis"
+        ],
+        "id": "a2-23-e01e8b784f00",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: no ___ aquí. (comer)",
+          "uk": "Tú: no ___ aquí. (comer)",
+          "en": "Tú: no ___ aquí. (comer)",
+          "es": "Tú: no ___ aquí. (comer)"
+        },
+        "answer": "comas",
+        "options": [
+          "comas",
+          "comes",
+          "comáis"
+        ],
+        "id": "a2-23-1e44a703469e",
+        "tag": "topic"
+      }
+    ]
   }
 }

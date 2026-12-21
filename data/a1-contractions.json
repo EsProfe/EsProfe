@@ -449,6 +449,142 @@
         ],
         "answer": "del"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "a-de-contractions-hw01",
+        "tag": "al",
+        "prompt": {
+          "ru": "Voy ___ cine.",
+          "uk": "Voy ___ cine.",
+          "en": "Voy ___ cine.",
+          "es": "Voy ___ cine."
+        },
+        "answer": "al",
+        "options": [
+          "al",
+          "a el",
+          "del"
+        ]
+      },
+      {
+        "id": "a-de-contractions-hw02",
+        "tag": "al",
+        "prompt": {
+          "ru": "Salgo ___ trabajo a las cinco.",
+          "uk": "Salgo ___ trabajo a las cinco.",
+          "en": "Salgo ___ trabajo a las cinco.",
+          "es": "Salgo ___ trabajo a las cinco."
+        },
+        "answer": "del",
+        "options": [
+          "del",
+          "de el",
+          "al"
+        ]
+      },
+      {
+        "id": "a-de-contractions-hw03",
+        "tag": "al",
+        "prompt": {
+          "ru": "Vuelvo a casa ___ mercado.",
+          "uk": "Vuelvo a casa ___ mercado.",
+          "en": "Vuelvo a casa ___ mercado.",
+          "es": "Vuelvo a casa ___ mercado."
+        },
+        "answer": "del",
+        "options": [
+          "del",
+          "de el",
+          "al"
+        ]
+      },
+      {
+        "id": "a-de-contractions-hw04",
+        "tag": "al",
+        "prompt": {
+          "ru": "Vamos ___ parque.",
+          "uk": "Vamos ___ parque.",
+          "en": "Vamos ___ parque.",
+          "es": "Vamos ___ parque."
+        },
+        "answer": "al",
+        "options": [
+          "al",
+          "del",
+          "a el"
+        ]
+      },
+      {
+        "id": "a-de-contractions-hw05",
+        "tag": "al",
+        "prompt": {
+          "ru": "El nombre ___ hotel.",
+          "uk": "El nombre ___ hotel.",
+          "en": "El nombre ___ hotel.",
+          "es": "El nombre ___ hotel."
+        },
+        "answer": "del",
+        "options": [
+          "del",
+          "de el",
+          "al"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "cine",
+        "translations": {
+          "ru": "кинотеатр",
+          "uk": "кінотеатр",
+          "en": "cinema",
+          "es": "lugar para ver películas"
+        }
+      },
+      {
+        "word": "trabajo",
+        "translations": {
+          "ru": "работа",
+          "uk": "робота",
+          "en": "work",
+          "es": "actividad laboral"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "lp01",
+        "tag": "position",
+        "prompt": {
+          "ru": "Кот находится под столом. Выбери предлог: El gato está ___ la mesa.",
+          "uk": "Кіт під столом. Обери прийменник: El gato está ___ la mesa.",
+          "en": "The cat is under the table. Choose the preposition: El gato está ___ la mesa.",
+          "es": "El gato está en la parte inferior de la mesa. Elige la preposición: El gato está ___ la mesa."
+        },
+        "options": [
+          "debajo de",
+          "sobre",
+          "entre"
+        ],
+        "answer": "debajo de"
+      },
+      {
+        "id": "lp02",
+        "tag": "position",
+        "prompt": {
+          "ru": "Лампа стоит на столе. Выбери предлог: La lámpara está ___ la mesa.",
+          "uk": "Лампа стоїть на столі. Обери прийменник: La lámpara está ___ la mesa.",
+          "en": "The lamp is on the table. Choose the preposition: La lámpara está ___ la mesa.",
+          "es": "La lámpara está en la parte superior de la mesa. Elige la preposición: La lámpara está ___ la mesa."
+        },
+        "options": [
+          "sobre",
+          "debajo de",
+          "detrás de"
+        ],
+        "answer": "sobre"
+      }
     ]
   }
 }

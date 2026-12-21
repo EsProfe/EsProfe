@@ -536,6 +536,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar.</p><div class=\"rule\"><b>Compara</b><p>Estudio español expresa una actividad habitual o general. Estoy estudiando español destaca la acción en desarrollo.</p></div><div class=\"rule\"><b>La estructura</b><p>Forma personal de estar + gerundio: Estoy paseando por Alicante. Estar se conjuga y el gerundio permanece invariable.<br>yo — estoy paseando<br>tú — estás paseando<br>él / ella / usted — está paseando<br>nosotros / nosotras — estamos paseando<br>vosotros / vosotras — estáis paseando<br>ellos / ellas / ustedes — están paseando</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Estar + gerundio presenta una acción en desarrollo, a menudo en el momento de hablar.</p><div class=\"rule\"><b>Formación del gerundio</b><p>En los verbos regulares: -ar → -ando (hablar → hablando); -er e -ir → -iendo (comer → comiendo; vivir → viviendo).</p></div><div class=\"rule\"><b>Formas irregulares</b><p>leer → leyendo; ir → yendo; dormir → durmiendo; pedir → pidiendo. Negación: No estoy trabajando.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-27-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ahora (yo) ___ (escribir) un correo.",
+          "uk": "Ahora (yo) ___ (escribir) un correo.",
+          "en": "Ahora (yo) ___ (escribir) un correo.",
+          "es": "Ahora (yo) ___ (escribir) un correo."
+        },
+        "answer": "estoy escribiendo",
+        "options": [
+          "estoy escribiendo",
+          "está escribiendo",
+          "estoy escribo"
+        ]
+      },
+      {
+        "id": "a2-27-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Tú) ___ (leer) el mensaje en este momento.",
+          "uk": "(Tú) ___ (leer) el mensaje en este momento.",
+          "en": "(Tú) ___ (leer) el mensaje en este momento.",
+          "es": "(Tú) ___ (leer) el mensaje en este momento."
+        },
+        "answer": "estás leyendo",
+        "options": [
+          "estás leyendo",
+          "estás leiendo",
+          "está leyendo"
+        ]
+      },
+      {
+        "id": "a2-27-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ahora (ella) ___ (dormir).",
+          "uk": "Ahora (ella) ___ (dormir).",
+          "en": "Ahora (ella) ___ (dormir).",
+          "es": "Ahora (ella) ___ (dormir)."
+        },
+        "answer": "está durmiendo",
+        "options": [
+          "está durmiendo",
+          "está dormiendo",
+          "están durmiendo"
+        ]
+      },
+      {
+        "id": "a2-27-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Nosotros) ___ (esperar) al autobús ahora.",
+          "uk": "(Nosotros) ___ (esperar) al autobús ahora.",
+          "en": "(Nosotros) ___ (esperar) al autobús ahora.",
+          "es": "(Nosotros) ___ (esperar) al autobús ahora."
+        },
+        "answer": "estamos esperando",
+        "options": [
+          "estamos esperando",
+          "están esperando",
+          "estamos espera"
+        ]
+      },
+      {
+        "id": "a2-27-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En este momento (ellos) ___ (pedir) la cuenta.",
+          "uk": "En este momento (ellos) ___ (pedir) la cuenta.",
+          "en": "En este momento (ellos) ___ (pedir) la cuenta.",
+          "es": "En este momento (ellos) ___ (pedir) la cuenta."
+        },
+        "answer": "están pidiendo",
+        "options": [
+          "están pidiendo",
+          "está pidiendo",
+          "están pedindo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "escribir",
+        "translations": {
+          "ru": "писать",
+          "uk": "писати",
+          "en": "write",
+          "es": "representar palabras por escrito"
+        }
+      },
+      {
+        "word": "correo",
+        "translations": {
+          "ru": "электронное письмо, почта",
+          "uk": "електронний лист, пошта",
+          "en": "email; mail",
+          "es": "mensaje enviado por correo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ café. (tomar)",
+          "uk": "Ayer tú ___ café. (tomar)",
+          "en": "Ayer tú ___ café. (tomar)",
+          "es": "Ayer tú ___ café. (tomar)"
+        },
+        "answer": "tomaste",
+        "options": [
+          "tomaste",
+          "tomó",
+          "tomamos"
+        ],
+        "id": "a2-25-519b87e5abd0",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer ella ___ tiempo. (tener)",
+          "uk": "Ayer ella ___ tiempo. (tener)",
+          "en": "Ayer ella ___ tiempo. (tener)",
+          "es": "Ayer ella ___ tiempo. (tener)"
+        },
+        "answer": "tuvo",
+        "options": [
+          "tuvo",
+          "tenió",
+          "tiene"
+        ],
+        "id": "a2-25-7e6a827fbba9",
+        "tag": "topic"
+      }
+    ]
   }
 }

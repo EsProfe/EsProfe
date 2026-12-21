@@ -514,6 +514,142 @@
       "distance": 0,
       "gender": 1,
       "number": 2
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "demonstratives-hw01",
+        "tag": "context",
+        "prompt": {
+          "ru": "Aquí, a mi lado: ___ mochila.",
+          "uk": "Aquí, a mi lado: ___ mochila.",
+          "en": "Aquí, a mi lado: ___ mochila.",
+          "es": "Aquí, a mi lado: ___ mochila."
+        },
+        "answer": "esta",
+        "options": [
+          "esta",
+          "esa",
+          "aquella"
+        ]
+      },
+      {
+        "id": "demonstratives-hw02",
+        "tag": "context",
+        "prompt": {
+          "ru": "Ahí, a tu lado: ___ bolígrafo.",
+          "uk": "Ahí, a tu lado: ___ bolígrafo.",
+          "en": "Ahí, a tu lado: ___ bolígrafo.",
+          "es": "Ahí, a tu lado: ___ bolígrafo."
+        },
+        "answer": "ese",
+        "options": [
+          "ese",
+          "este",
+          "aquel"
+        ]
+      },
+      {
+        "id": "demonstratives-hw03",
+        "tag": "context",
+        "prompt": {
+          "ru": "Allí, lejos de los dos: ___ montañas.",
+          "uk": "Allí, lejos de los dos: ___ montañas.",
+          "en": "Allí, lejos de los dos: ___ montañas.",
+          "es": "Allí, lejos de los dos: ___ montañas."
+        },
+        "answer": "aquellas",
+        "options": [
+          "aquellas",
+          "estas",
+          "esas"
+        ]
+      },
+      {
+        "id": "demonstratives-hw04",
+        "tag": "context",
+        "prompt": {
+          "ru": "Aquí, a mi lado: ___ vasos.",
+          "uk": "Aquí, a mi lado: ___ vasos.",
+          "en": "Aquí, a mi lado: ___ vasos.",
+          "es": "Aquí, a mi lado: ___ vasos."
+        },
+        "answer": "estos",
+        "options": [
+          "estos",
+          "esos",
+          "aquellos"
+        ]
+      },
+      {
+        "id": "demonstratives-hw05",
+        "tag": "context",
+        "prompt": {
+          "ru": "Ahí, a tu lado: ___ sillas.",
+          "uk": "Ahí, a tu lado: ___ sillas.",
+          "en": "Ahí, a tu lado: ___ sillas.",
+          "es": "Ahí, a tu lado: ___ sillas."
+        },
+        "answer": "esas",
+        "options": [
+          "esas",
+          "estas",
+          "aquellas"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mochila",
+        "translations": {
+          "ru": "рюкзак",
+          "uk": "рюкзак",
+          "en": "backpack",
+          "es": "bolsa que se lleva a la espalda"
+        }
+      },
+      {
+        "word": "bolígrafo",
+        "translations": {
+          "ru": "ручка",
+          "uk": "ручка",
+          "en": "pen",
+          "es": "instrumento para escribir"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "po01",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(yo) ___ casa es pequeña.",
+          "uk": "(yo) ___ casa es pequeña.",
+          "en": "(yo) ___ casa es pequeña.",
+          "es": "(yo) ___ casa es pequeña."
+        },
+        "options": [
+          "mi",
+          "tu",
+          "su"
+        ],
+        "answer": "mi"
+      },
+      {
+        "id": "po02",
+        "tag": "number",
+        "prompt": {
+          "ru": "(tú) ___ libros están aquí.",
+          "uk": "(tú) ___ libros están aquí.",
+          "en": "(tú) ___ libros están aquí.",
+          "es": "(tú) ___ libros están aquí."
+        },
+        "options": [
+          "tus",
+          "tu",
+          "mis"
+        ],
+        "answer": "tus"
+      }
+    ]
   }
 }
