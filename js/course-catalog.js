@@ -90,13 +90,26 @@
     });
   }
 
-  async function searchContent(query) {
-    const value = plain(query).trim();
-    if (value.length < 2) return [];
-    const sources = await Promise.all([fetchJson("data/search-index.json?v=20261202-search2"), fetchJson("data/search-teacher-index.json?v=20261221-search")]);
+  let publicSearchIndex;
+  async function loadPublicSearchIndex() {
+    const [base, teacher, manifest] = await Promise.all([fetchJson("data/search-index.json?v=20261202-search2"), fetchJson("data/search-teacher-index.json?v=20261221-search"), fetchJson("data/search-public-manifest.json?v=20261221-global")]);
+    const paths = (manifest.files || []).filter(path => /^data\/search-public-[a-z0-9-]+\.json$/.test(path));
+    const sources = [base, teacher, ...await Promise.all(paths.map(path => fetchJson(path + "?v=20261221-global")))];
     const indexed = new Map();
-    for (const data of sources) for (const item of data.lessons || []) indexed.set((item.level || "A1") + ":" + item.id, item);
-    return [...indexed.values()].map(item => ({...item, matches:(item.matches || []).map((match, index) => ({...match,index})).filter(match => plain(match.text).includes(value))})).filter(item => item.matches.length);
+    for (const data of sources) for (const item of data.lessons || []) {
+      const key=(item.level || "A1")+":"+item.id, prior=indexed.get(key);
+      if(!prior){indexed.set(key,item);continue;}
+      const seen=new Set(),matches=[];
+      for(const match of [...(prior.matches||[]),...(item.matches||[])]){const k=(match.section||"")+"\0"+match.text;if(!seen.has(k)){seen.add(k);matches.push(match);}}
+      indexed.set(key,{...prior,matches});
+    }
+    return [...indexed.values()].map(item => ({item, searchable:(item.matches||[]).map((match,index)=>({match,index,folded:plain(match.text)}))}));
+  }
+  async function searchContent(query) {
+    const value=plain(query).trim();if(value.length<2)return [];
+    if(!publicSearchIndex)publicSearchIndex=loadPublicSearchIndex().catch(error=>{publicSearchIndex=null;throw error;});
+    const index=await publicSearchIndex;
+    return index.map(({item,searchable})=>({...item,matches:searchable.filter(x=>x.folded.includes(value)).map(({match,index})=>({...match,index}))})).filter(item=>item.matches.length);
   }
 
   window.EsProfeCourseCatalog = {

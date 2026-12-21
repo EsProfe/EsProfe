@@ -34,7 +34,7 @@ async function environment() {
   const c = vm.createContext({ document, console, location: {href:''},
     setTimeout: fn => { const id = ++timerId; timers.set(id, fn); return id; }, clearTimeout: id => timers.delete(id),
     EsProfeCourseCatalog: { search: query => { const d = deferred(); requests.push({ query, ...d }); return d.promise; },
-      localized: (title, l) => title[l] }, EsProfePlatform: { openLesson: async id => opened.push(id) }
+      localized: (title, l) => title[l] }, EsProfePlatform: { openLesson: async id => opened.push(id), openSharedLesson: async (level,id) => opened.push(level+':'+id) }
   }); c.window = c; vm.runInContext(await source('js/site-search.js'), c);
   function type(query) { input.value = query; input.handlers.input(); }
   function flush() { const callbacks = [...timers.values()]; timers.clear(); callbacks.forEach(fn => fn()); }
@@ -120,4 +120,13 @@ test('teacher search results open the correct lesson in the selected language', 
   e.box.handlers.click({target:{closest:selector=>selector==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();
   assert.equal(e.context.location.href,'/clase/?lesson=football-adjectives-a1&lang=uk&search=delantero&section=vocabulary');
   assert.deepEqual(e.opened,[]);
+});
+
+test('B1 and trainer search hits use their own public routes', async () => {
+ const e=await environment();e.type('residuos');e.flush();const b=e.result('B1');Object.assign(b[0],{id:'b1-01',level:'B1',matches:[{section:'homework',text:'los residuos'}]});
+ e.requests[0].resolve(b);await settle();assert.match(e.box.innerHTML,/Домашнее задание/);
+ e.box.handlers.click({target:{closest:s=>s==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();assert.deepEqual(e.opened,['B1:b1-01']);
+ e.type('adonde');e.flush();const q=e.result('Preguntas');Object.assign(q[0],{id:'question-4',level:'trainer',matches:[{section:'vocabulary',text:'¿Adónde?'}]});
+ e.requests[1].resolve(q);await settle();e.box.handlers.click({target:{closest:s=>s==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();
+ assert.equal(e.context.location.href,'/question-trainer/questions.html?lang=ru&card=4&search=adonde');
 });
