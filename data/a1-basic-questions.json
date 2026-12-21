@@ -534,6 +534,142 @@
         },
         "answer": "Sí / No"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "basic-questions-hw01",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Вопрос: Tienes tiempo. → ___",
+          "uk": "Запитання: Tienes tiempo. → ___",
+          "en": "Question: Tienes tiempo. → ___",
+          "es": "Pregunta: Tienes tiempo. → ___"
+        },
+        "answer": "¿Tienes tiempo?",
+        "options": [
+          "¿Tienes tiempo?",
+          "¿Tienes tiempo.",
+          "Tienes tiempo?"
+        ]
+      },
+      {
+        "id": "basic-questions-hw02",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Вопрос: Vives en Elche. → ___",
+          "uk": "Запитання: Vives en Elche. → ___",
+          "en": "Question: Vives en Elche. → ___",
+          "es": "Pregunta: Vives en Elche. → ___"
+        },
+        "answer": "¿Vives en Elche?",
+        "options": [
+          "¿Vives en Elche?",
+          "Vives en Elche.",
+          "¿Vives en Elche."
+        ]
+      },
+      {
+        "id": "basic-questions-hw03",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Вопрос: Ella trabaja hoy. → ___",
+          "uk": "Запитання: Ella trabaja hoy. → ___",
+          "en": "Question: Ella trabaja hoy. → ___",
+          "es": "Pregunta: Ella trabaja hoy. → ___"
+        },
+        "answer": "¿Ella trabaja hoy?",
+        "options": [
+          "¿Ella trabaja hoy?",
+          "Ella trabaja hoy.",
+          "¿Ella trabaja hoy."
+        ]
+      },
+      {
+        "id": "basic-questions-hw04",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Вопрос: Habláis español. → ___",
+          "uk": "Запитання: Habláis español. → ___",
+          "en": "Question: Habláis español. → ___",
+          "es": "Pregunta: Habláis español. → ___"
+        },
+        "answer": "¿Habláis español?",
+        "options": [
+          "¿Habláis español?",
+          "Habláis español.",
+          "¿Habláis español."
+        ]
+      },
+      {
+        "id": "basic-questions-hw05",
+        "tag": "yesno",
+        "prompt": {
+          "ru": "Вопрос: Es tu casa. → ___",
+          "uk": "Запитання: Es tu casa. → ___",
+          "en": "Question: Es tu casa. → ___",
+          "es": "Pregunta: Es tu casa. → ___"
+        },
+        "answer": "¿Es tu casa?",
+        "options": [
+          "¿Es tu casa?",
+          "Es tu casa.",
+          "¿Es tu casa."
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tiempo",
+        "translations": {
+          "ru": "время; погода",
+          "uk": "час; погода",
+          "en": "time; weather",
+          "es": "duración; estado atmosférico"
+        }
+      },
+      {
+        "word": "español",
+        "translations": {
+          "ru": "испанский",
+          "uk": "іспанська",
+          "en": "Spanish",
+          "es": "lengua de España y otros países"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "no1",
+        "tag": "position",
+        "prompt": {
+          "ru": "Сделай отрицание: Hablo español.",
+          "uk": "Зроби заперечення: Hablo español.",
+          "en": "Make it negative: Hablo español.",
+          "es": "Pasa a negativo: Hablo español."
+        },
+        "options": [
+          "No hablo español.",
+          "Hablo no español.",
+          "Hablo español no."
+        ],
+        "answer": "No hablo español."
+      },
+      {
+        "id": "no2",
+        "tag": "position",
+        "prompt": {
+          "ru": "Выбери правильное отрицание.",
+          "uk": "Обери правильне заперечення.",
+          "en": "Choose the correct negative sentence.",
+          "es": "Elige la oración negativa correcta."
+        },
+        "options": [
+          "María no vive aquí.",
+          "María vive no aquí.",
+          "No María vive aquí."
+        ],
+        "answer": "María no vive aquí."
+      }
     ]
   }
 }

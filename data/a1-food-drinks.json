@@ -552,6 +552,142 @@
         ],
         "answer": "alimento"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "food-drinks-hw01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Quiero beber. Un vaso de ___, por favor.",
+          "uk": "Quiero beber. Un vaso de ___, por favor.",
+          "en": "Quiero beber. Un vaso de ___, por favor.",
+          "es": "Quiero beber. Un vaso de ___, por favor."
+        },
+        "answer": "agua",
+        "options": [
+          "agua",
+          "pan",
+          "arroz"
+        ]
+      },
+      {
+        "id": "food-drinks-hw02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Compro una barra de ___.",
+          "uk": "Compro una barra de ___.",
+          "en": "Compro una barra de ___.",
+          "es": "Compro una barra de ___."
+        },
+        "answer": "pan",
+        "options": [
+          "pan",
+          "leche",
+          "zumo"
+        ]
+      },
+      {
+        "id": "food-drinks-hw03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "La pera es una ___.",
+          "uk": "La pera es una ___.",
+          "en": "La pera es una ___.",
+          "es": "La pera es una ___."
+        },
+        "answer": "fruta",
+        "options": [
+          "fruta",
+          "bebida",
+          "carne"
+        ]
+      },
+      {
+        "id": "food-drinks-hw04",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El queso se hace con ___.",
+          "uk": "El queso se hace con ___.",
+          "en": "El queso se hace con ___.",
+          "es": "El queso se hace con ___."
+        },
+        "answer": "leche",
+        "options": [
+          "leche",
+          "pan",
+          "café"
+        ]
+      },
+      {
+        "id": "food-drinks-hw05",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Para beber café uso una ___.",
+          "uk": "Para beber café uso una ___.",
+          "en": "Para beber café uso una ___.",
+          "es": "Para beber café uso una ___."
+        },
+        "answer": "taza",
+        "options": [
+          "taza",
+          "tenedor",
+          "plato"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "beber",
+        "translations": {
+          "ru": "пить",
+          "uk": "пити",
+          "en": "drink",
+          "es": "tomar un líquido"
+        }
+      },
+      {
+        "word": "vaso",
+        "translations": {
+          "ru": "стакан",
+          "uk": "склянка",
+          "en": "glass",
+          "es": "recipiente para beber"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ho01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Cocinamos en la ___.",
+          "uk": "Cocinamos en la ___.",
+          "en": "We cook in the ___.",
+          "es": "Cocinamos en la ___."
+        },
+        "options": [
+          "cocina",
+          "cama",
+          "puerta"
+        ],
+        "answer": "cocina"
+      },
+      {
+        "id": "ho02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Dormimos en el ___.",
+          "uk": "Спимо в ___.",
+          "en": "We sleep in the ___.",
+          "es": "Dormimos en el ___."
+        },
+        "options": [
+          "dormitorio",
+          "baño",
+          "salón"
+        ],
+        "answer": "dormitorio"
+      }
     ]
   }
 }

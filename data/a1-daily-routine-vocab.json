@@ -592,6 +592,147 @@
       "sequence": 2,
       "time": 1,
       "vocabulary": 0
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "daily-routine-vocab-hw01",
+        "tag": "routine",
+        "prompt": {
+          "ru": "Por la mañana, después de levantarme, me ___ con agua y jabón. (ducharse)",
+          "uk": "Por la mañana, después de levantarme, me ___ con agua y jabón. (ducharse)",
+          "en": "Por la mañana, después de levantarme, me ___ con agua y jabón. (ducharse)",
+          "es": "Por la mañana, después de levantarme, me ___ con agua y jabón. (ducharse)"
+        },
+        "answer": "ducho",
+        "options": [
+          "ducho",
+          "duchas",
+          "duchan"
+        ]
+      },
+      {
+        "id": "daily-routine-vocab-hw02",
+        "tag": "routine",
+        "prompt": {
+          "ru": "A las ocho como el desayuno: ___.",
+          "uk": "A las ocho como el desayuno: ___.",
+          "en": "A las ocho como el desayuno: ___.",
+          "es": "A las ocho como el desayuno: ___."
+        },
+        "answer": "desayuno",
+        "options": [
+          "desayuno",
+          "ceno",
+          "duermo"
+        ]
+      },
+      {
+        "id": "daily-routine-vocab-hw03",
+        "tag": "routine",
+        "prompt": {
+          "ru": "Antes de salir me pongo la ropa: me ___. (vestirse)",
+          "uk": "Antes de salir me pongo la ropa: me ___. (vestirse)",
+          "en": "Antes de salir me pongo la ropa: me ___. (vestirse)",
+          "es": "Antes de salir me pongo la ropa: me ___. (vestirse)"
+        },
+        "answer": "visto",
+        "options": [
+          "visto",
+          "vestimos",
+          "visten"
+        ]
+      },
+      {
+        "id": "daily-routine-vocab-hw04",
+        "tag": "routine",
+        "prompt": {
+          "ru": "A las dos como: es la hora de la ___.",
+          "uk": "A las dos como: es la hora de la ___.",
+          "en": "A las dos como: es la hora de la ___.",
+          "es": "A las dos como: es la hora de la ___."
+        },
+        "answer": "comida",
+        "options": [
+          "comida",
+          "cena de noche",
+          "ducha"
+        ]
+      },
+      {
+        "id": "daily-routine-vocab-hw05",
+        "tag": "routine",
+        "prompt": {
+          "ru": "Por la noche, antes de dormir, me ___ en la cama. (acostarse)",
+          "uk": "Por la noche, antes de dormir, me ___ en la cama. (acostarse)",
+          "en": "Por la noche, antes de dormir, me ___ en la cama. (acostarse)",
+          "es": "Por la noche, antes de dormir, me ___ en la cama. (acostarse)"
+        },
+        "answer": "acuesto",
+        "options": [
+          "acuesto",
+          "acuestas",
+          "acuestan"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      },
+      {
+        "word": "agua",
+        "translations": {
+          "ru": "вода",
+          "uk": "вода",
+          "en": "water",
+          "es": "líquido transparente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "tr01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "El ___ va por las vías.",
+          "uk": "El ___ їде рейками.",
+          "en": "The ___ runs on rails.",
+          "es": "El ___ va por las vías."
+        },
+        "options": [
+          "tren",
+          "taxi",
+          "barco"
+        ],
+        "answer": "tren"
+      },
+      {
+        "id": "tr02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "La ___ tiene dos ruedas y pedales.",
+          "uk": "La ___ має два колеса й педалі.",
+          "en": "The ___ has two wheels and pedals.",
+          "es": "La ___ tiene dos ruedas y pedales."
+        },
+        "options": [
+          "bicicleta",
+          "moto",
+          "parada"
+        ],
+        "answer": "bicicleta"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "dr01",
+      "dr11",
+      "dr15"
+    ]
   }
 }

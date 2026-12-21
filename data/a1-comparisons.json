@@ -492,6 +492,142 @@
         ],
         "answer": "Esta película es tan divertida como esa."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "comparisons-basic-hw01",
+        "tag": "more",
+        "prompt": {
+          "ru": "Ana mide 170 cm y Eva 160 cm. Ana es ___ alta.",
+          "uk": "Ana mide 170 cm y Eva 160 cm. Ana es ___ alta.",
+          "en": "Ana mide 170 cm y Eva 160 cm. Ana es ___ alta.",
+          "es": "Ana mide 170 cm y Eva 160 cm. Ana es ___ alta."
+        },
+        "answer": "más",
+        "options": [
+          "más",
+          "menos",
+          "tan"
+        ]
+      },
+      {
+        "id": "comparisons-basic-hw02",
+        "tag": "more",
+        "prompt": {
+          "ru": "Dos camisetas cuestan diez euros. Una es tan cara ___ la otra.",
+          "uk": "Dos camisetas cuestan diez euros. Una es tan cara ___ la otra.",
+          "en": "Dos camisetas cuestan diez euros. Una es tan cara ___ la otra.",
+          "es": "Dos camisetas cuestan diez euros. Una es tan cara ___ la otra."
+        },
+        "answer": "como",
+        "options": [
+          "como",
+          "que",
+          "de"
+        ]
+      },
+      {
+        "id": "comparisons-basic-hw03",
+        "tag": "more",
+        "prompt": {
+          "ru": "El tren tarda dos horas y el autobús tres. El tren tarda ___ tiempo.",
+          "uk": "El tren tarda dos horas y el autobús tres. El tren tarda ___ tiempo.",
+          "en": "El tren tarda dos horas y el autobús tres. El tren tarda ___ tiempo.",
+          "es": "El tren tarda dos horas y el autobús tres. El tren tarda ___ tiempo."
+        },
+        "answer": "menos",
+        "options": [
+          "menos",
+          "más",
+          "tan"
+        ]
+      },
+      {
+        "id": "comparisons-basic-hw04",
+        "tag": "more",
+        "prompt": {
+          "ru": "Pablo tiene 18 años y Luis 20. Pablo es más joven ___ Luis.",
+          "uk": "Pablo tiene 18 años y Luis 20. Pablo es más joven ___ Luis.",
+          "en": "Pablo tiene 18 años y Luis 20. Pablo es más joven ___ Luis.",
+          "es": "Pablo tiene 18 años y Luis 20. Pablo es más joven ___ Luis."
+        },
+        "answer": "que",
+        "options": [
+          "que",
+          "como",
+          "de"
+        ]
+      },
+      {
+        "id": "comparisons-basic-hw05",
+        "tag": "more",
+        "prompt": {
+          "ru": "Las dos bolsas pesan 2 kg cada una. Pesan lo ___.",
+          "uk": "Las dos bolsas pesan 2 kg cada una. Pesan lo ___.",
+          "en": "Las dos bolsas pesan 2 kg cada una. Pesan lo ___.",
+          "es": "Las dos bolsas pesan 2 kg cada una. Pesan lo ___."
+        },
+        "answer": "mismo",
+        "options": [
+          "mismo",
+          "más",
+          "menos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "euros",
+        "translations": {
+          "ru": "евро",
+          "uk": "євро",
+          "en": "euros",
+          "es": "moneda europea"
+        }
+      },
+      {
+        "word": "autobús",
+        "translations": {
+          "ru": "автобус",
+          "uk": "автобус",
+          "en": "bus",
+          "es": "vehículo de transporte colectivo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "answer": "este",
+        "id": "de01",
+        "options": [
+          "este",
+          "ese",
+          "aquel"
+        ],
+        "prompt": {
+          "en": "The book is near me: ___ libro.",
+          "es": "El libro está cerca de mí: ___ libro.",
+          "ru": "Книга рядом со мной: ___ libro.",
+          "uk": "Книга біля мене: ___ libro."
+        },
+        "tag": "distance"
+      },
+      {
+        "answer": "aquella",
+        "id": "de02",
+        "options": [
+          "aquella",
+          "esta",
+          "esa"
+        ],
+        "prompt": {
+          "en": "The house is far away: ___ casa.",
+          "es": "La casa está lejos: ___ casa.",
+          "ru": "Дом далеко: ___ casa.",
+          "uk": "Будинок далеко: ___ casa."
+        },
+        "tag": "distance"
+      }
     ]
   }
 }

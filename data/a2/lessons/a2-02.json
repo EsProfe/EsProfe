@@ -794,6 +794,156 @@
         "<div class=\"content lesson-two\"><h2>Participios irregulares · 1/2</h2><p>Esta es la continuación de la primera lección. La estructura sigue siendo haber + participio. Algunos participios no siguen la regla general y hay que aprenderlos.</p><div class=\"rule\"><b>haber + participio</b><div class=\"participles\"><div>hacer → hecho</div><div>decir → dicho</div><div>ver → visto</div><div>escribir → escrito</div><div>abrir → abierto</div><div>poner → puesto</div><div>volver → vuelto</div></div></div><p>Con haber, el participio no cambia: he hecho · hemos hecho.</p><p class=\"negation\">Negación: <b>no he visto</b> ✓, no <s>he no visto</s>. Haber y participio son palabras separadas.</p><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content lesson-two\"><h2>Participios irregulares · 2/2</h2><p>Esta es la continuación de la primera lección. La estructura sigue siendo haber + participio. Algunos participios no siguen la regla general y hay que aprenderlos.</p><div class=\"rule\"><b>haber + participio</b><div class=\"participles\"><div>romper → roto</div><div>morir → muerto</div><div>cubrir → cubierto</div><div>descubrir → descubierto</div><div>devolver → devuelto</div><div>resolver → resuelto</div></div></div><p class=\"meta\">Algunos verbos cuya raíz termina en vocal llevan tilde en -ído: leer → leído, traer → traído, oír → oído.</p><p>Con haber, el participio no cambia: he hecho · hemos hecho.</p><p class=\"negation\">Negación: <b>no he visto</b> ✓, no <s>he no visto</s>. Haber y participio son palabras separadas.</p><div class=\"actions\"><button id=\"go\">Ver ejemplos →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-02-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (yo) he ___ (poner) la mesa.",
+          "uk": "Hoy (yo) he ___ (poner) la mesa.",
+          "en": "Hoy (yo) he ___ (poner) la mesa.",
+          "es": "Hoy (yo) he ___ (poner) la mesa."
+        },
+        "answer": "puesto",
+        "options": [
+          "puesto",
+          "ponido",
+          "poner"
+        ]
+      },
+      {
+        "id": "a2-02-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana (tú) has ___ (romper) un vaso.",
+          "uk": "Esta semana (tú) has ___ (romper) un vaso.",
+          "en": "Esta semana (tú) has ___ (romper) un vaso.",
+          "es": "Esta semana (tú) has ___ (romper) un vaso."
+        },
+        "answer": "roto",
+        "options": [
+          "roto",
+          "rompido",
+          "romper"
+        ]
+      },
+      {
+        "id": "a2-02-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (ella) ha ___ (decir) la verdad.",
+          "uk": "Hoy (ella) ha ___ (decir) la verdad.",
+          "en": "Hoy (ella) ha ___ (decir) la verdad.",
+          "es": "Hoy (ella) ha ___ (decir) la verdad."
+        },
+        "answer": "dicho",
+        "options": [
+          "dicho",
+          "decido",
+          "decir"
+        ]
+      },
+      {
+        "id": "a2-02-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (nosotros) hemos ___ (volver) de viaje.",
+          "uk": "Hoy (nosotros) hemos ___ (volver) de viaje.",
+          "en": "Hoy (nosotros) hemos ___ (volver) de viaje.",
+          "es": "Hoy (nosotros) hemos ___ (volver) de viaje."
+        },
+        "answer": "vuelto",
+        "options": [
+          "vuelto",
+          "volvido",
+          "volver"
+        ]
+      },
+      {
+        "id": "a2-02-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (ellos) han ___ (escribir) tres correos.",
+          "uk": "Hoy (ellos) han ___ (escribir) tres correos.",
+          "en": "Hoy (ellos) han ___ (escribir) tres correos.",
+          "es": "Hoy (ellos) han ___ (escribir) tres correos."
+        },
+        "answer": "escrito",
+        "options": [
+          "escrito",
+          "escribido",
+          "escribir"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mesa",
+        "translations": {
+          "ru": "стол",
+          "uk": "стіл",
+          "en": "table",
+          "es": "mueble con superficie horizontal"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "q": {
+          "ru": "Hoy (yo) ___ (trabajar) desde casa.",
+          "uk": "Hoy (yo) ___ (trabajar) desde casa.",
+          "en": "Hoy (yo) ___ (trabajar) desde casa.",
+          "es": "Hoy (yo) ___ (trabajar) desde casa."
+        },
+        "type": "choice",
+        "options": [
+          "he trabajado",
+          "has trabajado",
+          "he trabajar"
+        ],
+        "id": "a2-src-01-base-001",
+        "prompt": {
+          "ru": "Hoy (yo) ___ (trabajar) desde casa.",
+          "uk": "Hoy (yo) ___ (trabajar) desde casa.",
+          "en": "Hoy (yo) ___ (trabajar) desde casa.",
+          "es": "Hoy (yo) ___ (trabajar) desde casa."
+        },
+        "tag": "topic",
+        "answer": "he trabajado"
+      },
+      {
+        "q": {
+          "ru": "Hoy (tú) ___ (estudiar) español.",
+          "uk": "Hoy (tú) ___ (estudiar) español.",
+          "en": "Hoy (tú) ___ (estudiar) español.",
+          "es": "Hoy (tú) ___ (estudiar) español."
+        },
+        "type": "choice",
+        "options": [
+          "has estudiado",
+          "ha estudiado",
+          "has estudió"
+        ],
+        "id": "a2-src-01-base-002",
+        "prompt": {
+          "ru": "Hoy (tú) ___ (estudiar) español.",
+          "uk": "Hoy (tú) ___ (estudiar) español.",
+          "en": "Hoy (tú) ___ (estudiar) español.",
+          "es": "Hoy (tú) ___ (estudiar) español."
+        },
+        "tag": "topic",
+        "answer": "has estudiado"
+      }
+    ]
   }
 }

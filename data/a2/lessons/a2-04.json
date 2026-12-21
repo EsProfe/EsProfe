@@ -671,6 +671,142 @@
       "es": [
         "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>En un uso frecuente en España, el pretérito perfecto se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy</b><p>Hoy he hablado con Ana. El día todavía continúa.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana es femenino: esta; mes es masculino: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. El año todavía continúa.</p></div><div class=\"rule\"><b>El contexto importa</b><p>Esta mañana se puede interpretar como un período aún abierto o terminado. El uso depende de la situación y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-04-hw01",
+        "tag": "esta",
+        "prompt": {
+          "ru": "___ mañana he llamado a mi hermana.",
+          "uk": "___ mañana he llamado a mi hermana.",
+          "en": "___ mañana he llamado a mi hermana.",
+          "es": "___ mañana he llamado a mi hermana."
+        },
+        "answer": "Esta",
+        "options": [
+          "Esta",
+          "Este",
+          "Estos"
+        ]
+      },
+      {
+        "id": "a2-04-hw02",
+        "tag": "esta",
+        "prompt": {
+          "ru": "___ año hemos viajado dos veces.",
+          "uk": "___ año hemos viajado dos veces.",
+          "en": "___ año hemos viajado dos veces.",
+          "es": "___ año hemos viajado dos veces."
+        },
+        "answer": "Este",
+        "options": [
+          "Este",
+          "Esta",
+          "Estas"
+        ]
+      },
+      {
+        "id": "a2-04-hw03",
+        "tag": "esta",
+        "prompt": {
+          "ru": "___ días he dormido poco.",
+          "uk": "___ días he dormido poco.",
+          "en": "___ días he dormido poco.",
+          "es": "___ días he dormido poco."
+        },
+        "answer": "Estos",
+        "options": [
+          "Estos",
+          "Este",
+          "Estas"
+        ]
+      },
+      {
+        "id": "a2-04-hw04",
+        "tag": "esta",
+        "prompt": {
+          "ru": "___ vacaciones hemos visitado tres museos.",
+          "uk": "___ vacaciones hemos visitado tres museos.",
+          "en": "___ vacaciones hemos visitado tres museos.",
+          "es": "___ vacaciones hemos visitado tres museos."
+        },
+        "answer": "Estas",
+        "options": [
+          "Estas",
+          "Estos",
+          "Este"
+        ]
+      },
+      {
+        "id": "a2-04-hw05",
+        "tag": "esta",
+        "prompt": {
+          "ru": "Hoy es jueves. Me refiero a la semana actual: ___ semana he leído dos libros.",
+          "uk": "Hoy es jueves. Me refiero a la semana actual: ___ semana he leído dos libros.",
+          "en": "Hoy es jueves. Me refiero a la semana actual: ___ semana he leído dos libros.",
+          "es": "Hoy es jueves. Me refiero a la semana actual: ___ semana he leído dos libros."
+        },
+        "answer": "Esta",
+        "options": [
+          "Esta",
+          "Aquella",
+          "Esos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      },
+      {
+        "word": "hermana",
+        "translations": {
+          "ru": "сестра",
+          "uk": "сестра",
+          "en": "sister",
+          "es": "hija de los mismos padres"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "a2-03-02",
+        "tag": "ya",
+        "prompt": {
+          "ru": "Покупки уже сделаны: ___ he hecho la compra.",
+          "uk": "Покупки вже зроблено: ___ he hecho la compra.",
+          "en": "The shopping is done: ___ he hecho la compra.",
+          "es": "La compra está hecha: ___ he hecho la compra."
+        },
+        "options": [
+          "Ya",
+          "Todavía no",
+          "Nunca"
+        ],
+        "answer": "Ya"
+      },
+      {
+        "id": "a2-03-03",
+        "tag": "ya",
+        "prompt": {
+          "ru": "Дверь уже открыта: ___ he abierto la puerta.",
+          "uk": "Двері вже відчинено: ___ he abierto la puerta.",
+          "en": "The door is open: ___ he abierto la puerta.",
+          "es": "La puerta está abierta: ___ he abierto la puerta."
+        },
+        "options": [
+          "Ya",
+          "Nunca",
+          "Todavía no"
+        ],
+        "answer": "Ya"
+      }
+    ]
   }
 }

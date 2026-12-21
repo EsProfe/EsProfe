@@ -379,6 +379,144 @@
         ],
         "answer": "Adiós"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "greetings-farewells-hw01",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "08:00 — Entras en una tienda: ___.",
+          "uk": "08:00 — Entras en una tienda: ___.",
+          "en": "08:00 — Entras en una tienda: ___.",
+          "es": "08:00 — Entras en una tienda: ___."
+        },
+        "answer": "Buenos días",
+        "options": [
+          "Buenos días",
+          "Buenas noches",
+          "Hasta mañana"
+        ]
+      },
+      {
+        "id": "greetings-farewells-hw02",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "21:30 — Saludamos: ___.",
+          "uk": "21:30 — Saludamos: ___.",
+          "en": "21:30 — Saludamos: ___.",
+          "es": "21:30 — Saludamos: ___."
+        },
+        "answer": "Buenas noches",
+        "options": [
+          "Buenas noches",
+          "Buenos días",
+          "Hasta mañana"
+        ]
+      },
+      {
+        "id": "greetings-farewells-hw03",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "— ¿Qué tal? — ___, gracias.",
+          "uk": "— ¿Qué tal? — ___, gracias.",
+          "en": "— ¿Qué tal? — ___, gracias.",
+          "es": "— ¿Qué tal? — ___, gracias."
+        },
+        "answer": "Bien",
+        "options": [
+          "Bien",
+          "Mañana",
+          "España"
+        ]
+      },
+      {
+        "id": "greetings-farewells-hw04",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "— Hasta mañana. — ¡___ mañana!",
+          "uk": "— Hasta mañana. — ¡___ mañana!",
+          "en": "— Hasta mañana. — ¡___ mañana!",
+          "es": "— Hasta mañana. — ¡___ mañana!"
+        },
+        "answer": "Hasta",
+        "options": [
+          "Hasta",
+          "Buenos",
+          "Cómo"
+        ]
+      },
+      {
+        "id": "greetings-farewells-hw05",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "— ¿Cómo ___ usted?",
+          "uk": "— ¿Cómo ___ usted?",
+          "en": "— ¿Cómo ___ usted?",
+          "es": "— ¿Cómo ___ usted?"
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "estás",
+          "están"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tienda",
+        "translations": {
+          "ru": "магазин",
+          "uk": "магазин",
+          "en": "shop",
+          "es": "comercio"
+        }
+      },
+      {
+        "word": "gracias",
+        "translations": {
+          "ru": "спасибо",
+          "uk": "дякую",
+          "en": "thank you",
+          "es": "expresión de agradecimiento"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "h1",
+        "tag": "h",
+        "type": "choice",
+        "prompt": {
+          "ru": "В каком слове буква h не произносится?",
+          "uk": "У якому слові літера h не вимовляється?",
+          "en": "In which word is h silent?",
+          "es": "¿En qué palabra no se pronuncia la h?"
+        },
+        "options": [
+          "hola",
+          "gato",
+          "mesa"
+        ],
+        "answer": "hola"
+      },
+      {
+        "id": "n1",
+        "tag": "ñ",
+        "type": "choice",
+        "prompt": {
+          "ru": "В каком слове есть звук ñ?",
+          "uk": "У якому слові є звук ñ?",
+          "en": "Which word contains ñ?",
+          "es": "¿Qué palabra contiene ñ?"
+        },
+        "options": [
+          "niño",
+          "vino",
+          "cinco"
+        ],
+        "answer": "niño"
+      }
     ]
   },
   "introductions-personal-data": {
@@ -814,6 +952,142 @@
           "¿Cómo te llamas?"
         ],
         "answer": "¿Dónde vives?"
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "introductions-personal-data-hw01",
+        "tag": "name",
+        "prompt": {
+          "ru": "— ¿Cómo te llamas? — Me ___ Rosa.",
+          "uk": "— ¿Cómo te llamas? — Me ___ Rosa.",
+          "en": "— ¿Cómo te llamas? — Me ___ Rosa.",
+          "es": "— ¿Cómo te llamas? — Me ___ Rosa."
+        },
+        "answer": "llamo",
+        "options": [
+          "llamo",
+          "llamas",
+          "llama"
+        ]
+      },
+      {
+        "id": "introductions-personal-data-hw02",
+        "tag": "name",
+        "prompt": {
+          "ru": "— ¿De dónde eres? — Soy ___ Polonia.",
+          "uk": "— ¿De dónde eres? — Soy ___ Polonia.",
+          "en": "— ¿De dónde eres? — Soy ___ Polonia.",
+          "es": "— ¿De dónde eres? — Soy ___ Polonia."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "en",
+          "a"
+        ]
+      },
+      {
+        "id": "introductions-personal-data-hw03",
+        "tag": "name",
+        "prompt": {
+          "ru": "— ¿Dónde vives? — ___ en Elche.",
+          "uk": "— ¿Dónde vives? — ___ en Elche.",
+          "en": "— ¿Dónde vives? — ___ en Elche.",
+          "es": "— ¿Dónde vives? — ___ en Elche."
+        },
+        "answer": "Vivo",
+        "options": [
+          "Vivo",
+          "Soy de",
+          "Me llamo"
+        ]
+      },
+      {
+        "id": "introductions-personal-data-hw04",
+        "tag": "name",
+        "prompt": {
+          "ru": "— ¿Cuántos años tienes? — ___ 25 años.",
+          "uk": "— ¿Cuántos años tienes? — ___ 25 años.",
+          "en": "— ¿Cuántos años tienes? — ___ 25 años.",
+          "es": "— ¿Cuántos años tienes? — ___ 25 años."
+        },
+        "answer": "Tengo",
+        "options": [
+          "Tengo",
+          "Soy",
+          "Estoy"
+        ]
+      },
+      {
+        "id": "introductions-personal-data-hw05",
+        "tag": "name",
+        "prompt": {
+          "ru": "— Hola, soy Luis. — Mucho ___.",
+          "uk": "— Hola, soy Luis. — Mucho ___.",
+          "en": "— Hola, soy Luis. — Mucho ___.",
+          "es": "— Hola, soy Luis. — Mucho ___."
+        },
+        "answer": "gusto",
+        "options": [
+          "gusto",
+          "día",
+          "nombre"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "años",
+        "translations": {
+          "ru": "годы",
+          "uk": "роки",
+          "en": "years",
+          "es": "plural de año"
+        }
+      },
+      {
+        "word": "nombre",
+        "translations": {
+          "ru": "имя",
+          "uk": "ім’я",
+          "en": "name",
+          "es": "cómo se llama alguien"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "g1",
+        "tag": "daypart",
+        "prompt": {
+          "ru": "Вы входите в кафе утром. Как естественно поздороваться?",
+          "uk": "Ви заходите до кафе вранці. Як природно привітатися?",
+          "en": "You enter a café in the morning. What is a natural greeting?",
+          "es": "Entras en una cafetería por la mañana. ¿Cómo saludas?"
+        },
+        "options": [
+          "Buenos días",
+          "Buenas noches",
+          "Hasta mañana"
+        ],
+        "answer": "Buenos días"
+      },
+      {
+        "id": "g2",
+        "tag": "daypart",
+        "prompt": {
+          "ru": "Вы встречаете знакомого вечером. Что подходит?",
+          "uk": "Ви зустрічаєте знайомого ввечері. Що підходить?",
+          "en": "You meet someone in the evening. Which greeting fits?",
+          "es": "Te encuentras con alguien por la noche. ¿Qué saludo encaja?"
+        },
+        "options": [
+          "Buenas noches",
+          "Buenos días",
+          "Hasta luego"
+        ],
+        "answer": "Buenas noches"
       }
     ]
   }

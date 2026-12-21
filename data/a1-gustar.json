@@ -470,6 +470,142 @@
         ],
         "answer": "gustan"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "gustar-hw01",
+        "tag": "person",
+        "prompt": {
+          "ru": "A mí me ___ las manzanas. (gustar)",
+          "uk": "A mí me ___ las manzanas. (gustar)",
+          "en": "A mí me ___ las manzanas. (gustar)",
+          "es": "A mí me ___ las manzanas. (gustar)"
+        },
+        "answer": "gustan",
+        "options": [
+          "gustan",
+          "gusta",
+          "gusto"
+        ]
+      },
+      {
+        "id": "gustar-hw02",
+        "tag": "person",
+        "prompt": {
+          "ru": "A ti te ___ bailar. (gustar)",
+          "uk": "A ti te ___ bailar. (gustar)",
+          "en": "A ti te ___ bailar. (gustar)",
+          "es": "A ti te ___ bailar. (gustar)"
+        },
+        "answer": "gusta",
+        "options": [
+          "gusta",
+          "gustan",
+          "gustas"
+        ]
+      },
+      {
+        "id": "gustar-hw03",
+        "tag": "person",
+        "prompt": {
+          "ru": "A Elena ___ gustan los gatos.",
+          "uk": "A Elena ___ gustan los gatos.",
+          "en": "A Elena ___ gustan los gatos.",
+          "es": "A Elena ___ gustan los gatos."
+        },
+        "answer": "le",
+        "options": [
+          "le",
+          "les",
+          "te"
+        ]
+      },
+      {
+        "id": "gustar-hw04",
+        "tag": "person",
+        "prompt": {
+          "ru": "A nosotros nos ___ el cine. (gustar)",
+          "uk": "A nosotros nos ___ el cine. (gustar)",
+          "en": "A nosotros nos ___ el cine. (gustar)",
+          "es": "A nosotros nos ___ el cine. (gustar)"
+        },
+        "answer": "gusta",
+        "options": [
+          "gusta",
+          "gustan",
+          "gustamos"
+        ]
+      },
+      {
+        "id": "gustar-hw05",
+        "tag": "person",
+        "prompt": {
+          "ru": "A mis padres ___ gusta viajar.",
+          "uk": "A mis padres ___ gusta viajar.",
+          "en": "A mis padres ___ gusta viajar.",
+          "es": "A mis padres ___ gusta viajar."
+        },
+        "answer": "les",
+        "options": [
+          "les",
+          "le",
+          "nos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "bailar",
+        "translations": {
+          "ru": "танцевать",
+          "uk": "танцювати",
+          "en": "dance",
+          "es": "moverse al ritmo de la música"
+        }
+      },
+      {
+        "word": "cine",
+        "translations": {
+          "ru": "кинотеатр",
+          "uk": "кінотеатр",
+          "en": "cinema",
+          "es": "lugar para ver películas"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "cd01",
+        "tag": "ask",
+        "prompt": {
+          "ru": "Как вежливо спросить, где станция?",
+          "uk": "Як ввічливо запитати, де станція?",
+          "en": "How do you politely ask where the station is?",
+          "es": "¿Cómo preguntas con cortesía dónde está la estación?"
+        },
+        "options": [
+          "Perdona, ¿dónde está la estación?",
+          "Gira la estación.",
+          "La estación sigue recto."
+        ],
+        "answer": "Perdona, ¿dónde está la estación?"
+      },
+      {
+        "id": "cd02",
+        "tag": "ask",
+        "prompt": {
+          "ru": "¿Cómo ___ al museo?",
+          "uk": "¿Cómo ___ al museo?",
+          "en": "¿Cómo ___ al museo?",
+          "es": "¿Cómo ___ al museo?"
+        },
+        "options": [
+          "llego",
+          "está",
+          "gira"
+        ],
+        "answer": "llego"
+      }
     ]
   }
 }

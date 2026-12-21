@@ -566,6 +566,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><table class=\"pronoun-table\"><thead><tr><th scope=\"col\">Persona</th><th scope=\"col\">¿A quién?</th><th scope=\"col\">¿A quién? ¿Qué?</th></tr></thead><tbody><tr><th scope=\"row\">yo</th><td>me</td><td>me</td></tr><tr><th scope=\"row\">tú</th><td>te</td><td>te</td></tr><tr><th scope=\"row\">él / ella / usted</th><td>le</td><td>lo / la</td></tr><tr><th scope=\"row\">nosotros / nosotras</th><td>nos</td><td>nos</td></tr><tr><th scope=\"row\">vosotros / vosotras</th><td>os</td><td>os</td></tr><tr><th scope=\"row\">ellos / ellas / ustedes</th><td>les</td><td>los / las</td></tr></tbody></table><p class=\"meta pronoun-note\">Me, te, nos y os coinciden en ambas columnas; en tercera persona las formas son distintas.</p><div class=\"pronoun-examples\"><b>Compara:</b><span>Le doy el mapa — a él / ella.</span><span>Lo veo — veo el mapa.</span></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Un pronombre evita repetir un sustantivo: Veo el museo → Lo veo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Complemento directo</b><p>lo, la, los y las concuerdan con el sustantivo: el museo → lo; la foto → la.</p></div><div class=\"rule\"><b>¿Dónde se coloca?</b><p>Normalmente va antes del verbo conjugado: Veo el museo → Lo veo. Con un infinitivo, el pronombre puede ir unido a él: Quiero verlo. Con un verbo conjugado seguido de infinitivo son posibles ambas posiciones: Lo quiero ver = Quiero verlo.</p></div><div class=\"rule\"><b>¿A quién?</b><p>le = a él / ella / usted; les = a ellos / ellas / ustedes. Doy el mapa a Ana → Le doy el mapa.</p></div><div class=\"rule\"><b>Compara</b><p>La veo: complemento directo. Le doy el mapa: complemento indirecto. Las combinaciones y el imperativo se estudian más adelante.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-12-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Compro los tomates. → ___ compro.",
+          "uk": "Compro los tomates. → ___ compro.",
+          "en": "Compro los tomates. → ___ compro.",
+          "es": "Compro los tomates. → ___ compro."
+        },
+        "answer": "Los",
+        "options": [
+          "Los",
+          "Las",
+          "Le"
+        ]
+      },
+      {
+        "id": "a2-12-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Leo las revistas. → ___ leo.",
+          "uk": "Leo las revistas. → ___ leo.",
+          "en": "Leo las revistas. → ___ leo.",
+          "es": "Leo las revistas. → ___ leo."
+        },
+        "answer": "Las",
+        "options": [
+          "Las",
+          "Los",
+          "Le"
+        ]
+      },
+      {
+        "id": "a2-12-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Llamo por teléfono a las niñas. → ___ llamo. (complemento directo)",
+          "uk": "Llamo por teléfono a las niñas. → ___ llamo. (complemento directo)",
+          "en": "Llamo por teléfono a las niñas. → ___ llamo. (complemento directo)",
+          "es": "Llamo por teléfono a las niñas. → ___ llamo. (complemento directo)"
+        },
+        "answer": "Las",
+        "options": [
+          "Las",
+          "La",
+          "Los"
+        ]
+      },
+      {
+        "id": "a2-12-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Escribo a mi abuela. → ___ escribo.",
+          "uk": "Escribo a mi abuela. → ___ escribo.",
+          "en": "Escribo a mi abuela. → ___ escribo.",
+          "es": "Escribo a mi abuela. → ___ escribo."
+        },
+        "answer": "Le",
+        "options": [
+          "Le",
+          "La",
+          "Los"
+        ]
+      },
+      {
+        "id": "a2-12-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Tienes el recibo? — Sí, ___ tengo.",
+          "uk": "¿Tienes el recibo? — Sí, ___ tengo.",
+          "en": "¿Tienes el recibo? — Sí, ___ tengo.",
+          "es": "¿Tienes el recibo? — Sí, ___ tengo."
+        },
+        "answer": "lo",
+        "options": [
+          "lo",
+          "la",
+          "les"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tomates",
+        "translations": {
+          "ru": "помидоры",
+          "uk": "помідори",
+          "en": "tomatoes",
+          "es": "frutos del tomate"
+        }
+      },
+      {
+        "word": "teléfono",
+        "translations": {
+          "ru": "телефон",
+          "uk": "телефон",
+          "en": "telephone",
+          "es": "aparato para comunicarse"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Tú: ___ despacio. (hablar)",
+          "uk": "Tú: ___ despacio. (hablar)",
+          "en": "Tú: ___ despacio. (hablar)",
+          "es": "Tú: ___ despacio. (hablar)"
+        },
+        "answer": "habla",
+        "options": [
+          "habla",
+          "hablas",
+          "hablad"
+        ],
+        "id": "a2-11-be42b21d8a51",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: ___ la fruta. (comer)",
+          "uk": "Tú: ___ la fruta. (comer)",
+          "en": "Tú: ___ la fruta. (comer)",
+          "es": "Tú: ___ la fruta. (comer)"
+        },
+        "answer": "come",
+        "options": [
+          "come",
+          "comes",
+          "comed"
+        ],
+        "id": "a2-11-a77ad0ffbdbf",
+        "tag": "topic"
+      }
+    ]
   }
 }

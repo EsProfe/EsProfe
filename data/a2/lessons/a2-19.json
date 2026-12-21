@@ -563,6 +563,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>La causa responde a «¿por qué?» y la finalidad a «¿para qué?».</p><div class=\"compact-rules\"><div class=\"rule\"><b>Causa: porque</b><p>Estudio porque quiero aprender. Porque introduce una oración.</p></div><div class=\"rule\"><b>Finalidad: para + infinitivo</b><p>Estudio para aprender español. Si el sujeto es el mismo, usamos el infinitivo.</p></div><div class=\"rule\"><b>Preguntas</b><p>¿Por qué estudias? ¿Para qué estudias?</p></div><div class=\"rule\"><b>Dos enfoques</b><p>Trabajo porque necesito dinero. Trabajo para ahorrar.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-19-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Llevo paraguas ___ está lloviendo.",
+          "uk": "Llevo paraguas ___ está lloviendo.",
+          "en": "Llevo paraguas ___ está lloviendo.",
+          "es": "Llevo paraguas ___ está lloviendo."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "por qué"
+        ]
+      },
+      {
+        "id": "a2-19-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Voy a la biblioteca ___ estudiar.",
+          "uk": "Voy a la biblioteca ___ estudiar.",
+          "en": "Voy a la biblioteca ___ estudiar.",
+          "es": "Voy a la biblioteca ___ estudiar."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ]
+      },
+      {
+        "id": "a2-19-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿___ no vienes? — Porque trabajo.",
+          "uk": "¿___ no vienes? — Porque trabajo.",
+          "en": "¿___ no vienes? — Porque trabajo.",
+          "es": "¿___ no vienes? — Porque trabajo."
+        },
+        "answer": "Por qué",
+        "options": [
+          "Por qué",
+          "Para",
+          "Porque"
+        ]
+      },
+      {
+        "id": "a2-19-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Compra harina ___ hacer pan.",
+          "uk": "Compra harina ___ hacer pan.",
+          "en": "Compra harina ___ hacer pan.",
+          "es": "Compra harina ___ hacer pan."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ]
+      },
+      {
+        "id": "a2-19-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No salgo ___ tengo fiebre.",
+          "uk": "No salgo ___ tengo fiebre.",
+          "en": "No salgo ___ tengo fiebre.",
+          "es": "No salgo ___ tengo fiebre."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "por qué"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "paraguas",
+        "translations": {
+          "ru": "зонт",
+          "uk": "парасолька",
+          "en": "umbrella",
+          "es": "objeto que protege de la lluvia"
+        }
+      },
+      {
+        "word": "biblioteca",
+        "translations": {
+          "ru": "библиотека",
+          "uk": "бібліотека",
+          "en": "library",
+          "es": "lugar donde se consultan libros"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Ana ___ nerviosa. (ponerse, indefinido) — Ана разволновалась.",
+          "uk": "Ana ___ nerviosa. (ponerse, indefinido) — Ана схвилювалася.",
+          "en": "Ana ___ nerviosa. (ponerse, indefinido) — Ana became nervous.",
+          "es": "Ana ___ nerviosa. (ponerse, indefinido)"
+        },
+        "answer": "se puso",
+        "options": [
+          "se puso",
+          "se pone",
+          "se pusieron"
+        ],
+        "id": "a2-18-a2ec6f984fc7",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Yo ___ triste. (ponerse, indefinido) — Я загрустил(а).",
+          "uk": "Yo ___ triste. (ponerse, indefinido) — Я засмутився / засмутилася.",
+          "en": "Yo ___ triste. (ponerse, indefinido) — I became sad.",
+          "es": "Yo ___ triste. (ponerse, indefinido)"
+        },
+        "answer": "me puse",
+        "options": [
+          "me puse",
+          "te pusiste",
+          "se puso"
+        ],
+        "id": "a2-18-453ed06413a4",
+        "tag": "topic"
+      }
+    ]
   }
 }

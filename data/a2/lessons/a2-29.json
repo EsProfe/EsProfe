@@ -509,6 +509,142 @@
         "<div class=\"content\"><h2>Frases útiles en la cafetería · 2/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><div class=\"rule\"><b>Cambiar el pedido</b><p>Para mí, sin cebolla, por favor. ¿Puede ser sin leche?</p></div><div class=\"rule\"><b>Pagar</b><p>La cuenta, por favor. ¿Puedo pagar con tarjeta?</p></div></div><div role=\"img\" aria-label=\"Pago con tarjeta en una cafetería\" class=\"cafe-scene cafe-payment\"></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Frases útiles en la cafetería · 3/3</h2><div class=\"cafe-lesson\"><div class=\"cafe-phrases\"><p><b>Un agua sin gas, por favor.</b></p><p><b>Tráigame una copa de vino blanco, por favor.</b></p><p><b>¿Qué tienen de postre?</b></p><p><b>¿Podemos sentarnos en la terraza?</b></p><p><b>¿Me trae la cuenta, por favor?</b></p></div><img src=\"assets/cafe-salamanca.webp\" alt=\"Frases útiles en la cafetería\" class=\"cafe-illustration\"></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-29-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Soy alérgico al huevo. ¿La salsa ___ huevo?",
+          "uk": "Soy alérgico al huevo. ¿La salsa ___ huevo?",
+          "en": "Soy alérgico al huevo. ¿La salsa ___ huevo?",
+          "es": "Soy alérgico al huevo. ¿La salsa ___ huevo?"
+        },
+        "answer": "lleva",
+        "options": [
+          "lleva",
+          "llevan",
+          "llevo"
+        ]
+      },
+      {
+        "id": "a2-29-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero pagar: la ___, por favor.",
+          "uk": "Quiero pagar: la ___, por favor.",
+          "en": "Quiero pagar: la ___, por favor.",
+          "es": "Quiero pagar: la ___, por favor."
+        },
+        "answer": "cuenta",
+        "options": [
+          "cuenta",
+          "cita",
+          "carta de viaje"
+        ]
+      },
+      {
+        "id": "a2-29-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No quiero azúcar: un café ___ azúcar, por favor.",
+          "uk": "No quiero azúcar: un café ___ azúcar, por favor.",
+          "en": "No quiero azúcar: un café ___ azúcar, por favor.",
+          "es": "No quiero azúcar: un café ___ azúcar, por favor."
+        },
+        "answer": "sin",
+        "options": [
+          "sin",
+          "con",
+          "desde"
+        ]
+      },
+      {
+        "id": "a2-29-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Para beber, una ___ de agua, por favor.",
+          "uk": "Para beber, una ___ de agua, por favor.",
+          "en": "Para beber, una ___ de agua, por favor.",
+          "es": "Para beber, una ___ de agua, por favor."
+        },
+        "answer": "botella",
+        "options": [
+          "botella",
+          "cita",
+          "talla"
+        ]
+      },
+      {
+        "id": "a2-29-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El plato está frío. ¿Puede ___ un poco?",
+          "uk": "El plato está frío. ¿Puede ___ un poco?",
+          "en": "El plato está frío. ¿Puede ___ un poco?",
+          "es": "El plato está frío. ¿Puede ___ un poco?"
+        },
+        "answer": "calentarlo",
+        "options": [
+          "calentarlo",
+          "calentarla",
+          "calentarlos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "salsa",
+        "translations": {
+          "ru": "соус",
+          "uk": "соус",
+          "en": "sauce",
+          "es": "preparación líquida para acompañar alimentos"
+        }
+      },
+      {
+        "word": "favor",
+        "translations": {
+          "ru": "пожалуйста (por favor)",
+          "uk": "будь ласка (por favor)",
+          "en": "please (por favor)",
+          "es": "fórmula de cortesía"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "¿Tiene esta camisa en otra ___? — У вас есть эта рубашка другого размера?",
+          "uk": "¿Tiene esta camisa en otra ___? — У вас є ця сорочка іншого розміру?",
+          "en": "¿Tiene esta camisa en otra ___? — Do you have this shirt in another size?",
+          "es": "¿Tiene esta camisa en otra ___?"
+        },
+        "answer": "talla",
+        "options": [
+          "talla",
+          "calle",
+          "mesa"
+        ],
+        "id": "a2-27-70e155745d37",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "¿Dónde están los ___? — Где примерочные?",
+          "uk": "¿Dónde están los ___? — Де примірочні?",
+          "en": "¿Dónde están los ___? — Where are the fitting rooms?",
+          "es": "¿Dónde están los ___?"
+        },
+        "answer": "probadores",
+        "options": [
+          "probadores",
+          "tenedores",
+          "aviones"
+        ],
+        "id": "a2-27-3e0e108aa6a5",
+        "tag": "topic"
+      }
+    ]
   }
 }

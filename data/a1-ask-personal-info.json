@@ -470,6 +470,142 @@
         ],
         "answer": "Buenos días. ¿Cómo se llama?"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "ask-personal-info-hw01",
+        "tag": "name",
+        "prompt": {
+          "ru": "(tú) ¿Cómo te ___? (llamarse)",
+          "uk": "(tú) ¿Cómo te ___? (llamarse)",
+          "en": "(tú) ¿Cómo te ___? (llamarse)",
+          "es": "(tú) ¿Cómo te ___? (llamarse)"
+        },
+        "answer": "llamas",
+        "options": [
+          "llamas",
+          "llama",
+          "llamo"
+        ]
+      },
+      {
+        "id": "ask-personal-info-hw02",
+        "tag": "name",
+        "prompt": {
+          "ru": "(usted) ¿Dónde ___? (vivir)",
+          "uk": "(usted) ¿Dónde ___? (vivir)",
+          "en": "(usted) ¿Dónde ___? (vivir)",
+          "es": "(usted) ¿Dónde ___? (vivir)"
+        },
+        "answer": "vive",
+        "options": [
+          "vive",
+          "vives",
+          "vivo"
+        ]
+      },
+      {
+        "id": "ask-personal-info-hw03",
+        "tag": "name",
+        "prompt": {
+          "ru": "(usted) ¿De dónde ___? (ser)",
+          "uk": "(usted) ¿De dónde ___? (ser)",
+          "en": "(usted) ¿De dónde ___? (ser)",
+          "es": "(usted) ¿De dónde ___? (ser)"
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "eres",
+          "soy"
+        ]
+      },
+      {
+        "id": "ask-personal-info-hw04",
+        "tag": "name",
+        "prompt": {
+          "ru": "(tú) ¿Cuántos años ___? (tener)",
+          "uk": "(tú) ¿Cuántos años ___? (tener)",
+          "en": "(tú) ¿Cuántos años ___? (tener)",
+          "es": "(tú) ¿Cuántos años ___? (tener)"
+        },
+        "answer": "tienes",
+        "options": [
+          "tienes",
+          "tiene",
+          "tengo"
+        ]
+      },
+      {
+        "id": "ask-personal-info-hw05",
+        "tag": "name",
+        "prompt": {
+          "ru": "(tú) ¿En qué ___? (trabajar)",
+          "uk": "(tú) ¿En qué ___? (trabajar)",
+          "en": "(tú) ¿En qué ___? (trabajar)",
+          "es": "(tú) ¿En qué ___? (trabajar)"
+        },
+        "answer": "trabajas",
+        "options": [
+          "trabajas",
+          "trabaja",
+          "trabajo"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "usted",
+        "translations": {
+          "ru": "Вы",
+          "uk": "Ви",
+          "en": "you (formal)",
+          "es": "tratamiento formal singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "in1",
+        "tag": "greeting",
+        "prompt": {
+          "ru": "Как поздороваться утром?",
+          "uk": "Як привітатися вранці?",
+          "en": "How do you greet someone in the morning?",
+          "es": "Elige el saludo de la mañana."
+        },
+        "options": [
+          "Buenos días.",
+          "Buenas noches.",
+          "Hasta luego."
+        ],
+        "answer": "Buenos días."
+      },
+      {
+        "id": "in2",
+        "tag": "name",
+        "prompt": {
+          "ru": "Меня зовут Ана.",
+          "uk": "Мене звати Ана.",
+          "en": "My name is Ana.",
+          "es": "Elige la frase correcta."
+        },
+        "options": [
+          "Me llamo Ana.",
+          "Soy llamo Ana.",
+          "Tengo Ana."
+        ],
+        "answer": "Me llamo Ana."
+      }
     ]
   }
 }

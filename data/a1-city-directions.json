@@ -470,6 +470,142 @@
         ],
         "answer": "El museo está al lado de la plaza."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "city-directions-hw01",
+        "tag": "ask",
+        "prompt": {
+          "ru": "— ¿Cómo llego ___ hospital?",
+          "uk": "— ¿Cómo llego ___ hospital?",
+          "en": "— ¿Cómo llego ___ hospital?",
+          "es": "— ¿Cómo llego ___ hospital?"
+        },
+        "answer": "al",
+        "options": [
+          "al",
+          "del",
+          "en el"
+        ]
+      },
+      {
+        "id": "city-directions-hw02",
+        "tag": "ask",
+        "prompt": {
+          "ru": "Sigue todo ___.",
+          "uk": "Sigue todo ___.",
+          "en": "Sigue todo ___.",
+          "es": "Sigue todo ___."
+        },
+        "answer": "recto",
+        "options": [
+          "recto",
+          "rojo",
+          "barato"
+        ]
+      },
+      {
+        "id": "city-directions-hw03",
+        "tag": "ask",
+        "prompt": {
+          "ru": "En la esquina, gira a la ___ (lado opuesto a la izquierda).",
+          "uk": "En la esquina, gira a la ___ (lado opuesto a la izquierda).",
+          "en": "En la esquina, gira a la ___ (lado opuesto a la izquierda).",
+          "es": "En la esquina, gira a la ___ (lado opuesto a la izquierda)."
+        },
+        "answer": "derecha",
+        "options": [
+          "derecha",
+          "calle",
+          "plaza"
+        ]
+      },
+      {
+        "id": "city-directions-hw04",
+        "tag": "ask",
+        "prompt": {
+          "ru": "El banco está justo enfrente ___ museo.",
+          "uk": "El banco está justo enfrente ___ museo.",
+          "en": "El banco está justo enfrente ___ museo.",
+          "es": "El banco está justo enfrente ___ museo."
+        },
+        "answer": "del",
+        "options": [
+          "del",
+          "al",
+          "en el"
+        ]
+      },
+      {
+        "id": "city-directions-hw05",
+        "tag": "ask",
+        "prompt": {
+          "ru": "— ¿Dónde está la estación? — Está ___ de aquí, a solo cien metros.",
+          "uk": "— ¿Dónde está la estación? — Está ___ de aquí, a solo cien metros.",
+          "en": "— ¿Dónde está la estación? — Está ___ de aquí, a solo cien metros.",
+          "es": "— ¿Dónde está la estación? — Está ___ de aquí, a solo cien metros."
+        },
+        "answer": "cerca",
+        "options": [
+          "cerca",
+          "lejos",
+          "dentro"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "derecha",
+        "translations": {
+          "ru": "правая сторона",
+          "uk": "правий бік",
+          "en": "right side",
+          "es": "lado opuesto al izquierdo"
+        }
+      },
+      {
+        "word": "estación",
+        "translations": {
+          "ru": "станция",
+          "uk": "станція",
+          "en": "station",
+          "es": "lugar de parada de trenes"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ct01",
+        "tag": "al",
+        "prompt": {
+          "ru": "Voy ___ supermercado.",
+          "uk": "Voy ___ supermercado.",
+          "en": "Voy ___ supermercado.",
+          "es": "Voy ___ supermercado."
+        },
+        "options": [
+          "al",
+          "a el",
+          "del"
+        ],
+        "answer": "al"
+      },
+      {
+        "id": "ct02",
+        "tag": "al",
+        "prompt": {
+          "ru": "El tren llega ___ aeropuerto.",
+          "uk": "El tren llega ___ aeropuerto.",
+          "en": "El tren arrives ___ aeropuerto.",
+          "es": "El tren llega ___ aeropuerto."
+        },
+        "options": [
+          "al",
+          "a el",
+          "del"
+        ],
+        "answer": "al"
+      }
     ]
   }
 }

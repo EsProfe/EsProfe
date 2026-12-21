@@ -663,6 +663,142 @@
         },
         "answer": "Usted требует форму 3-го лица единственного числа"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "subject-pronouns-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "___ somos amigos.",
+          "uk": "___ somos amigos.",
+          "en": "___ somos amigos.",
+          "es": "___ somos amigos."
+        },
+        "answer": "Nosotros",
+        "options": [
+          "Nosotros",
+          "Ellos",
+          "Tú"
+        ]
+      },
+      {
+        "id": "subject-pronouns-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "___ tienes una mochila.",
+          "uk": "___ tienes una mochila.",
+          "en": "___ tienes una mochila.",
+          "es": "___ tienes una mochila."
+        },
+        "answer": "Tú",
+        "options": [
+          "Tú",
+          "Yo",
+          "Él"
+        ]
+      },
+      {
+        "id": "subject-pronouns-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "___ vivo aquí.",
+          "uk": "___ vivo aquí.",
+          "en": "___ vivo aquí.",
+          "es": "___ vivo aquí."
+        },
+        "answer": "Yo",
+        "options": [
+          "Yo",
+          "Ella",
+          "Nosotros"
+        ]
+      },
+      {
+        "id": "subject-pronouns-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "___ sois de Madrid.",
+          "uk": "___ sois de Madrid.",
+          "en": "___ sois de Madrid.",
+          "es": "___ sois de Madrid."
+        },
+        "answer": "Vosotros",
+        "options": [
+          "Vosotros",
+          "Ustedes",
+          "Ellos"
+        ]
+      },
+      {
+        "id": "subject-pronouns-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "Pablo y Juan: ___ trabajan.",
+          "uk": "Pablo y Juan: ___ trabajan.",
+          "en": "Pablo y Juan: ___ trabajan.",
+          "es": "Pablo y Juan: ___ trabajan."
+        },
+        "answer": "ellos",
+        "options": [
+          "ellos",
+          "ellas",
+          "él"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "amigos",
+        "translations": {
+          "ru": "друзья",
+          "uk": "друзі",
+          "en": "friends",
+          "es": "personas con amistad"
+        }
+      },
+      {
+        "word": "mochila",
+        "translations": {
+          "ru": "рюкзак",
+          "uk": "рюкзак",
+          "en": "backpack",
+          "es": "bolsa que se lleva a la espalda"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ana1",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Выбери правильное сочетание артикля и существительного.",
+          "uk": "Обери правильне поєднання артикля та іменника.",
+          "en": "Choose the correct article and noun combination.",
+          "es": "Elige la combinación correcta de artículo y sustantivo."
+        },
+        "options": [
+          "el libro",
+          "la libro",
+          "los libro"
+        ],
+        "answer": "el libro"
+      },
+      {
+        "id": "ana2",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Выбери правильное сочетание артикля и существительного.",
+          "uk": "Обери правильне поєднання артикля та іменника.",
+          "en": "Choose the correct article and noun combination.",
+          "es": "Elige la combinación correcta de artículo y sustantivo."
+        },
+        "options": [
+          "la casa",
+          "el casa",
+          "las casa"
+        ],
+        "answer": "la casa"
+      }
     ]
   }
 }

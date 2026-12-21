@@ -562,6 +562,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Dos pronombres pueden sustituir al destinatario y al objeto: ¿a quién? + ¿qué? + verbo.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Orden</b><p>Me das el mapa → Me lo das. Primero el destinatario (me), luego el objeto (lo) y después el verbo.</p></div><div class=\"rule\"><b>Le y les → se</b><p>Ante lo, la, los o las, le y les cambian a se: Le doy el mapa → Se lo doy.</p></div><div class=\"rule\"><b>Ejemplos</b><p>Doy la entrada a Ana → Se la doy. Doy los mapas a Ana → Se los doy.</p></div><div class=\"rule\"><b>¿A quién?</b><p>Se puede referirse a él, ella, usted o ellos; el contexto o a Ana / a ellos aclara el destinatario.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-13-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Entrego las llaves a Pedro. → ___ entrego.",
+          "uk": "Entrego las llaves a Pedro. → ___ entrego.",
+          "en": "Entrego las llaves a Pedro. → ___ entrego.",
+          "es": "Entrego las llaves a Pedro. → ___ entrego."
+        },
+        "answer": "Se las",
+        "options": [
+          "Se las",
+          "Le las",
+          "Las se"
+        ]
+      },
+      {
+        "id": "a2-13-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Muestro el móvil a Ana. → ___ muestro.",
+          "uk": "Muestro el móvil a Ana. → ___ muestro.",
+          "en": "Muestro el móvil a Ana. → ___ muestro.",
+          "es": "Muestro el móvil a Ana. → ___ muestro."
+        },
+        "answer": "Se lo",
+        "options": [
+          "Se lo",
+          "Le lo",
+          "Lo se"
+        ]
+      },
+      {
+        "id": "a2-13-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Envío los informes a mis jefes. → ___ envío.",
+          "uk": "Envío los informes a mis jefes. → ___ envío.",
+          "en": "Envío los informes a mis jefes. → ___ envío.",
+          "es": "Envío los informes a mis jefes. → ___ envío."
+        },
+        "answer": "Se los",
+        "options": [
+          "Se los",
+          "Les los",
+          "Los se"
+        ]
+      },
+      {
+        "id": "a2-13-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Devuelvo la revista a Marta. → ___ devuelvo.",
+          "uk": "Devuelvo la revista a Marta. → ___ devuelvo.",
+          "en": "Devuelvo la revista a Marta. → ___ devuelvo.",
+          "es": "Devuelvo la revista a Marta. → ___ devuelvo."
+        },
+        "answer": "Se la",
+        "options": [
+          "Se la",
+          "Le la",
+          "La se"
+        ]
+      },
+      {
+        "id": "a2-13-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Das el mensaje a tus padres? — Sí, ___ doy.",
+          "uk": "¿Das el mensaje a tus padres? — Sí, ___ doy.",
+          "en": "¿Das el mensaje a tus padres? — Sí, ___ doy.",
+          "es": "¿Das el mensaje a tus padres? — Sí, ___ doy."
+        },
+        "answer": "se lo",
+        "options": [
+          "se lo",
+          "les lo",
+          "lo se"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "llaves",
+        "translations": {
+          "ru": "ключи",
+          "uk": "ключі",
+          "en": "keys",
+          "es": "objetos que abren cerraduras"
+        }
+      },
+      {
+        "word": "informes",
+        "translations": {
+          "ru": "отчёты",
+          "uk": "звіти",
+          "en": "reports",
+          "es": "documentos informativos"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Veo el museo. → ___ veo.",
+          "uk": "Veo el museo. → ___ veo.",
+          "en": "Veo el museo. → ___ veo.",
+          "es": "Veo el museo. → ___ veo."
+        },
+        "answer": "Lo",
+        "options": [
+          "Lo",
+          "La",
+          "Les"
+        ],
+        "id": "a2-12-4bbbc1ccd3e6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Veo la foto. → ___ veo.",
+          "uk": "Veo la foto. → ___ veo.",
+          "en": "Veo la foto. → ___ veo.",
+          "es": "Veo la foto. → ___ veo."
+        },
+        "answer": "La",
+        "options": [
+          "La",
+          "Lo",
+          "Les"
+        ],
+        "id": "a2-12-8c7dcf04c481",
+        "tag": "topic"
+      }
+    ]
   }
 }

@@ -707,6 +707,137 @@
       "es": [
         "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>Usamos el pretérito perfecto para preguntar por experiencias hasta el momento actual o hablar de un resultado presente. Estas expresiones ayudan a comunicar el significado que buscamos.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Ya</b><p>Ya he reservado la mesa: la reserva está hecha.</p></div><div class=\"rule\"><b>Todavía no</b><p>Todavía no he probado la tortilla: hasta ahora no la he probado. La negación no precede al verbo.</p></div><div class=\"rule\"><b>¿Alguna vez...?</b><p>¿Has visitado Madrid alguna vez? Preguntamos por una experiencia sin mencionar un momento concreto terminado.</p></div><div class=\"rule\"><b>Nunca</b><p>Nunca he estado allí. Antes del verbo, nunca expresa la negación sin añadir no: Nunca he estado. Después del verbo: No he estado nunca.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-03-hw01",
+        "tag": "ya",
+        "prompt": {
+          "ru": "La carta está terminada: ___ he escrito la carta.",
+          "uk": "La carta está terminada: ___ he escrito la carta.",
+          "en": "La carta está terminada: ___ he escrito la carta.",
+          "es": "La carta está terminada: ___ he escrito la carta."
+        },
+        "answer": "Ya",
+        "options": [
+          "Ya",
+          "Todavía no",
+          "Nunca"
+        ]
+      },
+      {
+        "id": "a2-03-hw02",
+        "tag": "ya",
+        "prompt": {
+          "ru": "El paquete sigue sin llegar: ___ ha llegado.",
+          "uk": "El paquete sigue sin llegar: ___ ha llegado.",
+          "en": "El paquete sigue sin llegar: ___ ha llegado.",
+          "es": "El paquete sigue sin llegar: ___ ha llegado."
+        },
+        "answer": "Todavía no",
+        "options": [
+          "Todavía no",
+          "Ya",
+          "Siempre"
+        ]
+      },
+      {
+        "id": "a2-03-hw03",
+        "tag": "ya",
+        "prompt": {
+          "ru": "No he viajado a Italia en toda mi vida: ___ he estado allí.",
+          "uk": "No he viajado a Italia en toda mi vida: ___ he estado allí.",
+          "en": "No he viajado a Italia en toda mi vida: ___ he estado allí.",
+          "es": "No he viajado a Italia en toda mi vida: ___ he estado allí."
+        },
+        "answer": "Nunca",
+        "options": [
+          "Nunca",
+          "Ya",
+          "Siempre"
+        ]
+      },
+      {
+        "id": "a2-03-hw04",
+        "tag": "ya",
+        "prompt": {
+          "ru": "¿Has probado el gazpacho alguna vez? — Sí, lo he probado ___ vez.",
+          "uk": "¿Has probado el gazpacho alguna vez? — Sí, lo he probado ___ vez.",
+          "en": "¿Has probado el gazpacho alguna vez? — Sí, lo he probado ___ vez.",
+          "es": "¿Has probado el gazpacho alguna vez? — Sí, lo he probado ___ vez."
+        },
+        "answer": "una",
+        "options": [
+          "una",
+          "uno",
+          "un"
+        ]
+      },
+      {
+        "id": "a2-03-hw05",
+        "tag": "ya",
+        "prompt": {
+          "ru": "El trabajo no está acabado: no lo he terminado ___.",
+          "uk": "El trabajo no está acabado: no lo he terminado ___.",
+          "en": "El trabajo no está acabado: no lo he terminado ___.",
+          "es": "El trabajo no está acabado: no lo he terminado ___."
+        },
+        "answer": "todavía",
+        "options": [
+          "todavía",
+          "ayer",
+          "desde"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "carta",
+        "translations": {
+          "ru": "письмо; меню",
+          "uk": "лист; меню",
+          "en": "letter; menu",
+          "es": "mensaje escrito; lista de platos"
+        }
+      },
+      {
+        "word": "paquete",
+        "translations": {
+          "ru": "посылка",
+          "uk": "пакунок",
+          "en": "parcel",
+          "es": "objeto envuelto para enviar"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "q": "Hoy (yo) he ___ (trabajar) en casa.",
+        "options": [
+          "trabajado",
+          "trabajido",
+          "trabajar"
+        ],
+        "id": "a2-02-a5d473406933",
+        "prompt": "Hoy (yo) he ___ (trabajar) en casa.",
+        "tag": "topic",
+        "answer": "trabajado"
+      },
+      {
+        "q": "Esta semana (tú) has ___ (comer) aquí.",
+        "options": [
+          "comido",
+          "comado",
+          "comer"
+        ],
+        "id": "a2-02-f1a00366c012",
+        "prompt": "Esta semana (tú) has ___ (comer) aquí.",
+        "tag": "topic",
+        "answer": "comido"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "a2-03-01"
+    ]
   }
 }

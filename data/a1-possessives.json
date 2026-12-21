@@ -536,6 +536,142 @@
           "es": "Del género y número de las cosas."
         }
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "possessives-hw01",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(yo) ___ llaves",
+          "uk": "(yo) ___ llaves",
+          "en": "(yo) ___ llaves",
+          "es": "(yo) ___ llaves"
+        },
+        "answer": "mis",
+        "options": [
+          "mis",
+          "mi",
+          "tus"
+        ]
+      },
+      {
+        "id": "possessives-hw02",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(tú) ___ teléfono",
+          "uk": "(tú) ___ teléfono",
+          "en": "(tú) ___ teléfono",
+          "es": "(tú) ___ teléfono"
+        },
+        "answer": "tu",
+        "options": [
+          "tu",
+          "tus",
+          "mi"
+        ]
+      },
+      {
+        "id": "possessives-hw03",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(ella) ___ zapatos",
+          "uk": "(ella) ___ zapatos",
+          "en": "(ella) ___ zapatos",
+          "es": "(ella) ___ zapatos"
+        },
+        "answer": "sus",
+        "options": [
+          "sus",
+          "su",
+          "mis"
+        ]
+      },
+      {
+        "id": "possessives-hw04",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(nosotros) ___ casa",
+          "uk": "(nosotros) ___ casa",
+          "en": "(nosotros) ___ casa",
+          "es": "(nosotros) ___ casa"
+        },
+        "answer": "nuestra",
+        "options": [
+          "nuestra",
+          "nuestro",
+          "nuestras"
+        ]
+      },
+      {
+        "id": "possessives-hw05",
+        "tag": "owner",
+        "prompt": {
+          "ru": "(vosotros) ___ libros",
+          "uk": "(vosotros) ___ libros",
+          "en": "(vosotros) ___ libros",
+          "es": "(vosotros) ___ libros"
+        },
+        "answer": "vuestros",
+        "options": [
+          "vuestros",
+          "vuestra",
+          "vuestro"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "llaves",
+        "translations": {
+          "ru": "ключи",
+          "uk": "ключі",
+          "en": "keys",
+          "es": "objetos que abren cerraduras"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "aa01",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Un libro ___.",
+          "uk": "Un libro ___.",
+          "en": "Un libro ___.",
+          "es": "Un libro ___."
+        },
+        "options": [
+          "nuevo",
+          "nueva",
+          "nuevas"
+        ],
+        "answer": "nuevo"
+      },
+      {
+        "id": "aa02",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Una mesa ___.",
+          "uk": "Una mesa ___.",
+          "en": "Una mesa ___.",
+          "es": "Una mesa ___."
+        },
+        "options": [
+          "pequeña",
+          "pequeño",
+          "pequeños"
+        ],
+        "answer": "pequeña"
+      }
     ]
   }
 }

@@ -669,6 +669,147 @@
         "answer": "Me llamo Olivia."
       }
     ],
-    "nextLessonId": "tambien-tampoco-nunca"
+    "nextLessonId": "tambien-tampoco-nunca",
+    "homeworkBank": [
+      {
+        "id": "weak-spots-hw01",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(nosotros) ___ (tener) dos bicicletas.",
+          "uk": "(nosotros) ___ (tener) dos bicicletas.",
+          "en": "(nosotros) ___ (tener) dos bicicletas.",
+          "es": "(nosotros) ___ (tener) dos bicicletas."
+        },
+        "answer": "tenemos",
+        "options": [
+          "tenemos",
+          "tienen",
+          "tenéis"
+        ]
+      },
+      {
+        "id": "weak-spots-hw02",
+        "tag": "forms",
+        "prompt": {
+          "ru": "El museo ___ al lado del banco.",
+          "uk": "El museo ___ al lado del banco.",
+          "en": "El museo ___ al lado del banco.",
+          "es": "El museo ___ al lado del banco."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ]
+      },
+      {
+        "id": "weak-spots-hw03",
+        "tag": "forms",
+        "prompt": {
+          "ru": "A Julia le ___ las flores. (gustar)",
+          "uk": "A Julia le ___ las flores. (gustar)",
+          "en": "A Julia le ___ las flores. (gustar)",
+          "es": "A Julia le ___ las flores. (gustar)"
+        },
+        "answer": "gustan",
+        "options": [
+          "gustan",
+          "gusta",
+          "gusto"
+        ]
+      },
+      {
+        "id": "weak-spots-hw04",
+        "tag": "forms",
+        "prompt": {
+          "ru": "La falda es ___ (rojo).",
+          "uk": "La falda es ___ (rojo).",
+          "en": "La falda es ___ (rojo).",
+          "es": "La falda es ___ (rojo)."
+        },
+        "answer": "roja",
+        "options": [
+          "roja",
+          "rojo",
+          "rojos"
+        ]
+      },
+      {
+        "id": "weak-spots-hw05",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(tú) ___ (hacer) deporte los sábados.",
+          "uk": "(tú) ___ (hacer) deporte los sábados.",
+          "en": "(tú) ___ (hacer) deporte los sábados.",
+          "es": "(tú) ___ (hacer) deporte los sábados."
+        },
+        "answer": "haces",
+        "options": [
+          "haces",
+          "hago",
+          "hacen"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "flores",
+        "translations": {
+          "ru": "цветы",
+          "uk": "квіти",
+          "en": "flowers",
+          "es": "plural de flor"
+        }
+      },
+      {
+        "word": "falda",
+        "translations": {
+          "ru": "юбка",
+          "uk": "спідниця",
+          "en": "skirt",
+          "es": "prenda de cintura hacia abajo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "mr2",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Как ответить на вопрос «¿De dónde eres?»?",
+          "uk": "Як відповісти на запитання «¿De dónde eres?»?",
+          "en": "How do you answer “¿De dónde eres?”",
+          "es": "¿Cómo respondes a «¿De dónde eres?»?"
+        },
+        "options": [
+          "Soy de Rumanía.",
+          "Estoy Rumanía.",
+          "Tengo Rumanía."
+        ],
+        "answer": "Soy de Rumanía."
+      },
+      {
+        "id": "mr3",
+        "tag": "identity",
+        "prompt": {
+          "ru": "Вы живёте в Барселоне. Какая фраза правильная?",
+          "uk": "Ви живете в Барселоні. Яка фраза правильна?",
+          "en": "You live in Barcelona. Which sentence is correct?",
+          "es": "Vives en Barcelona. ¿Qué frase es correcta?"
+        },
+        "options": [
+          "Vivo en Barcelona.",
+          "Soy en Barcelona.",
+          "Tengo en Barcelona."
+        ],
+        "answer": "Vivo en Barcelona."
+      }
+    ],
+    "homeworkExcludedIds": [
+      "ws21",
+      "ws22",
+      "ws23"
+    ]
   }
 }

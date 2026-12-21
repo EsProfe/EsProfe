@@ -1014,6 +1014,169 @@
           "priority": 2
         }
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "countries-nationalities-hw01",
+        "tag": "country",
+        "prompt": {
+          "ru": "Marta es de Francia. Es ___.",
+          "uk": "Marta es de Francia. Es ___.",
+          "en": "Marta es de Francia. Es ___.",
+          "es": "Marta es de Francia. Es ___."
+        },
+        "answer": "francesa",
+        "options": [
+          "francesa",
+          "francés",
+          "franceses"
+        ]
+      },
+      {
+        "id": "countries-nationalities-hw02",
+        "tag": "country",
+        "prompt": {
+          "ru": "Pablo es de México. Es ___.",
+          "uk": "Pablo es de México. Es ___.",
+          "en": "Pablo es de México. Es ___.",
+          "es": "Pablo es de México. Es ___."
+        },
+        "answer": "mexicano",
+        "options": [
+          "mexicano",
+          "mexicana",
+          "mexicanos"
+        ]
+      },
+      {
+        "id": "countries-nationalities-hw03",
+        "tag": "country",
+        "prompt": {
+          "ru": "Ana y Eva son de España. Son ___.",
+          "uk": "Ana y Eva son de España. Son ___.",
+          "en": "Ana y Eva son de España. Son ___.",
+          "es": "Ana y Eva son de España. Son ___."
+        },
+        "answer": "españolas",
+        "options": [
+          "españolas",
+          "españoles",
+          "española"
+        ]
+      },
+      {
+        "id": "countries-nationalities-hw04",
+        "tag": "country",
+        "prompt": {
+          "ru": "— ¿De dónde eres? — Soy ___ Perú.",
+          "uk": "— ¿De dónde eres? — Soy ___ Perú.",
+          "en": "— ¿De dónde eres? — Soy ___ Perú.",
+          "es": "— ¿De dónde eres? — Soy ___ Perú."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "a",
+          "por"
+        ]
+      },
+      {
+        "id": "countries-nationalities-hw05",
+        "tag": "country",
+        "prompt": {
+          "ru": "Pedro y Luis son de Italia. Son ___.",
+          "uk": "Pedro y Luis son de Italia. Son ___.",
+          "en": "Pedro y Luis son de Italia. Son ___.",
+          "es": "Pedro y Luis son de Italia. Son ___."
+        },
+        "answer": "italianos",
+        "options": [
+          "italianos",
+          "italiana",
+          "italianas"
+        ]
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "dt1",
+        "tag": "days",
+        "prompt": {
+          "ru": "Как по-испански «среда»?",
+          "uk": "Як іспанською «середа»?",
+          "en": "How do you say Wednesday in Spanish?",
+          "es": "¿Cómo se llama el día que va después del martes?"
+        },
+        "options": [
+          "miércoles",
+          "jueves",
+          "martes"
+        ],
+        "answer": "miércoles"
+      },
+      {
+        "id": "dt2",
+        "tag": "days",
+        "prompt": {
+          "ru": "Что означает los lunes?",
+          "uk": "Що означає los lunes?",
+          "en": "What does los lunes mean?",
+          "es": "¿Qué significa los lunes?"
+        },
+        "options": [
+          "по понедельникам",
+          "только этот понедельник",
+          "в воскресенье"
+        ],
+        "answers": {
+          "ru": "по понедельникам",
+          "uk": "щопонеділка",
+          "en": "on Mondays",
+          "es": "todos los lunes"
+        },
+        "optionsByLang": {
+          "ru": [
+            "по понедельникам",
+            "только этот понедельник",
+            "в воскресенье"
+          ],
+          "uk": [
+            "щопонеділка",
+            "лише цього понеділка",
+            "у неділю"
+          ],
+          "en": [
+            "on Mondays",
+            "only this Monday",
+            "on Sunday"
+          ],
+          "es": [
+            "todos los lunes",
+            "solo este lunes",
+            "el domingo"
+          ]
+        }
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "francesa",
+        "translations": {
+          "ru": "француженка",
+          "uk": "француженка",
+          "en": "French (feminine)",
+          "es": "mujer de Francia"
+        }
+      },
+      {
+        "word": "mexicano",
+        "translations": {
+          "ru": "мексиканец",
+          "uk": "мексиканець",
+          "en": "Mexican (masculine)",
+          "es": "hombre de México"
+        }
+      }
+    ]
   }
 }

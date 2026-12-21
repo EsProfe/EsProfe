@@ -578,6 +578,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Repasamos las comparaciones y añadimos comparaciones con números y formas irregulares.</p><div class=\"rule\"><b>Comparación con números</b><p>más de / menos de + número: Hay más de diez personas. Para comparar dos cosas utilizamos que.</p></div><div class=\"rule\"><b>Formas irregulares</b><p>bueno → mejor; malo → peor. Mi asiento es mejor que el tuyo. No se dice más mejor.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><h3>Formas especiales de comparación</h3><div class=\"comparison-wrap\"><table class=\"comparison-table\"><thead><tr><th scope=\"col\">Adjetivo</th><th scope=\"col\">Comparativo regular</th><th scope=\"col\">Superlativo regular</th><th scope=\"col\">Comparativo especial</th><th scope=\"col\">Superlativo especial</th></tr></thead><tbody><tr><td><b>grande</b><small>tamaño</small></td><td>más grande</td><td>el más grande</td><td>mayor</td><td>el mayor / máximo</td></tr><tr><td><b>pequeño</b><small>tamaño</small></td><td>más pequeño</td><td>el más pequeño</td><td>menor</td><td>el menor / mínimo</td></tr><tr><td><b>bueno</b><small>cualidad</small></td><td>más bueno</td><td>el más bueno</td><td>mejor</td><td>el mejor / óptimo</td></tr><tr><td><b>malo</b><small>cualidad</small></td><td>más malo</td><td>el más malo</td><td>peor</td><td>el peor / pésimo</td></tr><tr><td><b>alto</b><small>altura</small></td><td>más alto</td><td>el más alto</td><td>superior</td><td>supremo / sumo</td></tr><tr><td><b>bajo</b><small>altura</small></td><td>más bajo</td><td>el más bajo</td><td>inferior</td><td>ínfimo</td></tr></tbody></table></div><p class=\"meta comparison-note\">Mayor y menor suelen expresar edad: el hermano menor / la hermana menor. Para tamaño son frecuentes más grande / más pequeño.</p><p class=\"meta comparison-note\">Mejor, peor, mayor y menor tienen la misma forma para masculino y femenino; plurales: mejores, peores, mayores, menores.</p><p class=\"meta comparison-note\">Superior e inferior suelen expresar posición, rango o calidad; no siempre sustituyen a más alto / más bajo.</p><p class=\"meta comparison-note\">Grandísimo y otras formas en -ísimo expresan grado muy alto; no significan lo mismo que el más grande dentro de un grupo.</p><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-15-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ana tiene 20 años y Julia tiene 18. Ana es ___ mayor que Julia.",
+          "uk": "Ana tiene 20 años y Julia tiene 18. Ana es ___ mayor que Julia.",
+          "en": "Ana tiene 20 años y Julia tiene 18. Ana es ___ mayor que Julia.",
+          "es": "Ana tiene 20 años y Julia tiene 18. Ana es ___ mayor que Julia."
+        },
+        "answer": "dos años",
+        "options": [
+          "dos años",
+          "tan",
+          "menos"
+        ]
+      },
+      {
+        "id": "a2-15-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este autobús tarda 30 minutos y ese tarda 40. Este tarda ___ tiempo.",
+          "uk": "Este autobús tarda 30 minutos y ese tarda 40. Este tarda ___ tiempo.",
+          "en": "Este autobús tarda 30 minutos y ese tarda 40. Este tarda ___ tiempo.",
+          "es": "Este autobús tarda 30 minutos y ese tarda 40. Este tarda ___ tiempo."
+        },
+        "answer": "menos",
+        "options": [
+          "menos",
+          "más",
+          "tan"
+        ]
+      },
+      {
+        "id": "a2-15-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Los dos abrigos cuestan 60 euros. Uno es tan caro ___ el otro.",
+          "uk": "Los dos abrigos cuestan 60 euros. Uno es tan caro ___ el otro.",
+          "en": "Los dos abrigos cuestan 60 euros. Uno es tan caro ___ el otro.",
+          "es": "Los dos abrigos cuestan 60 euros. Uno es tan caro ___ el otro."
+        },
+        "answer": "como",
+        "options": [
+          "como",
+          "que",
+          "de"
+        ]
+      },
+      {
+        "id": "a2-15-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El café cuesta 2 euros y el té 3. El café es más barato ___ el té.",
+          "uk": "El café cuesta 2 euros y el té 3. El café es más barato ___ el té.",
+          "en": "El café cuesta 2 euros y el té 3. El café es más barato ___ el té.",
+          "es": "El café cuesta 2 euros y el té 3. El café es más barato ___ el té."
+        },
+        "answer": "que",
+        "options": [
+          "que",
+          "como",
+          "de"
+        ]
+      },
+      {
+        "id": "a2-15-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El examen es fácil, pero el de ayer era difícil. Este es ___ difícil que el de ayer.",
+          "uk": "El examen es fácil, pero el de ayer era difícil. Este es ___ difícil que el de ayer.",
+          "en": "El examen es fácil, pero el de ayer era difícil. Este es ___ difícil que el de ayer.",
+          "es": "El examen es fácil, pero el de ayer era difícil. Este es ___ difícil que el de ayer."
+        },
+        "answer": "menos",
+        "options": [
+          "menos",
+          "más",
+          "tan"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "años",
+        "translations": {
+          "ru": "годы",
+          "uk": "роки",
+          "en": "years",
+          "es": "plural de año"
+        }
+      },
+      {
+        "word": "autobús",
+        "translations": {
+          "ru": "автобус",
+          "uk": "автобус",
+          "en": "bus",
+          "es": "vehículo de transporte colectivo"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Tú: mira el puente → ___",
+          "uk": "Tú: mira el puente → ___",
+          "en": "Tú: mira el puente → ___",
+          "es": "Tú: mira el puente → ___"
+        },
+        "answer": "míralo",
+        "options": [
+          "míralo",
+          "mira lo",
+          "miralo"
+        ],
+        "id": "a2-14-78840140c42b",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú: mira la foto → ___",
+          "uk": "Tú: mira la foto → ___",
+          "en": "Tú: mira la foto → ___",
+          "es": "Tú: mira la foto → ___"
+        },
+        "answer": "mírala",
+        "options": [
+          "mírala",
+          "mira la",
+          "mirala"
+        ],
+        "id": "a2-14-804a44e13984",
+        "tag": "topic"
+      }
+    ]
   }
 }

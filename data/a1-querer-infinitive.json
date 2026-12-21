@@ -470,6 +470,142 @@
         ],
         "answer": "quiere"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "querer-infinitive-hw01",
+        "tag": "form",
+        "prompt": {
+          "ru": "(yo) ___ (querer) beber agua.",
+          "uk": "(yo) ___ (querer) beber agua.",
+          "en": "(yo) ___ (querer) beber agua.",
+          "es": "(yo) ___ (querer) beber agua."
+        },
+        "answer": "quiero",
+        "options": [
+          "quiero",
+          "quiere",
+          "queréis"
+        ]
+      },
+      {
+        "id": "querer-infinitive-hw02",
+        "tag": "form",
+        "prompt": {
+          "ru": "(tú) ___ (querer) visitar el museo.",
+          "uk": "(tú) ___ (querer) visitar el museo.",
+          "en": "(tú) ___ (querer) visitar el museo.",
+          "es": "(tú) ___ (querer) visitar el museo."
+        },
+        "answer": "quieres",
+        "options": [
+          "quieres",
+          "queremos",
+          "quieren"
+        ]
+      },
+      {
+        "id": "querer-infinitive-hw03",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ella) ___ (querer) comprar una falda.",
+          "uk": "(ella) ___ (querer) comprar una falda.",
+          "en": "(ella) ___ (querer) comprar una falda.",
+          "es": "(ella) ___ (querer) comprar una falda."
+        },
+        "answer": "quiere",
+        "options": [
+          "quiere",
+          "queréis",
+          "quiero"
+        ]
+      },
+      {
+        "id": "querer-infinitive-hw04",
+        "tag": "form",
+        "prompt": {
+          "ru": "(nosotros) ___ (querer) viajar en tren.",
+          "uk": "(nosotros) ___ (querer) viajar en tren.",
+          "en": "(nosotros) ___ (querer) viajar en tren.",
+          "es": "(nosotros) ___ (querer) viajar en tren."
+        },
+        "answer": "queremos",
+        "options": [
+          "queremos",
+          "quieren",
+          "quieres"
+        ]
+      },
+      {
+        "id": "querer-infinitive-hw05",
+        "tag": "form",
+        "prompt": {
+          "ru": "(ellos) ___ (querer) escuchar música.",
+          "uk": "(ellos) ___ (querer) escuchar música.",
+          "en": "(ellos) ___ (querer) escuchar música.",
+          "es": "(ellos) ___ (querer) escuchar música."
+        },
+        "answer": "quieren",
+        "options": [
+          "quieren",
+          "quieres",
+          "queremos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "beber",
+        "translations": {
+          "ru": "пить",
+          "uk": "пити",
+          "en": "drink",
+          "es": "tomar un líquido"
+        }
+      },
+      {
+        "word": "agua",
+        "translations": {
+          "ru": "вода",
+          "uk": "вода",
+          "en": "water",
+          "es": "líquido transparente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "tq01",
+        "tag": "form",
+        "prompt": {
+          "ru": "Yo ___ que trabajar.",
+          "uk": "Yo ___ que trabajar.",
+          "en": "Yo ___ que trabajar.",
+          "es": "Yo ___ que trabajar."
+        },
+        "options": [
+          "tengo",
+          "tienes",
+          "tienen"
+        ],
+        "answer": "tengo"
+      },
+      {
+        "id": "tq02",
+        "tag": "person",
+        "prompt": {
+          "ru": "Nosotros ___ que estudiar.",
+          "uk": "Nosotros ___ que estudiar.",
+          "en": "Nosotros ___ que estudiar.",
+          "es": "Nosotros ___ que estudiar."
+        },
+        "options": [
+          "tenemos",
+          "tenéis",
+          "tienen"
+        ],
+        "answer": "tenemos"
+      }
     ]
   }
 }

@@ -861,6 +861,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Lee el mensaje completo y presta atención a la hora, el lugar y los cambios de planes.</p><div class=\"compact-rules\"><div class=\"rule\"><b>La hora</b><p>«Quedamos a las seis». «Llegaré diez minutos tarde».</p></div><div class=\"rule\"><b>El lugar</b><p>«Te espero delante de la estación». «Nos vemos en la plaza».</p></div><div class=\"rule\"><b>Cambio de planes</b><p>«No puedo ir porque trabajo». «¿Podemos quedar mañana?».</p></div><div class=\"rule\"><b>Al leer</b><p>Busca quién, dónde, cuándo y por qué. Responde con la información del mensaje.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-34-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "«La tienda cierra a las 14:00 y abre a las 17:00». ¿A qué hora vuelve a abrir?",
+          "uk": "«La tienda cierra a las 14:00 y abre a las 17:00». ¿A qué hora vuelve a abrir?",
+          "en": "«La tienda cierra a las 14:00 y abre a las 17:00». ¿A qué hora vuelve a abrir?",
+          "es": "«La tienda cierra a las 14:00 y abre a las 17:00». ¿A qué hora vuelve a abrir?"
+        },
+        "answer": "17:00",
+        "options": [
+          "17:00",
+          "14:00",
+          "09:00"
+        ]
+      },
+      {
+        "id": "a2-34-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "«Hola, Luis. No puedo ir hoy. ¿Quedamos mañana? — Eva». ¿Quién escribe?",
+          "uk": "«Hola, Luis. No puedo ir hoy. ¿Quedamos mañana? — Eva». ¿Quién escribe?",
+          "en": "«Hola, Luis. No puedo ir hoy. ¿Quedamos mañana? — Eva». ¿Quién escribe?",
+          "es": "«Hola, Luis. No puedo ir hoy. ¿Quedamos mañana? — Eva». ¿Quién escribe?"
+        },
+        "answer": "Eva",
+        "options": [
+          "Eva",
+          "Luis",
+          "El médico"
+        ]
+      },
+      {
+        "id": "a2-34-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "«El autobús sale a las 10:30». ¿A qué hora sale?",
+          "uk": "«El autobús sale a las 10:30». ¿A qué hora sale?",
+          "en": "«El autobús sale a las 10:30». ¿A qué hora sale?",
+          "es": "«El autobús sale a las 10:30». ¿A qué hora sale?"
+        },
+        "answer": "10:30",
+        "options": [
+          "10:30",
+          "10:00",
+          "11:30"
+        ]
+      },
+      {
+        "id": "a2-34-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "«La reunión del martes pasa al jueves». ¿Qué día será la reunión?",
+          "uk": "«La reunión del martes pasa al jueves». ¿Qué día será la reunión?",
+          "en": "«La reunión del martes pasa al jueves». ¿Qué día será la reunión?",
+          "es": "«La reunión del martes pasa al jueves». ¿Qué día será la reunión?"
+        },
+        "answer": "Jueves",
+        "options": [
+          "Jueves",
+          "Martes",
+          "Lunes"
+        ]
+      },
+      {
+        "id": "a2-34-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "«Te espero delante del banco». ¿Dónde espera la persona?",
+          "uk": "«Te espero delante del banco». ¿Dónde espera la persona?",
+          "en": "«Te espero delante del banco». ¿Dónde espera la persona?",
+          "es": "«Te espero delante del banco». ¿Dónde espera la persona?"
+        },
+        "answer": "Delante del banco",
+        "options": [
+          "Delante del banco",
+          "Dentro del cine",
+          "Detrás del banco"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tienda",
+        "translations": {
+          "ru": "магазин",
+          "uk": "магазин",
+          "en": "shop",
+          "es": "comercio"
+        }
+      },
+      {
+        "word": "abrir",
+        "translations": {
+          "ru": "открывать",
+          "uk": "відкривати",
+          "en": "open",
+          "es": "hacer que algo deje de estar cerrado"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Quisiera pedir una ___. — Я хотел(а) бы записаться на приём.",
+          "uk": "Quisiera pedir una ___. — Я хотів / хотіла б записатися на прийом.",
+          "en": "Quisiera pedir una ___. — I would like to make an appointment.",
+          "es": "Quisiera pedir una ___."
+        },
+        "answer": "cita",
+        "options": [
+          "cita",
+          "talla",
+          "cena"
+        ],
+        "id": "a2-32-e0534f0b3eb3",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Me ___ la garganta desde ayer. — У меня болит горло со вчерашнего дня.",
+          "uk": "Me ___ la garganta desde ayer. — У мене болить горло від учора.",
+          "en": "Me ___ la garganta desde ayer. — My throat has hurt since yesterday.",
+          "es": "Me ___ la garganta desde ayer."
+        },
+        "answer": "duele",
+        "options": [
+          "duele",
+          "duelen",
+          "duelo"
+        ],
+        "id": "a2-32-2157bfdd0944",
+        "tag": "topic"
+      }
+    ]
   }
 }

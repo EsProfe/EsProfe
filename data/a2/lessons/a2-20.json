@@ -567,6 +567,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, visito Cádiz.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana hace sol, iremos a la playa.</p></div><div class=\"rule\"><b>Orden</b><p>La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Recuerda</b><p>En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-20-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si (tú) ___ (llegar) temprano, cenaremos juntos.",
+          "uk": "Si (tú) ___ (llegar) temprano, cenaremos juntos.",
+          "en": "Si (tú) ___ (llegar) temprano, cenaremos juntos.",
+          "es": "Si (tú) ___ (llegar) temprano, cenaremos juntos."
+        },
+        "answer": "llegas",
+        "options": [
+          "llegas",
+          "llegarás",
+          "llegabas"
+        ]
+      },
+      {
+        "id": "a2-20-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si (nosotros) ___ (tener) tiempo, iremos al museo.",
+          "uk": "Si (nosotros) ___ (tener) tiempo, iremos al museo.",
+          "en": "Si (nosotros) ___ (tener) tiempo, iremos al museo.",
+          "es": "Si (nosotros) ___ (tener) tiempo, iremos al museo."
+        },
+        "answer": "tenemos",
+        "options": [
+          "tenemos",
+          "tendremos",
+          "teníamos"
+        ]
+      },
+      {
+        "id": "a2-20-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si mañana ___ (nevar), no saldremos.",
+          "uk": "Si mañana ___ (nevar), no saldremos.",
+          "en": "Si mañana ___ (nevar), no saldremos.",
+          "es": "Si mañana ___ (nevar), no saldremos."
+        },
+        "answer": "nieva",
+        "options": [
+          "nieva",
+          "nevará",
+          "nevaba"
+        ]
+      },
+      {
+        "id": "a2-20-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si (ella) ___ (llamar), le daré tu número.",
+          "uk": "Si (ella) ___ (llamar), le daré tu número.",
+          "en": "Si (ella) ___ (llamar), le daré tu número.",
+          "es": "Si (ella) ___ (llamar), le daré tu número."
+        },
+        "answer": "llama",
+        "options": [
+          "llama",
+          "llamará",
+          "llamaba"
+        ]
+      },
+      {
+        "id": "a2-20-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si (vosotros) ___ (estudiar), aprobaréis.",
+          "uk": "Si (vosotros) ___ (estudiar), aprobaréis.",
+          "en": "Si (vosotros) ___ (estudiar), aprobaréis.",
+          "es": "Si (vosotros) ___ (estudiar), aprobaréis."
+        },
+        "answer": "estudiáis",
+        "options": [
+          "estudiáis",
+          "estudiaréis",
+          "estudiabais"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "llegar",
+        "translations": {
+          "ru": "прибывать",
+          "uk": "прибувати",
+          "en": "arrive",
+          "es": "alcanzar un lugar"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Estudio ___ quiero aprender.",
+          "uk": "Estudio ___ quiero aprender.",
+          "en": "Estudio ___ quiero aprender.",
+          "es": "Estudio ___ quiero aprender."
+        },
+        "answer": "porque",
+        "options": [
+          "porque",
+          "para",
+          "por qué"
+        ],
+        "id": "a2-19-893fd7559f97",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Estudio ___ aprender español.",
+          "uk": "Estudio ___ aprender español.",
+          "en": "Estudio ___ aprender español.",
+          "es": "Estudio ___ aprender español."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "porque",
+          "por qué"
+        ],
+        "id": "a2-19-8d11bf3d7d5b",
+        "tag": "topic"
+      }
+    ]
   }
 }

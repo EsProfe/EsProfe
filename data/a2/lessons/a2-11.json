@@ -583,6 +583,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>El modo imperativo se utiliza para expresar peticiones, consejos, instrucciones y órdenes. En esta lección estudiamos las formas afirmativas del imperativo para tú y vosotros.</p><div class=\"rule\"><b>Irregulares frecuentes de tú</b><div class=\"imperative-irregulars\"><div><span>decir</span><span>→</span><strong>di</strong></div><div><span>hacer</span><span>→</span><strong>haz</strong></div><div><span>ir</span><span>→</span><strong>ve</strong></div><div><span>poner</span><span>→</span><strong>pon</strong></div><div><span>salir</span><span>→</span><strong>sal</strong></div><div><span>ser</span><span>→</span><strong>sé</strong></div><div><span>tener</span><span>→</span><strong>ten</strong></div><div><span>venir</span><span>→</span><strong>ven</strong></div></div><p>Las formas negativas se estudian aparte.</p></div><p class=\"meta\">Las formas afirmativas de usted, ustedes y nosotros, así como todas las formas negativas del imperativo, coinciden con el presente de subjuntivo. Las estudiaremos más adelante.</p><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>El modo imperativo se utiliza para expresar peticiones, consejos, instrucciones y órdenes. En esta lección estudiamos las formas afirmativas del imperativo para tú y vosotros.</p><div class=\"rule\"><b>Verbos pronominales</b><p>En el imperativo afirmativo el pronombre se une al verbo.</p><p>tú: sentar → sienta + te → <b>siéntate</b>.</p><p>vosotros: sentad → senta + os → <b>sentaos</b>.</p><p>lavarse → <b>lávate / lavaos</b><br>levantarse → <b>levántate / levantaos</b></p></div><p class=\"meta\">Se elimina la -d final antes de -os. Se conserva el acento prosódico: a veces se necesita una tilde. Excepción: irse → idos.</p><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-11-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: ___ la puerta, por favor. (cerrar)",
+          "uk": "Tú: ___ la puerta, por favor. (cerrar)",
+          "en": "Tú: ___ la puerta, por favor. (cerrar)",
+          "es": "Tú: ___ la puerta, por favor. (cerrar)"
+        },
+        "answer": "cierra",
+        "options": [
+          "cierra",
+          "cierras",
+          "cerrad"
+        ]
+      },
+      {
+        "id": "a2-11-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Usted: ___ aquí, por favor. (firmar)",
+          "uk": "Usted: ___ aquí, por favor. (firmar)",
+          "en": "Usted: ___ aquí, por favor. (firmar)",
+          "es": "Usted: ___ aquí, por favor. (firmar)"
+        },
+        "answer": "firme",
+        "options": [
+          "firme",
+          "firmas",
+          "firmad"
+        ]
+      },
+      {
+        "id": "a2-11-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Vosotros: ___ agua. (beber)",
+          "uk": "Vosotros: ___ agua. (beber)",
+          "en": "Vosotros: ___ agua. (beber)",
+          "es": "Vosotros: ___ agua. (beber)"
+        },
+        "answer": "bebed",
+        "options": [
+          "bebed",
+          "bebe",
+          "bebéis"
+        ]
+      },
+      {
+        "id": "a2-11-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: ___ tu nombre, por favor. (decir)",
+          "uk": "Tú: ___ tu nombre, por favor. (decir)",
+          "en": "Tú: ___ tu nombre, por favor. (decir)",
+          "es": "Tú: ___ tu nombre, por favor. (decir)"
+        },
+        "answer": "di",
+        "options": [
+          "di",
+          "dices",
+          "decid"
+        ]
+      },
+      {
+        "id": "a2-11-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ustedes: ___ a la sala. (pasar)",
+          "uk": "Ustedes: ___ a la sala. (pasar)",
+          "en": "Ustedes: ___ a la sala. (pasar)",
+          "es": "Ustedes: ___ a la sala. (pasar)"
+        },
+        "answer": "pasen",
+        "options": [
+          "pasen",
+          "pasad",
+          "pasas"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "puerta",
+        "translations": {
+          "ru": "дверь",
+          "uk": "двері",
+          "en": "door",
+          "es": "entrada que se abre y se cierra"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Mañana yo ___ español. (estudiar)",
+          "uk": "Mañana yo ___ español. (estudiar)",
+          "en": "Mañana yo ___ español. (estudiar)",
+          "es": "Mañana yo ___ español. (estudiar)"
+        },
+        "answer": "estudiaré",
+        "options": [
+          "estudiaré",
+          "estudiarás",
+          "estudiarán"
+        ],
+        "id": "a2-10-6a536a3f4d7d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Mañana tú ___ paella. (comer)",
+          "uk": "Mañana tú ___ paella. (comer)",
+          "en": "Mañana tú ___ paella. (comer)",
+          "es": "Mañana tú ___ paella. (comer)"
+        },
+        "answer": "comerás",
+        "options": [
+          "comerás",
+          "comeré",
+          "comeremos"
+        ],
+        "id": "a2-10-a82f20830787",
+        "tag": "topic"
+      }
+    ]
   }
 }

@@ -1107,6 +1107,108 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>El pretérito perfecto es un tiempo del pasado. Puede expresar una acción en un período que aún continúa: Hoy he comido, pero el día no ha terminado. También expresa experiencias hasta el presente: Nunca he estado en Cuba.</p><div class=\"markers\"><strong>Marcadores temporales</strong><span>hoy · esta semana · este mes · este año · esta mañana</span></div><div class=\"explain-grid\"><div class=\"explain-column\"><div class=\"rule\"><b>haber + participio</b><table class=\"forms\"><thead><tr><th scope=\"col\">Pronombre</th><th scope=\"col\">haber + participio</th></tr></thead><tbody><tr><td>yo</td><td><b>he</b> trabajado</td></tr><tr><td>tú</td><td><b>has</b> trabajado</td></tr><tr><td>él / ella / usted</td><td><b>ha</b> trabajado</td></tr><tr><td>nosotros / nosotras</td><td><b>hemos</b> trabajado</td></tr><tr><td>vosotros / vosotras</td><td><b>habéis</b> trabajado</td></tr><tr><td>ellos / ellas / ustedes</td><td><b>han</b> trabajado</td></tr></tbody></table><p class=\"meta\">El participio trabajado no cambia con ninguna forma personal de haber.</p><p class=\"negation\">Negación: <b>no he trabajado</b> ✓, no <s>he no trabajado</s>. Haber y participio son palabras separadas.</p></div></div><div class=\"explain-column\"><h2>¿Qué es el participio?</h2><p>El participio es una forma especial del verbo. Se combina con una forma de haber para hablar del pasado. Por ejemplo: visitar → visitado (participio) → he visitado. En los verbos regulares quitamos la terminación del infinitivo y añadimos:</p><div class=\"rule\"><div>-ar → -ado: hablar → hablado</div><div>-er → -ido: comer → comido</div><div>-ir → -ido: vivir → vivido</div><p class=\"ending\">Hay formas irregulares que hay que recordar: hacer → hecho, ver → visto, escribir → escrito.</p></div><p>Después de haber, el participio no varía en género ni en número: he comido, hemos comido.</p><p class=\"meta\">Los marcadores orientan, pero la elección del tiempo depende del contexto y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-01-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (yo) ___ (limpiar) la cocina.",
+          "uk": "Hoy (yo) ___ (limpiar) la cocina.",
+          "en": "Hoy (yo) ___ (limpiar) la cocina.",
+          "es": "Hoy (yo) ___ (limpiar) la cocina."
+        },
+        "answer": "he limpiado",
+        "options": [
+          "he limpiado",
+          "has limpiado",
+          "he limpiar"
+        ]
+      },
+      {
+        "id": "a2-01-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta semana (nosotras) ___ (preparar) la cena.",
+          "uk": "Esta semana (nosotras) ___ (preparar) la cena.",
+          "en": "Esta semana (nosotras) ___ (preparar) la cena.",
+          "es": "Esta semana (nosotras) ___ (preparar) la cena."
+        },
+        "answer": "hemos preparado",
+        "options": [
+          "hemos preparado",
+          "han preparado",
+          "hemos preparar"
+        ]
+      },
+      {
+        "id": "a2-01-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Hoy (ellos) ___ (recibir) un mensaje.",
+          "uk": "Hoy (ellos) ___ (recibir) un mensaje.",
+          "en": "Hoy (ellos) ___ (recibir) un mensaje.",
+          "es": "Hoy (ellos) ___ (recibir) un mensaje."
+        },
+        "answer": "han recibido",
+        "options": [
+          "han recibido",
+          "ha recibido",
+          "han recibir"
+        ]
+      },
+      {
+        "id": "a2-01-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Esta mañana (tú) ___ (abrir) la ventana?",
+          "uk": "¿Esta mañana (tú) ___ (abrir) la ventana?",
+          "en": "¿Esta mañana (tú) ___ (abrir) la ventana?",
+          "es": "¿Esta mañana (tú) ___ (abrir) la ventana?"
+        },
+        "answer": "has abierto",
+        "options": [
+          "has abierto",
+          "ha abierto",
+          "has abrido"
+        ]
+      },
+      {
+        "id": "a2-01-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este mes (ella) ___ (aprender) mucho.",
+          "uk": "Este mes (ella) ___ (aprender) mucho.",
+          "en": "Este mes (ella) ___ (aprender) mucho.",
+          "es": "Este mes (ella) ___ (aprender) mucho."
+        },
+        "answer": "ha aprendido",
+        "options": [
+          "ha aprendido",
+          "he aprendido",
+          "ha aprendado"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "limpiar",
+        "translations": {
+          "ru": "чистить",
+          "uk": "чистити",
+          "en": "clean",
+          "es": "quitar la suciedad"
+        }
+      },
+      {
+        "word": "cocina",
+        "translations": {
+          "ru": "кухня",
+          "uk": "кухня",
+          "en": "kitchen",
+          "es": "lugar donde se cocina"
+        }
+      }
+    ]
   }
 }

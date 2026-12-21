@@ -517,6 +517,142 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>En una tienda de Elche, aprendemos a elegir ropa y a dirigirnos al dependiente con cortesía.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Talla y color</b><p>¿Tiene esta camisa en otra talla? ¿La tiene en azul?</p></div><div class=\"rule\"><b>Probarse una prenda</b><p>¿Puedo probarme esta chaqueta? ¿Dónde están los probadores?</p></div><div class=\"rule\"><b>Cómo queda</b><p>Me queda pequeña / grande. Me queda bien. Con varias prendas: Me quedan bien.</p></div><div class=\"rule\"><b>Cambio</b><p>¿Puedo cambiarla por otra talla? Aquí tiene el recibo. Las condiciones de cambio dependen de la tienda.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-28-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta chaqueta es demasiado pequeña. Necesito una talla más ___.",
+          "uk": "Esta chaqueta es demasiado pequeña. Necesito una talla más ___.",
+          "en": "Esta chaqueta es demasiado pequeña. Necesito una talla más ___.",
+          "es": "Esta chaqueta es demasiado pequeña. Necesito una talla más ___."
+        },
+        "answer": "grande",
+        "options": [
+          "grande",
+          "pequeña",
+          "barata"
+        ]
+      },
+      {
+        "id": "a2-28-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Quiero probarme estos pantalones. ¿Dónde están los ___?",
+          "uk": "Quiero probarme estos pantalones. ¿Dónde están los ___?",
+          "en": "Quiero probarme estos pantalones. ¿Dónde están los ___?",
+          "es": "Quiero probarme estos pantalones. ¿Dónde están los ___?"
+        },
+        "answer": "probadores",
+        "options": [
+          "probadores",
+          "andenes",
+          "cubiertos"
+        ]
+      },
+      {
+        "id": "a2-28-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El jersey cuesta 30 euros. ¿Puedo pagar con ___?",
+          "uk": "El jersey cuesta 30 euros. ¿Puedo pagar con ___?",
+          "en": "El jersey cuesta 30 euros. ¿Puedo pagar con ___?",
+          "es": "El jersey cuesta 30 euros. ¿Puedo pagar con ___?"
+        },
+        "answer": "tarjeta",
+        "options": [
+          "tarjeta",
+          "talla",
+          "probador"
+        ]
+      },
+      {
+        "id": "a2-28-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Este regalo no me sirve. ¿Puedo ___ por otro?",
+          "uk": "Este regalo no me sirve. ¿Puedo ___ por otro?",
+          "en": "Este regalo no me sirve. ¿Puedo ___ por otro?",
+          "es": "Este regalo no me sirve. ¿Puedo ___ por otro?"
+        },
+        "answer": "cambiarlo",
+        "options": [
+          "cambiarlo",
+          "cambiarla",
+          "cambiarlos"
+        ]
+      },
+      {
+        "id": "a2-28-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "¿Puede darme el ___ de compra?",
+          "uk": "¿Puede darme el ___ de compra?",
+          "en": "¿Puede darme el ___ de compra?",
+          "es": "¿Puede darme el ___ de compra?"
+        },
+        "answer": "ticket",
+        "options": [
+          "ticket",
+          "talla",
+          "escaparate"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "chaqueta",
+        "translations": {
+          "ru": "куртка, жакет",
+          "uk": "куртка, жакет",
+          "en": "jacket",
+          "es": "prenda exterior corta"
+        }
+      },
+      {
+        "word": "talla",
+        "translations": {
+          "ru": "размер одежды",
+          "uk": "розмір одягу",
+          "en": "clothing size",
+          "es": "medida de una prenda"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Yo ___ por Alicante. (pasear) — Я сейчас гуляю по Аликанте.",
+          "uk": "Yo ___ por Alicante. (pasear) — Я зараз гуляю Аліканте.",
+          "en": "Yo ___ por Alicante. (pasear) — I am walking around Alicante now.",
+          "es": "Yo ___ por Alicante. (pasear)"
+        },
+        "answer": "estoy paseando",
+        "options": [
+          "estoy paseando",
+          "estoy paseo",
+          "está paseando"
+        ],
+        "id": "a2-26-7d52e0e90223",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Tú ___ en casa. (comer) — Ты сейчас ешь дома.",
+          "uk": "Tú ___ en casa. (comer) — Ти зараз їси вдома.",
+          "en": "Tú ___ en casa. (comer) — You are eating at home now.",
+          "es": "Tú ___ en casa. (comer)"
+        },
+        "answer": "estás comiendo",
+        "options": [
+          "estás comiendo",
+          "está comiendo",
+          "estás comer"
+        ],
+        "id": "a2-26-b0036fdf106c",
+        "tag": "topic"
+      }
+    ]
   }
 }

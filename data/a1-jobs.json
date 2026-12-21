@@ -584,6 +584,142 @@
         ],
         "answer": "Trabajo de cocinera."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "jobs-hw01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Prepara comida en un restaurante: es ___.",
+          "uk": "Prepara comida en un restaurante: es ___.",
+          "en": "Prepara comida en un restaurante: es ___.",
+          "es": "Prepara comida en un restaurante: es ___."
+        },
+        "answer": "cocinero",
+        "options": [
+          "cocinero",
+          "mecánico",
+          "cartero"
+        ]
+      },
+      {
+        "id": "jobs-hw02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Repara coches: es ___.",
+          "uk": "Repara coches: es ___.",
+          "en": "Repara coches: es ___.",
+          "es": "Repara coches: es ___."
+        },
+        "answer": "mecánico",
+        "options": [
+          "mecánico",
+          "profesor",
+          "médico"
+        ]
+      },
+      {
+        "id": "jobs-hw03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Enseña español: es ___.",
+          "uk": "Enseña español: es ___.",
+          "en": "Enseña español: es ___.",
+          "es": "Enseña español: es ___."
+        },
+        "answer": "profesora",
+        "options": [
+          "profesora",
+          "camarera",
+          "enfermera"
+        ]
+      },
+      {
+        "id": "jobs-hw04",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Entrega cartas: es ___.",
+          "uk": "Entrega cartas: es ___.",
+          "en": "Entrega cartas: es ___.",
+          "es": "Entrega cartas: es ___."
+        },
+        "answer": "cartero",
+        "options": [
+          "cartero",
+          "cocinero",
+          "taxista"
+        ]
+      },
+      {
+        "id": "jobs-hw05",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Corta el pelo: es ___.",
+          "uk": "Corta el pelo: es ___.",
+          "en": "Corta el pelo: es ___.",
+          "es": "Corta el pelo: es ___."
+        },
+        "answer": "peluquera",
+        "options": [
+          "peluquera",
+          "arquitecta",
+          "conductora"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "cocinero",
+        "translations": {
+          "ru": "повар",
+          "uk": "кухар",
+          "en": "cook",
+          "es": "persona que cocina profesionalmente"
+        }
+      },
+      {
+        "word": "mecánico",
+        "translations": {
+          "ru": "механик",
+          "uk": "механік",
+          "en": "mechanic",
+          "es": "persona que repara máquinas"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "answer": "me levanto",
+        "id": "dr02",
+        "options": [
+          "me levanto",
+          "te levantas",
+          "se levanta"
+        ],
+        "prompt": {
+          "en": "Choose the form: (yo) ___ (levantarse) a las siete.",
+          "es": "Elige la forma: (yo) ___ (levantarse) a las siete.",
+          "ru": "Выбери форму: (yo) ___ (levantarse) a las siete.",
+          "uk": "Обери форму: (yo) ___ (levantarse) a las siete."
+        },
+        "tag": "routine"
+      },
+      {
+        "answer": "Después",
+        "id": "dr03",
+        "options": [
+          "Después",
+          "Por la noche",
+          "A las siete"
+        ],
+        "prompt": {
+          "en": "“Then I have breakfast”: ___ desayuno.",
+          "es": "Completa: ___ desayuno.",
+          "ru": "«Потом завтракаю»: ___ desayuno.",
+          "uk": "«Потім снідаю»: ___ desayuno."
+        },
+        "tag": "sequence"
+      }
     ]
   }
 }

@@ -488,6 +488,142 @@
         ],
         "answer": "Es para mi hermano."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "prepositions-basic-hw01",
+        "tag": "place",
+        "prompt": {
+          "ru": "Voy ___ la escuela.",
+          "uk": "Voy ___ la escuela.",
+          "en": "Voy ___ la escuela.",
+          "es": "Voy ___ la escuela."
+        },
+        "answer": "a",
+        "options": [
+          "a",
+          "en",
+          "de"
+        ]
+      },
+      {
+        "id": "prepositions-basic-hw02",
+        "tag": "place",
+        "prompt": {
+          "ru": "El teléfono está ___ la mochila.",
+          "uk": "El teléfono está ___ la mochila.",
+          "en": "El teléfono está ___ la mochila.",
+          "es": "El teléfono está ___ la mochila."
+        },
+        "answer": "en",
+        "options": [
+          "en",
+          "a",
+          "de"
+        ]
+      },
+      {
+        "id": "prepositions-basic-hw03",
+        "tag": "place",
+        "prompt": {
+          "ru": "Vengo ___ la biblioteca.",
+          "uk": "Vengo ___ la biblioteca.",
+          "en": "Vengo ___ la biblioteca.",
+          "es": "Vengo ___ la biblioteca."
+        },
+        "answer": "de",
+        "options": [
+          "de",
+          "a",
+          "en"
+        ]
+      },
+      {
+        "id": "prepositions-basic-hw04",
+        "tag": "place",
+        "prompt": {
+          "ru": "¿Vienes ___ nosotros (juntos)?",
+          "uk": "¿Vienes ___ nosotros (juntos)?",
+          "en": "¿Vienes ___ nosotros (juntos)?",
+          "es": "¿Vienes ___ nosotros (juntos)?"
+        },
+        "answer": "con",
+        "options": [
+          "con",
+          "de",
+          "a"
+        ]
+      },
+      {
+        "id": "prepositions-basic-hw05",
+        "tag": "place",
+        "prompt": {
+          "ru": "La carta es ___ Ana (destinataria).",
+          "uk": "La carta es ___ Ana (destinataria).",
+          "en": "La carta es ___ Ana (destinataria).",
+          "es": "La carta es ___ Ana (destinataria)."
+        },
+        "answer": "para",
+        "options": [
+          "para",
+          "desde",
+          "en"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "escuela",
+        "translations": {
+          "ru": "школа",
+          "uk": "школа",
+          "en": "school",
+          "es": "centro de enseñanza"
+        }
+      },
+      {
+        "word": "teléfono",
+        "translations": {
+          "ru": "телефон",
+          "uk": "телефон",
+          "en": "telephone",
+          "es": "aparato para comunicarse"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "co01",
+        "tag": "more",
+        "prompt": {
+          "ru": "Madrid es ___ grande que Elche.",
+          "uk": "Madrid es ___ grande que Elche.",
+          "en": "Madrid es ___ grande que Elche.",
+          "es": "Madrid es ___ grande que Elche."
+        },
+        "options": [
+          "más",
+          "menos",
+          "tan"
+        ],
+        "answer": "más"
+      },
+      {
+        "id": "co02",
+        "tag": "more",
+        "prompt": {
+          "ru": "El coche es más caro ___ la bicicleta.",
+          "uk": "El coche es más caro ___ la bicicleta.",
+          "en": "El coche es más caro ___ la bicicleta.",
+          "es": "El coche es más caro ___ la bicicleta."
+        },
+        "options": [
+          "que",
+          "como",
+          "de"
+        ],
+        "answer": "que"
+      }
     ]
   }
 }

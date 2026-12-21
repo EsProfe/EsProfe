@@ -470,6 +470,142 @@
       "possessive": 1,
       "question": 2,
       "vocabulary": 0
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "family-hw01",
+        "tag": "description",
+        "prompt": {
+          "ru": "El padre de mi padre es mi ___.",
+          "uk": "El padre de mi padre es mi ___.",
+          "en": "El padre de mi padre es mi ___.",
+          "es": "El padre de mi padre es mi ___."
+        },
+        "answer": "abuelo",
+        "options": [
+          "abuelo",
+          "tío",
+          "hijo"
+        ]
+      },
+      {
+        "id": "family-hw02",
+        "tag": "description",
+        "prompt": {
+          "ru": "La hermana de mi padre es mi ___.",
+          "uk": "La hermana de mi padre es mi ___.",
+          "en": "La hermana de mi padre es mi ___.",
+          "es": "La hermana de mi padre es mi ___."
+        },
+        "answer": "tía",
+        "options": [
+          "tía",
+          "abuela",
+          "hija"
+        ]
+      },
+      {
+        "id": "family-hw03",
+        "tag": "description",
+        "prompt": {
+          "ru": "El hijo de mi hermana es mi ___.",
+          "uk": "El hijo de mi hermana es mi ___.",
+          "en": "El hijo de mi hermana es mi ___.",
+          "es": "El hijo de mi hermana es mi ___."
+        },
+        "answer": "sobrino",
+        "options": [
+          "sobrino",
+          "primo",
+          "abuelo"
+        ]
+      },
+      {
+        "id": "family-hw04",
+        "tag": "description",
+        "prompt": {
+          "ru": "La hija de mi tío es mi ___.",
+          "uk": "La hija de mi tío es mi ___.",
+          "en": "La hija de mi tío es mi ___.",
+          "es": "La hija de mi tío es mi ___."
+        },
+        "answer": "prima",
+        "options": [
+          "prima",
+          "madre",
+          "abuela"
+        ]
+      },
+      {
+        "id": "family-hw05",
+        "tag": "description",
+        "prompt": {
+          "ru": "Mi madre y mi padre están casados. Mi madre es su ___.",
+          "uk": "Mi madre y mi padre están casados. Mi madre es su ___.",
+          "en": "Mi madre y mi padre están casados. Mi madre es su ___.",
+          "es": "Mi madre y mi padre están casados. Mi madre es su ___."
+        },
+        "answer": "esposa",
+        "options": [
+          "esposa",
+          "hermana",
+          "hija"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "abuelo",
+        "translations": {
+          "ru": "дедушка",
+          "uk": "дідусь",
+          "en": "grandfather",
+          "es": "padre del padre o de la madre"
+        }
+      },
+      {
+        "word": "hermana",
+        "translations": {
+          "ru": "сестра",
+          "uk": "сестра",
+          "en": "sister",
+          "es": "hija de los mismos padres"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "pi01",
+        "tag": "form",
+        "prompt": {
+          "ru": "Yo ___ ayudarte.",
+          "uk": "Yo ___ ayudarte.",
+          "en": "Yo ___ ayudarte.",
+          "es": "Yo ___ ayudarte."
+        },
+        "options": [
+          "puedo",
+          "puedes",
+          "pueden"
+        ],
+        "answer": "puedo"
+      },
+      {
+        "id": "pi02",
+        "tag": "person",
+        "prompt": {
+          "ru": "Nosotros ___ hablar mañana.",
+          "uk": "Nosotros ___ hablar mañana.",
+          "en": "Nosotros ___ hablar mañana.",
+          "es": "Nosotros ___ hablar mañana."
+        },
+        "options": [
+          "podemos",
+          "podéis",
+          "pueden"
+        ],
+        "answer": "podemos"
+      }
+    ]
   }
 }

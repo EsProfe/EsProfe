@@ -558,6 +558,142 @@
         ],
         "answer": "La mochila es nueva."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "adjectives-hw01",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "El libro tiene un precio alto. Es ___.",
+          "uk": "El libro tiene un precio alto. Es ___.",
+          "en": "El libro tiene un precio alto. Es ___.",
+          "es": "El libro tiene un precio alto. Es ___."
+        },
+        "answer": "caro",
+        "options": [
+          "caro",
+          "barato",
+          "gratuito"
+        ]
+      },
+      {
+        "id": "adjectives-hw02",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "La caja no pesa casi nada. Es ___.",
+          "uk": "La caja no pesa casi nada. Es ___.",
+          "en": "La caja no pesa casi nada. Es ___.",
+          "es": "La caja no pesa casi nada. Es ___."
+        },
+        "answer": "ligera",
+        "options": [
+          "ligera",
+          "pesada",
+          "alta"
+        ]
+      },
+      {
+        "id": "adjectives-hw03",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "Este ejercicio no es difícil. Es ___.",
+          "uk": "Este ejercicio no es difícil. Es ___.",
+          "en": "Este ejercicio no es difícil. Es ___.",
+          "es": "Este ejercicio no es difícil. Es ___."
+        },
+        "answer": "fácil",
+        "options": [
+          "fácil",
+          "caro",
+          "largo"
+        ]
+      },
+      {
+        "id": "adjectives-hw04",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "La sopa no está caliente. Está ___.",
+          "uk": "La sopa no está caliente. Está ___.",
+          "en": "La sopa no está caliente. Está ___.",
+          "es": "La sopa no está caliente. Está ___."
+        },
+        "answer": "fría",
+        "options": [
+          "fría",
+          "caliente",
+          "alta"
+        ]
+      },
+      {
+        "id": "adjectives-hw05",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "El coche no es viejo. Es ___.",
+          "uk": "El coche no es viejo. Es ___.",
+          "en": "El coche no es viejo. Es ___.",
+          "es": "El coche no es viejo. Es ___."
+        },
+        "answer": "nuevo",
+        "options": [
+          "nuevo",
+          "antiguo",
+          "lento"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "precio",
+        "translations": {
+          "ru": "цена",
+          "uk": "ціна",
+          "en": "price",
+          "es": "cantidad que cuesta algo"
+        }
+      },
+      {
+        "word": "caro",
+        "translations": {
+          "ru": "дорогой",
+          "uk": "дорогий",
+          "en": "expensive",
+          "es": "de precio alto"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "rx01",
+        "tag": "person",
+        "prompt": {
+          "ru": "(yo) ___ (levantarse) a las siete.",
+          "uk": "(yo) ___ (levantarse) a las siete.",
+          "en": "(yo) ___ (levantarse) a las siete.",
+          "es": "(yo) ___ (levantarse) a las siete."
+        },
+        "options": [
+          "me levanto",
+          "te levantas",
+          "se levanta"
+        ],
+        "answer": "me levanto"
+      },
+      {
+        "id": "rx02",
+        "tag": "person",
+        "prompt": {
+          "ru": "(tú) ___ (ducharse) por la mañana.",
+          "uk": "(tú) ___ (ducharse) por la mañana.",
+          "en": "(tú) ___ (ducharse) por la mañana.",
+          "es": "(tú) ___ (ducharse) por la mañana."
+        },
+        "options": [
+          "te duchas",
+          "me ducho",
+          "se ducha"
+        ],
+        "answer": "te duchas"
+      }
     ]
   },
   "adjective-agreement": {
@@ -1030,6 +1166,186 @@
           "Las ciudades son bonitos."
         ],
         "answer": "Las ciudades son bonitas."
+      }
+    ],
+    "homeworkBank": [
+      {
+        "id": "adjective-agreement-hw01",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Una falda ___ (rojo).",
+          "uk": "Una falda ___ (rojo).",
+          "en": "Una falda ___ (rojo).",
+          "es": "Una falda ___ (rojo)."
+        },
+        "answer": "roja",
+        "options": [
+          "roja",
+          "rojo",
+          "rojos"
+        ]
+      },
+      {
+        "id": "adjective-agreement-hw02",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Dos mesas ___ (blanco).",
+          "uk": "Dos mesas ___ (blanco).",
+          "en": "Dos mesas ___ (blanco).",
+          "es": "Dos mesas ___ (blanco)."
+        },
+        "answer": "blancas",
+        "options": [
+          "blancas",
+          "blanco",
+          "blancos"
+        ]
+      },
+      {
+        "id": "adjective-agreement-hw03",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Un abrigo ___ (negro).",
+          "uk": "Un abrigo ___ (negro).",
+          "en": "Un abrigo ___ (negro).",
+          "es": "Un abrigo ___ (negro)."
+        },
+        "answer": "negro",
+        "options": [
+          "negro",
+          "negra",
+          "negras"
+        ]
+      },
+      {
+        "id": "adjective-agreement-hw04",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Unas sillas ___ (cómodo).",
+          "uk": "Unas sillas ___ (cómodo).",
+          "en": "Unas sillas ___ (cómodo).",
+          "es": "Unas sillas ___ (cómodo)."
+        },
+        "answer": "cómodas",
+        "options": [
+          "cómodas",
+          "cómodo",
+          "cómodos"
+        ]
+      },
+      {
+        "id": "adjective-agreement-hw05",
+        "tag": "gender",
+        "prompt": {
+          "ru": "Los zapatos ___ (nuevo).",
+          "uk": "Los zapatos ___ (nuevo).",
+          "en": "Los zapatos ___ (nuevo).",
+          "es": "Los zapatos ___ (nuevo)."
+        },
+        "answer": "nuevos",
+        "options": [
+          "nuevos",
+          "nuevas",
+          "nueva"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "falda",
+        "translations": {
+          "ru": "юбка",
+          "uk": "спідниця",
+          "en": "skirt",
+          "es": "prenda de cintura hacia abajo"
+        }
+      },
+      {
+        "word": "abrigo",
+        "translations": {
+          "ru": "пальто",
+          "uk": "пальто",
+          "en": "coat",
+          "es": "prenda para proteger del frío"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ad01",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "Что означает grande?",
+          "uk": "Що означає grande?",
+          "en": "What does grande mean?",
+          "es": "¿Qué significa grande?"
+        },
+        "optionsByLang": {
+          "ru": [
+            "большой",
+            "маленький",
+            "новый"
+          ],
+          "uk": [
+            "великий",
+            "маленький",
+            "новий"
+          ],
+          "en": [
+            "big",
+            "small",
+            "new"
+          ],
+          "es": [
+            "de tamaño grande",
+            "de tamaño pequeño",
+            "nuevo"
+          ]
+        },
+        "answers": {
+          "ru": "большой",
+          "uk": "великий",
+          "en": "big",
+          "es": "de tamaño grande"
+        }
+      },
+      {
+        "id": "ad02",
+        "tag": "meaning",
+        "prompt": {
+          "ru": "Что означает interesante?",
+          "uk": "Що означає interesante?",
+          "en": "What does interesante mean?",
+          "es": "¿Qué significa interesante?"
+        },
+        "optionsByLang": {
+          "ru": [
+            "интересный",
+            "дорогой",
+            "старый"
+          ],
+          "uk": [
+            "цікавий",
+            "дорогий",
+            "старий"
+          ],
+          "en": [
+            "interesting",
+            "expensive",
+            "old"
+          ],
+          "es": [
+            "que interesa",
+            "caro",
+            "antiguo"
+          ]
+        },
+        "answers": {
+          "ru": "интересный",
+          "uk": "цікавий",
+          "en": "interesting",
+          "es": "que interesa"
+        }
       }
     ]
   }

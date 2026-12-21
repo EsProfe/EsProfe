@@ -647,6 +647,145 @@
       "es": [
         "<div class=\"content\"><h2>Cómo se forma</h2><p>Repasa las construcciones y comprueba lo aprendido con ejercicios variados.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Pasados</b><p>Esta semana he estudiado. Ayer estudié. Antes estudiaba cada día.</p></div><div class=\"rule\"><b>Futuro y peticiones</b><p>Mañana voy a estudiar. ¡Mira el mapa! → ¡Míralo!</p></div><div class=\"rule\"><b>Pronombres y comparaciones</b><p>Le doy el mapa → Se lo doy. Esta calle es más larga que esa.</p></div><div class=\"rule\"><b>Obligación y condiciones</b><p>Tengo que trabajar. Si tengo tiempo, te llamo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-26-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando sonó el timbre, (yo) ___ (dormir).",
+          "uk": "Cuando sonó el timbre, (yo) ___ (dormir).",
+          "en": "Cuando sonó el timbre, (yo) ___ (dormir).",
+          "es": "Cuando sonó el timbre, (yo) ___ (dormir)."
+        },
+        "answer": "dormía",
+        "options": [
+          "dormía",
+          "dormiré",
+          "duermo"
+        ]
+      },
+      {
+        "id": "a2-26-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Si (tú) ___ (venir), te enseñaré la casa.",
+          "uk": "Si (tú) ___ (venir), te enseñaré la casa.",
+          "en": "Si (tú) ___ (venir), te enseñaré la casa.",
+          "es": "Si (tú) ___ (venir), te enseñaré la casa."
+        },
+        "answer": "vienes",
+        "options": [
+          "vienes",
+          "vendrás",
+          "venías"
+        ]
+      },
+      {
+        "id": "a2-26-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "No (tú) ___ (tocar) eso.",
+          "uk": "No (tú) ___ (tocar) eso.",
+          "en": "No (tú) ___ (tocar) eso.",
+          "es": "No (tú) ___ (tocar) eso."
+        },
+        "answer": "toques",
+        "options": [
+          "toques",
+          "tocas",
+          "toca"
+        ]
+      },
+      {
+        "id": "a2-26-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Devuelvo los libros a Luis. → ___ devuelvo.",
+          "uk": "Devuelvo los libros a Luis. → ___ devuelvo.",
+          "en": "Devuelvo los libros a Luis. → ___ devuelvo.",
+          "es": "Devuelvo los libros a Luis. → ___ devuelvo."
+        },
+        "answer": "Se los",
+        "options": [
+          "Se los",
+          "Le los",
+          "Los se"
+        ]
+      },
+      {
+        "id": "a2-26-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Esta bolsa pesa 3 kilos y esa 5. Esta pesa ___ que esa.",
+          "uk": "Esta bolsa pesa 3 kilos y esa 5. Esta pesa ___ que esa.",
+          "en": "Esta bolsa pesa 3 kilos y esa 5. Esta pesa ___ que esa.",
+          "es": "Esta bolsa pesa 3 kilos y esa 5. Esta pesa ___ que esa."
+        },
+        "answer": "menos",
+        "options": [
+          "menos",
+          "más",
+          "tan"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "timbre",
+        "translations": {
+          "ru": "звонок",
+          "uk": "дзвінок",
+          "en": "doorbell",
+          "es": "dispositivo que emite una señal sonora"
+        }
+      },
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "uk": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "en": "Esta semana yo ___ español. (estudiar, perfecto)",
+          "es": "Esta semana yo ___ español. (estudiar, perfecto)"
+        },
+        "answer": "he estudiado",
+        "options": [
+          "he estudiado",
+          "estudié ayer",
+          "estudiaba ayer"
+        ],
+        "id": "a2-24-4ce6006962a4",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ español. (estudiar, indefinido)",
+          "uk": "Ayer yo ___ español. (estudiar, indefinido)",
+          "en": "Ayer yo ___ español. (estudiar, indefinido)",
+          "es": "Ayer yo ___ español. (estudiar, indefinido)"
+        },
+        "answer": "estudié",
+        "options": [
+          "estudié",
+          "he estudiado hoy",
+          "estudiaré mañana"
+        ],
+        "id": "a2-24-868646db7b0a",
+        "tag": "topic"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "a2-03-01"
+    ]
   }
 }

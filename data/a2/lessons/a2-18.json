@@ -572,6 +572,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><div class=\"rule\"><b>Compara el sentido</b><p>Se puso triste: sintió tristeza en un momento concreto. Se volvió más triste: llegó a ser una persona más triste. El primer ejemplo describe un estado; el segundo, un cambio de carácter.</p></div><div class=\"rule\"><b>¿Cómo elegir?</b><p>Piensa si describes un estado en una situación o un cambio de cualidad. Es una orientación, no una regla absoluta: la duración por sí sola no determina la elección. El adjetivo concuerda con la persona: nervioso / nerviosa; pacientes.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>Ponerse y volverse expresan cambios en contextos diferentes.</p><h3>Formas del pretérito indefinido</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>ponerse</h3><div class=\"conjugation-row\"><span>yo</span><b>me puse</b></div><div class=\"conjugation-row\"><span>tú</span><b>te pusiste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se puso</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos pusimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os pusisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se pusieron</b></div></section><section class=\"conjugation\"><h3>volverse</h3><div class=\"conjugation-row\"><span>yo</span><b>me volví</b></div><div class=\"conjugation-row\"><span>tú</span><b>te volviste</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>se volvió</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>nos volvimos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>os volvisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>se volvieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-18-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer (yo) ___ nervioso al ver el examen. (ponerse)",
+          "uk": "Ayer (yo) ___ nervioso al ver el examen. (ponerse)",
+          "en": "Ayer (yo) ___ nervioso al ver el examen. (ponerse)",
+          "es": "Ayer (yo) ___ nervioso al ver el examen. (ponerse)"
+        },
+        "answer": "me puse",
+        "options": [
+          "me puse",
+          "se puso",
+          "te pusiste"
+        ]
+      },
+      {
+        "id": "a2-18-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El niño era tranquilo, pero con los años ___ muy desconfiado. (volverse, indefinido)",
+          "uk": "El niño era tranquilo, pero con los años ___ muy desconfiado. (volverse, indefinido)",
+          "en": "El niño era tranquilo, pero con los años ___ muy desconfiado. (volverse, indefinido)",
+          "es": "El niño era tranquilo, pero con los años ___ muy desconfiado. (volverse, indefinido)"
+        },
+        "answer": "se volvió",
+        "options": [
+          "se volvió",
+          "se volví",
+          "nos volvimos"
+        ]
+      },
+      {
+        "id": "a2-18-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Al oír la noticia, (ellas) ___ contentas. (ponerse, indefinido)",
+          "uk": "Al oír la noticia, (ellas) ___ contentas. (ponerse, indefinido)",
+          "en": "Al oír la noticia, (ellas) ___ contentas. (ponerse, indefinido)",
+          "es": "Al oír la noticia, (ellas) ___ contentas. (ponerse, indefinido)"
+        },
+        "answer": "se pusieron",
+        "options": [
+          "se pusieron",
+          "se puso",
+          "nos pusimos"
+        ]
+      },
+      {
+        "id": "a2-18-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Tú) ___ rojo al hablar en público ayer. (ponerse)",
+          "uk": "(Tú) ___ rojo al hablar en público ayer. (ponerse)",
+          "en": "(Tú) ___ rojo al hablar en público ayer. (ponerse)",
+          "es": "(Tú) ___ rojo al hablar en público ayer. (ponerse)"
+        },
+        "answer": "te pusiste",
+        "options": [
+          "te pusiste",
+          "me puse",
+          "se puso"
+        ]
+      },
+      {
+        "id": "a2-18-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Con el tiempo (nosotros) ___ más pacientes. (volverse, indefinido)",
+          "uk": "Con el tiempo (nosotros) ___ más pacientes. (volverse, indefinido)",
+          "en": "Con el tiempo (nosotros) ___ más pacientes. (volverse, indefinido)",
+          "es": "Con el tiempo (nosotros) ___ más pacientes. (volverse, indefinido)"
+        },
+        "answer": "nos volvimos",
+        "options": [
+          "nos volvimos",
+          "se volvieron",
+          "os volvisteis"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "examen",
+        "translations": {
+          "ru": "экзамен",
+          "uk": "іспит",
+          "en": "exam",
+          "es": "prueba de conocimientos"
+        }
+      },
+      {
+        "word": "años",
+        "translations": {
+          "ru": "годы",
+          "uk": "роки",
+          "en": "years",
+          "es": "plural de año"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "El edificio ___ antiguo.",
+          "uk": "El edificio ___ antiguo.",
+          "en": "El edificio ___ antiguo.",
+          "es": "El edificio ___ antiguo."
+        },
+        "answer": "es",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "id": "a2-17-67a2ab6e8b48",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "La puerta ___ abierta.",
+          "uk": "La puerta ___ abierta.",
+          "en": "La puerta ___ abierta.",
+          "es": "La puerta ___ abierta."
+        },
+        "answer": "está",
+        "options": [
+          "está",
+          "es",
+          "hay"
+        ],
+        "id": "a2-17-3c4d7889c755",
+        "tag": "topic"
+      }
+    ]
   }
 }

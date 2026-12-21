@@ -696,6 +696,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Algunos verbos cambian de raíz. Muchos comparten estas terminaciones:</p><table class=\"irregular-table\"><thead><tr><th scope=\"col\">Verbo</th><th scope=\"col\">Raíz</th><th scope=\"col\">Terminaciones</th></tr></thead><tbody><tr><td>tener</td><td><b>tuv-</b></td><td rowspan=\"10\" class=\"endings-cell\"><div>yo <b>-e</b></div><div>tú <b>-iste</b></div><div>él / ella <b>-o</b></div><div>nosotros <b>-imos</b></div><div>vosotros <b>-isteis</b></div><div>ellos / ellas <b>-ieron</b></div><small>tuve · tuviste · tuvo<br>tuvimos · tuvisteis · tuvieron</small></td></tr><tr><td>estar</td><td><b>estuv-</b></td></tr><tr><td>poder</td><td><b>pud-</b></td></tr><tr><td>poner</td><td><b>pus-</b></td></tr><tr><td>saber</td><td><b>sup-</b></td></tr><tr><td>querer</td><td><b>quis-</b></td></tr><tr><td>venir</td><td><b>vin-</b></td></tr><tr><td>andar</td><td><b>anduv-</b></td></tr><tr><td>caber</td><td><b>cup-</b></td></tr><tr><td>haber</td><td><b>hub-</b></td></tr></tbody></table><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Algunos verbos cambian de raíz. Muchos comparten estas terminaciones:</p><p class=\"irregular-special\">decir → dije, dijo, dijeron; traer → traje, trajo, trajeron. Después de j: -eron. hacer → hice, hizo, hicieron.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser / ir</h3><div class=\"conjugation-row\"><span>yo</span><b>fui</b></div><div class=\"conjugation-row\"><span>tú</span><b>fuiste</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>fue</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>fuimos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>fuisteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>fueron</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>vi</b></div><div class=\"conjugation-row\"><span>tú</span><b>viste</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vio</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vimos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>visteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vieron</b></div></section><section class=\"conjugation\"><h3>dar</h3><div class=\"conjugation-row\"><span>yo</span><b>di</b></div><div class=\"conjugation-row\"><span>tú</span><b>diste</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>dio</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>dimos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>disteis</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>dieron</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-06-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer (yo) ___ (tener) una reunión.",
+          "uk": "Ayer (yo) ___ (tener) una reunión.",
+          "en": "Ayer (yo) ___ (tener) una reunión.",
+          "es": "Ayer (yo) ___ (tener) una reunión."
+        },
+        "answer": "tuve",
+        "options": [
+          "tuve",
+          "tuvo",
+          "tuvimos"
+        ]
+      },
+      {
+        "id": "a2-06-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El martes pasado (ella) ___ (hacer) una tarta.",
+          "uk": "El martes pasado (ella) ___ (hacer) una tarta.",
+          "en": "El martes pasado (ella) ___ (hacer) una tarta.",
+          "es": "El martes pasado (ella) ___ (hacer) una tarta."
+        },
+        "answer": "hizo",
+        "options": [
+          "hizo",
+          "hice",
+          "hicieron"
+        ]
+      },
+      {
+        "id": "a2-06-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Anoche (nosotros) ___ (poner) la mesa.",
+          "uk": "Anoche (nosotros) ___ (poner) la mesa.",
+          "en": "Anoche (nosotros) ___ (poner) la mesa.",
+          "es": "Anoche (nosotros) ___ (poner) la mesa."
+        },
+        "answer": "pusimos",
+        "options": [
+          "pusimos",
+          "puse",
+          "pusieron"
+        ]
+      },
+      {
+        "id": "a2-06-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ayer (tú) ___ (venir) en autobús.",
+          "uk": "Ayer (tú) ___ (venir) en autobús.",
+          "en": "Ayer (tú) ___ (venir) en autobús.",
+          "es": "Ayer (tú) ___ (venir) en autobús."
+        },
+        "answer": "viniste",
+        "options": [
+          "viniste",
+          "vino",
+          "vinieron"
+        ]
+      },
+      {
+        "id": "a2-06-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "El lunes pasado (ellos) ___ (decir) que sí.",
+          "uk": "El lunes pasado (ellos) ___ (decir) que sí.",
+          "en": "El lunes pasado (ellos) ___ (decir) que sí.",
+          "es": "El lunes pasado (ellos) ___ (decir) que sí."
+        },
+        "answer": "dijeron",
+        "options": [
+          "dijeron",
+          "dijiste",
+          "dijimos"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "reunión",
+        "translations": {
+          "ru": "встреча",
+          "uk": "зустріч",
+          "en": "meeting",
+          "es": "encuentro de personas"
+        }
+      },
+      {
+        "word": "martes",
+        "translations": {
+          "ru": "вторник",
+          "uk": "вівторок",
+          "en": "Tuesday",
+          "es": "día posterior al lunes"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ con Ana. (hablar)",
+          "uk": "Ayer yo ___ con Ana. (hablar)",
+          "en": "Ayer yo ___ con Ana. (hablar)",
+          "es": "Ayer yo ___ con Ana. (hablar)"
+        },
+        "answer": "hablé",
+        "options": [
+          "hablé",
+          "habló",
+          "hablaron"
+        ],
+        "id": "a2-05-e700861f57e6",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ café. (tomar)",
+          "uk": "Ayer tú ___ café. (tomar)",
+          "en": "Ayer tú ___ café. (tomar)",
+          "es": "Ayer tú ___ café. (tomar)"
+        },
+        "answer": "tomaste",
+        "options": [
+          "tomaste",
+          "tomó",
+          "tomamos"
+        ],
+        "id": "a2-05-519b87e5abd0",
+        "tag": "topic"
+      }
+    ]
   }
 }

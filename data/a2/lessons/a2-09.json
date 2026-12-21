@@ -569,6 +569,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover.</p><div class=\"rule\"><b>Estructura</b><p>Ir en presente + a + infinitivo: voy a viajar.</p></div><div class=\"rule\"><b>Formas de ir en presente</b><div class=\"ir-forms\"><div><span>yo</span><b>voy</b></div><div><span>tú</span><b>vas</b></div><div><span>él/ella/usted</span><b>va</b></div><div><span>nosotros</span><b>vamos</b></div><div><span>vosotros</span><b>vais</b></div><div><span>ellos/ellas/ustedes</span><b>van</b></div></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Ir en presente + a + infinitivo suele expresar planes e intenciones futuras: Voy a estudiar mañana; voy a hacerlo. También se usa para predicciones, sin que exista necesariamente un plan: Va a llover.</p><div class=\"rule\"><b>Negación</b><p>No va delante de la forma de ir en presente: No voy a trabajar mañana.</p></div><div class=\"rule\"><b>Pregunta</b><p>¿Vas a visitar Málaga? Vas es una forma de ir en presente; el infinitivo no cambia.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-09-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Nosotras) ___ a preparar una excursión mañana. (ir)",
+          "uk": "(Nosotras) ___ a preparar una excursión mañana. (ir)",
+          "en": "(Nosotras) ___ a preparar una excursión mañana. (ir)",
+          "es": "(Nosotras) ___ a preparar una excursión mañana. (ir)"
+        },
+        "answer": "vamos",
+        "options": [
+          "vamos",
+          "van",
+          "vais"
+        ]
+      },
+      {
+        "id": "a2-09-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Tú) ___ a llamar al hotel esta tarde. (ir)",
+          "uk": "(Tú) ___ a llamar al hotel esta tarde. (ir)",
+          "en": "(Tú) ___ a llamar al hotel esta tarde. (ir)",
+          "es": "(Tú) ___ a llamar al hotel esta tarde. (ir)"
+        },
+        "answer": "vas",
+        "options": [
+          "vas",
+          "voy",
+          "va"
+        ]
+      },
+      {
+        "id": "a2-09-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Pablo y Eva) ___ a alquilar un coche. (ir)",
+          "uk": "(Pablo y Eva) ___ a alquilar un coche. (ir)",
+          "en": "(Pablo y Eva) ___ a alquilar un coche. (ir)",
+          "es": "(Pablo y Eva) ___ a alquilar un coche. (ir)"
+        },
+        "answer": "van",
+        "options": [
+          "van",
+          "vamos",
+          "vais"
+        ]
+      },
+      {
+        "id": "a2-09-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Yo) voy a ___ (comprar) fruta.",
+          "uk": "(Yo) voy a ___ (comprar) fruta.",
+          "en": "(Yo) voy a ___ (comprar) fruta.",
+          "es": "(Yo) voy a ___ (comprar) fruta."
+        },
+        "answer": "comprar",
+        "options": [
+          "comprar",
+          "compro",
+          "comprado"
+        ]
+      },
+      {
+        "id": "a2-09-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Vosotros) ___ a ver el partido. (ir)",
+          "uk": "(Vosotros) ___ a ver el partido. (ir)",
+          "en": "(Vosotros) ___ a ver el partido. (ir)",
+          "es": "(Vosotros) ___ a ver el partido. (ir)"
+        },
+        "answer": "vais",
+        "options": [
+          "vais",
+          "vamos",
+          "van"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "excursión",
+        "translations": {
+          "ru": "экскурсия",
+          "uk": "екскурсія",
+          "en": "excursion",
+          "es": "viaje corto"
+        }
+      },
+      {
+        "word": "mañana",
+        "translations": {
+          "ru": "утро; завтра",
+          "uk": "ранок; завтра",
+          "en": "morning; tomorrow",
+          "es": "parte del día; día siguiente"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "De niño, todos los domingos yo ___ al parque. (ir)",
+          "uk": "De niño, todos los domingos yo ___ al parque. (ir)",
+          "en": "De niño, todos los domingos yo ___ al parque. (ir)",
+          "es": "De niño, todos los domingos yo ___ al parque. (ir)"
+        },
+        "answer": "iba",
+        "options": [
+          "iba",
+          "fui",
+          "iré"
+        ],
+        "id": "a2-08-c7daad8e76bb",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer por la tarde ___ al parque una vez. (ir, yo)",
+          "uk": "Ayer por la tarde ___ al parque una vez. (ir, yo)",
+          "en": "Ayer por la tarde ___ al parque una vez. (ir, yo)",
+          "es": "Ayer por la tarde ___ al parque una vez. (ir, yo)"
+        },
+        "answer": "fui",
+        "options": [
+          "fui",
+          "iba",
+          "voy"
+        ],
+        "id": "a2-08-ea8e9186b8e4",
+        "tag": "topic"
+      }
+    ]
   }
 }

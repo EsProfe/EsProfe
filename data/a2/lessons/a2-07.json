@@ -681,6 +681,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>El pretérito imperfecto es un tiempo pasado de aspecto imperfectivo: presenta una acción en desarrollo o habitual sin indicar su final. El imperfecto ayuda a expresar acciones habituales o en desarrollo en el pasado.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar · -ar</h3><div class=\"conjugation-row\"><span>yo</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>tú</span><b>hablabas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>hablaba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>hablábamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>hablabais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>hablaban</b></div></section><section class=\"conjugation\"><h3>comer · -er</h3><div class=\"conjugation-row\"><span>yo</span><b>comía</b></div><div class=\"conjugation-row\"><span>tú</span><b>comías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>comía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>comíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>comíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>comían</b></div></section><section class=\"conjugation\"><h3>vivir · -ir</h3><div class=\"conjugation-row\"><span>yo</span><b>vivía</b></div><div class=\"conjugation-row\"><span>tú</span><b>vivías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>vivía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>vivíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>vivíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>vivían</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>En imperfecto solo hay tres verbos irregulares: ser, ir y ver.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>ser</h3><div class=\"conjugation-row\"><span>yo</span><b>era</b></div><div class=\"conjugation-row\"><span>tú</span><b>eras</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>era</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>éramos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>erais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>eran</b></div></section><section class=\"conjugation\"><h3>ir</h3><div class=\"conjugation-row\"><span>yo</span><b>iba</b></div><div class=\"conjugation-row\"><span>tú</span><b>ibas</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>iba</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>íbamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>ibais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>iban</b></div></section><section class=\"conjugation\"><h3>ver</h3><div class=\"conjugation-row\"><span>yo</span><b>veía</b></div><div class=\"conjugation-row\"><span>tú</span><b>veías</b></div><div class=\"conjugation-row\"><span>él / ella</span><b>veía</b></div><div class=\"conjugation-row\"><span>nosotros</span><b>veíamos</b></div><div class=\"conjugation-row\"><span>vosotros</span><b>veíais</b></div><div class=\"conjugation-row\"><span>ellos / ellas</span><b>veían</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-07-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De niña, Julia ___ (leer) todos los días.",
+          "uk": "De niña, Julia ___ (leer) todos los días.",
+          "en": "De niña, Julia ___ (leer) todos los días.",
+          "es": "De niña, Julia ___ (leer) todos los días."
+        },
+        "answer": "leía",
+        "options": [
+          "leía",
+          "leerá",
+          "lee"
+        ]
+      },
+      {
+        "id": "a2-07-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes (nosotros) ___ (vivir) cerca del río.",
+          "uk": "Antes (nosotros) ___ (vivir) cerca del río.",
+          "en": "Antes (nosotros) ___ (vivir) cerca del río.",
+          "es": "Antes (nosotros) ___ (vivir) cerca del río."
+        },
+        "answer": "vivíamos",
+        "options": [
+          "vivíamos",
+          "viviremos",
+          "vivís"
+        ]
+      },
+      {
+        "id": "a2-07-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "De pequeño, (tú) ___ (ir) al colegio a pie.",
+          "uk": "De pequeño, (tú) ___ (ir) al colegio a pie.",
+          "en": "De pequeño, (tú) ___ (ir) al colegio a pie.",
+          "es": "De pequeño, (tú) ___ (ir) al colegio a pie."
+        },
+        "answer": "ibas",
+        "options": [
+          "ibas",
+          "irás",
+          "vas"
+        ]
+      },
+      {
+        "id": "a2-07-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Cuando era joven, Pablo ___ (ser) muy tímido.",
+          "uk": "Cuando era joven, Pablo ___ (ser) muy tímido.",
+          "en": "Cuando era joven, Pablo ___ (ser) muy tímido.",
+          "es": "Cuando era joven, Pablo ___ (ser) muy tímido."
+        },
+        "answer": "era",
+        "options": [
+          "era",
+          "será",
+          "eres"
+        ]
+      },
+      {
+        "id": "a2-07-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Antes (vosotras) ___ (ver) la televisión cada noche.",
+          "uk": "Antes (vosotras) ___ (ver) la televisión cada noche.",
+          "en": "Antes (vosotras) ___ (ver) la televisión cada noche.",
+          "es": "Antes (vosotras) ___ (ver) la televisión cada noche."
+        },
+        "answer": "veíais",
+        "options": [
+          "veíais",
+          "veréis",
+          "veían"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "leer",
+        "translations": {
+          "ru": "читать",
+          "uk": "читати",
+          "en": "read",
+          "es": "interpretar un texto"
+        }
+      },
+      {
+        "word": "vivir",
+        "translations": {
+          "ru": "жить",
+          "uk": "жити",
+          "en": "live",
+          "es": "residir"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Ayer yo ___ a Sevilla. (ir)",
+          "uk": "Ayer yo ___ a Sevilla. (ir)",
+          "en": "Ayer yo ___ a Sevilla. (ir)",
+          "es": "Ayer yo ___ a Sevilla. (ir)"
+        },
+        "answer": "fui",
+        "options": [
+          "fui",
+          "iba",
+          "voy"
+        ],
+        "id": "a2-06-0d5c23550b85",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Ayer tú ___ en casa. (estar)",
+          "uk": "Ayer tú ___ en casa. (estar)",
+          "en": "Ayer tú ___ en casa. (estar)",
+          "es": "Ayer tú ___ en casa. (estar)"
+        },
+        "answer": "estuviste",
+        "options": [
+          "estuviste",
+          "estabas",
+          "estás"
+        ],
+        "id": "a2-06-8370183c4e69",
+        "tag": "topic"
+      }
+    ]
   }
 }

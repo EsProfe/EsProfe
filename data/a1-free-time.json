@@ -568,6 +568,145 @@
         ],
         "answer": "salir"
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "free-time-hw01",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "En la piscina practico natación: me gusta ___.",
+          "uk": "En la piscina practico natación: me gusta ___.",
+          "en": "En la piscina practico natación: me gusta ___.",
+          "es": "En la piscina practico natación: me gusta ___."
+        },
+        "answer": "nadar",
+        "options": [
+          "nadar",
+          "correr",
+          "leer"
+        ]
+      },
+      {
+        "id": "free-time-hw02",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Escucho canciones: me gusta la ___.",
+          "uk": "Escucho canciones: me gusta la ___.",
+          "en": "Escucho canciones: me gusta la ___.",
+          "es": "Escucho canciones: me gusta la ___."
+        },
+        "answer": "música",
+        "options": [
+          "música",
+          "cocina",
+          "ropa"
+        ]
+      },
+      {
+        "id": "free-time-hw03",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Juego con un balón en el campo: juego al ___.",
+          "uk": "Juego con un balón en el campo: juego al ___.",
+          "en": "Juego con un balón en el campo: juego al ___.",
+          "es": "Juego con un balón en el campo: juego al ___."
+        },
+        "answer": "fútbol",
+        "options": [
+          "fútbol",
+          "ajedrez",
+          "piano"
+        ]
+      },
+      {
+        "id": "free-time-hw04",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Voy al cine para ver una ___.",
+          "uk": "Voy al cine para ver una ___.",
+          "en": "Voy al cine para ver una ___.",
+          "es": "Voy al cine para ver una ___."
+        },
+        "answer": "película",
+        "options": [
+          "película",
+          "receta",
+          "carta"
+        ]
+      },
+      {
+        "id": "free-time-hw05",
+        "tag": "vocabulary",
+        "prompt": {
+          "ru": "Los libros me gustan: me gusta ___.",
+          "uk": "Los libros me gustan: me gusta ___.",
+          "en": "Los libros me gustan: me gusta ___.",
+          "es": "Los libros me gustan: me gusta ___."
+        },
+        "answer": "leer",
+        "options": [
+          "leer",
+          "correr",
+          "cocinar"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "piscina",
+        "translations": {
+          "ru": "бассейн",
+          "uk": "басейн",
+          "en": "swimming pool",
+          "es": "lugar para nadar"
+        }
+      },
+      {
+        "word": "música",
+        "translations": {
+          "ru": "музыка",
+          "uk": "музика",
+          "en": "music",
+          "es": "arte de combinar sonidos"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "we01",
+        "tag": "weather",
+        "prompt": {
+          "ru": "Солнечно: ___ sol.",
+          "uk": "Сонячно: ___ sol.",
+          "en": "It is sunny: ___ sol.",
+          "es": "___ sol."
+        },
+        "options": [
+          "Hace",
+          "Hay",
+          "Está"
+        ],
+        "answer": "Hace"
+      },
+      {
+        "id": "we03",
+        "tag": "temperature",
+        "prompt": {
+          "ru": "Холодно: Hace ___.",
+          "uk": "Холодно: Hace ___.",
+          "en": "It is cold: Hace ___.",
+          "es": "Hace ___."
+        },
+        "options": [
+          "frío",
+          "sol",
+          "nubes"
+        ],
+        "answer": "frío"
+      }
+    ],
+    "homeworkExcludedIds": [
+      "ft1"
     ]
   }
 }

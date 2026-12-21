@@ -456,6 +456,142 @@
         ],
         "answer": "A mí tampoco."
       }
+    ],
+    "homeworkBank": [
+      {
+        "id": "tambien-tampoco-nunca-hw01",
+        "tag": "also",
+        "prompt": {
+          "ru": "— Me gusta el té. — A mí ___ (afirmativo).",
+          "uk": "— Me gusta el té. — A mí ___ (afirmativo).",
+          "en": "— Me gusta el té. — A mí ___ (afirmativo).",
+          "es": "— Me gusta el té. — A mí ___ (afirmativo)."
+        },
+        "answer": "también",
+        "options": [
+          "también",
+          "tampoco",
+          "nunca"
+        ]
+      },
+      {
+        "id": "tambien-tampoco-nunca-hw02",
+        "tag": "also",
+        "prompt": {
+          "ru": "— No veo la tele. — Yo ___ (negativo).",
+          "uk": "— No veo la tele. — Yo ___ (negativo).",
+          "en": "— No veo la tele. — Yo ___ (negativo).",
+          "es": "— No veo la tele. — Yo ___ (negativo)."
+        },
+        "answer": "tampoco",
+        "options": [
+          "tampoco",
+          "también",
+          "sí"
+        ]
+      },
+      {
+        "id": "tambien-tampoco-nunca-hw03",
+        "tag": "also",
+        "prompt": {
+          "ru": "No como carne ningún día: ___ como carne.",
+          "uk": "No como carne ningún día: ___ como carne.",
+          "en": "No como carne ningún día: ___ como carne.",
+          "es": "No como carne ningún día: ___ como carne."
+        },
+        "answer": "nunca",
+        "options": [
+          "nunca",
+          "también",
+          "siempre"
+        ]
+      },
+      {
+        "id": "tambien-tampoco-nunca-hw04",
+        "tag": "also",
+        "prompt": {
+          "ru": "— Ana estudia español. — Yo ___ (afirmativo).",
+          "uk": "— Ana estudia español. — Yo ___ (afirmativo).",
+          "en": "— Ana estudia español. — Yo ___ (afirmativo).",
+          "es": "— Ana estudia español. — Yo ___ (afirmativo)."
+        },
+        "answer": "también",
+        "options": [
+          "también",
+          "tampoco",
+          "nunca"
+        ]
+      },
+      {
+        "id": "tambien-tampoco-nunca-hw05",
+        "tag": "also",
+        "prompt": {
+          "ru": "— No trabajo el domingo. — Yo ___ (negativo).",
+          "uk": "— No trabajo el domingo. — Yo ___ (negativo).",
+          "en": "— No trabajo el domingo. — Yo ___ (negativo).",
+          "es": "— No trabajo el domingo. — Yo ___ (negativo)."
+        },
+        "answer": "tampoco",
+        "options": [
+          "tampoco",
+          "también",
+          "sí"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "té",
+        "translations": {
+          "ru": "чай",
+          "uk": "чай",
+          "en": "tea",
+          "es": "infusión"
+        }
+      },
+      {
+        "word": "también",
+        "translations": {
+          "ru": "тоже",
+          "uk": "також",
+          "en": "too",
+          "es": "indica coincidencia afirmativa"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "id": "ws1",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(tú) ___ (poder) venir mañana.",
+          "uk": "(tú) ___ (poder) venir mañana.",
+          "en": "(tú) ___ (poder) venir mañana.",
+          "es": "(tú) ___ (poder) venir mañana."
+        },
+        "options": [
+          "puedes",
+          "puede",
+          "podemos"
+        ],
+        "answer": "puedes"
+      },
+      {
+        "id": "ws2",
+        "tag": "forms",
+        "prompt": {
+          "ru": "(yo) ___ (hacer) la compra los viernes.",
+          "uk": "(yo) ___ (hacer) la compra los viernes.",
+          "en": "(yo) ___ (hacer) la compra los viernes.",
+          "es": "(yo) ___ (hacer) la compra los viernes."
+        },
+        "options": [
+          "hago",
+          "hace",
+          "hacemos"
+        ],
+        "answer": "hago"
+      }
     ]
   }
 }

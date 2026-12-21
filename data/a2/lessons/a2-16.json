@@ -566,6 +566,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 1/2</h2><p>Comparamos obligación personal, necesidad general y posibilidad.</p><div class=\"rule\"><b>Obligación personal</b><p>tener que + infinitivo: Tengo que estudiar. Solo se conjuga tener.</p></div><div class=\"rule\"><b>Necesidad general</b><p>hay que + infinitivo: Hay que estudiar. Hay no cambia según la persona.</p></div><div class=\"rule\"><b>Posibilidad</b><p>poder + infinitivo: Podemos entrar.</p></div><div class=\"rule\"><b>Consejo y prohibición</b><p>deber + infinitivo: Debes descansar. No se puede entrar expresa prohibición.</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 2/2</h2><p>Comparamos obligación personal, necesidad general y posibilidad.</p><h3>Formas del presente</h3><div class=\"conjugations\"><section class=\"conjugation\"><h3>tener que</h3><div class=\"conjugation-row\"><span>yo</span><b>tengo que</b></div><div class=\"conjugation-row\"><span>tú</span><b>tienes que</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>tiene que</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>tenemos que</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>tenéis que</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>tienen que</b></div></section><section class=\"conjugation\"><h3>poder</h3><div class=\"conjugation-row\"><span>yo</span><b>puedo</b></div><div class=\"conjugation-row\"><span>tú</span><b>puedes</b></div><div class=\"conjugation-row\"><span>él / ella / usted</span><b>puede</b></div><div class=\"conjugation-row\"><span>nosotros / nosotras</span><b>podemos</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>podéis</b></div><div class=\"conjugation-row\"><span>ellos / ellas / ustedes</span><b>pueden</b></div></section></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-16-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Yo) ___ que presentar el pasaporte. (tener)",
+          "uk": "(Yo) ___ que presentar el pasaporte. (tener)",
+          "en": "(Yo) ___ que presentar el pasaporte. (tener)",
+          "es": "(Yo) ___ que presentar el pasaporte. (tener)"
+        },
+        "answer": "tengo",
+        "options": [
+          "tengo",
+          "tiene",
+          "tenemos"
+        ]
+      },
+      {
+        "id": "a2-16-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "En esta sala ___ que guardar silencio.",
+          "uk": "En esta sala ___ que guardar silencio.",
+          "en": "En esta sala ___ que guardar silencio.",
+          "es": "En esta sala ___ que guardar silencio."
+        },
+        "answer": "hay",
+        "options": [
+          "hay",
+          "tengo de",
+          "hacen"
+        ]
+      },
+      {
+        "id": "a2-16-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Tú) ___ abrir la ventana. (poder)",
+          "uk": "(Tú) ___ abrir la ventana. (poder)",
+          "en": "(Tú) ___ abrir la ventana. (poder)",
+          "es": "(Tú) ___ abrir la ventana. (poder)"
+        },
+        "answer": "puedes",
+        "options": [
+          "puedes",
+          "puedo",
+          "pueden"
+        ]
+      },
+      {
+        "id": "a2-16-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Nosotras) ___ respetar las normas. (deber)",
+          "uk": "(Nosotras) ___ respetar las normas. (deber)",
+          "en": "(Nosotras) ___ respetar las normas. (deber)",
+          "es": "(Nosotras) ___ respetar las normas. (deber)"
+        },
+        "answer": "debemos",
+        "options": [
+          "debemos",
+          "deben",
+          "debéis"
+        ]
+      },
+      {
+        "id": "a2-16-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "(Ellos) ___ que pagar hoy. (tener)",
+          "uk": "(Ellos) ___ que pagar hoy. (tener)",
+          "en": "(Ellos) ___ que pagar hoy. (tener)",
+          "es": "(Ellos) ___ que pagar hoy. (tener)"
+        },
+        "answer": "tienen",
+        "options": [
+          "tienen",
+          "tenéis",
+          "tiene"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "pasaporte",
+        "translations": {
+          "ru": "паспорт",
+          "uk": "паспорт",
+          "en": "passport",
+          "es": "documento para viajar"
+        }
+      },
+      {
+        "word": "sala",
+        "translations": {
+          "ru": "зал",
+          "uk": "зала",
+          "en": "room; hall",
+          "es": "habitación amplia"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Esta calle es más larga ___ esa.",
+          "uk": "Esta calle es más larga ___ esa.",
+          "en": "Esta calle es más larga ___ esa.",
+          "es": "Esta calle es más larga ___ esa."
+        },
+        "answer": "que",
+        "options": [
+          "que",
+          "como",
+          "de"
+        ],
+        "id": "a2-15-2a846996797d",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "El parque es tan bonito ___ la plaza.",
+          "uk": "El parque es tan bonito ___ la plaza.",
+          "en": "El parque es tan bonito ___ la plaza.",
+          "es": "El parque es tan bonito ___ la plaza."
+        },
+        "answer": "como",
+        "options": [
+          "como",
+          "que",
+          "de"
+        ],
+        "id": "a2-15-fd769c1e07d8",
+        "tag": "topic"
+      }
+    ]
   }
 }

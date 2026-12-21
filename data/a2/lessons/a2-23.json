@@ -570,6 +570,142 @@
         "<div class=\"content\"><h2>Cómo se forma · 2/3</h2><p>El imperativo negativo se forma con no y el presente de subjuntivo.</p><div class=\"rule\"><b>Formas irregulares</b><p>ir: no vayas / no vayáis; ser: no seas / no seáis.</p></div><div class=\"rule\"><b>Pronombre</b><p>En la forma negativa el pronombre va antes del verbo: ¡No lo mires!</p></div><div class=\"neg-examples\"><figure class=\"neg-example\"><div class=\"neg-picture\" role=\"img\" aria-label=\"No me digas\"><span class=\"neg-bubble\">¡No me digas!</span></div><figcaption><strong>¡No me digas!</strong><br>No me digas.<small>me se coloca delante del verbo.</small></figcaption></figure><figure class=\"neg-example\"><div class=\"neg-picture neg-picture-look\" role=\"img\" aria-label=\"No lo mires\"><span class=\"neg-bubble\">¡No lo mires!</span></div><figcaption><strong>¡No lo mires!</strong><br>No lo mires.<small>lo se coloca delante del verbo.</small></figcaption></figure></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>",
         "<div class=\"content\"><h2>Cómo se forma · 3/3</h2><p>El imperativo negativo se forma con no y el presente de subjuntivo.</p><div class=\"conjugations\"><section class=\"conjugation\"><h3>hablar</h3><div class=\"conjugation-row\"><span>tú</span><b>no hables</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no habléis</b></div></section><section class=\"conjugation\"><h3>comer</h3><div class=\"conjugation-row\"><span>tú</span><b>no comas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no comáis</b></div></section><section class=\"conjugation\"><h3>vivir</h3><div class=\"conjugation-row\"><span>tú</span><b>no vivas</b></div><div class=\"conjugation-row\"><span>vosotros / vosotras</span><b>no viváis</b></div></section></div><div class=\"rule\"><p>ir: <b>no vayas / no vayáis</b></p><p>ser: <b>no seas / no seáis</b></p><p>¡No lo mires!</p></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
-    }
+    },
+    "homeworkBank": [
+      {
+        "id": "a2-23-hw01",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: no ___ tarde. (llegar)",
+          "uk": "Tú: no ___ tarde. (llegar)",
+          "en": "Tú: no ___ tarde. (llegar)",
+          "es": "Tú: no ___ tarde. (llegar)"
+        },
+        "answer": "llegues",
+        "options": [
+          "llegues",
+          "llegas",
+          "llegad"
+        ]
+      },
+      {
+        "id": "a2-23-hw02",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Vosotros: no ___ aquí. (fumar)",
+          "uk": "Vosotros: no ___ aquí. (fumar)",
+          "en": "Vosotros: no ___ aquí. (fumar)",
+          "es": "Vosotros: no ___ aquí. (fumar)"
+        },
+        "answer": "fuméis",
+        "options": [
+          "fuméis",
+          "fumáis",
+          "fumad"
+        ]
+      },
+      {
+        "id": "a2-23-hw03",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Usted: no ___ la puerta. (abrir)",
+          "uk": "Usted: no ___ la puerta. (abrir)",
+          "en": "Usted: no ___ la puerta. (abrir)",
+          "es": "Usted: no ___ la puerta. (abrir)"
+        },
+        "answer": "abra",
+        "options": [
+          "abra",
+          "abres",
+          "abran"
+        ]
+      },
+      {
+        "id": "a2-23-hw04",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Tú: no ___ ruido. (hacer)",
+          "uk": "Tú: no ___ ruido. (hacer)",
+          "en": "Tú: no ___ ruido. (hacer)",
+          "es": "Tú: no ___ ruido. (hacer)"
+        },
+        "answer": "hagas",
+        "options": [
+          "hagas",
+          "haces",
+          "haz"
+        ]
+      },
+      {
+        "id": "a2-23-hw05",
+        "tag": "topic",
+        "prompt": {
+          "ru": "Ustedes: no ___ por esa calle. (ir)",
+          "uk": "Ustedes: no ___ por esa calle. (ir)",
+          "en": "Ustedes: no ___ por esa calle. (ir)",
+          "es": "Ustedes: no ___ por esa calle. (ir)"
+        },
+        "answer": "vayan",
+        "options": [
+          "vayan",
+          "van",
+          "id"
+        ]
+      }
+    ],
+    "homeworkVocabulary": [
+      {
+        "word": "tú",
+        "translations": {
+          "ru": "ты",
+          "uk": "ти",
+          "en": "you (informal)",
+          "es": "segunda persona singular"
+        }
+      },
+      {
+        "word": "llegar",
+        "translations": {
+          "ru": "прибывать",
+          "uk": "прибувати",
+          "en": "arrive",
+          "es": "alcanzar un lugar"
+        }
+      }
+    ],
+    "homeworkReview": [
+      {
+        "prompt": {
+          "ru": "Espero que tú ___ tiempo. (tener)",
+          "uk": "Espero que tú ___ tiempo. (tener)",
+          "en": "Espero que tú ___ tiempo. (tener)",
+          "es": "Espero que tú ___ tiempo. (tener)"
+        },
+        "answer": "tengas",
+        "options": [
+          "tengas",
+          "tienes",
+          "tener"
+        ],
+        "id": "a2-22-329f3e1db13e",
+        "tag": "topic"
+      },
+      {
+        "prompt": {
+          "ru": "Dudo que él ___ tiempo. (tener)",
+          "uk": "Dudo que él ___ tiempo. (tener)",
+          "en": "Dudo que él ___ tiempo. (tener)",
+          "es": "Dudo que él ___ tiempo. (tener)"
+        },
+        "answer": "tenga",
+        "options": [
+          "tenga",
+          "tiene",
+          "tener"
+        ],
+        "id": "a2-22-f996abd6939d",
+        "tag": "topic"
+      }
+    ]
   }
 }
