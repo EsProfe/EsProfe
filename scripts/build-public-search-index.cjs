@@ -75,6 +75,17 @@ for(const topic of read('data/habla-search-topics.json')){
  add(['EsProfe','Испанский с EsProfe','Іспанська з EsProfe','Spanish with EsProfe','Español con EsProfe','Свободное обучение','Вільне навчання','Independent learning','Aprendizaje libre','Мой курс','Мій курс','My course','Mi curso','регистрация','реєстрація','registration','registro'],'topic');
  pages.push({id:'home',level:'page',title:title(labels),matches});
 }
+{
+ const {matches,add}=collector();
+ const labels={ru:'Аудиобиблиотека',uk:'Аудіобібліотека',en:'Audio library',es:'Audioteca'};
+ add(Object.values(labels),'topic');add(['аудиокниги','аудіокниги','audiobooks','audiolibros','lecturas graduadas'],'topic');
+ pages.push({id:'audio-library',level:'library',title:title(labels,'A1–B2'),matches});
+}
+for(const book of read('data/audiobooks.json').books){
+ const {matches,add}=collector();
+ add([book.title,book.author,book.series,book.source],'topic');
+ pages.push({id:book.id,level:'library',title:title(Object.fromEntries(langs.map(l=>[l,book.title])),book.level+(book.plus?'+':'')+' · '+book.series),matches});
+}
 write('pages',pages);
 fs.writeFileSync('data/search-public-manifest.json',JSON.stringify({version:1,files})+'\n');
 console.log('Indexed public content: '+files.length+' chunks.');

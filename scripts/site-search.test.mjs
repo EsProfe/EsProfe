@@ -130,3 +130,5 @@ test('B1 and trainer search hits use their own public routes', async () => {
  e.requests[1].resolve(q);await settle();e.box.handlers.click({target:{closest:s=>s==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();
  assert.equal(e.context.location.href,'/question-trainer/questions.html?lang=ru&card=4&search=adonde');
 });
+
+test('audio library search opens specific book', async()=>{const e=await environment();e.type('Lola Lago');e.flush();const r=e.result('Sin noticias');Object.assign(r[0],{id:'lola-sin-noticias',level:'library',matches:[{section:'topic',text:'Lola Lago'}]});e.requests[0].resolve(r);await settle();e.box.handlers.click({target:{closest:s=>s==='[data-search-hit]'?{dataset:{searchHit:'0'}}:null}});await settle();assert.equal(e.context.location.href,'/audiobooks/?lang=ru&book=lola-sin-noticias');});
