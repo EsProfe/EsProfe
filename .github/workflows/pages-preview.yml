@@ -28,7 +28,7 @@ jobs:
         run: |
           node scripts/validate-a1.mjs
           node scripts/build-search-index.cjs
-          git diff --exit-code -- data/search-index.json
+          git diff --exit-code -- data/search-index.json data/search-teacher-index.json
           npm test
           git diff --check
 

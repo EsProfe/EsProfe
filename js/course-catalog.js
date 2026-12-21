@@ -93,8 +93,10 @@
   async function searchContent(query) {
     const value = plain(query).trim();
     if (value.length < 2) return [];
-    const data = await fetchJson("data/search-index.json?v=20261202-search2");
-    return (data.lessons || []).map(item => ({...item, matches:(item.matches || []).filter(match => plain(match.text).includes(value))})).filter(item => item.matches.length);
+    const sources = await Promise.all([fetchJson("data/search-index.json?v=20261202-search2"), fetchJson("data/search-teacher-index.json?v=20261221-search")]);
+    const indexed = new Map();
+    for (const data of sources) for (const item of data.lessons || []) indexed.set((item.level || "A1") + ":" + item.id, item);
+    return [...indexed.values()].map(item => ({...item, matches:(item.matches || []).map((match, index) => ({...match,index})).filter(match => plain(match.text).includes(value))})).filter(item => item.matches.length);
   }
 
   window.EsProfeCourseCatalog = {

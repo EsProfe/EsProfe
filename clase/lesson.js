@@ -310,8 +310,43 @@ account.subscribe(()=>{
   reportPanel?.reset();capture();persist();audioRequest++;window.speechSynthesis?.cancel();
   loadLocal();vocabularyPractice?.reset();render();
 });
+
+async function showSearchPreview(){
+ const params=new URLSearchParams(window.location.search),query=params.get('search')?.trim();
+ if(!query||query.length<2||params.has('resume')||params.has('review'))return;
+ const fold=value=>String(value||'').toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
+ const needle=fold(query);
+ try{
+  const response=await fetch('../data/search-teacher-index.json?v=20261221-search');
+  if(!response.ok)return;
+  const index=await response.json(),entry=index.lessons.find(x=>x.id===lesson.id);
+  if(!entry)return;
+  const number=params.get('match'),selected=number!==null?entry.matches[Number(number)]:null;
+  const valid=item=>item&&fold(item.text).includes(needle);
+  const hits=valid(selected)?[selected]:entry.matches.filter(x=>valid(x)&&(!params.get('section')||params.get('section')===x.section)).slice(0,5);
+  if(!hits.length)return;
+  const copy={ru:['Найдено в этом уроке','К уроку'],uk:['Знайдено в цьому уроці','До уроку'],en:['Found in this lesson','Go to lesson']}[lang];
+  const dialog=document.createElement('dialog');
+  dialog.style.cssText='max-width:min(90vw,540px);max-height:80vh;padding:20px;border:1px solid #c5d6e5;border-radius:14px;color:#18324a;background:#fff;box-shadow:0 12px 40px #1235;overflow:auto';
+  const heading=document.createElement('h2');heading.textContent=copy[0];heading.style.cssText='font-size:20px;margin:0 0 12px';dialog.append(heading);
+  for(const hit of hits){
+   const p=document.createElement('p'),value=hit.text;let norm='',offsets=[];
+   for(let i=0;i<value.length;){const char=String.fromCodePoint(value.codePointAt(i)),part=fold(char);for(let j=0;j<part.length;j++)offsets.push([i,i+char.length]);norm+=part;i+=char.length;}
+   let cursor=0,pos=0,found;
+   while((found=norm.indexOf(needle,pos))!==-1){
+    const begin=offsets[found][0],end=offsets[found+needle.length-1][1];
+    p.append(document.createTextNode(value.slice(cursor,begin)));const mark=document.createElement('mark');mark.textContent=value.slice(begin,end);p.append(mark);cursor=end;pos=found+needle.length;
+   }
+   p.append(document.createTextNode(value.slice(cursor)));dialog.append(p);
+  }
+  const button=document.createElement('button');button.type='button';button.className='primary';button.textContent=copy[1];button.addEventListener('click',()=>dialog.close());dialog.append(button);
+  dialog.addEventListener('close',()=>dialog.remove(),{once:true});document.body.append(dialog);dialog.showModal();
+ }catch(error){console.warn('Search preview unavailable',error)}
+}
+
 const requestedLanguage=new URLSearchParams(window.location.search).get("lang");if(D[requestedLanguage])lang=requestedLanguage;
 render();
+showSearchPreview();
 const resumeParams=new URLSearchParams(window.location.search);const resumeId=resumeParams.get('resume')||resumeParams.get('review');
 if(resumeId&&reportPanel&&account.user)reportPanel.resume(resumeId,resumeParams.has('review')).catch(()=>{cloudMessage=accountCopy[lang].error;render()});
 if(initialAuthError){cloudMessage=accountCopy[lang].error;render()}
