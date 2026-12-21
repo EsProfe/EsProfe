@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "books": [
     {
       "id": "ssi-la-cena-en-sevilla",
@@ -265,7 +265,9 @@
       "kind": "book",
       "plus": false,
       "textUrl": "https://es.wikisource.org/wiki/Cuentos_de_la_selva",
-      "estimated": true
+      "estimated": true,
+      "downloadUrl": "https://www.gba.gob.ar/sites/default/files/cultura/archivos/CUENTOS%20_DE_LA_SELVA.pdf",
+      "downloadFormat": "pdf"
     },
     {
       "id": "lv-cuentos-navidad",
@@ -279,7 +281,96 @@
       "kind": "book",
       "plus": true,
       "textUrl": "https://www.gutenberg.org/ebooks/55812",
-      "estimated": true
+      "estimated": true,
+      "downloadUrl": "https://www.gutenberg.org/ebooks/55812",
+      "downloadFormat": "ebook"
+    },
+    {
+      "id": "refuerzo-el-mercado-del-sabado",
+      "level": "A1",
+      "title": "El mercado del sábado",
+      "author": "Maestro Mateo",
+      "series": "Lecturas graduadas",
+      "source": "Refuerzo Educativo",
+      "access": "online",
+      "url": "https://refuerzoeducativo.es/espanol-lectura-graduada-a1-el-mercado-del-sabado/",
+      "kind": "story",
+      "plus": false,
+      "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a1-el-mercado-del-sabado.pdf",
+      "downloadFormat": "pdf"
+    },
+    {
+      "id": "refuerzo-un-dia-de-lluvia",
+      "level": "A1",
+      "title": "Un día de lluvia",
+      "author": "Maestro Mateo",
+      "series": "Lecturas graduadas",
+      "source": "Refuerzo Educativo",
+      "access": "online",
+      "url": "https://refuerzoeducativo.es/espanol-lectura-graduada-a1-un-dia-de-lluvia/",
+      "kind": "story",
+      "plus": false,
+      "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a1-un-dia-de-lluvia.pdf",
+      "downloadFormat": "pdf"
+    },
+    {
+      "id": "refuerzo-en-el-medico",
+      "level": "A2",
+      "title": "En el médico",
+      "author": "Maestro Mateo",
+      "series": "Lecturas graduadas",
+      "source": "Refuerzo Educativo",
+      "access": "online",
+      "url": "https://refuerzoeducativo.es/espanol-lectura-graduada-a2-en-el-medico/",
+      "kind": "story",
+      "plus": false,
+      "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a2-en-el-medico.pdf",
+      "downloadFormat": "pdf"
+    },
+    {
+      "id": "refuerzo-una-carta-a-mi-abuela",
+      "level": "A2",
+      "title": "Una carta a mi abuela",
+      "author": "Maestro Mateo",
+      "series": "Lecturas graduadas",
+      "source": "Refuerzo Educativo",
+      "access": "online",
+      "url": "https://refuerzoeducativo.es/espanol-lectura-graduada-a2-una-carta-a-mi-abuela/",
+      "kind": "story",
+      "plus": false,
+      "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a2-una-carta-a-mi-abuela.pdf",
+      "downloadFormat": "pdf"
+    },
+    {
+      "id": "gs-los-platanos",
+      "level": "B1",
+      "title": "Los plátanos de mi abuela",
+      "author": "Ursula Nafula",
+      "series": "",
+      "source": "Cuentos en Español",
+      "access": "online",
+      "url": "https://global-asp.github.io/storybooks-spanish/stories/es/0294/",
+      "kind": "story",
+      "plus": false,
+      "estimated": true,
+      "downloadUrl": "https://globalstorybooks.net/media/cpm/pdf/es/es-0294_abuela.pdf",
+      "downloadFormat": "pdf"
+    },
+    {
+      "id": "lv-el-clavo",
+      "level": "B2",
+      "title": "El clavo",
+      "author": "Pedro Antonio de Alarcón",
+      "series": "",
+      "source": "LibriVox",
+      "access": "online",
+      "url": "https://librivox.org/el-clavo-by-pedro-antonio-de-alarcon-y-ariza/",
+      "kind": "book",
+      "plus": true,
+      "estimated": true,
+      "textUrl": "https://www.gutenberg.org/ebooks/67248",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/67248",
+      "downloadFormat": "ebook"
     }
   ]
 }
