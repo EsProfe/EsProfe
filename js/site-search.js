@@ -55,7 +55,7 @@
         box.innerHTML = results.length ? results.map(item => {
           const title = window.EsProfeCourseCatalog.localized(item.title, language());
           const labels={...(sectionNames[language()]||sectionNames.ru),...({ru:{topic:"Тема",homework:"Домашнее задание"},uk:{topic:"Тема",homework:"Домашнє завдання"},en:{topic:"Topic",homework:"Homework"},es:{topic:"Tema",homework:"Tarea"}}[language()]||{})};
-          const levelLabel=item.level==="teacher"?({ru:"Уроки с преподавателем",uk:"Уроки з викладачем",en:"Teacher lessons",es:"Clases con profesor"})[language()]||"Teacher lessons":item.level==="trainer"?({ru:"Тренажёр",uk:"Тренажер",en:"Trainer",es:"Entrenador"})[language()]||"Trainer":item.level==="page"?({ru:"Сайт",uk:"Сайт",en:"Website",es:"Web"})[language()]||"Website":item.level||"A1";
+          const levelLabel=item.level==="library"?({ru:"Аудиобиблиотека",uk:"Аудіобібліотека",en:"Audio library",es:"Audioteca"})[language()]||"Audio library":item.level==="teacher"?({ru:"Уроки с преподавателем",uk:"Уроки з викладачем",en:"Teacher lessons",es:"Clases con profesor"})[language()]||"Teacher lessons":item.level==="trainer"?({ru:"Тренажёр",uk:"Тренажер",en:"Trainer",es:"Entrenador"})[language()]||"Trainer":item.level==="page"?({ru:"Сайт",uk:"Сайт",en:"Website",es:"Web"})[language()]||"Website":item.level||"A1";
           const details=(item.matches||[]).map(hit=>shownHits.push({ ...hit, id:item.id, level:item.level || "A1" })-1);
           const detail=n=>{const hit=shownHits[n];return `<li><button type="button" class="site-search-hit" data-search-hit="${n}"><b>${esc(labels[hit.section]||hit.section)}:</b> ${highlighted(hit.text, query)}</button></li>`;};
           const group=shownGroups.push({details,detail})-1;
@@ -79,6 +79,7 @@
       const query = input.value.trim(); close(); input.value = "";
       // Open the shared lesson directly: no intermediate curriculum request or timed delay.
       try { 
+        if (level === "library") { window.location.href="/audiobooks/?lang="+encodeURIComponent(language())+(id==="audio-library"?"":"&book="+encodeURIComponent(id)); return; }
         if (level === "page" && id === "home") { window.EsProfePlatform.openHome(); return; }
         if (level === "trainer") {
           const lang=encodeURIComponent(language()), q=encodeURIComponent(query), match=Number.isInteger(hit?.index)?"&match="+hit.index:"";

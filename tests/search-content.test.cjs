@@ -21,8 +21,14 @@ const c={fetch:async url=>({ok:true,json:async()=>url.includes('teacher')?teache
    const ready=Object.entries(JSON.parse(fs.readFileSync(path,'utf8')).lessons).filter(([,m])=>m.status==='ready').map(([id])=>id);
    assert.deepEqual(expanded.filter(x=>x.level===level).map(x=>x.id),ready);
  }
- assert.ok(expanded.every(x=>['A1','A2','B1','trainer','page'].includes(x.level)));
+ assert.ok(expanded.every(x=>['A1','A2','B1','trainer','page','library'].includes(x.level)));
  assert.ok(expanded.filter(x=>x.level==='page').every(x=>x.id==='home'));
+ r=await c.EsProfeCourseCatalog.searchContent('Lola Lago');assert.ok(r.some(x=>x.level==='library'&&x.id==='lola-sin-noticias'));
+ r=await c.EsProfeCourseCatalog.searchContent('Un empleado ejemplar');assert.ok(r.some(x=>x.level==='library'));
+ const books=JSON.parse(fs.readFileSync('data/audiobooks.json','utf8')).books;
+ assert.deepEqual([...new Set(books.map(b=>b.level))].sort(),['A1','A2','B1','B2']);
+ assert.equal(new Set(books.map(b=>b.id)).size,books.length);
+ assert.ok(books.every(b=>expanded.some(x=>x.id===b.id&&x.level==='library')&&/^https:\/\/(difusion\.com|anayaele\.es|ele\.sgel\.es|snappyspanish\.com)\//.test(b.url)));
  assert.equal((await c.EsProfeCourseCatalog.searchContent('x')).length,0);
  console.log('Search indexes A1 and A2 lesson content, sections and accented queries');
 })().catch(e=>{console.error(e);process.exitCode=1});
