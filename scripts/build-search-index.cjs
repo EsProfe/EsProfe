@@ -27,3 +27,5 @@ fs.writeFileSync('data/search-index.json',JSON.stringify(index)+'\n');
 console.log(`Indexed ${index.lessons.length} lessons and ${index.lessons.reduce((n,x)=>n+x.matches.length,0)} text entries.`);
 
 require('./build-teacher-search-index.cjs');
+
+require('./build-public-search-index.cjs');

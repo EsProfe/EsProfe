@@ -1,0 +1,107 @@
+[
+  {
+    "id": "habla-0",
+    "ru": "Вводный урок. Habla paso a paso",
+    "uk": "Вступний урок. Habla paso a paso",
+    "en": "Intro lesson. Habla paso a paso",
+    "es": "Introducción. Habla paso a paso"
+  },
+  {
+    "id": "habla-1",
+    "ru": "Урок 1. Первые слова",
+    "uk": "Урок 1. Перші слова",
+    "en": "Lesson 1. First words",
+    "es": "Lección 1. Primeras palabras"
+  },
+  {
+    "id": "habla-2",
+    "ru": "Урок 2. Я хочу",
+    "uk": "Урок 2. Я хочу",
+    "en": "Lesson 2. I want",
+    "es": "Lección 2. Quiero"
+  },
+  {
+    "id": "habla-3",
+    "ru": "Урок 3. В кафе",
+    "uk": "Урок 3. У кафе",
+    "en": "Lesson 3. At the café",
+    "es": "Lección 3. En la cafetería"
+  },
+  {
+    "id": "habla-4",
+    "ru": "Урок 4. Заказ в кафе",
+    "uk": "Урок 4. Замовлення в кафе",
+    "en": "Lesson 4. Ordering at a café",
+    "es": "Lección 4. Pedir en la cafetería"
+  },
+  {
+    "id": "habla-5",
+    "ru": "Урок 5. Ещё что-нибудь?",
+    "uk": "Урок 5. Ще щось?",
+    "en": "Lesson 5. Anything else?",
+    "es": "Lección 5. ¿Algo más?"
+  },
+  {
+    "id": "habla-6",
+    "ru": "Урок 6. Знакомство",
+    "uk": "Урок 6. Знайомство",
+    "en": "Lesson 6. Introductions",
+    "es": "Lección 6. Presentarse"
+  },
+  {
+    "id": "habla-7",
+    "ru": "Урок 7. Встреча и знакомство",
+    "uk": "Урок 7. Зустріч і знайомство",
+    "en": "Lesson 7. Meeting and introductions",
+    "es": "Lección 7. Encuentro y presentación"
+  },
+  {
+    "id": "habla-8",
+    "ru": "Урок 8. Где ты живёшь?",
+    "uk": "Урок 8. Де ти живеш?",
+    "en": "Lesson 8. Where do you live?",
+    "es": "Lección 8. ¿Dónde vives?"
+  },
+  {
+    "id": "habla-9",
+    "ru": "Урок 9. На каких языках ты говоришь?",
+    "uk": "Урок 9. Якими мовами ти говориш?",
+    "en": "Lesson 9. What languages do you speak?",
+    "es": "Lección 9. ¿Qué idiomas hablas?"
+  },
+  {
+    "id": "habla-10",
+    "ru": "Урок 10. Откуда ты и где живёшь?",
+    "uk": "Урок 10. Звідки ти й де живеш?",
+    "en": "Lesson 10. Where are you from and where do you live?",
+    "es": "Lección 10. ¿De dónde eres y dónde vives?"
+  },
+  {
+    "id": "habla-11",
+    "ru": "Урок 11. Город и столица",
+    "uk": "Урок 11. Місто і столиця",
+    "en": "Lesson 11. City and capital",
+    "es": "Lección 11. Ciudad y capital"
+  },
+  {
+    "id": "habla-12",
+    "ru": "Урок 12. Ты говоришь по-французски?",
+    "uk": "Урок 12. Ти говориш французькою?",
+    "en": "Lesson 12. Do you speak French?",
+    "es": "Lección 12. ¿Hablas francés?"
+  },
+  {
+    "id": "habla-13",
+    "ru": "Урок 13. Что тебе нравится делать?",
+    "uk": "Урок 13. Що тобі подобається робити?",
+    "en": "Lesson 13. What do you like doing?",
+    "es": "Lección 13. ¿Qué te gusta hacer?"
+  },
+  {
+    "id": "habla-14",
+    "ru": "Урок 14. В городе",
+    "uk": "Урок 14. У місті",
+    "en": "Lesson 14. In the city",
+    "es": "Lección 14. En la ciudad"
+  }
+]
