@@ -1,0 +1,43 @@
+#personalDictionaryButton[hidden],.personal-dictionary-progress[hidden]{display:none}
+#personalDictionaryButton{gap:6px;min-width:0;white-space:normal}
+.personal-dictionary-progress{display:block;width:100%;margin-top:8px;padding:8px 10px;border:0;border-radius:8px;background:#1768d8;color:#fff;font-weight:700;cursor:pointer}
+#personalDictionaryDialog{box-sizing:border-box;width:min(560px,calc(100vw - 16px));max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);margin:auto;padding:14px;border:1px solid #d5e0eb;border-radius:14px;box-shadow:0 12px 45px #17314b33;color:#17354e;font:14px/1.35 system-ui,sans-serif;overflow:auto}
+#personalDictionaryDialog::backdrop{background:#10283b77}
+#personalDictionaryDialog [hidden]{display:none}
+.pd-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.pd-heading h2{margin:0;font-size:21px;overflow-wrap:anywhere}
+#personalDictionaryDialog button{border:1px solid #c9daeb;border-radius:8px;background:#1768d8;color:white;font:600 12px/1.2 system-ui,sans-serif;min-height:36px;padding:6px 10px;cursor:pointer}
+#personalDictionaryDialog button:disabled{opacity:.45;cursor:default}
+#personalDictionaryDialog .pd-heading button{font-size:20px;min-width:36px;padding:4px 8px}
+.pd-tabs,.pd-pager{display:flex;align-items:center;gap:6px}
+.pd-tabs button{flex:1}
+#personalDictionaryDialog .pd-tabs button[aria-pressed="false"]{background:#eef5fc;color:#19476a}
+.pd-word-list{list-style:none;padding:0;margin:8px 0}
+.pd-word-list li{display:flex;align-items:center;gap:6px;padding:7px 0;border-bottom:1px solid #e3edf6}
+.pd-word-list li>div{flex:1;min-width:0}
+.pd-word-list strong,.pd-word-list small{display:block;overflow-wrap:anywhere}
+.pd-word-list strong{font-size:15px}
+.pd-word-list small{font-size:12px;color:#4e6579;margin-top:2px}
+#personalDictionaryDialog .pd-word-list button{flex:none;padding:5px 8px;min-width:34px}
+.pd-pager{justify-content:space-between;font-size:12px}
+.pd-empty,.pd-status{margin:10px 0 2px;color:#526b80}
+.pd-status{font-size:12px}
+.pd-review-card{margin-top:8px;padding:12px;background:#f2f7fc;border-radius:10px;display:flex;flex-direction:column;gap:8px;text-align:center;overflow-wrap:anywhere}
+.pd-review-card>strong{font-size:22px}
+.pd-translation{font-size:15px}
+.pd-review-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+@media(max-width:850px){
+  .platform-nav>#personalDictionaryButton{grid-column:span 2;display:flex;justify-content:center;align-items:center;gap:5px;font-size:12px;line-height:1.2;padding:6px 4px;min-height:40px}
+  .platform-nav>#personalDictionaryButton[hidden]{display:none}
+  .platform-nav>#personalDictionaryButton span:last-child{display:inline;font-size:12px;overflow-wrap:anywhere}
+}
+@media(max-width:650px){#personalDictionaryDialog{padding:10px}.pd-heading h2{font-size:19px}}
+.pd-selection,.pd-directions{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 2px}
+.pd-selection button,.pd-directions button{flex:1}
+#personalDictionaryDialog .pd-directions button[aria-pressed="false"]{background:#eef5fc;color:#19476a}
+.pd-word-select{display:flex;align-items:center;gap:8px;flex:1;min-width:0;cursor:pointer}
+.pd-word-select input{flex:none;width:18px;height:18px;accent-color:#1768d8}
+.pd-word-select>span{min-width:0;flex:1}
+#personalDictionaryDialog .pd-flashcard{width:100%;min-height:112px;background:#fff;color:#17354e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px;border:1px solid #b6d2e8;white-space:normal;overflow-wrap:anywhere}
+.pd-flashcard strong{font-size:21px}
+.pd-flashcard small{font-size:12px;color:#52728e}
