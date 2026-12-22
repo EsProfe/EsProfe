@@ -268,7 +268,7 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 }
 
 .home-question-trainer{margin:10px 0}.home-question-link{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #c9e1ef;border-radius:12px;background:#eaf5fa;color:#125a7b;font-weight:700;text-decoration:none}.home-question-link:focus-visible{outline:3px solid #1b6ff0;outline-offset:2px}
-@media(max-width:850px){.platform-nav>a[data-question-trainer]{grid-column:span 2;font-size:13px;gap:5px;color:#125a7b;background:#eaf5fa}.platform-nav>a[data-question-trainer] span:last-child{display:inline;font-size:13px;line-height:1.2}}
+
 
 /* Primary navigation uses the same blue button as the course back action. */
 .platform-back-home{background:#0d6efd;color:#fff;border:0;border-radius:10px;padding:13px 22px;min-height:44px;font-size:16px;line-height:1.2}
@@ -578,3 +578,28 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 @media (max-width: 360px) { .a1-lesson .a1-example-grid.a1-balanced-examples { grid-template-columns: 1fr; } }
 .a1-example-navigation { display:flex; align-items:center; gap:8px; margin-top:8px; }
 .a1-example-navigation .a1-main { margin:0; }
+
+/* One compact, accessible disclosure for all three trainers. */
+.trainer-menu{min-width:0;align-self:start;border-radius:12px}
+.trainer-menu>summary{list-style:none;cursor:pointer;box-sizing:border-box}
+.trainer-menu>summary::-webkit-details-marker{display:none}
+.trainer-menu-toggle::after{content:"⌄";margin-left:auto;color:currentColor;line-height:1}
+.trainer-menu[open]>.trainer-menu-toggle::after{transform:rotate(180deg)}
+.trainer-menu-toggle:focus-visible,.trainer-menu-links a:focus-visible{outline:2px solid #1b6ff0;outline-offset:2px}
+.trainer-menu--nav>.trainer-menu-toggle{min-height:42px;padding:8px 10px;font-size:12px}
+.trainer-menu-links{display:grid;gap:3px;padding:4px;background:#fff;border:1px solid #d5e5ee;border-radius:12px}
+.trainer-menu:not([open])>.trainer-menu-links{display:none}
+.trainer-menu-links a{display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 10px;border-radius:8px;box-sizing:border-box;color:#233c50;font-size:13px;font-weight:650;line-height:1.2;text-decoration:none}
+.trainer-menu-links a:hover{color:#125a7b;background:#eaf5fa}
+.trainer-menu--nav>.trainer-menu-links{margin:2px 0 4px 8px}
+.trainer-menu--home{position:relative}
+.trainer-menu--home>.trainer-menu-links{position:absolute;top:calc(100% + 5px);left:0;z-index:20;width:max-content;max-width:min(280px,calc(100vw - 56px));box-shadow:0 6px 18px rgb(25 66 86 / 15%)}
+@media(max-width:850px){
+ .platform-nav>.trainer-menu--nav{grid-column:span 2}
+ .platform-nav>.trainer-menu--nav[open]{grid-column:1/-1}
+ .trainer-menu--nav>.trainer-menu-toggle{min-height:40px;justify-content:center;gap:5px;font-size:13px;background:#eaf5fa;color:#125a7b}
+ .trainer-menu--nav>.trainer-menu-toggle::after{margin-left:2px}
+ .trainer-menu--nav>.trainer-menu-links{margin:4px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .trainer-menu--nav .trainer-menu-links a{flex-wrap:wrap;justify-content:center;text-align:center;padding:8px 4px;font-size:12px}
+}
+@media(max-width:380px){.trainer-menu--nav>.trainer-menu-links{grid-template-columns:1fr}.trainer-menu--nav .trainer-menu-links a{justify-content:flex-start;text-align:left;padding:8px}}
