@@ -77,8 +77,8 @@ for(const topic of read('data/habla-search-topics.json')){
 }
 {
  const {matches,add}=collector();
- const labels={ru:'Аудиобиблиотека',uk:'Аудіобібліотека',en:'Audio library',es:'Audioteca'};
- add(Object.values(labels),'topic');add(['аудиокниги','аудіокниги','audiobooks','audiolibros','lecturas graduadas'],'topic');
+ const labels={ru:'Библиотека',uk:'Бібліотека',en:'Library',es:'Biblioteca'};
+ add(Object.values(labels),'topic');add(['Аудиобиблиотека','Аудіобібліотека','Audio library','Audioteca','аудиокниги','аудіокниги','audiobooks','audiolibros','lecturas graduadas'],'topic');
  pages.push({id:'audio-library',level:'library',title:title(labels,'A1–B2'),matches});
 }
 for(const book of read('data/audiobooks.json').books){
