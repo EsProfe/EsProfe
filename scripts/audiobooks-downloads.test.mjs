@@ -57,3 +57,18 @@ test('García Márquez story opens official text and audio without hosting copie
   assert.deepEqual(card.children.filter(c=>c.href).map(c=>c.href),[b.url,b.textUrl]);
  }
 });
+
+test('library includes text-only and audio resources with localized labels',async()=>{
+ for(const [lang,name,reading,audio,read] of [['ru','Библиотека','Только текст','С аудио','Читать'],['uk','Бібліотека','Лише текст','З аудіо','Читати'],['en','Library','Text only','With audio','Read'],['es','Biblioteca','Solo texto','Con audio','Leer']]){
+  const get=await env(lang,'pg-marianela');
+  assert.equal(get('title').textContent,name);
+  const card=get('grid').children.find(c=>c.id==='pg-marianela');assert.ok(card);
+  assert.equal(card.children.filter(c=>c.href).length,1);
+  assert.ok(card.children.some(c=>c.textContent.includes(reading)));
+  assert.ok(!card.children.some(c=>c.textContent.includes(audio)));
+  get('access').value='reading';get('access').onchange();assert.ok(get('grid').children.every(c=>catalog.books.find(b=>b.id===c.id)?.format==='text'));
+  get('access').value='audio';get('access').onchange();assert.ok(get('grid').children.every(c=>catalog.books.find(b=>b.id===c.id)?.format!=='text'));
+  const text=await env(lang,'refuerzo-el-mercado-del-sabado');
+  assert.ok(text('grid').children.find(c=>c.id==='refuerzo-el-mercado-del-sabado').children.some(c=>c.href&&c.textContent.startsWith(read)));
+ }
+});

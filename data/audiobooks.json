@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "books": [
     {
       "id": "ssi-la-cena-en-sevilla",
@@ -11,7 +11,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a1/la-cena-en-sevilla",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-almuerzo-del-jueves",
@@ -23,7 +24,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a1/el-almuerzo-del-jueves",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-elote-de-la-plaza",
@@ -35,7 +37,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a1/el-elote-de-la-plaza",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-churros-al-amanecer",
@@ -47,7 +50,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a2/churros-al-amanecer",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-agua-del-dia",
@@ -59,7 +63,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a2/el-agua-del-dia",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-la-carta-que-no-envie",
@@ -71,7 +76,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/a2/la-carta-que-no-envie",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-malentendido-de-la-reserva",
@@ -83,7 +89,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b1/el-malentendido-de-la-reserva",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-socarrat",
@@ -95,7 +102,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b1/el-socarrat",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-la-oferta-inesperada",
@@ -107,7 +115,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b1/la-oferta-inesperada",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-cuaderno-de-las-cinco-ciudades",
@@ -119,7 +128,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b2/el-cuaderno-de-las-cinco-ciudades",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-correo-que-no-sabia-como-escribir",
@@ -131,7 +141,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b2/el-correo-que-no-sabia-como-escribir",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-conductor-que-conocia-la-ciudad",
@@ -143,7 +154,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b2/el-conductor-que-conocia-la-ciudad",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "ssi-el-lunes-libre",
@@ -155,7 +167,8 @@
       "access": "online",
       "url": "https://www.shortstoriesin.com/stories/b2/el-lunes-libre",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "yak-little-red-riding-hood-in-spanish",
@@ -167,7 +180,8 @@
       "access": "online",
       "url": "https://yakyacker.com/learn-spanish/little-red-riding-hood-in-spanish/",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "yak-don-quixote-and-the-windmills-in-spanish",
@@ -179,7 +193,8 @@
       "access": "online",
       "url": "https://yakyacker.com/learn-spanish/don-quixote-and-the-windmills-in-spanish/",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "yak-lazarillo-de-tormes-in-spanish",
@@ -191,7 +206,8 @@
       "access": "online",
       "url": "https://yakyacker.com/learn-spanish/lazarillo-de-tormes-in-spanish/",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "yak-the-tell-tale-heart-in-spanish",
@@ -203,7 +219,8 @@
       "access": "online",
       "url": "https://yakyacker.com/learn-spanish/the-tell-tale-heart-in-spanish/",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "bib-jane-smith-ben-and-his-garden",
@@ -215,7 +232,8 @@
       "access": "online",
       "url": "https://bibooks.org/read/jane-smith-ben-and-his-garden/0925cae2-71f0-417e-b08b-bccc61667f80",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "bib-bibooks-do-not-open",
@@ -227,7 +245,8 @@
       "access": "online",
       "url": "https://bibooks.org/read/bibooks-do-not-open/ad7f6719-1687-45ce-86fd-adc8a5acdb3a",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "bib-claire-miller-the-anniversary-job-swap",
@@ -239,7 +258,8 @@
       "access": "online",
       "url": "https://bibooks.org/read/claire-miller-the-anniversary-job-swap/eaff70fc-432a-4dff-a6b3-64634c5355a4",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "bib-claire-bennett-the-marathon-emergency",
@@ -251,7 +271,8 @@
       "access": "online",
       "url": "https://bibooks.org/read/claire-bennett-the-marathon-emergency/524e1e47-be47-4c4c-b8e2-12b78877cd41",
       "kind": "story",
-      "plus": false
+      "plus": false,
+      "format": "both"
     },
     {
       "id": "lv-cuentos-selva",
@@ -267,7 +288,8 @@
       "textUrl": "https://es.wikisource.org/wiki/Cuentos_de_la_selva",
       "estimated": true,
       "downloadUrl": "https://www.gba.gob.ar/sites/default/files/cultura/archivos/CUENTOS%20_DE_LA_SELVA.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "both"
     },
     {
       "id": "lv-cuentos-navidad",
@@ -283,7 +305,8 @@
       "textUrl": "https://www.gutenberg.org/ebooks/55812",
       "estimated": true,
       "downloadUrl": "https://www.gutenberg.org/ebooks/55812",
-      "downloadFormat": "ebook"
+      "downloadFormat": "ebook",
+      "format": "both"
     },
     {
       "id": "refuerzo-el-mercado-del-sabado",
@@ -297,7 +320,8 @@
       "kind": "story",
       "plus": false,
       "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a1-el-mercado-del-sabado.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "text"
     },
     {
       "id": "refuerzo-un-dia-de-lluvia",
@@ -311,7 +335,8 @@
       "kind": "story",
       "plus": false,
       "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a1-un-dia-de-lluvia.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "text"
     },
     {
       "id": "refuerzo-en-el-medico",
@@ -325,7 +350,8 @@
       "kind": "story",
       "plus": false,
       "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a2-en-el-medico.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "text"
     },
     {
       "id": "refuerzo-una-carta-a-mi-abuela",
@@ -339,7 +365,8 @@
       "kind": "story",
       "plus": false,
       "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a2-una-carta-a-mi-abuela.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "text"
     },
     {
       "id": "gs-los-platanos",
@@ -354,7 +381,8 @@
       "plus": false,
       "estimated": true,
       "downloadUrl": "https://globalstorybooks.net/media/cpm/pdf/es/es-0294_abuela.pdf",
-      "downloadFormat": "pdf"
+      "downloadFormat": "pdf",
+      "format": "both"
     },
     {
       "id": "lv-el-clavo",
@@ -370,7 +398,8 @@
       "estimated": true,
       "textUrl": "https://www.gutenberg.org/ebooks/67248",
       "downloadUrl": "https://www.gutenberg.org/ebooks/67248",
-      "downloadFormat": "ebook"
+      "downloadFormat": "ebook",
+      "format": "both"
     },
     {
       "id": "educar-algo-muy-grave",
@@ -384,7 +413,54 @@
       "kind": "story",
       "plus": false,
       "estimated": true,
-      "textUrl": "https://www.educ.ar/recursos/124740/aglo-muy-grave-va-a-suceder-en-este-pueblo-de-gabriel-garcia"
+      "textUrl": "https://www.educ.ar/recursos/124740/aglo-muy-grave-va-a-suceder-en-este-pueblo-de-gabriel-garcia",
+      "format": "both"
+    },
+    {
+      "id": "pg-marianela",
+      "level": "B2",
+      "title": "Marianela",
+      "author": "Benito Pérez Galdós",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17340",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/17340",
+      "downloadFormat": "ebook",
+      "kind": "book",
+      "series": "",
+      "access": "online",
+      "format": "text",
+      "estimated": true,
+      "plus": true
+    },
+    {
+      "id": "pg-sombrero-tres-picos",
+      "level": "B2",
+      "title": "El sombrero de tres picos",
+      "author": "Pedro Antonio de Alarcón",
+      "source": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/29506",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/29506",
+      "downloadFormat": "ebook",
+      "kind": "book",
+      "series": "",
+      "access": "online",
+      "format": "text",
+      "estimated": true,
+      "plus": true
+    },
+    {
+      "id": "ws-monte-animas",
+      "level": "B2",
+      "title": "El monte de las ánimas",
+      "author": "Gustavo Adolfo Bécquer",
+      "source": "Wikisource",
+      "url": "https://es.wikisource.org/wiki/El_monte_de_las_%C3%A1nimas",
+      "kind": "story",
+      "series": "",
+      "access": "online",
+      "format": "text",
+      "estimated": true,
+      "plus": true
     }
   ]
 }
