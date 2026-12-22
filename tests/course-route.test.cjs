@@ -3,9 +3,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const file = fs.existsSync('js/course-route.js') ? 'js/course-route.js' : 'a2-work/js/course-route.js';
-let buttons=[], html='';
-const root={style:{},set innerHTML(value){html=value;buttons=[];for(const m of value.matchAll(/<button[^>]*data-course-topic="([^"]+)"([^>]*)>/g)){if(!/\bdisabled\b/.test(m[2]))buttons.push({dataset:{courseTopic:m[1]},addEventListener(_,fn){this.click=fn}})}},get innerHTML(){return html},querySelectorAll(){return buttons}};
-const back={};const document={documentElement:{dataset:{learningMode:'free'}},getElementById:id=>id==='grammarSection'?root:id==='language'?{value:'ru'}:id==='courseRouteBack'?back:null,querySelector:()=>null,dispatchEvent(){}};
+let buttons=[], html='', routeNode=null;const handlers={};
+const root={style:{},set innerHTML(value){html=value;const match=value.match(/data-route-level="([^"]+)"/);routeNode=match?{dataset:{routeLevel:match[1]}}:null;buttons=[];for(const m of value.matchAll(/<button[^>]*data-course-topic="([^"]+)"([^>]*)>/g)){if(!/\bdisabled\b/.test(m[2]))buttons.push({dataset:{courseTopic:m[1]},addEventListener(_,fn){this.click=fn}})}},get innerHTML(){return html},querySelectorAll(){return buttons},querySelector(selector){return selector==='[data-route-level]'?routeNode:null}};
+const back={};const document={documentElement:{dataset:{learningMode:'free'}},getElementById:id=>id==='grammarSection'?root:id==='language'?{value:'ru'}:id==='courseRouteBack'?back:null,querySelector:()=>null,dispatchEvent(){},addEventListener(name,fn){handlers[name]=fn}};
 let opened=[],cleared=new Set(),passed=new Set(),queue={};
 const data={level:'A2',lessons:{one:{status:'ready',city:'VALENCIA',image:'a2/assets/valencia.webp',ru:['Первый','']},two:{status:'ready',ru:['Второй','']},later:{status:'planned',ru:['Третий','']}}};
 const window={EsProfeStudentAccount:{user:{id:'student'}},EsProfeCourseCatalogs:{A2:{catalog:async()=>data}},getProgressData:()=>({reviewQueue:queue}),isLessonCleared:(_,id)=>cleared.has(id),isLessonPassed:(_,id)=>passed.has(id),openCourseLesson:(...x)=>opened.push(x)};
@@ -31,6 +31,12 @@ const context={window,document,console,CustomEvent:class{constructor(type,option
  buttons[0].click();assert.deepEqual(opened.pop(),['B1','one']);
  cleared.add('one');await window.EsProfeCourseRoutes.B1({mode:'course'});
  assert.deepEqual(buttons.map(b=>b.dataset.courseTopic),['one','two']);
+ // A cloud restore may complete after the B1 route was drawn; refresh only B1.
+ passed.add('two');cleared.add('two');handlers['esprofe:progressChanged']();await new Promise(setImmediate);
+ assert.match(html,/data-route-level="B1"/);assert.match(html,/Пройдено/);
+ // If navigation to a lesson happens before refresh resolves, don't replace it.
+ handlers['esprofe:progressChanged']();root.innerHTML='<div class="a1-lesson">lesson</div>';await new Promise(setImmediate);
+ assert.match(html,/a1-lesson/);
  console.log('Free and sequential routes, review, authentication and mode isolation passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
 

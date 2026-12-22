@@ -26,13 +26,13 @@ async function open(options={}){
     if(!res.ok)throw new Error("A1 curriculum load failed");
     catalog=c;
     const data=await res.json();
-    if(version!==renderVersion)return;
+    if(version!==renderVersion || (options.refreshRoot && (r.querySelector('[data-route-level="A1"]')!==options.refreshRoot || r.style.display==='none' || document.documentElement.dataset.learningMode!==currentMode)))return;
     const l=L(),flow=FLOW[lang()]||FLOW.ru,intro=isFree()?l.freeIntro:l.courseIntro;
     const visible=data.modules.filter(m=>m.topics.some(t=>isReady(t.id)));
     const later=data.modules.filter(m=>!m.topics.some(t=>isReady(t.id)));
     const moduleHtml=visible.map(m=>moduleBlock(m,data.modules.indexOf(m))).join("");
     const laterHtml=later.map(m=>`<div class="a1-future-module"><span>${String(data.modules.indexOf(m)+1).padStart(2,"0")}</span><strong>${esc(moduleTitle(m))}</strong><small>○ ${esc(l.planned)}</small></div>`).join("");
-    r.innerHTML=`<div class="a1-route"><div class="grammar-header"><div><div class="grammar-kicker">🎓 A1</div><h2>${esc(l.title)}</h2><p>${esc(intro)}</p></div></div><div class="a1-route-summary"><strong>${data.modules.length} ${esc(l.modules)}</strong><span>${data.modules.reduce((n,m)=>n+m.topics.length,0)} ${esc(l.topics)}</span></div>${window.EsProfeJourneyMap?.render(Object.entries(catalog.lessons).filter(([,entry])=>entry.status==="ready"),{level:"A1",mode:currentMode,lang:lang(),progress:window.getProgressData?.()})||""}${moduleHtml}${later.length?`<h3>${esc(l.later)}</h3><div class="a1-future-modules">${laterHtml}</div>`:""}<div class="a1-flow"><strong>${esc(l.flow)}:</strong> ${data.lessonFlow.map(x=>`<span>${esc(flow[x]||x)}</span>`).join(" → ")}</div></div>`;
+    r.innerHTML=`<div class="a1-route" data-route-level="A1"><div class="grammar-header"><div><div class="grammar-kicker">🎓 A1</div><h2>${esc(l.title)}</h2><p>${esc(intro)}</p></div></div><div class="a1-route-summary"><strong>${data.modules.length} ${esc(l.modules)}</strong><span>${data.modules.reduce((n,m)=>n+m.topics.length,0)} ${esc(l.topics)}</span></div>${window.EsProfeJourneyMap?.render(Object.entries(catalog.lessons).filter(([,entry])=>entry.status==="ready"),{level:"A1",mode:currentMode,lang:lang(),progress:window.getProgressData?.()})||""}${moduleHtml}${later.length?`<h3>${esc(l.later)}</h3><div class="a1-future-modules">${laterHtml}</div>`:""}<div class="a1-flow"><strong>${esc(l.flow)}:</strong> ${data.lessonFlow.map(x=>`<span>${esc(flow[x]||x)}</span>`).join(" → ")}</div></div>`;
     window.EsProfeCityImages?.apply(r,lang());
     r.querySelectorAll("[data-a1-topic]:not(:disabled)").forEach(b=>b.addEventListener("click",()=>openTopic(b.dataset.a1Topic)));
   }catch(e){
@@ -41,6 +41,7 @@ async function open(options={}){
     r.innerHTML=`<div class="a1-route"><p>Не удалось загрузить A1.</p></div>`;
   }
 }
-document.addEventListener("esprofe:languageChanged",()=>{if(document.querySelector(".a1-route"))open({mode:currentMode})});document.addEventListener("esprofe:progressChanged",()=>{if(document.querySelector(".a1-route")&&!isFree())open({mode:currentMode})});window.openA1Curriculum=open;window.EsProfeA1Curriculum={cancel:()=>{renderVersion++}};
+function visibleA1Route(){const r=document.getElementById("grammarSection");return r && r.style.display!=="none" && document.documentElement.dataset.learningMode===currentMode && r.querySelector('[data-route-level="A1"]')}
+document.addEventListener("esprofe:languageChanged",()=>{const route=visibleA1Route();if(route)open({mode:currentMode,refreshRoot:route})});document.addEventListener("esprofe:progressChanged",()=>{const route=visibleA1Route();if(route&&!isFree())open({mode:currentMode,refreshRoot:route})});window.openA1Curriculum=open;window.EsProfeA1Curriculum={cancel:()=>{renderVersion++}};
 document.addEventListener("esprofe:a1Topic",()=>{renderVersion++});
 })();

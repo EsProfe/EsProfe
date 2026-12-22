@@ -22,7 +22,7 @@
     root.style.display = 'block';
     try {
       const data = await catalog.catalog();
-      if (version !== viewVersion) return;
+      if (version !== viewVersion || (options.refreshRoot && (root.querySelector?.('[data-route-level]') !== options.refreshRoot || root.style.display === 'none' || document.documentElement.dataset.learningMode !== mode))) return;
       if (data.level !== level) throw new Error('Catalog level mismatch');
       const locale = language(), labels = text[locale] || text.ru;
       const entries = Object.entries(data.lessons || {});
@@ -40,7 +40,7 @@
         if (previous && !window.isLessonCleared?.(level,previous,progress)) return {disabled:true,label:labels.locked};
         return {disabled:false,label:labels.open};
       }
-      root.innerHTML = `<div class="a1-route"><div class="grammar-header"><div><div class="grammar-kicker">🎓 ${esc(level)}</div><h2>${esc(labels.title)} ${esc(level)}</h2></div></div>${window.EsProfeJourneyMap?.render(entries,{level,mode,lang:locale,progress}) || ""}<p class="course-journey-title">🧭 ${esc(labels.journey)}</p><div class="a1-topic-grid">${entries.map(([id,entry],index)=>{const a=entry[locale]||entry.ru||[id,''];const st=state(id,index,entry);return `<button type="button" class="a1-topic-card ${st.disabled?'locked':'ready'}" data-course-topic="${esc(id)}" ${st.disabled?'disabled':''}><span class="course-city-picture" ${!entry.image&&entry.city?`data-city-photo="${esc(entry.city)}"`:""}>${entry.image && /^a2\/assets\/[a-zA-Z0-9._-]+$/.test(entry.image) ? `<img src="${esc(entry.image)}" alt="" loading="lazy" decoding="async">` : esc(entry.icon||'📘')}</span><span class="a1-topic-copy"><span class="course-city-name">${esc(labels.lesson)} ${index+1}${entry.city ? ` · 📍 ${esc(entry.city)}` : ''}</span><strong>${esc(a[0])}</strong><span class="a1-topic-description">${esc(a[1]||'')}</span><small>${esc(st.label)}</small></span></button>`;}).join('')}</div></div>`;
+      root.innerHTML = `<div class="a1-route" data-route-level="${esc(level)}"><div class="grammar-header"><div><div class="grammar-kicker">🎓 ${esc(level)}</div><h2>${esc(labels.title)} ${esc(level)}</h2></div></div>${window.EsProfeJourneyMap?.render(entries,{level,mode,lang:locale,progress}) || ""}<p class="course-journey-title">🧭 ${esc(labels.journey)}</p><div class="a1-topic-grid">${entries.map(([id,entry],index)=>{const a=entry[locale]||entry.ru||[id,''];const st=state(id,index,entry);return `<button type="button" class="a1-topic-card ${st.disabled?'locked':'ready'}" data-course-topic="${esc(id)}" ${st.disabled?'disabled':''}><span class="course-city-picture" ${!entry.image&&entry.city?`data-city-photo="${esc(entry.city)}"`:""}>${entry.image && /^a2\/assets\/[a-zA-Z0-9._-]+$/.test(entry.image) ? `<img src="${esc(entry.image)}" alt="" loading="lazy" decoding="async">` : esc(entry.icon||'📘')}</span><span class="a1-topic-copy"><span class="course-city-name">${esc(labels.lesson)} ${index+1}${entry.city ? ` · 📍 ${esc(entry.city)}` : ''}</span><strong>${esc(a[0])}</strong><span class="a1-topic-description">${esc(a[1]||'')}</span><small>${esc(st.label)}</small></span></button>`;}).join('')}</div></div>`;
       window.EsProfeCityImages?.apply(root,locale);
       root.querySelectorAll('[data-course-topic]:not(:disabled)').forEach(button => button.addEventListener('click',()=>{
         const id=button.dataset.courseTopic, index=entries.findIndex(([key])=>key===id);
@@ -57,6 +57,17 @@
       root.innerHTML = `<div class="a1-route"><p>${esc((text[language()]||text.ru).error)}</p></div>`;
     }
   }
+  // Refresh only the visible catalog for this level, never the active lesson.
+  function refresh(courseOnly) {
+    const root=document.getElementById('grammarSection');
+    const mode=document.documentElement.dataset.learningMode;
+    if(!root || root.style.display==='none' || !['free','course'].includes(mode) || (courseOnly && mode!=='course'))return;
+    const route=root.querySelector?.('[data-route-level]');
+    const level=route?.dataset.routeLevel;
+    if(level && routes[level])open(level,{mode,refreshRoot:route});
+  }
+  document.addEventListener?.('esprofe:progressChanged',()=>refresh(true));
+  document.addEventListener?.('esprofe:languageChanged',()=>refresh(false));
   function register(level) {
     if (!window.EsProfeCourseCatalogs?.[level]) throw new Error(`Catalog not registered: ${level}`);
     if (routes[level]) throw new Error(`Route already registered: ${level}`);

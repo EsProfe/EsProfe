@@ -16,8 +16,10 @@
 
 .course-spain-map .journey-city-label{font-size:30px;stroke-width:7px}.course-spain-map .journey-dot{stroke-width:2px}.course-spain-map .journey-city:hover .journey-dot,.course-spain-map .journey-city:focus .journey-dot,.course-spain-map .journey-city.is-selected .journey-dot{stroke-width:4px}
 
-/* B1: completed cities stay labelled without hover or touch. */
-.course-spain-map .b1-completed-city .journey-city-label{display:block;font-size:50px;stroke-width:10px}
-.course-spain-map .b1-completed-city .journey-dot.is-done{fill:#b94532;stroke-width:6px;r:12px}
-
-.course-map-b1 .course-map-legend .is-done{color:#b94532}
+/* All levels: show every visited city immediately, even when other lessons in it remain. */
+.course-spain-map .journey-visited-city .journey-city-label{display:block;font-size:50px;stroke-width:10px}
+.course-spain-map .journey-visited-city .journey-dot.is-done,
+.course-spain-map .journey-visited-city .journey-dot.is-partial{fill:#b94532;stroke-width:6px;r:12px}
+.course-spain-map .journey-visited-city .journey-dot.is-partial{stroke:#f5bd49}
+.course-spain-map .journey-next-ring{fill:none;stroke:#0878c9;stroke-width:4px;pointer-events:none}
+.course-map .course-map-legend .is-done{color:#b94532}
