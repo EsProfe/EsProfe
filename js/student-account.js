@@ -107,6 +107,7 @@
     async record(args){if(!client)throw failure("unavailable");const {data,error}=await client.rpc("esprofe_analytics_record",args);if(error)throw error;return data;},
     async report(args){if(!client || !user)throw failure("signin");const {data,error}=await client.rpc("esprofe_analytics_report",args);if(error)throw error;return data;}
   });
-  window.EsProfeStudentAccount=Object.freeze({analytics,teaching:window.EsProfeTeaching?.create(client,{get user(){return user;}}),init,signIn,signUp,signOut,requestPasswordReset,loadA1State,saveA1State,open,get user(){return user;},get available(){return !!client;},subscribe(fn){listeners.add(fn);return()=>listeners.delete(fn);}});
+  const feedback=Object.freeze({async request(args){if(!client||!user)throw failure('signin');const {data,error}=await client.rpc('esprofe_feedback_pilot',args);if(error)throw error;return data;}});
+  window.EsProfeStudentAccount=Object.freeze({analytics,feedback,teaching:window.EsProfeTeaching?.create(client,{get user(){return user;}}),init,signIn,signUp,signOut,requestPasswordReset,loadA1State,saveA1State,open,get user(){return user;},get available(){return !!client;},subscribe(fn){listeners.add(fn);return()=>listeners.delete(fn);}});
   document.addEventListener("DOMContentLoaded",()=>init().catch(()=>emit()),{once:true});
 })();
