@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "books": [
     {
       "id": "ssi-la-cena-en-sevilla",
@@ -371,6 +371,20 @@
       "textUrl": "https://www.gutenberg.org/ebooks/67248",
       "downloadUrl": "https://www.gutenberg.org/ebooks/67248",
       "downloadFormat": "ebook"
+    },
+    {
+      "id": "educar-algo-muy-grave",
+      "level": "B2",
+      "title": "Algo muy grave va a suceder en este pueblo",
+      "author": "Gabriel García Márquez",
+      "series": "Lecturas grabadas",
+      "source": "Educ.ar",
+      "access": "online",
+      "url": "https://www.educ.ar/recursos/124720/algo-muy-grave-va-a-suceder-en-este-pueblo-de-gabriel-garcia-marquez",
+      "kind": "story",
+      "plus": false,
+      "estimated": true,
+      "textUrl": "https://www.educ.ar/recursos/124740/aglo-muy-grave-va-a-suceder-en-este-pueblo-de-gabriel-garcia"
     }
   ]
 }

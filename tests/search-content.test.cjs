@@ -25,11 +25,12 @@ const c={fetch:async url=>({ok:true,json:async()=>url.includes('teacher')?teache
  assert.ok(expanded.filter(x=>x.level==='page').every(x=>x.id==='home'));
  r=await c.EsProfeCourseCatalog.searchContent('La cena en Sevilla');assert.ok(r.some(x=>x.level==='library'&&x.id==='ssi-la-cena-en-sevilla'));
  r=await c.EsProfeCourseCatalog.searchContent('Cuentos de la selva');assert.ok(r.some(x=>x.level==='library')); r=await c.EsProfeCourseCatalog.searchContent('Lola Lago');assert.ok(!r.some(x=>x.level==='library'));
+ r=await c.EsProfeCourseCatalog.searchContent('Garcia Marquez');assert.ok(r.some(x=>x.level==='library'&&x.id==='educar-algo-muy-grave'));
  const books=JSON.parse(fs.readFileSync('data/audiobooks.json','utf8')).books;
  assert.deepEqual([...new Set(books.map(b=>b.level))].sort(),['A1','A2','B1','B2']);
  assert.equal(new Set(books.map(b=>b.id)).size,books.length);
- assert.ok(books.every(b=>expanded.some(x=>x.id===b.id&&x.level==='library')&&/^https:\/\/(www\.shortstoriesin\.com|yakyacker\.com|bibooks\.org|librivox\.org|refuerzoeducativo\.es|global-asp\.github\.io)\//.test(b.url)));
- assert.ok(books.every(b=>b.access==='online'&&(!b.textUrl||/^https:\/\/(es\.wikisource\.org|www\.gutenberg\.org)\//.test(b.textUrl))));
+ assert.ok(books.every(b=>expanded.some(x=>x.id===b.id&&x.level==='library')&&/^https:\/\/(www\.shortstoriesin\.com|yakyacker\.com|bibooks\.org|librivox\.org|refuerzoeducativo\.es|global-asp\.github\.io|www\.educ\.ar)\//.test(b.url)));
+ assert.ok(books.every(b=>b.access==='online'&&(!b.textUrl||/^https:\/\/(es\.wikisource\.org|www\.gutenberg\.org|www\.educ\.ar)\//.test(b.textUrl))));
  assert.ok(books.every(b=>!b.downloadUrl||/^https:\/\/(refuerzoeducativo\.es|globalstorybooks\.net|www\.gba\.gob\.ar|www\.gutenberg\.org)\//.test(b.downloadUrl)));
  assert.equal((await c.EsProfeCourseCatalog.searchContent('x')).length,0);
  console.log('Search indexes A1 and A2 lesson content, sections and accented queries');

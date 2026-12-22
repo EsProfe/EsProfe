@@ -45,3 +45,15 @@ test('ebook page is not duplicated as separate read and download links',async()=
  assert.ok(card);
  assert.equal(card.children.filter(c=>c.href).length,2);
 });
+
+test('García Márquez story opens official text and audio without hosting copies',async()=>{
+ const b=catalog.books.find(b=>b.id==='educar-algo-muy-grave');
+ assert.ok(b.estimated&&b.level==='B2'&&b.kind==='story');
+ assert.ok(!b.downloadUrl);
+ for(const lang of ['ru','uk','en','es']){
+  const get=await env(lang,b.id);
+  const card=get('grid').children.find(c=>c.id===b.id);
+  assert.ok(card);
+  assert.deepEqual(card.children.filter(c=>c.href).map(c=>c.href),[b.url,b.textUrl]);
+ }
+});

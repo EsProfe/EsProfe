@@ -109,7 +109,7 @@ let level=levels.includes(params.get('level'))?params.get('level'):'A1',selected
 const norm=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n};
 function size(){return matchMedia('(max-width:520px)').matches?3:6}
-function safe(url){try{const u=new URL(url);return u.protocol==='https:'&&['www.shortstoriesin.com','yakyacker.com','bibooks.org','librivox.org','es.wikisource.org','www.gutenberg.org','refuerzoeducativo.es','global-asp.github.io','globalstorybooks.net','www.gba.gob.ar'].includes(u.hostname)?u.href:null}catch{return null}}
+function safe(url){try{const u=new URL(url);return u.protocol==='https:'&&['www.shortstoriesin.com','yakyacker.com','bibooks.org','librivox.org','es.wikisource.org','www.gutenberg.org','refuerzoeducativo.es','global-asp.github.io','globalstorybooks.net','www.gba.gob.ar','www.educ.ar'].includes(u.hostname)?u.href:null}catch{return null}}
 function filtered(){const q=norm($('find').value.trim()),a=$('access').value;return books.filter(b=>b.level===level&&(!a||(a==='download'?Boolean(safe(b.downloadUrl)):b.kind===a))&&(!q||norm([b.title,b.author,b.series,b.source].join(' ')).includes(q))).sort((a,b)=>types.indexOf(b.kind)-types.indexOf(a.kind))}
 function render(){
  const t=copy[lang],list=filtered(),per=size(),total=Math.max(1,Math.ceil(list.length/per));
@@ -129,5 +129,5 @@ function render(){
 function translate(){const t=copy[lang];document.documentElement.lang=lang;document.title='EsProfe · '+t[0];$('lang').value=lang;$('home').href='../?lang='+encodeURIComponent(lang);$('title').textContent=t[0];$('lead').textContent=t[1];$('searchLabel').textContent=t[2];$('find').placeholder=t[2];const a=$('access').value;$('access').replaceChildren(...['',...types,'download'].map((v,i)=>{const o=el('option','',v==='download'?t[20]:t[3+i]);o.value=v;return o}));$('access').value=a;$('access').setAttribute('aria-label',t[3]);$('studyTitle').textContent=t[14];$('studyText').textContent=t[15];$('rights').textContent=t[16];render()}
 $('lang').onchange=()=>{lang=$('lang').value;translate()};$('find').oninput=$('access').onchange=()=>{page=0;selected=null;render()};matchMedia('(max-width:520px)').addEventListener('change',()=>{page=0;render()});
 translate();
-fetch('../data/audiobooks.json?v=20261221-downloads').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{books=data.books;const target=books.find(b=>b.id===selected);if(target){level=target.level;page=Math.floor(filtered().findIndex(b=>b.id===selected)/size())}render()}).catch(()=>{failed=true;render()});
+fetch('../data/audiobooks.json?v=20261222-marquez').then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{books=data.books;const target=books.find(b=>b.id===selected);if(target){level=target.level;page=Math.floor(filtered().findIndex(b=>b.id===selected)/size())}render()}).catch(()=>{failed=true;render()});
 })();
