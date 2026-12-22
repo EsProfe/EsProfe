@@ -1,0 +1,44 @@
+#ownerFeedbackDialog{box-sizing:border-box;width:min(820px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px);overflow:auto;margin:auto;padding:16px;border:1px solid #d5e0eb;border-radius:16px;box-shadow:0 12px 45px #17314b33;background:#fff;color:#142e45;font:14px/1.35 system-ui,sans-serif}
+#ownerFeedbackDialog::backdrop{background:#10283b77}
+#ownerFeedbackDialog h2,#ownerFeedbackDialog h3,#ownerFeedbackDialog p{margin:0}
+#ownerFeedbackDialog h2{font-size:22px}
+#ownerFeedbackDialog h3{font-size:15px;margin-bottom:6px}
+#ownerFeedbackDialog button,#ownerFeedbackDialog input,#ownerFeedbackDialog select,#ownerFeedbackDialog textarea{box-sizing:border-box;font:inherit;min-width:0}
+#ownerFeedbackDialog button{border:1px solid #c6d6e5;background:#f2f7fc;color:#164b80;border-radius:8px;padding:8px 10px;cursor:pointer;min-height:36px}
+#ownerFeedbackDialog button.ef-primary,#ownerFeedbackDialog button[aria-pressed=true]:not(.ef-ticket){background:#1768d8;border-color:#1768d8;color:white;font-weight:600}
+#ownerFeedbackDialog button:focus-visible,#ownerFeedbackDialog select:focus-visible,#ownerFeedbackDialog textarea:focus-visible{outline:2px solid #1768d8;outline-offset:2px}
+#ownerFeedbackDialog .ef-header{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+#ownerFeedbackDialog .ef-header h2{line-height:1.2}
+#ownerFeedbackDialog .ef-header small{color:#536a7c}
+#ownerFeedbackDialog .ef-header button{font-size:22px;line-height:1;padding:5px 12px}
+#ownerFeedbackDialog .ef-notice{margin:10px 0;padding:8px 10px;background:#fff8e4;color:#745415;border-radius:8px;font-size:12px}
+#ownerFeedbackDialog .ef-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:10px}
+#ownerFeedbackDialog .ef-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:10px;align-items:start}
+#ownerFeedbackDialog .ef-side,#ownerFeedbackDialog .ef-thread{min-width:0;background:#f6fafc;border:1px solid #e0e8ef;border-radius:10px;padding:10px}
+#ownerFeedbackDialog form{display:grid;gap:7px;margin:0 0 10px}
+#ownerFeedbackDialog label{display:grid;gap:3px;font-size:13px;font-weight:600}
+#ownerFeedbackDialog select,#ownerFeedbackDialog textarea{width:100%;border:1px solid #c6d6e5;background:#fff;color:#142e45;border-radius:7px;padding:7px;font-size:14px}
+#ownerFeedbackDialog textarea{resize:vertical;min-height:60px;max-height:180px}
+#ownerFeedbackDialog .ef-list{display:grid;gap:5px;max-height:280px;overflow:auto}
+#ownerFeedbackDialog .ef-ticket{text-align:left;display:grid;gap:2px;overflow:hidden;background:#fff;color:#142e45}
+#ownerFeedbackDialog .ef-ticket[aria-pressed=true]{border:2px solid #1768d8;background:#e9f4ff}
+#ownerFeedbackDialog .ef-ticket span{font-size:12px;color:#516779}
+#ownerFeedbackDialog .ef-snippet{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ownerFeedbackDialog .ef-choose{padding:10px;color:#536a7c}
+#ownerFeedbackDialog .ef-thread-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}
+#ownerFeedbackDialog .ef-status{padding:3px 7px;border-radius:6px;background:#fff0c8;color:#765200;font-size:12px}
+#ownerFeedbackDialog .ef-status[data-status=answered]{background:#e2f6eb;color:#16663f}
+#ownerFeedbackDialog .ef-status[data-status=done]{background:#e5e9ef;color:#536a7c}
+#ownerFeedbackDialog .ef-posts{display:grid;gap:6px;max-height:300px;overflow:auto}
+#ownerFeedbackDialog .ef-post{background:white;border:1px solid #dce5ee;padding:8px;border-radius:8px;overflow-wrap:anywhere}
+#ownerFeedbackDialog .ef-post.ef-owner{background:#eaf4ff}
+#ownerFeedbackDialog .ef-post time{font-size:11px;color:#536a7c;margin-left:7px}
+#ownerFeedbackDialog .ef-post p{white-space:pre-wrap;margin:4px 0 0}
+#ownerFeedbackDialog .ef-owner-actions{margin-top:8px}
+#ownerFeedbackDialog .ef-back{display:none}
+#ownerFeedbackDialog .ef-feedback:not(:empty){margin-top:6px;color:#16663f;font-weight:600}
+@media(max-width:650px){#ownerFeedbackDialog{padding:10px}#ownerFeedbackDialog h2{font-size:19px}#ownerFeedbackDialog .ef-layout{grid-template-columns:1fr}#ownerFeedbackDialog .ef-selected .ef-side{display:none}#ownerFeedbackDialog .ef-choose{display:none}#ownerFeedbackDialog .ef-back{display:inline-block;margin-bottom:6px}#ownerFeedbackDialog .ef-posts{max-height:35dvh}#ownerFeedbackDialog .ef-list{max-height:30dvh}#ownerFeedbackDialog .ef-tabs button{min-height:40px}}
+#ownerAnalyticsDialog .oa-owner-tabs{display:flex;gap:6px;align-items:center;margin:8px 0}
+#ownerAnalyticsDialog .oa-owner-tabs button{min-height:36px}
+#ownerFeedbackDialog .ef-header>div{flex:1;min-width:0}
+#ownerFeedbackDialog .ef-header [data-stats]{font-size:12px;line-height:1.2;padding:6px;white-space:normal}

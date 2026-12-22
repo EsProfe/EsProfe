@@ -76,8 +76,13 @@
     if(!isOwner || ownerId!==window.EsProfeStudentAccount?.user?.id)return;
     let dialog=document.getElementById("ownerAnalyticsDialog");
     if(!dialog){dialog=document.createElement("dialog");dialog.id="ownerAnalyticsDialog";document.body.appendChild(dialog);}
-    const l=t();dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(l.statistics)}</h2><p>${escape(l.first)}</p><div id="oaFilters"><select id="oaPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <select id="oaLevel"><option value="">${escape(l.all)} · ${escape(l.level)}</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select> <select id="oaAudience"><option value="all">${escape(l.all)}</option><option value="registered">${escape(l.registered)}</option><option value="guest">${escape(l.guests)}</option></select> <input id="oaLesson" placeholder="${escape(l.lesson)}" maxlength="80"> <button id="oaApply" type="button">${escape(l.apply)}</button></div><div id="oaResult" aria-live="polite"></div>`;
+    const l=t();dialog.innerHTML=`<form method="dialog"><button aria-label="${escape(l.close)}">×</button></form><h2>${escape(l.statistics)}</h2><div class="oa-owner-tabs"><button type="button" id="oaFeedback">${escape(({ru:"Обращения · тест",uk:"Звернення · тест",en:"Feedback · preview",es:"Consultas · prueba"})[language()]||"Feedback · preview")}${window.EsProfeOwnerFeedback?.unread()?' ('+window.EsProfeOwnerFeedback.unread()+')':''}</button></div><p>${escape(l.first)}</p><div id="oaFilters"><select id="oaPeriod"><option value="1">${escape(l.today)}</option><option value="7">${escape(l.week)}</option><option value="30">${escape(l.month)}</option></select> <select id="oaLevel"><option value="">${escape(l.all)} · ${escape(l.level)}</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select> <select id="oaAudience"><option value="all">${escape(l.all)}</option><option value="registered">${escape(l.registered)}</option><option value="guest">${escape(l.guests)}</option></select> <input id="oaLesson" placeholder="${escape(l.lesson)}" maxlength="80"> <button id="oaApply" type="button">${escape(l.apply)}</button></div><div id="oaResult" aria-live="polite"></div>`;
     dialog.querySelector("#oaApply").onclick=()=>loadReport(dialog);
+    const feedback=dialog.querySelector("#oaFeedback");
+    if(feedback){
+      feedback.hidden=!window.EsProfeOwnerFeedback;
+      feedback.onclick=async()=>{dialog.close();if(!await window.EsProfeOwnerFeedback?.open()&&isOwner&&ownerId===window.EsProfeStudentAccount?.user?.id)openPanel();};
+    }
     dialog.showModal();loadReport(dialog);
   }
   async function loadReport(dialog){
