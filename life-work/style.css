@@ -46,3 +46,9 @@
 .lw-lesson-image{width:76px;height:54px;object-fit:cover;border-radius:8px;flex-shrink:0}
 .lw-heading{flex:1;min-width:0}
 @media(max-width:700px){.lw-lesson-image{width:58px;height:44px}.lw-header{gap:5px}.lw-header>.lw-actions{width:100%;justify-content:flex-start}}
+#lifeWork button.lw-option:disabled{opacity:1;cursor:default}
+#lifeWork button.lw-option:disabled:not(.lw-correct):not(.lw-wrong){opacity:.65}
+.lw-feedback.lw-ok{color:#146238}.lw-feedback.lw-error{color:#a52a2a}
+.lw-variant{display:block;color:#546d7c;margin-top:3px}
+#lifeWork .lw-variant .lw-icon{min-height:26px;padding:2px 6px}
+.lw-summary{margin-top:8px}.lw-summary summary{cursor:pointer;color:#175780;font-weight:650}

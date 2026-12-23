@@ -28,7 +28,7 @@ el turno|очередь / номер очереди|черга / номер че
 la especialidad|врачебная специальность|лікарська спеціальність|medical specialty|rama de la medicina
 ¿Tiene cita?|Вы записаны?|Ви записані?|Do you have an appointment?|¿Tiene una consulta reservada?
 `,`
-Buenos días. Quisiera pedir cita con el médico de familia.|Доброе утро. Я хотел бы записаться к семейному врачу.|Доброго ранку. Я хотів би записатися до сімейного лікаря.|Good morning. I'd like to book an appointment with my family doctor.|Quiero reservar una consulta con mi médico.
+Buenos días. Quisiera pedir cita con el médico de cabecera.|Доброе утро. Я хотел бы записаться к семейному врачу.|Доброго ранку. Я хотів би записатися до сімейного лікаря.|Good morning. I'd like to book an appointment with my family doctor.|Quiero reservar una consulta con mi médico.
 Claro. ¿Tiene la tarjeta sanitaria a mano?|Конечно. У вас под рукой медицинская карточка?|Звісно. У вас під рукою медична картка?|Of course. Do you have your health card handy?|¿Tiene su tarjeta cerca?
 Sí. ¿Hay alguna hora disponible mañana?|Да. Есть свободное время на завтра?|Так. Є вільний час на завтра?|Yes. Is there a slot available tomorrow?|¿Puedo ir mañana?
 Hay una cita a las diez y media. ¿Le viene bien?|Есть запись на половину одиннадцатого. Вам удобно?|Є запис на пів на одинадцяту. Вам зручно?|There is a slot at half past ten. Does that suit you?|Puede venir a las 10:30. ¿Puede a esa hora?
@@ -214,6 +214,7 @@ Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я сл�
 `,'Persona que llama|Operador')
     ]
   };
+  health.lessons[0].variants={'el médico de familia':[{es:'el médico de cabecera',register:{ru:'разговорный вариант',uk:'розмовний варіант',en:'everyday usage',es:'uso cotidiano'}}]};
   root.EsProfeLifeWorkCatalog = {health};
   if(typeof module!=='undefined') module.exports={health};
 })(typeof window==='undefined'?globalThis:window);

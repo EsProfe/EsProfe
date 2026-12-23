@@ -15,7 +15,7 @@ test('complete scenario catalogue and four languages',()=>{
 });
 test('all vocabulary in both directions and varied unique assessments',()=>{
  for(const lang of ['ru','uk','en','es'])for(const l of health.lessons){
-  const practice=engine.practice(l,lang);assert.equal(practice.length,l.words.length*2);
+  const practice=engine.practice(l,lang);assert.equal(practice.length,(l.words.length+l.dialogue.length)*2);
   assert.equal(new Set(practice.map(q=>q.id)).size,practice.length);
   for(const q of [...practice,...engine.assessment(l,lang)]){
    assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.options.includes(q.answer));
@@ -36,7 +36,8 @@ test('screen flow, guest boundary, signed-in result isolated from A1, dictionary
  const account={get user(){return user},open(){opened++}};
  const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
  const q={id:'q',type:'forward',prompt:'la cita',source:'la cita',answer:'запись',options:['запись','ответ','привет','банк']};
- const sandbox={document:doc,window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:{...engine,assessment:()=>[q]},EsProfeStudentAccount:account,getProgressData:()=>state,saveProgressData:()=>saved++,EsProfePersonalWords:{save:(w,t)=>{state.personalWords.push({word:w,translation:t});return true}}}};
+ const scheduled=new Map();let seq=0;
+ const sandbox={document:doc,setTimeout:fn=>{scheduled.set(++seq,fn);return seq;},clearTimeout:id=>scheduled.delete(id),window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:{...engine,assessment:()=>[q]},EsProfeStudentAccount:account,getProgressData:()=>state,saveProgressData:()=>saved++,EsProfePersonalWords:{save:(w,t)=>{state.personalWords.push({word:w,translation:t});return true}}}};
  vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
  const app=sandbox.window.EsProfeLifeWork;
  const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
@@ -44,8 +45,48 @@ test('screen flow, guest boundary, signed-in result isolated from A1, dictionary
  click('lesson',{id:'pharmacy'});assert.equal(opened,1);
  user={id:'test'};for(const fn of handlers['esprofe:accountChanged'])fn();assert.equal(app.resumeAccount(),true);assert.match(panel.innerHTML,/В аптеке/);
  click('save-word',{index:'0'});assert.equal(state.personalWords[0].word,'la farmacia');
- click('test');click('answer',{index:'0'});click('next-question');assert.equal(saved,1);
+ click('test');click('answer',{index:'0'});assert.equal(saved,0);assert.equal(scheduled.size,1);[...scheduled.values()][0]();assert.equal(saved,1);
  assert.equal(state.specialCourses.health.pharmacy.cleared,true);assert.equal(state.lessons.A1['a1-test'].cleared,true);
  user=null;for(const fn of handlers['esprofe:accountChanged'])fn();assert.doesNotMatch(panel.innerHTML,/✓ Пройдено/);
  app.close();assert.equal(panel.hidden,true);
+});
+test('mistakes repeat after intervening questions and stay in final review even when corrected',()=>{
+ const q=id=>({id,options:['yes','no'],answer:'yes'});
+ const state={list:['a','b','c','d'].map(q),index:0,seen:new Set(),correct:0,wrong:new Map(),history:new Map(),review:false};
+ engine.record(state,state.list[0],false,'no');
+ const pos=state.list.findIndex((x,i)=>i>0&&x.id==='a');
+ assert.ok(pos===2||pos===3);
+ state.index=pos;engine.record(state,state.list[pos],true,'yes');
+ assert.equal(state.correct,0);assert.equal(state.wrong.size,1);
+ engine.finalReview(state);assert.equal(state.list.length,1);assert.equal(state.list[0].previousAnswer,'no');
+ engine.record(state,state.list[0],false,'no');assert.equal(state.wrong.size,1);
+ engine.record(state,state.list[0],true,'yes');assert.equal(state.wrong.size,0);assert.equal(state.history.size,1);
+});
+test('alternate everyday doctor terminology is used without competing synonymous answers',()=>{
+ const l=health.lessons[0],forms=new Set();
+ assert.equal(l.variants['el médico de familia'][0].es,'el médico de cabecera');
+ for(let i=0;i<100;i++){
+  const questions=engine.practice(l,'ru').filter(q=>q.id.includes('-v-3-'));
+  for(const q of questions){forms.add(q.source);if(q.type==='reverse')assert.notEqual(q.options.includes('el médico de familia'),q.options.includes('el médico de cabecera'));}
+ }
+ assert.deepEqual(forms,new Set(['el médico de familia','el médico de cabecera']));
+});
+test('automatic flow carries practice errors into final control review',()=>{
+ const vm=require('node:vm'),fs=require('node:fs');
+ const handlers={},panel={hidden:true,innerHTML:'',contains:()=>true},language={value:'ru',addEventListener(){}};
+ const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
+ const q=id=>({id,type:'forward',prompt:id,source:id,answer:'right',options:['wrong','right','other','also']});
+ let timer=null;
+ const sandbox={document:doc,setTimeout:fn=>{timer=fn;return 1},clearTimeout:()=>{timer=null},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:{...engine,practice:()=>[q('practice-one'),q('practice-two'),q('practice-three')],assessment:()=>[q('control-one')]},EsProfeStudentAccount:{user:null}}};
+ vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
+ const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
+ const answer=text=>{const options=[...panel.innerHTML.matchAll(/data-lw="answer" data-index="(\d+)"[^>]*>([^<]+)<\/button>/g)];const opt=options.find(x=>x[2]===text);assert.ok(opt);click('answer',{index:opt[1]});assert.ok(timer);const next=timer;next()};
+ sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'appointment'});
+ assert.match(panel.innerHTML,/el médico de cabecera/);assert.match(panel.innerHTML,/разговорный вариант/);
+ click('practice');answer('wrong');
+ for(let i=0;i<3;i++)answer('right');
+ assert.match(panel.innerHTML,/control-one/);answer('right');
+ assert.match(panel.innerHTML,/Повторение ошибок/);assert.match(panel.innerHTML,/practice-one/);
+ answer('wrong');assert.match(panel.innerHTML,/practice-one/);answer('right');
+ assert.match(panel.innerHTML,/100%/);assert.match(panel.innerHTML,/Задания с ошибками · 1/);
 });
