@@ -13,7 +13,38 @@
   function practice(lesson,lang){
     const vocab=lesson.words.flatMap((r,i)=>['forward','reverse'].map(type=>question(r,lesson.words,lang,type,lesson.id+'-v-'+i+'-'+type,lesson.variants)));
     const phrases=lesson.dialogue.flatMap((r,i)=>['forward','reverse'].map(type=>question(r,lesson.dialogue,lang,type,lesson.id+'-phrase-'+i+'-'+type)));
-    return shuffle(vocab.concat(phrases));
+    const all=vocab.concat(phrases), forward=shuffle(all.filter(q=>q.type==='forward')), reverse=shuffle(all.filter(q=>q.type==='reverse'));
+    // Randomise content, alternating direction in the mixed mode.
+    const first=Math.random()<.5?forward:reverse, second=first===forward?reverse:forward;
+    return first.flatMap((q,i)=>[q,second[i]]);
+  }
+  function selectPracticeDirection(base,direction){
+    return direction==='mixed'?base.slice():base.filter(q=>q.type===direction);
+  }
+  // Change only unanswered first attempts. Already answered items and all
+  // scheduled mistake retries keep their original direction and score.
+  function changePracticeDirection(state,direction){
+    if(!['mixed','forward','reverse'].includes(direction)||state.assessment||state.review)return false;
+    const eligible=selectPracticeDirection(state.base,direction).filter(q=>!state.seen.has(q.id));
+    const remaining=state.list.slice(state.index);
+    const retries=remaining.map((q,i)=>({q,i})).filter(x=>x.q.retry);
+    let next=eligible.slice();
+    if(direction==='mixed'){
+      const f=eligible.filter(q=>q.type==='forward'), r=eligible.filter(q=>q.type==='reverse');
+      const last=state.list[state.index-1]?.type;
+      let turn=last==='forward'?'reverse':'forward';next=[];
+      while(f.length||r.length){
+        const preferred=turn==='forward'?f:r, other=turn==='forward'?r:f;
+        const q=(preferred.length?preferred:other).shift();next.push(q);
+        turn=q.type==='forward'?'reverse':'forward';
+      }
+    }
+    for(const {q,i} of retries)next.splice(Math.min(i,next.length),0,q);
+    if(!next.length)return false;
+    state.list=state.list.slice(0,state.index).concat(next);
+    state.total=state.seen.size+eligible.length;
+    state.direction=direction;
+    return true;
   }
   function assessment(lesson,lang){
     const words=shuffle(lesson.words);
@@ -46,6 +77,6 @@
     state.list=shuffle([...state.wrong.values()]).map(repeatQuestion);
     state.index=0;state.review=true;
   }
-  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview};
+  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview,selectPracticeDirection,changePracticeDirection};
   if(typeof module!=='undefined')module.exports=root.EsProfeLifeWorkEngine;
 })(typeof window==='undefined'?globalThis:window);

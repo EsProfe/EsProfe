@@ -90,3 +90,43 @@ test('automatic flow carries practice errors into final control review',()=>{
  answer('wrong');assert.match(panel.innerHTML,/practice-one/);answer('right');
  assert.match(panel.innerHTML,/100%/);assert.match(panel.innerHTML,/Задания с ошибками · 1/);
 });
+test('mixed alternates directions and fixed modes contain only the selected direction in every language',()=>{
+ for(const lang of ['ru','uk','en','es'])for(const l of health.lessons){
+  const base=engine.practice(l,lang);
+  assert.ok(base.every((q,i)=>!i||q.type!==base[i-1].type));
+  for(const direction of ['forward','reverse']){
+    const list=engine.selectPracticeDirection(base,direction);
+    assert.equal(list.length,base.length/2);assert.ok(list.every(q=>q.type===direction));
+  }
+ }
+});
+test('switching directions preserves answered questions, pending retries and original mistakes',()=>{
+ const base=engine.practice(health.lessons[0],'uk');
+ const st={base,list:base.slice(),index:0,total:base.length,seen:new Set(),correct:0,wrong:new Map(),history:new Map(),direction:'mixed'};
+ const missed=st.list[0];engine.record(st,missed,false,'wrong');st.index++;
+ assert.equal(engine.changePracticeDirection(st,'reverse'),true);
+ assert.equal(st.seen.size,1);assert.equal(st.wrong.size,1);assert.equal(st.correct,0);
+ assert.ok(st.list.slice(st.index).some(q=>q.retry&&q.id===missed.id));
+ assert.ok(st.list.slice(st.index).filter(q=>!q.retry).every(q=>q.type==='reverse'&&!st.seen.has(q.id)));
+ assert.equal(engine.changePracticeDirection(st,'mixed'),true);
+ const remaining=st.list.slice(st.index).filter(q=>!q.retry);
+ assert.equal(remaining.length,base.length-1);
+ assert.equal(new Set(remaining.map(q=>q.id)).size,remaining.length);
+ assert.ok(st.list.slice(st.index).some(q=>q.retry&&q.id===missed.id));
+ assert.ok(remaining.every((q,i)=>!i||q.type!==remaining[i-1].type));
+ assert.equal(st.total,base.length);
+});
+test('direction controls switch live without resetting, localize, and are hidden in assessment',()=>{
+ const vm=require('node:vm'),fs=require('node:fs');
+ const handlers={},panel={hidden:true,innerHTML:'',contains:()=>true},language={value:'uk',addEventListener(){}};
+ const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
+ const sandbox={document:doc,setTimeout:()=>1,clearTimeout(){},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:engine,EsProfeStudentAccount:{user:null}}};
+ vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
+ const click=action=>{for(const fn of handlers.click)fn({target:{closest:()=>({dataset:{lw:action}})}})};
+ sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'appointment'});click('practice');
+ assert.match(panel.innerHTML,/1 \/ 52/);assert.match(panel.innerHTML,/Змішаний режим/);
+ click('direction');assert.match(panel.innerHTML,/1 \/ 26/);assert.match(panel.innerHTML,/Виберіть переклад/);assert.match(panel.innerHTML,/ES → UA/);
+ click('direction');assert.match(panel.innerHTML,/Виберіть іспанську фразу/);assert.match(panel.innerHTML,/UA → ES/);
+ click('mixed-direction');assert.match(panel.innerHTML,/1 \/ 52/);
+ click('test');assert.doesNotMatch(panel.innerHTML,/data-lw="direction"/);
+});

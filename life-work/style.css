@@ -52,3 +52,7 @@
 .lw-variant{display:block;color:#546d7c;margin-top:3px}
 #lifeWork .lw-variant .lw-icon{min-height:26px;padding:2px 6px}
 .lw-summary{margin-top:8px}.lw-summary summary{cursor:pointer;color:#175780;font-weight:650}
+.lw-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.lw-direction{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+#lifeWork .lw-direction button{padding:5px 9px;min-height:31px;font-size:12px}
+@media(max-width:700px){.lw-direction{gap:4px}#lifeWork .lw-direction button{padding:5px 8px;min-height:31px}}

@@ -14,9 +14,16 @@ const feedbackCopy={
  en:{wrong:'Incorrect',retry:'This task will return after 1–2 questions.',review:'Review mistakes',previous:'Your previous answer',summary:'Missed questions'},
  es:{wrong:'Incorrecto',retry:'Repetirás esta actividad tras 1–2 preguntas.',review:'Repaso de errores',previous:'Tu respuesta anterior',summary:'Actividades con errores'}
 };
+const directionLabels={
+  ru:{mixed:'Смешанный режим',switch:'Сменить направление перевода',complete:'Все задания этого направления уже пройдены.'},
+  uk:{mixed:'Змішаний режим',switch:'Змінити напрям перекладу',complete:'Усі завдання цього напрямку вже пройдено.'},
+  en:{mixed:'Mixed mode',switch:'Switch translation direction',complete:'All tasks in this direction are already completed.'},
+  es:{mixed:'Modo mixto',switch:'Cambiar dirección',complete:'Ya has completado las actividades en esta dirección.'}
+};
+const DC=()=>directionLabels[lang()]||directionLabels.ru;
 const FC=()=>feedbackCopy[lang()]||feedbackCopy.ru;
 const roleIndex={'Paciente':50,'Recepción':51,'Médico':52,'Personal sanitario':53,'Cliente':54,'Farmacéutico':55,'Persona que llama':56,'Operador':57};
-let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0, pendingMistakes=new Map(), mistakeHistory=new Map(), nextTimer=null;
+let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0, pendingMistakes=new Map(), mistakeHistory=new Map(), nextTimer=null, practiceDirection='mixed', directionNotice=false;
 const lang=()=>document.getElementById('language')?.value||'ru';
 const labels=()=>ui[lang()]||ui.ru;
 const L=i=>labels()[i];
@@ -45,8 +52,9 @@ function cancelAdvance(){if(nextTimer!==null){clearTimeout(nextTimer);nextTimer=
 function resetMistakes(){cancelAdvance();pendingMistakes=new Map();mistakeHistory=new Map();}
 function startQuiz(assessment){
   cancelAdvance();if(!assessment)resetMistakes();
-  const list=assessment?engine.assessment(lesson,lang()):engine.practice(lesson,lang());
-  quiz={list,index:0,total:list.length,correct:0,seen:new Set(),wrong:pendingMistakes,history:mistakeHistory,assessment,review:false,saved:false};chosen=null;page=assessment?'test':'practice';render();
+  const base=assessment?engine.assessment(lesson,lang()):engine.practice(lesson,lang());
+  const list=assessment?base.slice():engine.selectPracticeDirection(base,practiceDirection);directionNotice=false;
+  quiz={base,list,direction:assessment?'mixed':practiceDirection,index:0,total:list.length,correct:0,seen:new Set(),wrong:pendingMistakes,history:mistakeHistory,assessment,review:false,saved:false};chosen=null;page=assessment?'test':'practice';render();
 }
 function openLesson(id){
   const target=course.lessons.find(x=>x.id===id);if(!target)return;
@@ -82,11 +90,22 @@ function dialogue(){
   const i=offset,lines=lesson.dialogue.slice(i*2,i*2+2),total=Math.ceil(lesson.dialogue.length/2);
   return '<div class="lw-card"><div class="lw-actions">'+b(L(10),'listen-dialogue')+b(L(reveal?33:32),'toggle-translation','','lw-secondary')+'</div><div class="lw-dialogue">'+lines.map((r,j)=>'<div class="lw-line">'+b('🔊','line-audio','data-index="'+(i*2+j)+'" aria-label="'+esc(L(10))+'"','lw-icon')+'<small class="lw-muted">'+esc(L(roleIndex[lesson.roles[j]])||lesson.roles[j])+'</small><p><strong>'+esc(r[0])+'</strong></p>'+(reveal?'<p>'+esc(trans(r))+'</p>':'')+'</div>').join('')+'</div><div class="lw-nav">'+b(L(8),'prev-page',i===0?'disabled':'','lw-secondary')+'<span>'+ (i+1)+' / '+total+'</span>'+b(i+1===total?L(5)+' →':L(9),'next-page')+'</div></div>';
 }
+function directionControls(){
+  if(!quiz||quiz.assessment||quiz.review)return '';
+  const c=DC(), code=({ru:'RU',uk:'UA',en:'EN'})[lang()];
+  const direction=quiz.direction==='reverse'?'reverse':'forward';
+  const label=code?(direction==='reverse'?code+' → ES':'ES → '+code):(direction==='reverse'?'Significado → término':'Término → significado');
+  const disabled=chosen!==null?' disabled':'';
+  return '<div class="lw-direction" role="group" aria-label="'+esc(c.switch)+'">'+
+    b('⇄ '+label,'direction','title="'+esc(c.switch)+'" aria-label="'+esc(c.switch)+': '+esc(label)+'" aria-pressed="'+(quiz.direction!=='mixed')+'"'+disabled,quiz.direction!=='mixed'?'lw-active':'lw-secondary')+
+    b(c.mixed,'mixed-direction','aria-pressed="'+(quiz.direction==='mixed')+'"'+disabled,quiz.direction==='mixed'?'lw-active':'lw-secondary')+
+    '</div>';
+}
 function question(){
   const q=quiz.list[quiz.index];if(!q)return result();
   const type={forward:13,reverse:14,listen:15,reply:16}[q.type], f=FC();
   const target=q.type==='reply'?lesson.dialogue.find(r=>r[0]===q.answer):null;
-  return '<div class="lw-card"><div class="lw-meta"><small>'+esc(quiz.review?f.review:L(type))+' · '+(quiz.review?quiz.index+1:Math.min(quiz.total,quiz.seen.size+(quiz.seen.has(q.id)?0:1)))+' / '+(quiz.review?quiz.list.length:quiz.total)+(q.retry&&!quiz.review?' · 🔁':'')+'</small></div><div class="lw-progress"><span style="width:'+100*(quiz.review?quiz.index/quiz.list.length:quiz.seen.size/quiz.total)+'%"></span></div><div class="lw-question">'+(q.type==='listen'?b('🔊 '+L(10),'question-audio'):esc(q.prompt))+(target?'<p class="lw-muted">'+esc(trans(target))+'</p>':'')+(quiz.review&&q.previousAnswer?'<p class="lw-muted">'+esc(f.previous)+': '+esc(q.previousAnswer)+'</p>':'')+'</div><div class="lw-options">'+q.options.map((o,i)=>b(o,'answer','data-index="'+i+'" '+(chosen!==null?'disabled':''),'lw-option '+(chosen!==null?(o===q.answer?'lw-correct':i===chosen?'lw-wrong':''):''))).join('')+'</div><div aria-live="polite">'+(chosen!==null?'<p class="lw-feedback '+(q.options[chosen]===q.answer?'lw-ok':'lw-error')+'"><strong>'+esc(q.options[chosen]===q.answer?'✅ '+L(17):'❌ '+f.wrong+' · '+L(18)+' '+q.answer+(!quiz.review?' · '+f.retry:''))+'</strong></p>':'')+'</div></div>';
+  return '<div class="lw-card"><div class="lw-meta"><small>'+esc(quiz.review?f.review:L(type))+' · '+(quiz.review?quiz.index+1:Math.min(quiz.total,quiz.seen.size+(quiz.seen.has(q.id)?0:1)))+' / '+(quiz.review?quiz.list.length:quiz.total)+(q.retry&&!quiz.review?' · 🔁':'')+'</small>'+directionControls()+'</div>'+(directionNotice?'<p class="lw-muted" role="status">'+esc(DC().complete)+'</p>':'')+'<div class="lw-progress"><span style="width:'+100*(quiz.review?quiz.index/quiz.list.length:quiz.seen.size/quiz.total)+'%"></span></div><div class="lw-question">'+(q.type==='listen'?b('🔊 '+L(10),'question-audio'):esc(q.prompt))+(target?'<p class="lw-muted">'+esc(trans(target))+'</p>':'')+(quiz.review&&q.previousAnswer?'<p class="lw-muted">'+esc(f.previous)+': '+esc(q.previousAnswer)+'</p>':'')+'</div><div class="lw-options">'+q.options.map((o,i)=>b(o,'answer','data-index="'+i+'" '+(chosen!==null?'disabled':''),'lw-option '+(chosen!==null?(o===q.answer?'lw-correct':i===chosen?'lw-wrong':''):''))).join('')+'</div><div aria-live="polite">'+(chosen!==null?'<p class="lw-feedback '+(q.options[chosen]===q.answer?'lw-ok':'lw-error')+'"><strong>'+esc(q.options[chosen]===q.answer?'✅ '+L(17):'❌ '+f.wrong+' · '+L(18)+' '+q.answer+(!quiz.review?' · '+f.retry:''))+'</strong></p>':'')+'</div></div>';
 }
 function mistakeSummary(){
   const entries=[...mistakeHistory.values()];
@@ -136,6 +155,14 @@ function act(e){
   if(!lesson)return;
   if(['glossary','dialogue','homework'].includes(action)){cancelAdvance();page=action;offset=0;reveal=false;quiz=null;render();return;}
   if(action==='practice'||action==='test'){startQuiz(action==='test');return;}
+  if(action==='direction'||action==='mixed-direction'){
+    if(!quiz||quiz.assessment||quiz.review||chosen!==null)return;
+    const next=action==='mixed-direction'?'mixed':quiz.direction==='forward'?'reverse':'forward';
+    if(next===quiz.direction)return;
+    directionNotice=!engine.changePracticeDirection(quiz,next);
+    if(!directionNotice)practiceDirection=next;
+    render();return;
+  }
   if(action==='prev-page'){offset=Math.max(0,offset-1);render();return;}
   if(action==='next-page'){
     const max=Math.ceil((page==='glossary'?lesson.words.length:lesson.dialogue.length)/(page==='glossary'?5:2));
@@ -150,7 +177,7 @@ function act(e){
   if(action==='question-audio'){say(quiz.list[quiz.index].source);return;}
   if(action==='answer'&&quiz&&chosen===null){
     const q=quiz.list[quiz.index];if(!q||!q.options[i])return;
-    chosen=i;const correct=q.options[i]===q.answer;engine.record(quiz,q,correct,q.options[i]);render();
+    directionNotice=false;chosen=i;const correct=q.options[i]===q.answer;engine.record(quiz,q,correct,q.options[i]);render();
     const current=quiz,index=quiz.index;nextTimer=setTimeout(()=>{if(quiz===current&&quiz.index===index&&chosen!==null)advance();},correct?(quiz.review?800:650):(quiz.review?1200:1100));return;
   }
   if(action==='next-question'&&chosen!==null){advance();return;}
