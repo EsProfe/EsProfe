@@ -106,5 +106,3 @@
   document.addEventListener("visibilitychange", () => { if(document.visibilityState==="hidden") save(); });
   window.EsProfeCloudSync = Object.freeze({ restore, save, get status(){return status;} });
 })();
-
-
