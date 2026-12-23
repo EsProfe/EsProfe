@@ -369,6 +369,21 @@
       "format": "text"
     },
     {
+      "id": "refuerzo-el-partido-del-recreo",
+      "level": "A2",
+      "title": "El partido del recreo",
+      "author": "Maestro Mateo",
+      "series": "Lecturas graduadas",
+      "source": "Refuerzo Educativo",
+      "access": "online",
+      "url": "https://refuerzoeducativo.es/espanol-lectura-graduada-a2-el-partido-del-recreo/",
+      "kind": "story",
+      "plus": false,
+      "downloadUrl": "https://refuerzoeducativo.es/wp-content/uploads/2026/11/espanol-lectura-graduada-a2-el-partido-del-recreo.pdf",
+      "downloadFormat": "pdf",
+      "format": "both"
+    },
+    {
       "id": "gs-los-platanos",
       "level": "B1",
       "title": "Los plátanos de mi abuela",
