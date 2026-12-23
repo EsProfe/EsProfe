@@ -104,9 +104,19 @@ function tabs(){
 function variants(row,index){
   return (lesson.variants?.[row[0]]||[]).map((v,j)=>'<small class="lw-variant"><strong>'+esc(v.es)+'</strong> ('+esc(v.register[lang()]||v.register.ru)+') '+b('🔊','variant-audio','aria-label="'+esc(L(10))+'" data-index="'+index+'" data-variant="'+j+'"','lw-icon')+'</small>').join('');
 }
+const glossaryCopy={
+  ru:{add:'Добавить в личный словарь для повторения',saved:'Уже в личном словаре'},
+  uk:{add:'Додати до особистого словника для повторення',saved:'Уже в особистому словнику'},
+  en:{add:'Add to your vocabulary for review',saved:'Already in your vocabulary'},
+  es:{add:'Añadir a mi vocabulario para repasar',saved:'Ya está en mi vocabulario'}
+};
 function glossary(){
-  const size=5, pages=Math.ceil(lesson.words.length/size),saved=window.getProgressData?.()?.personalWords||[];
-  return '<div class="lw-card">'+lesson.words.slice(offset*size,offset*size+size).map((r,i)=>'<div class="lw-word"><div><strong>'+esc(r[0])+'</strong>'+variants(r,offset*size+i)+'</div><span>'+esc(trans(r))+'</span><div class="lw-controls">'+b('🔊','word-audio','aria-label="'+esc(L(10))+'" data-index="'+(offset*size+i)+'"','lw-icon')+(signed()?b(saved.some(x=>x.word===r[0])?'✓':'+','save-word','aria-label="'+esc(L(saved.some(x=>x.word===r[0])?12:11))+'" data-index="'+(offset*size+i)+'"','lw-icon'):'')+'</div></div>').join('')+'<div class="lw-nav">'+b(L(8),'prev-page',offset===0?'disabled':'','lw-secondary')+'<span class="lw-muted">'+(offset+1)+' / '+pages+'</span>'+b(offset+1===pages?L(4)+' →':L(9),'next-page')+'</div></div>';
+  const size=5, pages=Math.ceil(lesson.words.length/size),saved=window.getProgressData?.()?.personalWords||[], c=glossaryCopy[lang()]||glossaryCopy.ru;
+  const legend=signed()?'<div class="lw-glossary-legend"><span><strong aria-hidden="true">+</strong> — '+esc(c.add)+'</span><span><strong aria-hidden="true">✓</strong> — '+esc(c.saved)+'</span></div>':'';
+  return '<div class="lw-card">'+legend+lesson.words.slice(offset*size,offset*size+size).map((r,i)=>{
+    const stored=saved.some(x=>x.word===r[0]), label=stored?c.saved:c.add;
+    return '<div class="lw-word"><div><strong>'+esc(r[0])+'</strong>'+variants(r,offset*size+i)+'</div><span>'+esc(trans(r))+'</span><div class="lw-controls">'+b('🔊','word-audio','aria-label="'+esc(L(10))+'" title="'+esc(L(10))+'" data-index="'+(offset*size+i)+'"','lw-icon')+(signed()?b(stored?'✓':'+','save-word','aria-label="'+esc(label)+'" title="'+esc(label)+'" data-index="'+(offset*size+i)+'"','lw-icon'):'')+'</div></div>';
+  }).join('')+'<div class="lw-nav">'+b(L(8),'prev-page',offset===0?'disabled':'','lw-secondary')+'<span class="lw-muted">'+(offset+1)+' / '+pages+'</span>'+b(offset+1===pages?L(4)+' →':L(9),'next-page')+'</div></div>';
 }
 function dialogue(){
   const i=offset,lines=lesson.dialogue.slice(i*2,i*2+2),total=Math.ceil(lesson.dialogue.length/2);

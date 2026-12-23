@@ -42,9 +42,10 @@ test('screen flow, guest boundary, signed-in result isolated from A1, dictionary
  const app=sandbox.window.EsProfeLifeWork;
  const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
  app.open({course:'health'});assert.match(panel.innerHTML,/143/);
+ app.open({course:'health',lesson:'appointment'});assert.doesNotMatch(panel.innerHTML,/lw-glossary-legend/);
  click('lesson',{id:'pharmacy'});assert.equal(opened,1);
- user={id:'test'};for(const fn of handlers['esprofe:accountChanged'])fn();assert.equal(app.resumeAccount(),true);assert.match(panel.innerHTML,/В аптеке/);
- click('save-word',{index:'0'});assert.equal(state.personalWords[0].word,'la farmacia');
+ user={id:'test'};for(const fn of handlers['esprofe:accountChanged'])fn();assert.equal(app.resumeAccount(),true);assert.match(panel.innerHTML,/В аптеке/);assert.match(panel.innerHTML,/Добавить в личный словарь для повторения/);assert.match(panel.innerHTML,/title="Добавить в личный словарь для повторения"/);
+ click('save-word',{index:'0'});assert.equal(state.personalWords[0].word,'la farmacia');assert.match(panel.innerHTML,/title="Уже в личном словаре"/);assert.match(panel.innerHTML,/data-lw="save-word"[^>]*>✓/);
  click('test');click('answer',{index:'0'});assert.equal(saved,0);assert.equal(scheduled.size,1);[...scheduled.values()][0]();assert.equal(saved,1);
  assert.equal(state.specialCourses.health.pharmacy.cleared,true);assert.equal(state.lessons.A1['a1-test'].cleared,true);
  user=null;for(const fn of handlers['esprofe:accountChanged'])fn();assert.doesNotMatch(panel.innerHTML,/✓ Пройдено/);
