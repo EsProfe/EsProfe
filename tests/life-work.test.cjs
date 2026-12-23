@@ -152,3 +152,38 @@ test('full 52-question bank is served in non-overlapping batches of 18, 18 and 1
   assert.equal(used.size,direction==='mixed'?52:26);
  }
 });
+test('written homework has three prompts and verified answers in all seven lessons and four languages',()=>{
+ for(const lesson of health.lessons)for(const lang of ['ru','uk','en','es']){
+  const rows=engine.homeworkRows(lesson,lang);
+  assert.equal(rows.length,3);
+  for(const r of rows){
+   assert.ok(r.prompt&&r.answers.length>=2);
+   assert.equal(engine.homeworkCheck(r.answers[0].toUpperCase().replace(/[¿?¡!.,]/g,' '),r.answers),'correct');
+   assert.equal(engine.homeworkCheck('   ',r.answers),'empty');
+   assert.equal(engine.homeworkCheck('No conozco la respuesta.',r.answers),'compare');
+   if(lang==='es')assert.equal(engine.homeworkCheck(r.prompt,r.answers),'compare');
+  }
+ }
+ const first=engine.homeworkRows(health.lessons[0],'ru')[0];
+ assert.equal(engine.homeworkCheck('Buenos días. Quisiera pedir cita con el médico de familia.',first.answers),'correct');
+ assert.equal(engine.homeworkCheck('Buenos dias. Quisiera pedir cita con el medico de familia.',first.answers),'accents');
+ assert.equal(engine.homeworkCheck('manana',['mañana']),'compare');
+});
+test('written homework input, check, edit and recheck preserve the draft and escape content',()=>{
+ const vm=require('node:vm'),fs=require('node:fs');
+ const handlers={}, panel={hidden:true,innerHTML:'',contains:()=>true};
+ const language={value:'ru',addEventListener(){}};
+ const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
+ const sandbox={document:doc,setTimeout:()=>1,clearTimeout(){},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:engine,EsProfeStudentAccount:{user:null}}};
+ vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
+ const click=action=>{for(const fn of handlers.click)fn({target:{closest:()=>({dataset:{lw:action}})}})};
+ const type=(i,value)=>{for(const fn of handlers.input)fn({target:{dataset:{lwWriting:String(i)},value}})};
+ sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'appointment'});click('homework');
+ assert.equal((panel.innerHTML.match(/<textarea /g)||[]).length,3);assert.doesNotMatch(panel.innerHTML,/Образец:/);
+ type(0,'Buenos días. Quisiera pedir cita con el médico de familia.');
+ type(1,'Si. Hay alguna hora disponible mañana?');type(2,'<script>test</script>');
+ click('writing-check');assert.match(panel.innerHTML,/1 \/ 3/);assert.match(panel.innerHTML,/Проверьте ударения/);assert.match(panel.innerHTML,/Сравните с образцом/);assert.match(panel.innerHTML,/&lt;script&gt;test/);assert.match(panel.innerHTML,/readonly/);
+ click('writing-edit');assert.match(panel.innerHTML,/médico de familia/);assert.doesNotMatch(panel.innerHTML,/readonly/);
+ type(1,'Sí. ¿Hay alguna hora disponible mañana?');type(2,'Sí, perfecto. Muchas gracias.');
+ click('writing-check');assert.match(panel.innerHTML,/3 \/ 3/);
+});

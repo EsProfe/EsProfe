@@ -80,6 +80,28 @@
     state.list=shuffle([...state.wrong.values()]).map(repeatQuestion);
     state.index=0;state.review=true;
   }
-  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview,selectPracticeDirection,changePracticeDirection,practiceBatch,PRACTICE_BATCH_SIZE};
+  // Ignore capitalization, spacing and punctuation, but retain Spanish accents and ñ.
+  function normalizeWriting(value){
+    return String(value??'').normalize('NFC').toLocaleLowerCase('es').replace(/[¿?¡!.,;:«»"“”]/g,' ').replace(/\s+/g,' ').trim();
+  }
+  function homeworkCheck(value,answers){
+    const normalized=normalizeWriting(value);
+    if(!normalized)return 'empty';
+    const options=answers.map(normalizeWriting);
+    if(options.includes(normalized))return 'correct';
+    const accents=v=>v.replace(/[áéíóú]/g,c=>({á:'a',é:'e',í:'i',ó:'o',ú:'u'})[c]);
+    if(options.some(a=>accents(a)===accents(normalized)))return 'accents';
+    // An unrecognized free translation might be valid: do not claim it is wrong.
+    return 'compare';
+  }
+  function homeworkRows(lesson,lang){
+    return lesson.dialogue.filter((_,i)=>i%2===0).map((row,i)=>{
+      const alternatives=lesson.homeworkAlternatives?.[i]||[];
+      const prompt=lang==='es'?(alternatives[0]||row[4]):translation(row,lang);
+      const answers=[row[0],...alternatives].filter(a=>lang!=='es'||normalizeWriting(a)!==normalizeWriting(prompt));
+      return {prompt,answers};
+    });
+  }
+  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview,selectPracticeDirection,changePracticeDirection,practiceBatch,PRACTICE_BATCH_SIZE,homeworkRows,homeworkCheck};
   if(typeof module!=='undefined')module.exports=root.EsProfeLifeWorkEngine;
 })(typeof window==='undefined'?globalThis:window);

@@ -26,11 +26,18 @@ const batchCopy={
   en:{done:'Practice complete',more:'More',control:'Go to assessment',pending:'Mistakes will be reviewed after assessment.'},
   es:{done:'Práctica completada',more:'Más',control:'Ir a la evaluación',pending:'Repasarás los errores después de la evaluación.'}
 };
+const writingCopy={
+  ru:{intro:'Напишите перевод на испанском и нажмите «Проверить».',placeholder:'Ваш перевод на испанский',check:'Проверить',edit:'Исправить ответы',correct:'Верно',accents:'Проверьте ударения',compare:'Сравните с образцом: возможен другой верный перевод.',empty:'Нет ответа',model:'Образец',score:'Совпало с проверенными вариантами'},
+  uk:{intro:'Напишіть переклад іспанською та натисніть «Перевірити».',placeholder:'Ваш переклад іспанською',check:'Перевірити',edit:'Виправити відповіді',correct:'Правильно',accents:'Перевірте наголоси',compare:'Порівняйте зі зразком: можливий інший правильний переклад.',empty:'Немає відповіді',model:'Зразок',score:'Збіглося з перевіреними варіантами'},
+  en:{intro:'Write the translation in Spanish, then check your answers.',placeholder:'Your Spanish translation',check:'Check answers',edit:'Edit answers',correct:'Correct',accents:'Check accent marks',compare:'Compare with the model: another translation may be correct.',empty:'No answer',model:'Model',score:'Matches accepted answers'},
+  es:{intro:'Reformula las frases con las expresiones del diálogo y comprueba tus respuestas.',placeholder:'Escribe tu frase en español',check:'Comprobar',edit:'Corregir respuestas',correct:'Correcto',accents:'Revisa las tildes',compare:'Compara con el modelo: puede haber otra respuesta válida.',empty:'Sin respuesta',model:'Modelo',score:'Coinciden con las respuestas aceptadas'}
+};
+const WC=()=>writingCopy[lang()]||writingCopy.ru;
 const BC=()=>batchCopy[lang()]||batchCopy.ru;
 const DC=()=>directionLabels[lang()]||directionLabels.ru;
 const FC=()=>feedbackCopy[lang()]||feedbackCopy.ru;
 const roleIndex={'Paciente':50,'Recepción':51,'Médico':52,'Personal sanitario':53,'Cliente':54,'Farmacéutico':55,'Persona que llama':56,'Operador':57};
-let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0, pendingMistakes=new Map(), mistakeHistory=new Map(), nextTimer=null, practiceDirection='mixed', directionNotice=false, practiceUsed=new Set(), practiceBank=null;
+let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0, pendingMistakes=new Map(), mistakeHistory=new Map(), nextTimer=null, practiceDirection='mixed', directionNotice=false, practiceUsed=new Set(), practiceBank=null, writingDraft=null;
 const lang=()=>document.getElementById('language')?.value||'ru';
 const labels=()=>ui[lang()]||ui.ru;
 const L=i=>labels()[i];
@@ -74,7 +81,7 @@ function startQuiz(assessment,more=false){
 function openLesson(id){
   const target=course.lessons.find(x=>x.id===id);if(!target)return;
   if(target!==course.lessons[0]&&!signed()){pending=id;window.EsProfeStudentAccount?.open();return;}
-  resetMistakes();lesson=target;page='glossary';offset=0;reveal=false;quiz=null;chosen=null;render();
+  resetMistakes();writingDraft=null;lesson=target;page='glossary';offset=0;reveal=false;quiz=null;chosen=null;render();
 }
 function header(){
   return '<div class="lw-header">'+(lesson&&page!=='programme'&&page!=='courses'&&lesson.image?'<img class="lw-lesson-image" src="'+esc(lesson.image)+'" alt="" width="76" height="54">':'')+'<div class="lw-heading"><p class="lw-muted">'+esc(L(0))+'</p><h1>'+esc(lesson&&page!=='programme'&&page!=='courses'?title(lesson):page==='courses'?L(0):title(course))+'</h1></div><div class="lw-actions">'+(page!=='courses'?b(L(1),'courses','','lw-secondary'):'')+(lesson&&page!=='programme'&&page!=='courses'?b(L(2),'programme','','lw-secondary'):'')+b(L(43),'exit','','lw-secondary')+'</div></div>';
@@ -135,8 +142,14 @@ function result(){
   return '<div class="lw-card"><h2>'+esc(L(20))+' · '+score+'%</h2><p>'+quiz.correct+' / '+quiz.total+'</p>'+(quiz.wrong.size?'<p class="lw-notice">'+quiz.wrong.size+' · '+esc(L(19))+'</p>'+b(L(19),'review'):'<p>'+esc(L(46))+'</p>'+(quiz.assessment&&score<80?'<p>'+esc(L(48))+'</p>'+b(L(21),'test'):quiz.assessment?'<p>'+esc(L(47))+' '+score+'%</p>':'')+b(quiz.assessment?L(40):L(6),'finish'))+mistakeSummary()+(!signed()?'<p class="lw-muted">'+esc(L(42))+'</p>'+b(L(25),'sign-in','','lw-secondary'):'')+'</div>';
 }
 function homework(){
- const rows=lesson.dialogue.filter((_,i)=>i%2===0);
- return '<div class="lw-card"><p>'+esc(L(29))+'</p>'+rows.map(r=>'<div class="lw-word"><span>'+esc(trans(r))+'</span><strong>'+(reveal?esc(r[0]):'—')+'</strong><span></span></div>').join('')+'<div class="lw-nav">'+b(L(reveal?31:30),'toggle-translation','','lw-secondary')+b(L(2),'programme')+'</div></div>';
+ const rows=engine.homeworkRows(lesson,lang()), c=WC();
+ if(!writingDraft||writingDraft.lesson!==lesson||writingDraft.lang!==lang())writingDraft={lesson,lang:lang(),values:rows.map(()=>''),checked:false};
+ const d=writingDraft, statuses=rows.map((r,i)=>engine.homeworkCheck(d.values[i],r.answers));
+ const score=statuses.filter(s=>s==='correct').length;
+ return '<div class="lw-card lw-writing"><p aria-live="polite">'+esc(d.checked?c.score+': '+score+' / '+rows.length:c.intro)+'</p>'+rows.map((r,i)=>{
+   const status=statuses[i], id='lw-writing-'+i;
+   return '<div class="lw-writing-row"><label for="'+id+'">'+esc(r.prompt)+'</label><div><textarea id="'+id+'" data-lw-writing="'+i+'" rows="2" maxlength="500" lang="es" spellcheck="false" autocorrect="off" autocomplete="off" placeholder="'+esc(c.placeholder)+'" '+(d.checked?'readonly':'')+'>'+esc(d.values[i])+'</textarea>'+(d.checked?'<div class="lw-writing-feedback lw-writing-'+status+'"><strong>'+esc(c[status])+'</strong>'+(status!=='correct'?'<p>'+esc(c.model)+': <span lang="es">'+esc(r.answers[0])+'</span></p>':'')+'</div>':'')+'</div></div>';
+ }).join('')+'<div class="lw-nav">'+b(d.checked?c.edit:c.check,d.checked?'writing-edit':'writing-check')+b(L(2),'programme','','lw-secondary')+'</div></div>';
 }
 function advance(){
   cancelAdvance();if(!quiz||chosen===null)return;
@@ -159,15 +172,15 @@ function render(){
 }
 function open(opts={}){
   const p=panel();if(!p)return;
-  resetMistakes();running=true;accountId=signed()?.id||null;p.hidden=false;course=catalog[opts.course]||catalog.health;lesson=null;page=opts.course?'programme':'courses';offset=0;quiz=null;reveal=false;pending=null;routePage=0;render();
+  resetMistakes();writingDraft=null;running=true;accountId=signed()?.id||null;p.hidden=false;course=catalog[opts.course]||catalog.health;lesson=null;page=opts.course?'programme':'courses';offset=0;quiz=null;reveal=false;pending=null;routePage=0;render();
   if(opts.lesson)openLesson(opts.lesson);
 }
-function close(){resetMistakes();running=false;if(panel())panel().hidden=true;lesson=null;quiz=null;pending=null;chosen=null;window.speechSynthesis?.cancel();}
+function close(){resetMistakes();writingDraft=null;running=false;if(panel())panel().hidden=true;lesson=null;quiz=null;pending=null;chosen=null;window.speechSynthesis?.cancel();}
 function act(e){
   const button=e.target.closest('[data-lw]');if(!button||!panel()?.contains(button))return;
   const action=button.dataset.lw,i=Number(button.dataset.index);
   if(action==='exit'){document.querySelector(signed()?'[data-action="course"]':'[data-action="home"]')?.click();return;}
-  if(action==='courses'||action==='programme'){resetMistakes();lesson=null;page=action;quiz=null;render();return;}
+  if(action==='courses'||action==='programme'){resetMistakes();writingDraft=null;lesson=null;page=action;quiz=null;render();return;}
   if(action==='lesson'){openLesson(button.dataset.id);return;}
   if(action==='route-prev'||action==='route-next'){routePage=Math.max(0,routePage+(action==='route-next'?1:-1));render();return;}
   if(action==='sign-in'){pending=lesson?.id||null;window.EsProfeStudentAccount?.open();return;}
@@ -188,6 +201,8 @@ function act(e){
     const max=Math.ceil((page==='glossary'?lesson.words.length:lesson.dialogue.length)/(page==='glossary'?5:2));
     if(offset+1<max){offset++;render();}else if(page==='glossary'){page='dialogue';offset=0;render();}else startQuiz(false);return;
   }
+  if(action==='writing-check'&&page==='homework'&&writingDraft){writingDraft.checked=true;render();return;}
+  if(action==='writing-edit'&&page==='homework'&&writingDraft){writingDraft.checked=false;render();return;}
   if(action==='toggle-translation'){reveal=!reveal;render();return;}
   if(action==='variant-audio'){const v=lesson.variants?.[lesson.words[i]?.[0]]?.[Number(button.dataset.variant)];if(v)say(v.es);return;}
   if(action==='word-audio'){say(lesson.words[i][0]);return;}
@@ -207,9 +222,14 @@ function act(e){
   if(action==='finish'){if(quiz.assessment){saveResult();resetMistakes();lesson=null;page='programme';render();}else startQuiz(true);}
 }
 document.addEventListener('click',act);
+document.addEventListener('input',e=>{
+  if(page!=='homework'||!writingDraft||writingDraft.checked||!panel()?.contains(e.target))return;
+  const i=e.target.dataset?.lwWriting;
+  if(i!==undefined&&Object.hasOwn(writingDraft.values,i))writingDraft.values[i]=e.target.value;
+});
 document.addEventListener('esprofe:languageChanged',()=>{if(!running)return;if(quiz){resetMistakes();startQuiz(quiz.assessment);}else {resetMistakes();render();}});
 document.getElementById('language')?.addEventListener('change',()=>{if(!running)return;if(quiz){resetMistakes();startQuiz(quiz.assessment);}else {resetMistakes();render();}});
-document.addEventListener('esprofe:accountChanged',()=>{if(!running)return;const id=signed()?.id||null;if(accountId!==id){resetMistakes();accountId=id;quiz=null;lesson=null;page='programme';render();}});
+document.addEventListener('esprofe:accountChanged',()=>{if(!running)return;const id=signed()?.id||null;if(accountId!==id){resetMistakes();writingDraft=null;accountId=id;quiz=null;lesson=null;page='programme';render();}});
 document.addEventListener('esprofe:progressChanged',()=>{if(running&&(page==='programme'||page==='glossary'))render();});
 window.EsProfeLifeWork={open,close,get active(){return running;},resumeAccount(){if(!running)return false;accountId=signed()?.id||null;const id=pending;pending=null;if(id&&signed())openLesson(id);else render();return true;}};
 })();

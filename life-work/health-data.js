@@ -215,6 +215,45 @@ Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я сл�
     ]
   };
   health.lessons[0].variants={'el médico de familia':[{es:'el médico de cabecera',register:{ru:'разговорный вариант',uk:'розмовний варіант',en:'everyday usage',es:'uso cotidiano'}}]};
+  // Complete, equivalent translations for the three written dialogue prompts.
+  const homeworkAlternatives={
+    appointment:[
+      ['Buenos días. Me gustaría pedir cita con el médico de familia.','Buenos días. Quisiera pedir cita con el médico de familia.','Buenos días. Quiero pedir cita con mi médico de cabecera.','Buenos días. Quisiera pedir una cita con el médico de cabecera.','Buenos días. Quisiera pedir una cita con el médico de familia.'],
+      ['Sí. ¿Hay algún hueco libre para mañana?','Sí. ¿Hay alguna cita disponible mañana?','Sí. ¿Tiene alguna hora libre para mañana?'],
+      ['Sí, estupendo. Muchas gracias.','Sí, muy bien. Muchas gracias.','Sí, genial. Muchas gracias.']
+    ],
+    symptoms:[
+      ['Buenos días. ¿Qué le ocurre?','Buenos días. ¿Qué le sucede?','Buenos días. ¿Qué le preocupa?'],
+      ['¿Cuánto tiempo lleva con estos síntomas?','¿Desde cuándo presenta estos síntomas?'],
+      ['¿Tiene algún síntoma más?','¿Tiene otros síntomas?']
+    ],
+    consultation:[
+      ['¿Toma algún medicamento con regularidad?','¿Toma usted algún medicamento habitualmente?','¿Toma algún medicamento regularmente?'],
+      ['¿Tiene alguna alergia de la que tenga constancia?','¿Tiene usted alguna alergia conocida?'],
+      ['Por favor, túmbese en la camilla.','Acuéstese en la camilla, por favor.']
+    ],
+    tests:[
+      ['Tengo cita para un análisis de sangre.','Tengo una cita para hacerme un análisis de sangre.'],
+      ['Sí, aquí lo tiene. ¿Debo venir en ayunas?','Sí, aquí está. ¿Es necesario venir en ayunas?'],
+      ['¿Dónde puedo ver los resultados?','¿Dónde puedo comprobar los resultados?']
+    ],
+    pharmacy:[
+      ['Buenas tardes. He venido a recoger un medicamento de mi receta.','Buenas tardes. Vengo a buscar un medicamento que me han recetado.'],
+      ['Aquí tiene la receta. ¿Tiene el medicamento disponible?','Aquí la tiene. ¿Lo tiene en existencias?'],
+      ['¿Puede explicarme las indicaciones del prospecto?','¿Me podría explicar las instrucciones del prospecto?']
+    ],
+    followup:[
+      ['¿Está mejor desde la última consulta?','¿Se siente mejor desde la última consulta?'],
+      ['Vamos a comprobar su evolución.','Vamos a ver cómo ha evolucionado.'],
+      ['Al terminar la consulta le indicaré la fecha.','Le diré la fecha cuando termine la consulta.']
+    ],
+    urgent:[
+      ['Necesito ayuda. Alguien se ha caído.','Necesito ayuda. Una persona ha sufrido una caída.'],
+      ['Estoy frente a la entrada del edificio.','Me encuentro delante de la entrada del edificio.'],
+      ['Sí, leeré el nombre de la calle y el número.','Sí, voy a leer el nombre de la calle y el número del edificio.']
+    ]
+  };
+  for(const item of health.lessons)item.homeworkAlternatives=homeworkAlternatives[item.id];
   root.EsProfeLifeWorkCatalog = {health};
   if(typeof module!=='undefined') module.exports={health};
 })(typeof window==='undefined'?globalThis:window);

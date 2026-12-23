@@ -56,3 +56,13 @@
 .lw-direction{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 #lifeWork .lw-direction button{padding:5px 9px;min-height:31px;font-size:12px}
 @media(max-width:700px){.lw-direction{gap:4px}#lifeWork .lw-direction button{padding:5px 8px;min-height:31px}}
+
+.lw-writing-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:10px;padding:8px 0;border-bottom:1px solid #e8eff4;align-items:start}
+.lw-writing-row label{font-size:14px;line-height:1.4;padding-top:5px}
+.lw-writing-row textarea{display:block;width:100%;font:inherit;font-size:15px;line-height:1.4;min-height:44px;resize:vertical;padding:7px 9px;border:1px solid #c5dce9;border-radius:7px;color:#15364a;background:#f7fbfd}
+.lw-writing-row textarea:focus{outline:2px solid #1768ab;outline-offset:1px}
+.lw-writing-row textarea[readonly]{background:#fff}
+.lw-writing-feedback{margin-top:4px;padding:5px 8px;border-radius:6px;color:#805118;background:#fff8df;font-size:13px}
+.lw-writing-feedback.lw-writing-correct{background:#dff0e6;color:#146238}
+.lw-writing-feedback p{margin:2px 0!important}
+@media(max-width:700px){.lw-writing-row{grid-template-columns:1fr;gap:4px;padding:6px 0}.lw-writing-row label{padding-top:0;font-size:13px}.lw-writing-row textarea{font-size:16px;min-height:40px;padding:5px 7px}}
