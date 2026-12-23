@@ -21,26 +21,29 @@
   function selectPracticeDirection(base,direction){
     return direction==='mixed'?base.slice():base.filter(q=>q.type===direction);
   }
-  // Change only unanswered first attempts. Already answered items and all
-  // scheduled mistake retries keep their original direction and score.
+  const PRACTICE_BATCH_SIZE=18;
+  function practiceBatch(base,direction,used=new Set(),limit=PRACTICE_BATCH_SIZE,last){
+    const eligible=selectPracticeDirection(base,direction).filter(q=>!used.has(q.id));
+    if(direction!=='mixed')return eligible.slice(0,limit);
+    const f=eligible.filter(q=>q.type==='forward'), r=eligible.filter(q=>q.type==='reverse');
+    let turn=last?last==='forward'?'reverse':'forward':eligible[0]?.type, next=[];
+    while((f.length||r.length)&&next.length<limit){
+      const preferred=turn==='forward'?f:r, other=turn==='forward'?r:f;
+      const q=(preferred.length?preferred:other).shift();next.push(q);
+      turn=q.type==='forward'?'reverse':'forward';
+    }
+    return next;
+  }
+  // Keep the batch limit, already answered questions and scheduled retries.
   function changePracticeDirection(state,direction){
     if(!['mixed','forward','reverse'].includes(direction)||state.assessment||state.review)return false;
-    const eligible=selectPracticeDirection(state.base,direction).filter(q=>!state.seen.has(q.id));
-    const remaining=state.list.slice(state.index);
-    const retries=remaining.map((q,i)=>({q,i})).filter(x=>x.q.retry);
-    let next=eligible.slice();
-    if(direction==='mixed'){
-      const f=eligible.filter(q=>q.type==='forward'), r=eligible.filter(q=>q.type==='reverse');
-      const last=state.list[state.index-1]?.type;
-      let turn=last==='forward'?'reverse':'forward';next=[];
-      while(f.length||r.length){
-        const preferred=turn==='forward'?f:r, other=turn==='forward'?r:f;
-        const q=(preferred.length?preferred:other).shift();next.push(q);
-        turn=q.type==='forward'?'reverse':'forward';
-      }
-    }
+    const excluded=new Set([...(state.used||[]),...state.seen]);
+    const slots=Math.max(0,(state.batchSize??PRACTICE_BATCH_SIZE)-state.seen.size);
+    const eligible=practiceBatch(state.base,direction,excluded,slots,state.list[state.index-1]?.type);
+    if(!eligible.length)return false;
+    const next=eligible.slice();
+    const retries=state.list.slice(state.index).map((q,i)=>({q,i})).filter(x=>x.q.retry);
     for(const {q,i} of retries)next.splice(Math.min(i,next.length),0,q);
-    if(!next.length)return false;
     state.list=state.list.slice(0,state.index).concat(next);
     state.total=state.seen.size+eligible.length;
     state.direction=direction;
@@ -62,7 +65,7 @@
       return;
     }
     const first=!state.seen.has(question.id);
-    if(first){state.seen.add(question.id);if(correct)state.correct++;}
+    if(first){state.seen.add(question.id);state.used?.add(question.id);if(correct)state.correct++;}
     if(!correct){
       const entry={...question,previousAnswer:selected};
       if(!state.wrong.has(question.id))state.wrong.set(question.id,entry);
@@ -77,6 +80,6 @@
     state.list=shuffle([...state.wrong.values()]).map(repeatQuestion);
     state.index=0;state.review=true;
   }
-  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview,selectPracticeDirection,changePracticeDirection};
+  root.EsProfeLifeWorkEngine={shuffle,translation,practice,assessment,record,repeatQuestion,finalReview,selectPracticeDirection,changePracticeDirection,practiceBatch,PRACTICE_BATCH_SIZE};
   if(typeof module!=='undefined')module.exports=root.EsProfeLifeWorkEngine;
 })(typeof window==='undefined'?globalThis:window);

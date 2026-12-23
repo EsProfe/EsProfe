@@ -71,20 +71,25 @@ test('alternate everyday doctor terminology is used without competing synonymous
  }
  assert.deepEqual(forms,new Set(['el médico de familia','el médico de cabecera']));
 });
-test('automatic flow carries practice errors into final control review',()=>{
+test('optional extra practice carries errors into final control review',()=>{
  const vm=require('node:vm'),fs=require('node:fs');
  const handlers={},panel={hidden:true,innerHTML:'',contains:()=>true},language={value:'ru',addEventListener(){}};
  const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
  const q=id=>({id,type:'forward',prompt:id,source:id,answer:'right',options:['wrong','right','other','also']});
  let timer=null;
- const sandbox={document:doc,setTimeout:fn=>{timer=fn;return 1},clearTimeout:()=>{timer=null},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:{...engine,practice:()=>[q('practice-one'),q('practice-two'),q('practice-three')],assessment:()=>[q('control-one')]},EsProfeStudentAccount:{user:null}}};
+ const sandbox={document:doc,setTimeout:fn=>{timer=fn;return 1},clearTimeout:()=>{timer=null},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:{...engine,practice:()=>[q('practice-one'),...Array.from({length:20},(_,i)=>q('practice-'+(i+2)))],assessment:()=>[q('control-one')]},EsProfeStudentAccount:{user:null}}};
  vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
  const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
  const answer=text=>{const options=[...panel.innerHTML.matchAll(/data-lw="answer" data-index="(\d+)"[^>]*>([^<]+)<\/button>/g)];const opt=options.find(x=>x[2]===text);assert.ok(opt);click('answer',{index:opt[1]});assert.ok(timer);const next=timer;next()};
  sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'appointment'});
  assert.match(panel.innerHTML,/el médico de cabecera/);assert.match(panel.innerHTML,/разговорный вариант/);
  click('practice');answer('wrong');
+ for(let i=0;i<18;i++)answer('right');
+ assert.match(panel.innerHTML,/Практика завершена/);assert.match(panel.innerHTML,/17 \/ 18/);
+ assert.match(panel.innerHTML,/data-lw="more-practice"[^>]*>Ещё/);
+ click('more-practice');assert.match(panel.innerHTML,/1 \/ 3/);
  for(let i=0;i<3;i++)answer('right');
+ assert.match(panel.innerHTML,/3 \/ 3/);click('test');
  assert.match(panel.innerHTML,/control-one/);answer('right');
  assert.match(panel.innerHTML,/Повторение ошибок/);assert.match(panel.innerHTML,/practice-one/);
  answer('wrong');assert.match(panel.innerHTML,/practice-one/);answer('right');
@@ -102,7 +107,7 @@ test('mixed alternates directions and fixed modes contain only the selected dire
 });
 test('switching directions preserves answered questions, pending retries and original mistakes',()=>{
  const base=engine.practice(health.lessons[0],'uk');
- const st={base,list:base.slice(),index:0,total:base.length,seen:new Set(),correct:0,wrong:new Map(),history:new Map(),direction:'mixed'};
+ const st={base,list:engine.practiceBatch(base,'mixed'),index:0,total:18,used:new Set([base[25].id]),seen:new Set(),correct:0,wrong:new Map(),history:new Map(),direction:'mixed'};
  const missed=st.list[0];engine.record(st,missed,false,'wrong');st.index++;
  assert.equal(engine.changePracticeDirection(st,'reverse'),true);
  assert.equal(st.seen.size,1);assert.equal(st.wrong.size,1);assert.equal(st.correct,0);
@@ -110,11 +115,11 @@ test('switching directions preserves answered questions, pending retries and ori
  assert.ok(st.list.slice(st.index).filter(q=>!q.retry).every(q=>q.type==='reverse'&&!st.seen.has(q.id)));
  assert.equal(engine.changePracticeDirection(st,'mixed'),true);
  const remaining=st.list.slice(st.index).filter(q=>!q.retry);
- assert.equal(remaining.length,base.length-1);
+ assert.equal(remaining.length,17);
  assert.equal(new Set(remaining.map(q=>q.id)).size,remaining.length);
  assert.ok(st.list.slice(st.index).some(q=>q.retry&&q.id===missed.id));
  assert.ok(remaining.every((q,i)=>!i||q.type!==remaining[i-1].type));
- assert.equal(st.total,base.length);
+ assert.equal(st.total,18);assert.ok(remaining.every(q=>!st.used.has(q.id)));
 });
 test('direction controls switch live without resetting, localize, and are hidden in assessment',()=>{
  const vm=require('node:vm'),fs=require('node:fs');
@@ -124,9 +129,26 @@ test('direction controls switch live without resetting, localize, and are hidden
  vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
  const click=action=>{for(const fn of handlers.click)fn({target:{closest:()=>({dataset:{lw:action}})}})};
  sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'appointment'});click('practice');
- assert.match(panel.innerHTML,/1 \/ 52/);assert.match(panel.innerHTML,/Змішаний режим/);
- click('direction');assert.match(panel.innerHTML,/1 \/ 26/);assert.match(panel.innerHTML,/Виберіть переклад/);assert.match(panel.innerHTML,/ES → UA/);
+ assert.match(panel.innerHTML,/1 \/ 18/);assert.match(panel.innerHTML,/Змішаний режим/);
+ click('direction');assert.match(panel.innerHTML,/1 \/ 18/);assert.match(panel.innerHTML,/Виберіть переклад/);assert.match(panel.innerHTML,/ES → UA/);
  click('direction');assert.match(panel.innerHTML,/Виберіть іспанську фразу/);assert.match(panel.innerHTML,/UA → ES/);
- click('mixed-direction');assert.match(panel.innerHTML,/1 \/ 52/);
+ click('mixed-direction');assert.match(panel.innerHTML,/1 \/ 18/);
  click('test');assert.doesNotMatch(panel.innerHTML,/data-lw="direction"/);
+});
+
+test('full 52-question bank is served in non-overlapping batches of 18, 18 and 16',()=>{
+ const base=engine.practice(health.lessons[0],'ru');assert.equal(base.length,52);
+ for(const direction of ['mixed','forward','reverse']){
+  const used=new Set(),sizes=[];
+  while(true){
+   const list=engine.practiceBatch(base,direction,used);
+   if(!list.length)break;
+   sizes.push(list.length);
+   for(const q of list){assert.ok(!used.has(q.id));used.add(q.id);}
+   if(direction==='mixed')assert.ok(list.every((q,i)=>!i||q.type!==list[i-1].type));
+   else assert.ok(list.every(q=>q.type===direction));
+  }
+  assert.deepEqual(sizes,direction==='mixed'?[18,18,16]:[18,8]);
+  assert.equal(used.size,direction==='mixed'?52:26);
+ }
 });
