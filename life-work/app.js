@@ -1,0 +1,140 @@
+(function(){
+'use strict';
+const catalog=window.EsProfeLifeWorkCatalog, engine=window.EsProfeLifeWorkEngine;
+if(!catalog||!engine)return;
+const ui={
+ru:['Испанский для жизни и работы','Курсы','Программа','Глоссарий','Диалог','Практика','Контроль','Домашнее задание','Назад','Далее','Слушать','В словарь','Сохранено','Выберите перевод','Выберите испанскую фразу','Прослушайте и выберите перевод','Выберите ответ, соответствующий смыслу','Верно!','Правильный ответ:','Исправить ошибки','Результат первой попытки','Повторить урок','Пройдено','Открыть','Первый урок доступен без регистрации. Остальные — в личном кабинете (пилот).','Войти / создать профиль','Слова и выражения','Уроки','Учебные диалоги, не медицинские рекомендации.','Проверьте себя: переведите фразы на испанский, затем откройте образец.','Показать образец','Скрыть образец','Показать перевод','Скрыть перевод','Пока готовится','Родители и дети','Документы и госучреждения','Дом и жильё','Покупки и услуги','Работа и профессии','Продолжить','Вернуться к программе','Для сохранения прогресса войдите в профиль.','Вернуться в Мой курс','Запись результата','Переведите фразу','Все ошибки исправлены','Пройдено с результатом','Необходимо не менее 80% в контрольной попытке.','Озвучивание недоступно на этом устройстве.','Пациент','Регистратура','Врач','Медперсонал','Клиент','Фармацевт','Звонящий','Оператор'],
+uk:['Іспанська для життя і роботи','Курси','Програма','Глосарій','Діалог','Практика','Контроль','Домашнє завдання','Назад','Далі','Слухати','У словник','Збережено','Виберіть переклад','Виберіть іспанську фразу','Прослухайте й виберіть переклад','Виберіть відповідь за змістом','Правильно!','Правильна відповідь:','Виправити помилки','Результат першої спроби','Повторити урок','Пройдено','Відкрити','Перший урок доступний без реєстрації. Решта — в особистому кабінеті (пілот).','Увійти / створити профіль','Слова й вирази','Уроки','Навчальні діалоги, не медичні рекомендації.','Перевірте себе: перекладіть фрази іспанською, потім відкрийте зразок.','Показати зразок','Приховати зразок','Показати переклад','Приховати переклад','Готується','Батьки й діти','Документи й держустанови','Дім і житло','Покупки й послуги','Робота й професії','Продовжити','До програми','Для збереження прогресу увійдіть у профіль.','Повернутися до Мого курсу','Збереження результату','Перекладіть фразу','Усі помилки виправлено','Пройдено з результатом','Необхідно щонайменше 80% у контрольній спробі.','Озвучування недоступне на цьому пристрої.','Пацієнт','Реєстратура','Лікар','Медперсонал','Клієнт','Фармацевт','Абонент','Оператор'],
+en:['Spanish for life and work','Courses','Programme','Glossary','Dialogue','Practice','Assessment','Homework','Back','Next','Listen','Save to vocabulary','Saved','Choose the translation','Choose the Spanish phrase','Listen and choose the translation','Choose the reply that matches the meaning','Correct!','Correct answer:','Review mistakes','First-attempt score','Repeat lesson','Completed','Open','The first lesson is open to everyone. Other lessons are available in your account (pilot).','Sign in / create profile','Words and phrases','Lessons','Learning dialogues, not medical advice.','Translate the phrases into Spanish, then reveal the sample answer.','Show sample','Hide sample','Show translation','Hide translation','In preparation','Parents and children','Documents and public services','Home and housing','Shopping and services','Work and professions','Continue','Back to programme','Sign in to save your progress.','Back to My course','Recording result','Translate the phrase','All mistakes corrected','Completed with score','Score at least 80% on the assessment.','Audio is unavailable on this device.','Patient','Reception','Doctor','Healthcare staff','Customer','Pharmacist','Caller','Operator'],
+es:['Español para la vida y el trabajo','Cursos','Programa','Glosario','Diálogo','Práctica','Evaluación','Deberes','Atrás','Siguiente','Escuchar','Guardar en vocabulario','Guardado','Elige el significado','Elige la frase en español','Escucha y elige el significado','Elige la respuesta que corresponde al significado','¡Correcto!','Respuesta correcta:','Corregir errores','Resultado del primer intento','Repetir lección','Completado','Abrir','La primera lección es abierta. Las demás están disponibles en tu perfil (piloto).','Entrar / crear perfil','Palabras y expresiones','Lecciones','Diálogos didácticos, no consejos médicos.','Escribe las frases en español y luego consulta el modelo.','Mostrar modelo','Ocultar modelo','Mostrar significado','Ocultar significado','En preparación','Familias y niños','Trámites administrativos','Hogar y vivienda','Compras y servicios','Trabajo y profesiones','Continuar','Volver al programa','Inicia sesión para guardar tu progreso.','Volver a Mi curso','Guardar resultado','Escribe la frase','Todos los errores corregidos','Completado con resultado','Necesitas al menos un 80% en la evaluación.','Audio no disponible en este dispositivo.','Paciente','Recepción','Médico','Personal sanitario','Cliente','Farmacéutico','Persona que llama','Operador']
+};
+const roleIndex={'Paciente':50,'Recepción':51,'Médico':52,'Personal sanitario':53,'Cliente':54,'Farmacéutico':55,'Persona que llama':56,'Operador':57};
+let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0;
+const lang=()=>document.getElementById('language')?.value||'ru';
+const labels=()=>ui[lang()]||ui.ru;
+const L=i=>labels()[i];
+const localIndex=()=>({ru:0,uk:1,en:2,es:3}[lang()]??0);
+const trans=row=>engine.translation(row,lang());
+const title=item=>item.title[localIndex()];
+const signed=()=>window.EsProfeStudentAccount?.user;
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const panel=()=>document.getElementById('lifeWork');
+const b=(label,action,extra='',cls='')=>'<button type="button" class="'+cls+'" data-lw="'+action+'" '+extra+'>'+esc(label)+'</button>';
+const lookup=()=>window.getProgressData?.()?.specialCourses?.[course.id]||{};
+function saveResult(){
+  if(!signed()||accountId!==signed().id||quiz.saved||!quiz.assessment)return;
+  const data=window.getProgressData?.();if(!data||typeof window.saveProgressData!=='function')return;
+  data.specialCourses ||= {};data.specialCourses[course.id] ||= {};
+  const old=data.specialCourses[course.id][lesson.id]||{};
+  const score=Math.round(100*quiz.correct/quiz.total),cleared=score>=80&&!quiz.wrong.size;
+  data.specialCourses[course.id][lesson.id]={score,cleared:!!old.cleared||cleared,attempts:[...(old.attempts||[]),{score,cleared,date:new Date().toISOString()}].slice(-30)};
+  window.saveProgressData(data);quiz.saved=true;
+}
+function say(text){
+  if(!window.speechSynthesis||typeof SpeechSynthesisUtterance!=='function'){alert(L(49));return;}
+  window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='es-ES';const voices=window.speechSynthesis.getVoices();const v=voices.find(x=>x.lang.toLowerCase()==='es-es');if(v)u.voice=v;window.speechSynthesis.speak(u);
+}
+function startQuiz(assessment){
+  const list=assessment?engine.assessment(lesson,lang()):engine.practice(lesson,lang());
+  quiz={list,index:0,total:list.length,correct:0,seen:new Set(),wrong:new Map(),assessment,review:false,saved:false};chosen=null;page=assessment?'test':'practice';render();
+}
+function openLesson(id){
+  const target=course.lessons.find(x=>x.id===id);if(!target)return;
+  if(target!==course.lessons[0]&&!signed()){pending=id;window.EsProfeStudentAccount?.open();return;}
+  lesson=target;page='glossary';offset=0;reveal=false;quiz=null;chosen=null;render();
+}
+function header(){
+  return '<div class="lw-header">'+(lesson&&page!=='programme'&&page!=='courses'&&lesson.image?'<img class="lw-lesson-image" src="'+esc(lesson.image)+'" alt="" width="76" height="54">':'')+'<div class="lw-heading"><p class="lw-muted">'+esc(L(0))+'</p><h1>'+esc(lesson&&page!=='programme'&&page!=='courses'?title(lesson):page==='courses'?L(0):title(course))+'</h1></div><div class="lw-actions">'+(page!=='courses'?b(L(1),'courses','','lw-secondary'):'')+(lesson&&page!=='programme'&&page!=='courses'?b(L(2),'programme','','lw-secondary'):'')+b(L(43),'exit','','lw-secondary')+'</div></div>';
+}
+const count=()=>course.lessons.reduce((s,l)=>s+l.words.length,0);
+function hero(){
+  return '<article class="lw-card lw-hero"><div><h2>'+esc(title(course))+'</h2><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p>'+b(L(23),'programme')+'</div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></article>';
+}
+function courses(){
+  return hero()+'<div class="lw-grid">'+[35,36,37,38,39].map(i=>'<article class="lw-card"><strong>'+esc(L(i))+'</strong><p class="lw-muted">'+esc(L(34))+'</p></article>').join('')+'</div>';
+}
+function programme(){
+  const stats=signed()?lookup():{}, size=window.innerWidth&&window.innerWidth<700?4:course.lessons.length, total=Math.ceil(course.lessons.length/size);
+  routePage=Math.min(routePage,total-1);
+  return '<div class="lw-card lw-hero"><div><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p><p class="lw-muted">'+esc(L(28))+'</p></div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></div><div class="lw-grid">'+course.lessons.slice(routePage*size,routePage*size+size).map((l,k)=>{const i=k+routePage*size;return '<article class="lw-card lw-lesson"><strong>'+ (i+1)+'. '+esc(title(l))+'</strong><small class="lw-muted">'+l.words.length+' '+esc(L(26))+(stats[l.id]?.cleared?' · ✓ '+esc(L(22)):'')+'</small>'+b(!signed()&&i>0?L(25):L(23),'lesson','data-id="'+l.id+'"')+'</article>';}).join('')+'</div>'+(total>1?'<div class="lw-nav">'+b(L(8),'route-prev',routePage===0?'disabled':'','lw-secondary')+'<span>'+ (routePage+1)+' / '+total+'</span>'+b(L(9),'route-next',routePage+1===total?'disabled':'')+'</div>':'');
+}
+function tabs(){
+  return '<div class="lw-tabs">'+[['glossary',3],['dialogue',4],['practice',5],['test',6],['homework',7]].map(([p,i])=>b(L(i),p,'',page===p?'lw-active':'lw-secondary')).join('')+'</div>';
+}
+function glossary(){
+  const size=5, pages=Math.ceil(lesson.words.length/size),saved=window.getProgressData?.()?.personalWords||[];
+  return '<div class="lw-card">'+lesson.words.slice(offset*size,offset*size+size).map((r,i)=>'<div class="lw-word"><strong>'+esc(r[0])+'</strong><span>'+esc(trans(r))+'</span><div class="lw-controls">'+b('🔊','word-audio','aria-label="'+esc(L(10))+'" data-index="'+(offset*size+i)+'"','lw-icon')+(signed()?b(saved.some(x=>x.word===r[0])?'✓':'+','save-word','aria-label="'+esc(L(saved.some(x=>x.word===r[0])?12:11))+'" data-index="'+(offset*size+i)+'"','lw-icon'):'')+'</div></div>').join('')+'<div class="lw-nav">'+b(L(8),'prev-page',offset===0?'disabled':'','lw-secondary')+'<span class="lw-muted">'+(offset+1)+' / '+pages+'</span>'+b(offset+1===pages?L(4)+' →':L(9),'next-page')+'</div></div>';
+}
+function dialogue(){
+  const i=offset,lines=lesson.dialogue.slice(i*2,i*2+2),total=Math.ceil(lesson.dialogue.length/2);
+  return '<div class="lw-card"><div class="lw-actions">'+b(L(10),'listen-dialogue')+b(L(reveal?33:32),'toggle-translation','','lw-secondary')+'</div><div class="lw-dialogue">'+lines.map((r,j)=>'<div class="lw-line">'+b('🔊','line-audio','data-index="'+(i*2+j)+'" aria-label="'+esc(L(10))+'"','lw-icon')+'<small class="lw-muted">'+esc(L(roleIndex[lesson.roles[j]])||lesson.roles[j])+'</small><p><strong>'+esc(r[0])+'</strong></p>'+(reveal?'<p>'+esc(trans(r))+'</p>':'')+'</div>').join('')+'</div><div class="lw-nav">'+b(L(8),'prev-page',i===0?'disabled':'','lw-secondary')+'<span>'+ (i+1)+' / '+total+'</span>'+b(i+1===total?L(5)+' →':L(9),'next-page')+'</div></div>';
+}
+function question(){
+  const q=quiz.list[quiz.index];if(!q)return result();
+  const type={forward:13,reverse:14,listen:15,reply:16}[q.type];
+  const target=q.type==='reply'?lesson.dialogue.find(r=>r[0]===q.answer):null;
+  return '<div class="lw-card"><div class="lw-meta"><small>'+esc(L(type))+' · '+(quiz.index+1)+' / '+quiz.list.length+'</small></div><div class="lw-progress"><span style="width:'+100*quiz.index/quiz.list.length+'%"></span></div><div class="lw-question">'+(q.type==='listen'?b('🔊 '+L(10),'question-audio'):esc(q.prompt))+(target?'<p class="lw-muted">'+esc(trans(target))+'</p>':'')+'</div><div class="lw-options">'+q.options.map((o,i)=>b(o,'answer','data-index="'+i+'" '+(chosen!==null?'disabled':''),'lw-option '+(chosen!==null?(o===q.answer?'lw-correct':i===chosen?'lw-wrong':''):''))).join('')+'</div><div aria-live="polite">'+(chosen!==null?'<p><strong>'+esc(q.options[chosen]===q.answer?L(17):L(18)+' '+q.answer)+'</strong></p>'+b(L(9)+' →','next-question'):'')+'</div></div>';
+}
+function result(){
+  const score=Math.round(100*quiz.correct/quiz.total);
+  return '<div class="lw-card"><h2>'+esc(L(20))+' · '+score+'%</h2><p>'+quiz.correct+' / '+quiz.total+'</p>'+(quiz.wrong.size?'<p class="lw-notice">'+quiz.wrong.size+' · '+esc(L(19))+'</p>'+b(L(19),'review'):'<p>'+esc(L(46))+'</p>'+(quiz.assessment&&score<80?'<p>'+esc(L(48))+'</p>'+b(L(21),'test'):quiz.assessment?'<p>'+esc(L(47))+' '+score+'%</p>':'')+b(quiz.assessment?L(40):L(6),'finish'))+(!signed()?'<p class="lw-muted">'+esc(L(42))+'</p>'+b(L(25),'sign-in','','lw-secondary'):'')+'</div>';
+}
+function homework(){
+ const rows=lesson.dialogue.filter((_,i)=>i%2===0);
+ return '<div class="lw-card"><p>'+esc(L(29))+'</p>'+rows.map(r=>'<div class="lw-word"><span>'+esc(trans(r))+'</span><strong>'+(reveal?esc(r[0]):'—')+'</strong><span></span></div>').join('')+'<div class="lw-nav">'+b(L(reveal?31:30),'toggle-translation','','lw-secondary')+b(L(2),'programme')+'</div></div>';
+}
+function render(){
+  const p=panel();if(!p||p.hidden)return;
+  if(lesson&&lesson!==course.lessons[0]&&!signed()){lesson=null;page='programme';}
+  const body=page==='courses'?courses():page==='programme'?programme():tabs()+'<div class="lw-content">'+(page==='glossary'?glossary():page==='dialogue'?dialogue():page==='homework'?homework():quiz?question():'')+'</div>';
+  p.innerHTML=header()+body;
+}
+function open(opts={}){
+  const p=panel();if(!p)return;
+  running=true;accountId=signed()?.id||null;p.hidden=false;course=catalog[opts.course]||catalog.health;lesson=null;page=opts.course?'programme':'courses';offset=0;quiz=null;reveal=false;pending=null;routePage=0;render();
+  if(opts.lesson)openLesson(opts.lesson);
+}
+function close(){running=false;if(panel())panel().hidden=true;lesson=null;quiz=null;pending=null;chosen=null;window.speechSynthesis?.cancel();}
+function act(e){
+  const button=e.target.closest('[data-lw]');if(!button||!panel()?.contains(button))return;
+  const action=button.dataset.lw,i=Number(button.dataset.index);
+  if(action==='exit'){document.querySelector(signed()?'[data-action="course"]':'[data-action="home"]')?.click();return;}
+  if(action==='courses'||action==='programme'){lesson=null;page=action;quiz=null;render();return;}
+  if(action==='lesson'){openLesson(button.dataset.id);return;}
+  if(action==='route-prev'||action==='route-next'){routePage=Math.max(0,routePage+(action==='route-next'?1:-1));render();return;}
+  if(action==='sign-in'){pending=lesson?.id||null;window.EsProfeStudentAccount?.open();return;}
+  if(!lesson)return;
+  if(['glossary','dialogue','homework'].includes(action)){page=action;offset=0;reveal=false;quiz=null;render();return;}
+  if(action==='practice'||action==='test'){startQuiz(action==='test');return;}
+  if(action==='prev-page'){offset=Math.max(0,offset-1);render();return;}
+  if(action==='next-page'){
+    const max=Math.ceil((page==='glossary'?lesson.words.length:lesson.dialogue.length)/(page==='glossary'?5:2));
+    if(offset+1<max){offset++;render();}else if(page==='glossary'){page='dialogue';offset=0;render();}else startQuiz(false);return;
+  }
+  if(action==='toggle-translation'){reveal=!reveal;render();return;}
+  if(action==='word-audio'){say(lesson.words[i][0]);return;}
+  if(action==='line-audio'){say(lesson.dialogue[i][0]);return;}
+  if(action==='listen-dialogue'){say(lesson.dialogue.map(r=>r[0]).join(' '));return;}
+  if(action==='save-word'){const r=lesson.words[i];if(window.EsProfePersonalWords?.save(r[0],trans(r),lang()))render();return;}
+  if(action==='question-audio'){say(quiz.list[quiz.index].source);return;}
+  if(action==='answer'&&chosen===null){
+    const q=quiz.list[quiz.index];if(!q||!q.options[i])return;
+    chosen=i;engine.record(quiz,q,q.options[i]===q.answer);render();return;
+  }
+  if(action==='next-question'&&chosen!==null){
+    chosen=null;quiz.index++;
+    if(quiz.index>=quiz.list.length&&!quiz.wrong.size)saveResult();
+    render();return;
+  }
+  if(action==='review'){
+    quiz.list=engine.shuffle([...quiz.wrong.values()]);quiz.index=0;quiz.review=true;chosen=null;render();return;
+  }
+  if(action==='finish'){if(quiz.assessment){saveResult();lesson=null;page='programme';render();}else startQuiz(true);}
+}
+document.addEventListener('click',act);
+document.addEventListener('esprofe:languageChanged',()=>{if(!running)return;if(quiz){startQuiz(quiz.assessment);}else render();});
+document.getElementById('language')?.addEventListener('change',()=>{if(!running)return;if(quiz)startQuiz(quiz.assessment);else render();});
+document.addEventListener('esprofe:accountChanged',()=>{if(!running)return;const id=signed()?.id||null;if(accountId!==id){accountId=id;quiz=null;lesson=null;page='programme';render();}});
+document.addEventListener('esprofe:progressChanged',()=>{if(running&&(page==='programme'||page==='glossary'))render();});
+window.EsProfeLifeWork={open,close,get active(){return running;},resumeAccount(){if(!running)return false;accountId=signed()?.id||null;const id=pending;pending=null;if(id&&signed())openLesson(id);else render();return true;}};
+})();

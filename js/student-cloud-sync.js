@@ -3,7 +3,7 @@
 (() => {
   let ready = false, applying = false, timer = 0, status = "local";
   const account = () => window.EsProfeStudentAccount;
-  const meaningful = state => !!(state && (Object.values(state.lessons || {}).some(lessons => Object.keys(lessons || {}).length) || Object.keys(state.reviewQueue || {}).length || Object.keys(state.spacedReview || {}).length || state.personalWords?.length || state.resume || state.name || state.completedLessons?.length));
+  const meaningful = state => !!(state && (Object.values(state.lessons || {}).some(lessons => Object.keys(lessons || {}).length) || Object.keys(state.reviewQueue || {}).length || Object.keys(state.spacedReview || {}).length || Object.values(state.specialCourses || {}).some(lessons=>Object.keys(lessons||{}).length) || state.personalWords?.length || state.resume || state.name || state.completedLessons?.length));
   const stamp = state => Date.parse(state?.updatedAt || "") || 0;
   const emit = next => { status = next; document.dispatchEvent(new CustomEvent("esprofe:cloudSync", {detail:{status}})); };
   const snapshot = () => ({ progress:window.getProgressData?.() || {}, profile:window.getStudentProfile?.() || {} });
@@ -106,4 +106,5 @@
   document.addEventListener("visibilitychange", () => { if(document.visibilityState==="hidden") save(); });
   window.EsProfeCloudSync = Object.freeze({ restore, save, get status(){return status;} });
 })();
+
 
