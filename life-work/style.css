@@ -1,0 +1,48 @@
+#lifeWork[hidden]{display:none!important}
+#lifeWork{max-width:1080px;margin:0 auto;padding:10px 12px;color:#15364a;box-sizing:border-box}
+#lifeWork *{box-sizing:border-box}
+#lifeWork h1{font-size:clamp(20px,3vw,27px);line-height:1.15;margin:6px 0}
+#lifeWork h2{font-size:19px;line-height:1.2;margin:4px 0 8px}
+#lifeWork p{font-size:14px;line-height:1.4;margin:5px 0}
+.lw-header,.lw-actions,.lw-tabs,.lw-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lw-header{justify-content:space-between;margin-bottom:8px}
+.lw-card{background:#fff;border:1px solid #d5e5ea;border-radius:12px;padding:12px;min-width:0}
+.lw-hero{display:flex;gap:16px;align-items:center;background:linear-gradient(115deg,#edf7fa,#fff);border-top:4px solid #bc2639}
+.lw-hero>div{flex:1;min-width:0}
+.lw-hero img{width:128px;height:94px;object-fit:cover;border-radius:9px}
+.lw-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:9px 0}
+.lw-lesson{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:6px;text-align:left}
+#lifeWork button{font:inherit;font-size:13px;font-weight:650;cursor:pointer;background:#1768ab;color:white;border:1px solid #1768ab;border-radius:7px;padding:8px 11px;line-height:1.25;min-height:36px;max-width:100%;overflow-wrap:anywhere}
+#lifeWork button:hover{filter:brightness(.94)}
+#lifeWork button:focus-visible{outline:3px solid #edb83d;outline-offset:2px}
+#lifeWork button:disabled{opacity:.55;cursor:not-allowed}
+#lifeWork button.lw-secondary,#lifeWork button.lw-option{background:#edf6fb;color:#175780;border-color:#c5dce9}
+#lifeWork button.lw-active{background:#1768ab;color:#fff}
+#lifeWork button.lw-icon{background:#f0f7fa;color:#175780;border-color:#d6e5ec;padding:4px 8px;min-height:32px}
+#lifeWork button.lw-correct{background:#dff0e6;color:#146238;border-color:#61aa7d}
+#lifeWork button.lw-wrong{background:#fce5e4;color:#a52a2a;border-color:#d9908d}
+.lw-content{margin-top:8px}
+.lw-word{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:6px;align-items:center;padding:7px 0;border-bottom:1px solid #e8eff4;font-size:14px}
+.lw-word:last-child{border-bottom:0}
+.lw-word strong,.lw-word span{overflow-wrap:anywhere}
+.lw-word small,.lw-muted{color:#576e7e;font-size:12px}
+.lw-controls{display:flex;gap:4px;align-items:center}
+.lw-nav{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-top:8px}
+.lw-dialogue{display:grid;gap:7px;margin:8px 0}
+.lw-line{background:#edf6fb;max-width:90%;padding:8px 10px;border-radius:9px}
+.lw-line:nth-child(even){justify-self:end;background:#f8f2e7}
+.lw-line p{margin:2px 0}
+.lw-line button{float:right;margin-left:6px}
+.lw-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.lw-options button{text-align:left;min-height:46px}
+.lw-question{font-size:clamp(17px,3vw,23px);font-weight:650;line-height:1.35;padding:12px 0}
+.lw-progress{height:5px;border-radius:8px;background:#dce8ee;overflow:hidden;margin:6px 0}
+.lw-progress span{display:block;background:#1768ab;height:100%}
+.lw-notice{background:#fff8df;border:1px solid #ecd890;border-radius:8px;padding:8px;font-size:13px}
+.lw-course-entry{display:inline-flex!important;margin-top:6px;text-decoration:none}
+@media(max-width:700px){#lifeWork{padding:7px 8px} .lw-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.lw-card{padding:9px}.lw-hero{gap:8px}.lw-hero img{width:86px;height:76px}.lw-options{grid-template-columns:1fr;gap:5px}.lw-word{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;font-size:13px}.lw-line{max-width:98%}.lw-tabs{gap:4px}#lifeWork button{padding:6px 8px}.lw-controls{flex-wrap:wrap;justify-content:end}.lw-nav{margin-top:5px}}
+@media(max-width:360px){.lw-grid{grid-template-columns:1fr}.lw-hero img{width:64px;height:64px}}
+#lifeWorkToolbar[hidden]{display:none!important}
+.lw-lesson-image{width:76px;height:54px;object-fit:cover;border-radius:8px;flex-shrink:0}
+.lw-heading{flex:1;min-width:0}
+@media(max-width:700px){.lw-lesson-image{width:58px;height:44px}.lw-header{gap:5px}.lw-header>.lw-actions{width:100%;justify-content:flex-start}}
