@@ -36,6 +36,16 @@ const WC=()=>writingCopy[lang()]||writingCopy.ru;
 const BC=()=>batchCopy[lang()]||batchCopy.ru;
 const DC=()=>directionLabels[lang()]||directionLabels.ru;
 const FC=()=>feedbackCopy[lang()]||feedbackCopy.ru;
+const familyRoles={
+  Progenitor:['Родитель','Батько / мати','Parent','Familiar'],
+  Dependiente:['Продавец','Продавець','Shop assistant','Dependiente'],
+  Educadora:['Воспитательница','Вихователька','Early years educator','Educadora'],
+  Secretaría:['Канцелярия школы','Канцелярія школи','School office','Secretaría'],
+  Docente:['Учитель','Учитель','Teacher','Docente'],
+  Pediatra:['Педиатр','Педіатр','Paediatrician','Pediatra'],
+  Monitor:['Инструктор','Інструктор','Instructor','Monitor']
+};
+const roleName=role=>familyRoles[role]?.[localIndex()]||L(roleIndex[role])||role;
 const roleIndex={'Paciente':50,'Recepción':51,'Médico':52,'Personal sanitario':53,'Cliente':54,'Farmacéutico':55,'Persona que llama':56,'Operador':57};
 let course=catalog.health, lesson=null, page='courses', offset=0, quiz=null, reveal=false, chosen=null, pending=null, running=false, accountId=null, routePage=0, pendingMistakes=new Map(), mistakeHistory=new Map(), nextTimer=null, practiceDirection='mixed', directionNotice=false, practiceUsed=new Set(), practiceBank=null, writingDraft=null;
 const lang=()=>document.getElementById('language')?.value||'ru';
@@ -86,17 +96,17 @@ function openLesson(id){
 function header(){
   return '<div class="lw-header">'+(lesson&&page!=='programme'&&page!=='courses'&&lesson.image?'<img class="lw-lesson-image" src="'+esc(lesson.image)+'" alt="" width="76" height="54">':'')+'<div class="lw-heading"><p class="lw-muted">'+esc(L(0))+'</p><h1>'+esc(lesson&&page!=='programme'&&page!=='courses'?title(lesson):page==='courses'?L(0):title(course))+'</h1></div><div class="lw-actions">'+(page!=='courses'?b(L(1),'courses','','lw-secondary'):'')+(lesson&&page!=='programme'&&page!=='courses'?b(L(2),'programme','','lw-secondary'):'')+b(L(43),'exit','','lw-secondary')+'</div></div>';
 }
-const count=()=>course.lessons.reduce((s,l)=>s+l.words.length,0);
-function hero(){
-  return '<article class="lw-card lw-hero"><div><h2>'+esc(title(course))+'</h2><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p>'+b(L(23),'programme')+'</div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></article>';
+const count=(item=course)=>item.lessons.reduce((s,l)=>s+l.words.length,0);
+function hero(item){
+  return '<article class="lw-card lw-hero"><div><h2>'+esc(title(item))+'</h2><p>'+count(item)+' '+esc(L(26))+' · '+item.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p>'+b(L(23),'select-course','data-course="'+esc(item.id)+'"')+'</div><img src="'+esc(item.image)+'" alt="" width="128" height="94"></article>';
 }
 function courses(){
-  return hero()+'<div class="lw-grid">'+[35,36,37,38,39].map(i=>'<article class="lw-card"><strong>'+esc(L(i))+'</strong><p class="lw-muted">'+esc(L(34))+'</p></article>').join('')+'</div>';
+  return '<div class="lw-catalog">'+Object.values(catalog).map(hero).join('')+'</div><div class="lw-grid">'+(catalog.parents?[36,37,38,39]:[35,36,37,38,39]).map(i=>'<article class="lw-card"><strong>'+esc(L(i))+'</strong><p class="lw-muted">'+esc(L(34))+'</p></article>').join('')+'</div>';
 }
 function programme(){
   const stats=signed()?lookup():{}, size=window.innerWidth&&window.innerWidth<700?4:course.lessons.length, total=Math.ceil(course.lessons.length/size);
   routePage=Math.min(routePage,total-1);
-  return '<div class="lw-card lw-hero"><div><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p><p class="lw-muted">'+esc(L(28))+'</p></div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></div><div class="lw-grid">'+course.lessons.slice(routePage*size,routePage*size+size).map((l,k)=>{const i=k+routePage*size;return '<article class="lw-card lw-lesson"><strong>'+ (i+1)+'. '+esc(title(l))+'</strong><small class="lw-muted">'+l.words.length+' '+esc(L(26))+(stats[l.id]?.cleared?' · ✓ '+esc(L(22)):'')+'</small>'+b(!signed()&&i>0?L(25):L(23),'lesson','data-id="'+l.id+'"')+'</article>';}).join('')+'</div>'+(total>1?'<div class="lw-nav">'+b(L(8),'route-prev',routePage===0?'disabled':'','lw-secondary')+'<span>'+ (routePage+1)+' / '+total+'</span>'+b(L(9),'route-next',routePage+1===total?'disabled':'')+'</div>':'');
+  return '<div class="lw-card lw-hero"><div><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p><p class="lw-muted">'+esc(course.id==='parents'?(['Учебные ситуации. Условия записи уточняйте в конкретном учреждении.','Навчальні ситуації. Умови запису уточнюйте в конкретному закладі.','Learning scenarios. Check enrolment conditions with the institution.','Situaciones didácticas. Consulta las condiciones de inscripción en cada centro.'][localIndex()]):L(28))+'</p></div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></div><div class="lw-grid">'+course.lessons.slice(routePage*size,routePage*size+size).map((l,k)=>{const i=k+routePage*size;return '<article class="lw-card lw-lesson"><strong>'+ (i+1)+'. '+esc(title(l))+'</strong><small class="lw-muted">'+l.words.length+' '+esc(L(26))+(stats[l.id]?.cleared?' · ✓ '+esc(L(22)):'')+'</small>'+b(!signed()&&i>0?L(25):L(23),'lesson','data-id="'+l.id+'"')+'</article>';}).join('')+'</div>'+(total>1?'<div class="lw-nav">'+b(L(8),'route-prev',routePage===0?'disabled':'','lw-secondary')+'<span>'+ (routePage+1)+' / '+total+'</span>'+b(L(9),'route-next',routePage+1===total?'disabled':'')+'</div>':'');
 }
 function tabs(){
   return '<div class="lw-tabs">'+[['glossary',3],['dialogue',4],['practice',5],['test',6],['homework',7]].map(([p,i])=>b(L(i),p,'',page===p?'lw-active':'lw-secondary')).join('')+'</div>';
@@ -120,7 +130,7 @@ function glossary(){
 }
 function dialogue(){
   const i=offset,lines=lesson.dialogue.slice(i*2,i*2+2),total=Math.ceil(lesson.dialogue.length/2);
-  return '<div class="lw-card"><div class="lw-actions">'+b(L(10),'listen-dialogue')+b(L(reveal?33:32),'toggle-translation','','lw-secondary')+'</div><div class="lw-dialogue">'+lines.map((r,j)=>'<div class="lw-line">'+b('🔊','line-audio','data-index="'+(i*2+j)+'" aria-label="'+esc(L(10))+'"','lw-icon')+'<small class="lw-muted">'+esc(L(roleIndex[lesson.roles[j]])||lesson.roles[j])+'</small><p><strong>'+esc(r[0])+'</strong></p>'+(reveal?'<p>'+esc(trans(r))+'</p>':'')+'</div>').join('')+'</div><div class="lw-nav">'+b(L(8),'prev-page',i===0?'disabled':'','lw-secondary')+'<span>'+ (i+1)+' / '+total+'</span>'+b(i+1===total?L(5)+' →':L(9),'next-page')+'</div></div>';
+  return '<div class="lw-card"><div class="lw-actions">'+b(L(10),'listen-dialogue')+b(L(reveal?33:32),'toggle-translation','','lw-secondary')+'</div><div class="lw-dialogue">'+lines.map((r,j)=>'<div class="lw-line">'+b('🔊','line-audio','data-index="'+(i*2+j)+'" aria-label="'+esc(L(10))+'"','lw-icon')+'<small class="lw-muted">'+esc(roleName(lesson.roles[j]))+'</small><p><strong>'+esc(r[0])+'</strong></p>'+(reveal?'<p>'+esc(trans(r))+'</p>':'')+'</div>').join('')+'</div><div class="lw-nav">'+b(L(8),'prev-page',i===0?'disabled':'','lw-secondary')+'<span>'+ (i+1)+' / '+total+'</span>'+b(i+1===total?L(5)+' →':L(9),'next-page')+'</div></div>';
 }
 function directionControls(){
   if(!quiz||quiz.assessment||quiz.review)return '';
@@ -190,6 +200,7 @@ function act(e){
   const button=e.target.closest('[data-lw]');if(!button||!panel()?.contains(button))return;
   const action=button.dataset.lw,i=Number(button.dataset.index);
   if(action==='exit'){document.querySelector(signed()?'[data-action="course"]':'[data-action="home"]')?.click();return;}
+  if(action==='select-course'&&catalog[button.dataset.course]){resetMistakes();writingDraft=null;course=catalog[button.dataset.course];lesson=null;page='programme';quiz=null;routePage=0;render();return;}
   if(action==='courses'||action==='programme'){resetMistakes();writingDraft=null;lesson=null;page=action;quiz=null;render();return;}
   if(action==='lesson'){openLesson(button.dataset.id);return;}
   if(action==='route-prev'||action==='route-next'){routePage=Math.max(0,routePage+(action==='route-next'?1:-1));render();return;}

@@ -69,3 +69,6 @@
 
 .lw-glossary-legend{display:flex;flex-wrap:wrap;gap:3px 14px;padding:2px 0 7px;border-bottom:1px solid #e8eff4;color:#576e7e;font-size:12px;line-height:1.35}
 .lw-glossary-legend strong{color:#175780;font-size:14px}
+
+.lw-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:700px){.lw-catalog{grid-template-columns:1fr}}
