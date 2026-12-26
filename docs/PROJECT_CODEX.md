@@ -293,3 +293,6 @@ Git-история и резервные ветки используются д�
 
 ### 2026-12-26 — TAC / TC
 В глоссарий «Анализы и обследования» добавлена единая словарная карточка el TAC (компьютерная томография) с вариантами la TC (tomografía computarizada) и la tomografía axial computarizada. Варианты используются в практике и не конкурируют как ответы с одним смыслом. Четыре языка; источник: https://www.saludcastillayleon.es/escueladepacientes/es/guias-recursos/tomografia-computarizada-tc .
+
+### 2026-12-26 — Направление к специалисту
+В урок «Анализы и обследования» включены el volante de derivación, la interconsulta и derivar a un especialista. Разграничены la derivación (процесс) и el volante de derivación (документ); переводы на RU/UK/EN и испанское толкование, оба направления практики. Источники: https://www.comunidad.madrid/hospital/torrejon/node/457 и https://lafe.san.gva.es/es/alergia-relaciones-con-atencion-primaria .

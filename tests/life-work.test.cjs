@@ -4,7 +4,7 @@ const {health}=require('../life-work/health-data.js');
 const engine=require('../life-work/engine.js');
 test('complete scenario catalogue and four languages',()=>{
  assert.equal(health.lessons.length,7);
- assert.equal(health.lessons.reduce((n,l)=>n+l.words.length,0),144);
+ assert.equal(health.lessons.reduce((n,l)=>n+l.words.length,0),147);
  assert.equal(new Set(health.lessons.map(l=>l.id)).size,7);
  for(const l of health.lessons){
   assert.equal(l.title.length,4);assert.equal(l.roles.length,2);
@@ -41,7 +41,7 @@ test('screen flow, guest boundary, signed-in result isolated from A1, dictionary
  vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
  const app=sandbox.window.EsProfeLifeWork;
  const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
- app.open({course:'health'});assert.match(panel.innerHTML,/144/);
+ app.open({course:'health'});assert.match(panel.innerHTML,/147/);
  app.open({course:'health',lesson:'appointment'});assert.doesNotMatch(panel.innerHTML,/lw-glossary-legend/);
  click('lesson',{id:'pharmacy'});assert.equal(opened,1);
  user={id:'test'};for(const fn of handlers['esprofe:accountChanged'])fn();assert.equal(app.resumeAccount(),true);assert.match(panel.innerHTML,/В аптеке/);assert.match(panel.innerHTML,/Добавить в личный словарь для повторения/);assert.match(panel.innerHTML,/title="Добавить в личный словарь для повторения"/);
@@ -201,5 +201,22 @@ test('TAC and TC share one medical vocabulary entry and practice meaning',()=>{
   assert.ok(qs.every(q=>q.options.includes(q.answer)));
   const reverse=qs.find(q=>q.type==='reverse');
   assert.equal(reverse.options.filter(a=>['el TAC','la TC','la tomografía axial computarizada'].includes(a)).length,1);
+ }
+});
+
+test('medical referral distinguishes the process, document, consultation and verb',()=>{
+ const lesson=health.lessons.find(l=>l.id==='tests');
+ const terms=['la derivación','el volante de derivación','la interconsulta','derivar a un especialista'];
+ const rows=terms.map(term=>lesson.words.find(r=>r[0]===term));
+ assert.ok(rows.every(Boolean));
+ for(const lang of ['ru','uk','en','es']){
+  assert.equal(new Set(rows.map(r=>engine.translation(r,lang))).size,4);
+  const qs=engine.practice(lesson,lang);
+  for(const term of terms){
+   const index=lesson.words.findIndex(r=>r[0]===term);
+   const paired=qs.filter(q=>q.id.startsWith('tests-v-'+index+'-'));
+   assert.equal(paired.length,2);
+   assert.ok(paired.every(q=>q.options.includes(q.answer)));
+  }
  }
 });

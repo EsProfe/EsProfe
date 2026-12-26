@@ -114,7 +114,10 @@ la prueba|обследование / тест|обстеження / тест|me
 el resultado|результат|результат|result|dato obtenido de una prueba
 el informe médico|медицинское заключение|медичний висновок|medical report|documento sobre la atención recibida
 en ayunas|натощак|натщесерце|fasting|sin haber comido
-la derivación|направление к специалисту|направлення до спеціаліста|referral|envío a otro profesional sanitario
+la derivación|направление к специалисту (процесс)|направлення до спеціаліста (процес)|referral (process)|envío de un paciente a otro profesional sanitario
+el volante de derivación|направление к специалисту (документ)|направлення до спеціаліста (документ)|referral form|documento que solicita la atención de otro profesional sanitario
+la interconsulta|консультация другого специалиста по запросу врача|консультація іншого спеціаліста за запитом лікаря|consultation requested by another clinician|consulta con otro profesional sanitario solicitada por el médico
+derivar a un especialista|направить к специалисту|направити до спеціаліста|refer to a specialist|remitir a un paciente a un médico especialista
 el especialista|врач-специалист|лікар-спеціаліст|medical specialist|médico de una rama concreta
 la revisión|контрольный осмотр|контрольний огляд|follow-up check|consulta de seguimiento
 recoger los resultados|получить результаты|отримати результати|collect the results|obtener los datos de las pruebas
