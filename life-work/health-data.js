@@ -108,6 +108,7 @@ el laboratorio|лаборатория|лабораторія|laboratory|lugar do
 la radiografía|рентгеновский снимок|рентгенівський знімок|X-ray image|imagen obtenida con rayos X
 la ecografía|УЗИ|УЗД|ultrasound scan|imagen mediante ultrasonidos
 la resonancia magnética|МРТ|МРТ|MRI scan|prueba de imagen por resonancia
+el TAC|компьютерная томография (КТ)|комп’ютерна томографія (КТ)|CT scan (computed tomography)|prueba de imagen que obtiene cortes del cuerpo mediante rayos X
 el electrocardiograma|электрокардиограмма|електрокардіограма|electrocardiogram|registro de actividad eléctrica cardíaca
 la prueba|обследование / тест|обстеження / тест|medical test|examen médico
 el resultado|результат|результат|result|dato obtenido de una prueba
@@ -215,6 +216,12 @@ Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я сл�
     ]
   };
   health.lessons[0].variants={'el médico de familia':[{es:'el médico de cabecera',register:{ru:'разговорный вариант',uk:'розмовний варіант',en:'everyday usage',es:'uso cotidiano'}}]};
+  health.lessons.find(l=>l.id==='tests').variants={
+    'el TAC':[
+      {es:'la TC',register:{ru:'другое сокращение: tomografía computarizada',uk:'інше скорочення: tomografía computarizada',en:'alternative abbreviation: tomografía computarizada',es:'otra sigla: tomografía computarizada'}},
+      {es:'la tomografía axial computarizada',register:{ru:'полная форма TAC',uk:'повна форма TAC',en:'full form of TAC',es:'forma desarrollada de TAC'}}
+    ]
+  };
   // Complete, equivalent translations for the three written dialogue prompts.
   const homeworkAlternatives={
     appointment:[
