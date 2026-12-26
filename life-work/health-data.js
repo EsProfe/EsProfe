@@ -88,6 +88,9 @@ toser|кашлять|кашляти|cough|expulsar aire con tos
 tumbarse|лечь|лягти|lie down|ponerse en posición horizontal
 la camilla|кушетка|кушетка|examination couch|cama de exploración
 el tratamiento|лечение|лікування|treatment|atención terapéutica
+el gotero|капельница (внутривенная)|крапельниця (внутрішньовенна)|intravenous drip|dispositivo para administrar líquido por vía intravenosa
+la perfusión intravenosa|внутривенная инфузия|внутрішньовенна інфузія|intravenous infusion|administración de líquido o medicamento por una vena
+poner un gotero|поставить капельницу|поставити крапельницю|put someone on an IV drip|conectar un gotero venoso a un paciente
 el medicamento|лекарство|ліки|medicine|producto medicinal
 ser alérgico a|иметь аллергию на|мати алергію на|be allergic to|tener alergia a
 ¿Me lo puede repetir?|Можете повторить?|Можете повторити?|Could you repeat that?|¿Puede decirlo otra vez?
@@ -141,6 +144,9 @@ el comprimido|таблетка|таблетка|tablet|medicamento sólido prens
 la cápsula|капсула|капсула|capsule|medicamento con cubierta
 el jarabe|сироп|сироп|syrup|medicamento líquido
 las gotas|капли|краплі|drops|líquido administrado gota a gota
+el colirio|глазные капли|очні краплі|eye drops|preparado líquido para aplicar en los ojos
+el cuentagotas|пипетка для закапывания|піпетка для закапування|dropper|instrumento para administrar líquido gota a gota
+la pipeta|пипетка для дозирования жидкости|піпетка для дозування рідини|pipette|instrumento para medir o transferir pequeñas cantidades de líquido
 la pomada|мазь|мазь|ointment|preparado semisólido para aplicar
 la crema|крем|крем|cream|preparado de textura cremosa
 el espray|спрей|спрей|spray|producto que se pulveriza
