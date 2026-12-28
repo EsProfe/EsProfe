@@ -33,8 +33,8 @@ test('pairs support tap and drag, reject mismatches, and preserve selected and m
  let transferred;const before=s.node('vpWord','v1');before.ondragstart({dataTransfer:{setData:(_,v)=>transferred=v}});
  assert.equal(s.node('vpWord','v1'),before,'dragstart must not rerender and cancel the drag');
  s.node('vpTarget','v1').ondrop({preventDefault(){},dataTransfer:{getData:()=>transferred}});assert(s.node('vpWord','v1').disabled);
- for(const id of ['v2','v3']){s.node('vpWord',id).onclick();s.node('vpTarget',id).onclick()}
- s.host.querySelector('#vp-next-pairs').onclick();assert(s.node('vpWord','v4'));assert(s.html().includes('Найдено: 4 / 10'));
+ for(const id of ['v2','v3','v4']){s.node('vpWord',id).onclick();s.node('vpTarget',id).onclick()}
+ s.host.querySelector('#vp-next-pairs').onclick();assert(s.node('vpWord','v5'));assert(s.html().includes('Найдено: 5 / 10'));
 });
 test('stable vocabulary IDs cover exactly the lesson words and each visual exists',()=>{
  const d=JSON.parse(fs.readFileSync(path.join(__dirname,'../clase/football-kit.json')));assert.equal(d.vocabIds.length,d.vocab.length);assert.equal(new Set(d.vocabIds).size,d.vocab.length);
@@ -55,4 +55,23 @@ test('Football 9 shows all nine shuffled pairs together in every lesson language
  s.node('vpWord',words[0].id).onclick();s.node('vpTarget',words[1].id).onclick();assert(!s.node('vpWord',words[0].id).disabled);
  for(const w of words){s.node('vpWord',w.id).onclick();s.node('vpTarget',w.id).onclick();assert(s.node('vpWord',w.id).disabled);}
  assert(s.html().includes('9 / 9'));assert(!s.host.querySelector('#vp-next-pairs'));assert(s.html().includes('Round complete!'));
+});
+
+
+test('mobile pairs use balanced groups of five or six even for full desktop tables',()=>{
+ context.window.innerWidth=393;
+ try{
+  for(const [count,size] of [[5,5],[6,6],[9,5],[10,5],[11,6],[13,5]]){
+   const words=Array.from({length:count},(_,i)=>({...entries[i%10],id:'v'+i}));
+   const s=setup(words,{pairsPerPage:count});s.practice.setMode('pairs');
+   assert.equal((s.html().match(/data-vp-word=/g)||[]).length,size);
+   const seen=new Set();
+   while(true){
+    const ids=[...s.html().matchAll(/data-vp-word="([^"]+)"/g)].map(m=>m[1]);
+    for(const id of ids){assert(!seen.has(id));seen.add(id);s.node('vpWord',id).onclick();s.node('vpTarget',id).onclick()}
+    const next=s.host.querySelector('#vp-next-pairs');if(!next)break;next.onclick();
+   }
+   assert.equal(seen.size,count);assert(s.html().includes(`${count} / ${count}`));
+  }
+ }finally{delete context.window.innerWidth}
 });

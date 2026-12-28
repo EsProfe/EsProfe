@@ -19,7 +19,14 @@ function rate(session,known){
  return id;
 }
 function create({entries,storage,key,language,picture,speak,change,overview,rule,pairsPerPage,rng=Math.random}){
- const pairSize=Number.isInteger(pairsPerPage)&&pairsPerPage>0?Math.min(pairsPerPage,entries.length):(entries.length<=5?5:4);
+ // Balance groups (10 words → 5 + 5), retaining full desktop tables where requested.
+ let pairSize=0;
+ function pairsOnPage(){
+  const requested=Number.isInteger(pairsPerPage)&&pairsPerPage>0?pairsPerPage:6;
+  const capacity=root.innerWidth<=650?6:Math.max(6,Math.floor(((root.innerHeight||720)-260)/48));
+  const limit=Math.min(requested,capacity);
+  return Math.max(1,Math.ceil(entries.length/Math.ceil(entries.length/limit)));
+ }
  const byId=new Map(entries.map(e=>[e.id,e]));let saved={},mode='overview',direction='reverse',sessions={},stats={},pair=null;
  function fresh(dir=direction){const priority=id=>{const s=stats[id+':'+dir];return s?.needsReview?0:!s?1:2};return {queue:shuffle(entries.map(e=>e.id),rng).sort((a,b)=>priority(a)-priority(b)).slice(0,5),recalled:0,deferred:[],attempts:{},flipped:false}}
  function read(){
@@ -32,7 +39,7 @@ function create({entries,storage,key,language,picture,speak,change,overview,rule
   pair=null;mode='overview';direction='reverse';
  }
  function persist(){try{storage.setItem(key(),JSON.stringify({version:1,sessions,stats}))}catch(_){} }
- function beginPairs(){pair={ids:shuffle(entries.map(e=>e.id),rng),at:0,matched:[],selected:null,message:''};pair.order=shuffle(pair.ids.slice(0,pairSize),rng)}
+ function beginPairs(){pairSize=pairsOnPage();pair={ids:shuffle(entries.map(e=>e.id),rng),at:0,matched:[],selected:null,message:''};pair.order=shuffle(pair.ids.slice(0,pairSize),rng)}
  function setMode(next){mode=next;if(mode==='pairs'&&!pair)beginPairs();change()}
  function status(id,known){const k=id+':'+direction,old=stats[k]||{};stats[k]={attempts:(old.attempts||0)+1,needsReview:!known,lastPractised:Date.now()};persist()}
  function choose(id){if(pair.matched.includes(id))return;pair.selected=id;pair.message='';change()}
@@ -54,9 +61,9 @@ function create({entries,storage,key,language,picture,speak,change,overview,rule
    }else body+=`<div class="vp-finished"><h2>${c.done}</h2><p>${c.doneNote}</p>${s.deferred.length?`<p>${c.again}: ${s.deferred.map(id=>esc(byId.get(id).word)).join(', ')}</p>`:''}<button type="button" id="vp-restart">${c.restart}</button></div>`;
   }else{
    const ids=pair.ids.slice(pair.at,pair.at+pairSize),complete=ids.every(id=>pair.matched.includes(id));
-   body=`<p class="vp-instruction">${c.pairHint}</p><div class="vp-pairs${pairSize>5?' vp-pairs-compact':''}"><div>${ids.map(id=>`<button type="button" lang="es" draggable="${!pair.matched.includes(id)}" data-vp-word="${id}" aria-pressed="${pair.selected===id}" ${pair.matched.includes(id)?'disabled':''}><span>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id).word)}</span></button>`).join('')}</div><div>${pair.order.map(id=>`<button type="button" data-vp-target="${id}" ${pair.matched.includes(id)?'disabled':''}>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id)[lang])}</button>`).join('')}</div></div><p class="vp-status" role="status">${pair.message?c[pair.message]+' ':''}${c.matched}: ${pair.matched.length} / ${entries.length}</p>${complete?(pair.at+pairSize<entries.length?`<button type="button" id="vp-next-pairs" class="primary">${c.next} →</button>`:`<p>${c.done}</p>`):''}`;
+   body=`<p class="vp-instruction">${c.pairHint}</p><div class="vp-pairs vp-pairs-compact"><div>${ids.map(id=>`<button type="button" lang="es" draggable="${!pair.matched.includes(id)}" data-vp-word="${id}" aria-pressed="${pair.selected===id}" ${pair.matched.includes(id)?'disabled':''}><span>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id).word)}</span></button>`).join('')}</div><div>${pair.order.map(id=>`<button type="button" data-vp-target="${id}" ${pair.matched.includes(id)?'disabled':''}>${pair.matched.includes(id)?'✓ ':''}${esc(byId.get(id)[lang])}</button>`).join('')}</div></div><p class="vp-status" role="status">${pair.message?c[pair.message]+' ':''}${c.matched}: ${pair.matched.length} / ${entries.length}</p>${complete?(pair.at+pairSize<entries.length?`<button type="button" id="vp-next-pairs" class="primary">${c.next} →</button>`:`<p>${c.done}</p>`):''}`;
   }
-  return `<section class="vocabulary-practice">${toolbar(c)}<small>${c.self}</small><div class="vp-content">${body}</div><div class="vp-footer"><button type="button" id="vp-overview">← ${c.overview}</button><button type="button" id="vp-rule" class="primary">${c.rule}</button></div></section>`;
+  return `<section class="vocabulary-practice vp-mode-${mode}">${toolbar(c)}<small>${c.self}</small><div class="vp-content">${body}</div><div class="vp-footer"><button type="button" id="vp-overview">← ${c.overview}</button><button type="button" id="vp-rule" class="primary">${c.rule}</button></div></section>`;
  }
  function bind(el){
   el.querySelectorAll('[data-vp-mode]').forEach(b=>b.onclick=()=>b.dataset.vpMode==='overview'?overview():setMode(b.dataset.vpMode));

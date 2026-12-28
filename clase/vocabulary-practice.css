@@ -46,11 +46,18 @@
 /* Integer line height avoids a rounding-only scrollbar on a fitted card. */
 #esprofe-football .vp-status{line-height:20px}
 
-/* Larger lesson dictionaries may explicitly show every pair together. */
-#esprofe-football .vp-pairs.vp-pairs-compact{max-height:none;gap:8px;flex:1;min-height:0}
-#esprofe-football .vp-pairs-compact>div{gap:4px;grid-auto-rows:minmax(34px,1fr)}
-#esprofe-football .vp-pairs-compact button{font-size:16px;line-height:1.15;min-height:34px;padding:4px 8px}
+/* Compact rows do not expand when only a few pairs remain on the page. */
+#esprofe-football .vp-pairs.vp-pairs-compact{max-height:none;gap:8px;flex:none;min-height:0;align-items:stretch}
+#esprofe-football .vp-pairs-compact>div{gap:4px;grid-auto-rows:minmax(44px,1fr);align-content:start}
+#esprofe-football .vp-pairs-compact button{font-size:16px;line-height:1.2;min-height:44px;padding:5px 8px;border-radius:10px}
 @media(max-width:650px){
  #esprofe-football .vp-pairs.vp-pairs-compact{gap:5px}
  #esprofe-football .vp-pairs-compact button{font-size:14px;padding:3px 5px}
+}
+
+@media(max-width:650px){
+ #esprofe-football .vp-mode-pairs .vp-content{gap:4px}
+ #esprofe-football .vp-mode-pairs .vp-instruction{font-size:12px;line-height:1.2}
+ #esprofe-football .vp-mode-pairs .vp-footer button{font-size:14px;min-height:36px;padding:4px 7px}
+ #esprofe-football .vp-mode-pairs .vocab-modes button{font-size:13px;min-height:32px;padding:4px 7px}
 }
