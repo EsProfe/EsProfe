@@ -27,10 +27,10 @@ const batchCopy={
   es:{done:'Práctica completada',more:'Más',control:'Ir a la evaluación',pending:'Repasarás los errores después de la evaluación.'}
 };
 const writingCopy={
-  ru:{intro:'Напишите перевод на испанском и нажмите «Проверить».',placeholder:'Ваш перевод на испанский',check:'Проверить',edit:'Исправить ответы',correct:'Верно',accents:'Проверьте ударения',compare:'Сравните с образцом: возможен другой верный перевод.',empty:'Нет ответа',model:'Образец',score:'Совпало с проверенными вариантами'},
-  uk:{intro:'Напишіть переклад іспанською та натисніть «Перевірити».',placeholder:'Ваш переклад іспанською',check:'Перевірити',edit:'Виправити відповіді',correct:'Правильно',accents:'Перевірте наголоси',compare:'Порівняйте зі зразком: можливий інший правильний переклад.',empty:'Немає відповіді',model:'Зразок',score:'Збіглося з перевіреними варіантами'},
-  en:{intro:'Write the translation in Spanish, then check your answers.',placeholder:'Your Spanish translation',check:'Check answers',edit:'Edit answers',correct:'Correct',accents:'Check accent marks',compare:'Compare with the model: another translation may be correct.',empty:'No answer',model:'Model',score:'Matches accepted answers'},
-  es:{intro:'Reformula las frases con las expresiones del diálogo y comprueba tus respuestas.',placeholder:'Escribe tu frase en español',check:'Comprobar',edit:'Corregir respuestas',correct:'Correcto',accents:'Revisa las tildes',compare:'Compara con el modelo: puede haber otra respuesta válida.',empty:'Sin respuesta',model:'Modelo',score:'Coinciden con las respuestas aceptadas'}
+  ru:{intro:'Напишите перевод на испанском и нажмите «Проверить».',placeholder:'Ваш перевод на испанский',check:'Проверить',edit:'Исправить ответы',correct:'Верно',accents:'Проверьте ударения',compare:'Ответ не подтверждён. Сравните с образцом: возможен другой верный перевод.',empty:'Нет ответа',model:'Образец',score:'Подтверждено',review:'Требуют проверки',all:'Все ответы верны!',retry:'Исправьте непроверенные ответы и проверьте снова.',checked:'Результаты проверки',previous:'Предыдущая проверка',answer:'Ответ'},
+  uk:{intro:'Напишіть переклад іспанською та натисніть «Перевірити».',placeholder:'Ваш переклад іспанською',check:'Перевірити',edit:'Виправити відповіді',correct:'Правильно',accents:'Перевірте наголоси',compare:'Відповідь не підтверджено. Порівняйте зі зразком: можливий інший правильний переклад.',empty:'Немає відповіді',model:'Зразок',score:'Підтверджено',review:'Потребують перевірки',all:'Усі відповіді правильні!',retry:'Виправте непідтверджені відповіді й перевірте знову.',checked:'Результати перевірки',previous:'Попередня перевірка',answer:'Відповідь'},
+  en:{intro:'Write the translation in Spanish, then check your answers.',placeholder:'Your Spanish translation',check:'Check answers',edit:'Edit answers',correct:'Correct',accents:'Check accent marks',compare:'Answer not confirmed. Compare with the model: another translation may be correct.',empty:'No answer',model:'Model',score:'Confirmed',review:'Need review',all:'All answers are correct!',retry:'Revise the unconfirmed answers and check again.',checked:'Check results',previous:'Previous check',answer:'Answer'},
+  es:{intro:'Reformula las frases con las expresiones del diálogo y comprueba tus respuestas.',placeholder:'Escribe tu frase en español',check:'Comprobar',edit:'Corregir respuestas',correct:'Correcto',accents:'Revisa las tildes',compare:'Respuesta no confirmada. Compara con el modelo: puede haber otra respuesta válida.',empty:'Sin respuesta',model:'Modelo',score:'Confirmadas',review:'Por revisar',all:'¡Todas las respuestas son correctas!',retry:'Corrige las respuestas no confirmadas y vuelve a comprobar.',checked:'Resultados de la comprobación',previous:'Comprobación anterior',answer:'Respuesta'}
 };
 const WC=()=>writingCopy[lang()]||writingCopy.ru;
 const BC=()=>batchCopy[lang()]||batchCopy.ru;
@@ -163,13 +163,19 @@ function result(){
 }
 function homework(){
  const rows=engine.homeworkRows(lesson,lang()), c=WC();
- if(!writingDraft||writingDraft.lesson!==lesson||writingDraft.lang!==lang())writingDraft={lesson,lang:lang(),values:rows.map(()=>''),checked:false};
- const d=writingDraft, statuses=rows.map((r,i)=>engine.homeworkCheck(d.values[i],r.answers));
- const score=statuses.filter(s=>s==='correct').length;
- return '<div class="lw-card lw-writing"><p aria-live="polite">'+esc(d.checked?c.score+': '+score+' / '+rows.length:c.intro)+'</p>'+rows.map((r,i)=>{
-   const status=statuses[i], id='lw-writing-'+i;
-   return '<div class="lw-writing-row"><label for="'+id+'">'+esc(r.prompt)+'</label><div><textarea id="'+id+'" data-lw-writing="'+i+'" rows="2" maxlength="500" lang="es" spellcheck="false" autocorrect="off" autocomplete="off" placeholder="'+esc(c.placeholder)+'" '+(d.checked?'readonly':'')+'>'+esc(d.values[i])+'</textarea>'+(d.checked?'<div class="lw-writing-feedback lw-writing-'+status+'"><strong>'+esc(c[status])+'</strong>'+(status!=='correct'?'<p>'+esc(c.model)+': <span lang="es">'+esc(r.answers[0])+'</span></p>':'')+'</div>':'')+'</div></div>';
- }).join('')+'<div class="lw-nav">'+b(d.checked?c.edit:c.check,d.checked?'writing-edit':'writing-check')+b(L(2),'programme','','lw-secondary')+'</div></div>';
+ if(!writingDraft||writingDraft.lesson!==lesson||writingDraft.lang!==lang())writingDraft={lesson,lang:lang(),values:rows.map(()=>''),checked:false,lastStatuses:null};
+ const d=writingDraft, statuses=d.lastStatuses, score=statuses?.filter(s=>s==='correct').length||0;
+ const complete=!!statuses&&score===rows.length;
+ const feedback=(r,i)=>{
+   const status=statuses?.[i];
+   if(!status)return '';
+   const previous=!d.checked&&status!=='correct'?c.previous+' · ':'';
+   return '<div class="lw-writing-feedback lw-writing-'+status+'"><strong>'+esc(previous+c.answer+' '+(i+1)+' · '+c[status])+'</strong>'+(status!=='correct'?'<p>'+esc(c.model)+': <span lang="es">'+esc(r.answers[0])+'</span></p>':'')+'</div>';
+ };
+ return '<div class="lw-card lw-writing"><p>'+esc(d.checked?c.checked:statuses?c.retry:c.intro)+'</p>'+rows.map((r,i)=>{
+   const id='lw-writing-'+i, locked=d.checked||statuses?.[i]==='correct';
+   return '<div class="lw-writing-row"><label for="'+id+'">'+(i+1)+'. '+esc(r.prompt)+'</label><div><textarea id="'+id+'" data-lw-writing="'+i+'" rows="2" maxlength="500" lang="es" spellcheck="false" autocorrect="off" autocomplete="off" placeholder="'+esc(c.placeholder)+'" '+(locked?'readonly':'')+'>'+esc(d.values[i])+'</textarea>'+feedback(r,i)+'</div></div>';
+ }).join('')+(statuses?'<div role="status" class="lw-writing-summary '+(complete?'lw-writing-complete':'lw-writing-review')+'"><strong>'+esc((d.checked?'':c.previous+' · ')+c.score+': '+score+' / '+rows.length)+'</strong><div>'+esc(complete?c.all:c.review+': '+(rows.length-score))+'</div></div>':'')+'<div class="lw-nav">'+(complete?'':b(d.checked?c.edit:c.check,d.checked?'writing-edit':'writing-check'))+b(L(2),'programme','','lw-secondary')+'</div></div>';
 }
 function advance(){
   cancelAdvance();if(!quiz||chosen===null)return;
@@ -222,7 +228,7 @@ function act(e){
     const max=Math.ceil((page==='glossary'?lesson.words.length:lesson.dialogue.length)/(page==='glossary'?5:2));
     if(offset+1<max){offset++;render();}else if(page==='glossary'){page='dialogue';offset=0;render();}else startQuiz(false);return;
   }
-  if(action==='writing-check'&&page==='homework'&&writingDraft){writingDraft.checked=true;render();return;}
+  if(action==='writing-check'&&page==='homework'&&writingDraft){writingDraft.lastStatuses=engine.homeworkRows(lesson,lang()).map((r,i)=>engine.homeworkCheck(writingDraft.values[i],r.answers));writingDraft.checked=true;render();return;}
   if(action==='writing-edit'&&page==='homework'&&writingDraft){writingDraft.checked=false;render();return;}
   if(action==='toggle-translation'){reveal=!reveal;render();return;}
   if(action==='variant-audio'){const v=lesson.variants?.[lesson.words[i]?.[0]]?.[Number(button.dataset.variant)];if(v)say(v.es);return;}
@@ -246,7 +252,7 @@ document.addEventListener('click',act);
 document.addEventListener('input',e=>{
   if(page!=='homework'||!writingDraft||writingDraft.checked||!panel()?.contains(e.target))return;
   const i=e.target.dataset?.lwWriting;
-  if(i!==undefined&&Object.hasOwn(writingDraft.values,i))writingDraft.values[i]=e.target.value;
+  if(i!==undefined&&Object.hasOwn(writingDraft.values,i)&&writingDraft.lastStatuses?.[i]!=='correct')writingDraft.values[i]=e.target.value;
 });
 document.addEventListener('esprofe:languageChanged',()=>{if(!running)return;if(quiz){resetMistakes();startQuiz(quiz.assessment);}else {resetMistakes();render();}});
 document.getElementById('language')?.addEventListener('change',()=>{if(!running)return;if(quiz){resetMistakes();startQuiz(quiz.assessment);}else {resetMistakes();render();}});
