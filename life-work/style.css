@@ -72,3 +72,6 @@
 
 .lw-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media(max-width:700px){.lw-catalog{grid-template-columns:1fr}}
+
+.lw-writing-summary{margin:8px 0;padding:7px 9px;border-radius:7px;border:1px solid #e8c982;background:#fff8df;color:#805118;font-size:14px;line-height:1.35}
+.lw-writing-summary.lw-writing-complete{border-color:#b3dbc0;background:#dff0e6;color:#146238}
