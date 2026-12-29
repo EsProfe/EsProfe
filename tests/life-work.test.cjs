@@ -183,10 +183,38 @@ test('written homework input, check, edit and recheck preserve the draft and esc
  assert.equal((panel.innerHTML.match(/<textarea /g)||[]).length,3);assert.doesNotMatch(panel.innerHTML,/Образец:/);
  type(0,'Buenos días. Quisiera pedir cita con el médico de familia.');
  type(1,'Si. Hay alguna hora disponible mañana?');type(2,'<script>test</script>');
- click('writing-check');assert.match(panel.innerHTML,/1 \/ 3/);assert.match(panel.innerHTML,/Проверьте ударения/);assert.match(panel.innerHTML,/Сравните с образцом/);assert.match(panel.innerHTML,/&lt;script&gt;test/);assert.match(panel.innerHTML,/readonly/);
- click('writing-edit');assert.match(panel.innerHTML,/médico de familia/);assert.doesNotMatch(panel.innerHTML,/readonly/);
+ click('writing-check');assert.match(panel.innerHTML,/1 \/ 3/);assert.match(panel.innerHTML,/Проверьте ударения/);assert.match(panel.innerHTML,/Ответ не подтверждён/);assert.match(panel.innerHTML,/Требуют проверки: 2/);assert.match(panel.innerHTML,/lw-writing-review/);assert.doesNotMatch(panel.innerHTML,/Все ответы верны/);assert.match(panel.innerHTML,/&lt;script&gt;test/);assert.match(panel.innerHTML,/readonly/);
+ click('writing-edit');assert.match(panel.innerHTML,/médico de familia/);assert.equal((panel.innerHTML.match(/readonly/g)||[]).length,1);assert.match(panel.innerHTML,/Предыдущая проверка/);
  type(1,'Sí. ¿Hay alguna hora disponible mañana?');type(2,'Sí, perfecto. Muchas gracias.');
- click('writing-check');assert.match(panel.innerHTML,/3 \/ 3/);
+ click('writing-check');assert.match(panel.innerHTML,/3 \/ 3/);assert.match(panel.innerHTML,/Все ответы верны/);assert.match(panel.innerHTML,/lw-writing-complete/);assert.doesNotMatch(panel.innerHTML,/Требуют проверки/);
+});
+
+test('medical tests screenshot: two incorrect meanings and one correct answer show a partial result',()=>{
+ const vm=require('node:vm'),fs=require('node:fs');
+ const handlers={},panel={hidden:true,innerHTML:'',contains:()=>true};
+ const language={value:'uk',addEventListener(){}};
+ const doc={getElementById:id=>id==='lifeWork'?panel:id==='language'?language:null,addEventListener:(n,fn)=>{(handlers[n]||=[]).push(fn)}};
+ const sandbox={document:doc,setTimeout:()=>1,clearTimeout(){},window:{EsProfeLifeWorkCatalog:{health},EsProfeLifeWorkEngine:engine,EsProfeStudentAccount:{user:{id:'test'}}}};
+ vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
+ const click=action=>{for(const fn of handlers.click)fn({target:{closest:()=>({dataset:{lw:action}})}})};
+ const type=(i,value)=>{for(const fn of handlers.input)fn({target:{dataset:{lwWriting:String(i)},value}})};
+ sandbox.window.EsProfeLifeWork.open({course:'health',lesson:'tests'});click('homework');
+ ['Tengo cita para prueba de orina','Aquí está. Hay que venir mañana?','Dónde puedo ver los resultados?'].forEach((v,i)=>type(i,v));
+ click('writing-check');
+ assert.match(panel.innerHTML,/Підтверджено: 1 \/ 3/);
+ assert.match(panel.innerHTML,/Потребують перевірки: 2/);
+ assert.equal((panel.innerHTML.match(/lw-writing-feedback lw-writing-compare/g)||[]).length,2);
+ assert.equal((panel.innerHTML.match(/lw-writing-feedback lw-writing-correct/g)||[]).length,1);
+ assert.doesNotMatch(panel.innerHTML,/Усі відповіді правильні/);
+ click('writing-edit');
+ assert.equal((panel.innerHTML.match(/readonly/g)||[]).length,1);
+ type(2,'incorrect');
+ type(0,'Tengo cita para un análisis de sangre.');
+ type(1,'Sí, aquí está. ¿Es necesario venir en ayunas?');
+ click('writing-check');
+ assert.match(panel.innerHTML,/Підтверджено: 3 \/ 3/);
+ assert.match(panel.innerHTML,/Усі відповіді правильні/);
+ assert.match(panel.innerHTML,/Dónde puedo ver los resultados/);
 });
 
 test('TAC and TC share one medical vocabulary entry and practice meaning',()=>{
