@@ -270,3 +270,26 @@ test('consultation distinguishes the IV drip, infusion and action',()=>{
   assert.ok(questions.some(q=>q.type==='forward'&&q.answer===engine.translation(row,lang)));
  }
 });
+
+test('pharmacy includes everyday pastilla as a variant of comprimido without competing synonyms',()=>{
+ const lesson=health.lessons.find(l=>l.id==='pharmacy');
+ const index=lesson.words.findIndex(r=>r[0]==='el comprimido');
+ assert.ok(index>=0);
+ assert.equal(lesson.words[index][1],'таблетка');
+ const alias=lesson.variants['el comprimido'][0];
+ assert.equal(alias.es,'la pastilla');
+ for(const lang of ['ru','uk','en','es'])assert.match(alias.register[lang],/las pastillas/);
+ assert.equal(lesson.words.filter(r=>r[0]==='la pastilla').length,0);
+ const old=Math.random;
+ try {
+  for(const [random,form] of [[0,'la pastilla'],[0.999999,'el comprimido']]){
+   Math.random=()=>random;
+   for(const lang of ['ru','uk','en','es']){
+    const qs=engine.practice(lesson,lang).filter(q=>q.id.startsWith('pharmacy-v-'+index+'-'));
+    assert.equal(qs.length,2);
+    assert.ok(qs.every(q=>q.source===form&&q.options.includes(q.answer)));
+    assert.equal(qs.find(q=>q.type==='reverse').options.filter(a=>['la pastilla','el comprimido'].includes(a)).length,1);
+   }
+  }
+ } finally {Math.random=old;}
+});
