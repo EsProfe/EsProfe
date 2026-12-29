@@ -24,11 +24,14 @@ test('parents course: seven illustrated scenarios, 142 vocabulary entries, four 
    assert.equal(practice.length,2*(l.words.length+6));
    assert.equal(new Set(practice.map(q=>q.id)).size,practice.length);
    const used=new Set();
-   for(const size of [18,18,practice.length-36]){
+   for(let remaining=practice.length;remaining>0;remaining-=Math.min(18,remaining)){
+    const size=Math.min(18,remaining);
     const batch=engine.practiceBatch(practice,'mixed',used);
     assert.equal(batch.length,size);
     for(const q of batch){assert.ok(!used.has(q.id));used.add(q.id);}
    }
+   assert.equal(used.size,practice.length);
+   assert.equal(engine.practiceBatch(practice,'mixed',used).length,0);
    const assessment=engine.assessment(l,lang);
    assert.equal(assessment.length,15);
    for(const q of [...practice,...assessment]){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.options.includes(q.answer));}
