@@ -231,6 +231,10 @@ Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я сл�
       {es:'la tomografía axial computarizada',register:{ru:'полная форма TAC',uk:'повна форма TAC',en:'full form of TAC',es:'forma desarrollada de TAC'}}
     ]
   };
+  // Pastilla is an everyday, broader name; comprimido is the precise pharmaceutical form.
+  health.lessons.find(l=>l.id==='pharmacy').variants={
+    'el comprimido':[{es:'la pastilla',register:{ru:'в повседневной речи; мн. las pastillas',uk:'у повсякденному мовленні; мн. las pastillas',en:'everyday usage; plural las pastillas',es:'uso cotidiano; plural las pastillas'}}]
+  };
   // Complete, equivalent translations for the three written dialogue prompts.
   const homeworkAlternatives={
     appointment:[
