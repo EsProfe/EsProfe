@@ -4,7 +4,7 @@
   const lesson=(id,title,lexicon,dialogue,roles,homeworkAlternatives)=>({id,image:'life-work/assets/parents/'+id+'.webp',title:title.split('|'),words:words(lexicon),dialogue:words(dialogue),roles:roles.split('|'),homeworkAlternatives});
   const parents={
     id:'parents',image:'life-work/assets/parents/cover.webp',title:['Родители и дети','Батьки й діти','Parents and children','Familias y niños'],
-    sources:['https://educagob.educacionfpydeportes.gob.es/ensenanzas/infantil.html','https://educagob.educacionfpydeportes.gob.es/ensenanzas/infantil/informacion-general/organizacion.html','https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes'],
+    sources:['https://educagob.educacionfpydeportes.gob.es/ensenanzas/infantil.html','https://educagob.educacionfpydeportes.gob.es/ensenanzas/infantil/informacion-general/organizacion.html','https://www.san.gva.es/es/web/tarjeta-sanitaria/preguntas-frecuentes','https://medlineplus.gov/spanish/ency/article/003220.htm','https://temporalweb.asale.org/diccionario-estudiante/sarpullido'],
     lessons:[
 lesson('baby','Малыш: быт и покупки|Малюк: побут і покупки|Baby care and shopping|El bebé: cuidados y compras',`
 el recién nacido|новорождённый|новонароджений|newborn|bebé que acaba de nacer
@@ -184,7 +184,7 @@ el peso del niño|вес ребёнка|вага дитини|child's weight|med
 el crecimiento|рост и развитие|ріст і розвиток|growth|aumento de tamaño a lo largo del tiempo
 el termómetro|термометр|термометр|thermometer|instrumento para medir la temperatura
 la fiebre|повышенная температура|підвищена температура|fever|temperatura corporal elevada
-la erupción cutánea|сыпь на коже|висип на шкірі|skin rash|alteración visible de la piel
+la erupción cutánea|сыпь на коже|висип на шкірі|skin rash|alteración visible de la piel que puede producir granitos, manchas u otras lesiones
 el dolor de oído|боль в ухе|біль у вусі|earache|molestia en el oído
 el apetito|аппетит|апетит|appetite|ganas de comer
 el sueño|сон|сон|sleep|reposo durante el cual se duerme
@@ -192,15 +192,17 @@ tener tos|кашлять / иметь кашель|кашляти / мати к�
 no tiene apetito|у него / неё нет аппетита|у нього / неї немає апетиту|he / she has no appetite|no tiene ganas de comer
 pedir cita con el pediatra|записаться к педиатру|записатися до педіатра|book a paediatric appointment|solicitar una consulta con pediatría
 ¿Desde cuándo?|С каких пор?|З якого часу?|Since when?|¿A partir de qué momento?
+el enrojecimiento de la piel|покраснение кожи|почервоніння шкіри|skin redness|cambio hacia un color rojo en una zona de la piel
+las manchas rojas en la piel|красные пятна на коже|червоні плями на шкірі|red spots on the skin|zonas o puntos rojos diferenciados en la piel
 `,`
-Buenos días. Mi hijo tiene tos desde ayer.|Доброе утро. У моего сына кашель со вчерашнего дня.|Доброго ранку. У мого сина кашель від учора.|Good morning. My son has had a cough since yesterday.|Buenos días. Mi hijo lleva tosiendo desde ayer.
+Buenos días. Mi hijo tiene tos desde ayer y le ha salido un sarpullido.|Доброе утро. У моего сына кашель со вчерашнего дня, и у него появилась сыпь.|Доброго ранку. У мого сина кашель від учора, і в нього з’явився висип.|Good morning. My son has had a cough since yesterday and has developed a rash.|Buenos días. Mi hijo lleva tosiendo desde ayer y le ha aparecido una erupción en la piel.
 Buenos días. ¿Ha tenido fiebre?|Доброе утро. У него была повышенная температура?|Доброго ранку. У нього була підвищена температура?|Good morning. Has he had a fever?|¿Ha tenido la temperatura alta?
 No, pero no tiene mucho apetito.|Нет, но у него не очень хороший аппетит.|Ні, але в нього не дуже хороший апетит.|No, but he doesn't have much appetite.|No, aunque tiene pocas ganas de comer.
 Entiendo. Voy a hacerle una exploración.|Понимаю. Сейчас я его осмотрю.|Розумію. Зараз я його огляну.|I understand. I'll examine him now.|Entendido. Voy a examinarlo.
 ¿Necesitamos pedir otra cita?|Нам нужно записаться ещё раз?|Нам потрібно записатися ще раз?|Do we need to book another appointment?|¿Tenemos que solicitar otra cita?
 Le indicaré los siguientes pasos al terminar la consulta.|Я объясню вам следующие шаги в конце приёма.|Я поясню вам наступні кроки наприкінці прийому.|I'll explain the next steps at the end of the consultation.|Al acabar la visita le diré qué hacer a continuación.
 `,'Progenitor|Pediatra',[
-['Buenos días. Mi hijo lleva tosiendo desde ayer.','Buenos días. Mi hijo tiene tos desde el día de ayer.'],
+['Buenos días. Mi hijo lleva tosiendo desde ayer y le ha salido un sarpullido.','Buenos días. Mi hijo tiene tos desde ayer y le ha aparecido una erupción cutánea.'],
 ['No, aunque tiene pocas ganas de comer.','No, pero tiene poco apetito.'],
 ['¿Tenemos que solicitar otra cita?','¿Hace falta pedir otra cita?']
 ]),
@@ -240,6 +242,7 @@ Claro. Le explico cómo reservar la clase de prueba.|Конечно. Я объя
     ]
   };
   parents.lessons.find(l=>l.id==='nursery').variants={'la escuela infantil':[{es:'la guardería',register:{ru:'бытовой вариант, обычно для малышей',uk:'побутовий варіант, зазвичай для малюків',en:'everyday term, usually for toddlers',es:'uso cotidiano, normalmente para los más pequeños'}}]};
+  parents.lessons.find(l=>l.id==='pediatric').variants={'la erupción cutánea':[{es:'el sarpullido',register:{ru:'часто в быту: сыпь с мелкими прыщиками или волдырями',uk:'часто у побуті: висип із дрібними прищиками або пухирями',en:'common everyday term for a rash of small bumps or welts',es:'uso cotidiano, especialmente con granitos o ronchas'}}]};
   root.EsProfeLifeWorkCatalog={...(root.EsProfeLifeWorkCatalog||{}),parents};
   if(typeof module!=='undefined')module.exports={parents};
 })(typeof window==='undefined'?globalThis:window);

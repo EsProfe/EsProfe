@@ -4,7 +4,7 @@
   const lesson = (id,title,lexicon,dialogue,roles) => ({id,image:'life-work/assets/health/'+id+'.webp',title:title.split('|'),words:words(lexicon),dialogue:words(dialogue),roles:roles.split('|')});
   const health = {
     id:'health', image:'life-work/assets/health/appointment.webp', title:['Врач и аптека','Лікар і аптека','Doctor and pharmacy','Médico y farmacia'],
-    sources:['https://cvc.cervantes.es/ENSENANZA/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm','https://www.san.gva.es/es/web/portal-del-paciente/ayuda-solicitud-de-cita-en-atencion-primaria','https://ses.san.gva.es/es/inici/-/asset_publisher/NcwDCJp2kACk/content/ictus-1','https://ses.san.gva.es/es/consejos/-/asset_publisher/adb40qhtj8ev/content/hemorragias','https://medlineplus.gov/spanish/ency/article/001927.htm','https://medlineplus.gov/spanish/ency/article/003117.htm','https://medlineplus.gov/spanish/abdominalpain.html'],
+    sources:['https://cvc.cervantes.es/ENSENANZA/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm','https://www.san.gva.es/es/web/portal-del-paciente/ayuda-solicitud-de-cita-en-atencion-primaria','https://ses.san.gva.es/es/inici/-/asset_publisher/NcwDCJp2kACk/content/ictus-1','https://ses.san.gva.es/es/consejos/-/asset_publisher/adb40qhtj8ev/content/hemorragias','https://medlineplus.gov/spanish/ency/article/001927.htm','https://medlineplus.gov/spanish/ency/article/003117.htm','https://medlineplus.gov/spanish/abdominalpain.html','https://medlineplus.gov/spanish/ency/article/003220.htm','https://temporalweb.asale.org/diccionario-estudiante/sarpullido'],
     lessons:[
 lesson('appointment','Запись на приём|Запис на прийом|Booking an appointment|Pedir cita',`
 pedir cita|записаться на приём|записатися на прийом|book an appointment|solicitar una consulta
@@ -69,6 +69,9 @@ tengo diarrea|у меня диарея|у мене діарея|I have diarrhoea
 me duele la cabeza|у меня болит голова|у мене болить голова|I have a headache|siento dolor en la cabeza
 tengo fiebre|у меня повышенная температура|у мене підвищена температура|I have a fever|tengo la temperatura corporal elevada
 me siento débil|я чувствую слабость|я відчуваю слабкість|I feel weak|me faltan las fuerzas
+la erupción cutánea|сыпь на коже|висип на шкірі|skin rash|alteración visible de la piel que puede producir granitos, manchas u otras lesiones
+el enrojecimiento de la piel|покраснение кожи|почервоніння шкіри|skin redness|cambio hacia un color rojo en una zona de la piel
+las manchas rojas en la piel|красные пятна на коже|червоні плями на шкірі|red spots on the skin|zonas o puntos rojos diferenciados en la piel
 `,`
 Buenos días. ¿Qué le pasa?|Доброе утро. Что вас беспокоит?|Доброго ранку. Що вас турбує?|Good morning. What's the matter?|¿Qué problema tiene?
 Tengo náuseas y he vomitado esta mañana.|Меня тошнит, и сегодня утром у меня была рвота.|Мене нудить, і сьогодні вранці в мене було блювання.|I feel nauseous and I vomited this morning.|Tengo ganas de vomitar y ya he vomitado hoy por la mañana.
@@ -248,6 +251,7 @@ Sí, respira con normalidad, pero sigue sin responder.|Да, он дышит н�
     ]
   };
   health.lessons[0].variants={'el médico de familia':[{es:'el médico de cabecera',register:{ru:'разговорный вариант',uk:'розмовний варіант',en:'everyday usage',es:'uso cotidiano'}}]};
+  health.lessons.find(l=>l.id==='symptoms').variants={'la erupción cutánea':[{es:'el sarpullido',register:{ru:'часто в быту: сыпь с мелкими прыщиками или волдырями',uk:'часто у побуті: висип із дрібними прищиками або пухирями',en:'common everyday term for a rash of small bumps or welts',es:'uso cotidiano, especialmente con granitos o ronchas'}}]};
   health.lessons.find(l=>l.id==='tests').variants={
     'el TAC':[
       {es:'la TC',register:{ru:'другое сокращение: tomografía computarizada',uk:'інше скорочення: tomografía computarizada',en:'alternative abbreviation: tomografía computarizada',es:'otra sigla: tomografía computarizada'}},
