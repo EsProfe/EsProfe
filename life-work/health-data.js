@@ -4,7 +4,7 @@
   const lesson = (id,title,lexicon,dialogue,roles) => ({id,image:'life-work/assets/health/'+id+'.webp',title:title.split('|'),words:words(lexicon),dialogue:words(dialogue),roles:roles.split('|')});
   const health = {
     id:'health', image:'life-work/assets/health/appointment.webp', title:['Врач и аптека','Лікар і аптека','Doctor and pharmacy','Médico y farmacia'],
-    sources:['https://cvc.cervantes.es/ENSENANZA/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm','https://www.san.gva.es/es/web/portal-del-paciente/ayuda-solicitud-de-cita-en-atencion-primaria'],
+    sources:['https://cvc.cervantes.es/ENSENANZA/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm','https://www.san.gva.es/es/web/portal-del-paciente/ayuda-solicitud-de-cita-en-atencion-primaria','https://ses.san.gva.es/es/inici/-/asset_publisher/NcwDCJp2kACk/content/ictus-1','https://ses.san.gva.es/es/consejos/-/asset_publisher/adb40qhtj8ev/content/hemorragias','https://medlineplus.gov/spanish/ency/article/001927.htm','https://medlineplus.gov/spanish/ency/article/003117.htm','https://medlineplus.gov/spanish/abdominalpain.html'],
     lessons:[
 lesson('appointment','Запись на приём|Запис на прийом|Booking an appointment|Pedir cita',`
 pedir cita|записаться на приём|записатися на прийом|book an appointment|solicitar una consulta
@@ -62,11 +62,18 @@ la dificultad para respirar|затруднённое дыхание|утрудн
 me duele|у меня болит (единственное число)|у мене болить (однина)|it hurts (singular)|siento dolor en una parte
 me duelen|у меня болят (множественное число)|у мене болять (множина)|they hurt (plural)|siento dolor en varias partes
 desde ayer|со вчерашнего дня|з учора|since yesterday|a partir del día anterior
+tengo náuseas|меня тошнит|мене нудить|I feel nauseous|tengo ganas de vomitar
+he vomitado|у меня была рвота|у мене було блювання|I have vomited|he expulsado el contenido del estómago
+tengo escalofríos|у меня озноб|мене морозить|I have chills|siento frío y tiemblo
+tengo diarrea|у меня диарея|у мене діарея|I have diarrhoea|hago deposiciones muy líquidas
+me duele la cabeza|у меня болит голова|у мене болить голова|I have a headache|siento dolor en la cabeza
+tengo fiebre|у меня повышенная температура|у мене підвищена температура|I have a fever|tengo la temperatura corporal elevada
+me siento débil|я чувствую слабость|я відчуваю слабкість|I feel weak|me faltan las fuerzas
 `,`
 Buenos días. ¿Qué le pasa?|Доброе утро. Что вас беспокоит?|Доброго ранку. Що вас турбує?|Good morning. What's the matter?|¿Qué problema tiene?
-Me duele la garganta y tengo tos.|У меня болит горло и кашель.|У мене болить горло й кашель.|My throat hurts and I have a cough.|Tengo dolor de garganta y tos.
+Tengo náuseas y he vomitado esta mañana.|Меня тошнит, и сегодня утром у меня была рвота.|Мене нудить, і сьогодні вранці в мене було блювання.|I feel nauseous and I vomited this morning.|Tengo ganas de vomitar y ya he vomitado hoy por la mañana.
 ¿Desde cuándo tiene estos síntomas?|Как давно у вас эти симптомы?|Як давно у вас ці симптоми?|How long have you had these symptoms?|¿Cuándo empezaron?
-Desde ayer por la tarde.|Со вчерашнего вечера.|З учорашнього надвечір'я.|Since yesterday afternoon.|Empezaron ayer por la tarde.
+Desde ayer por la tarde.|Со вчерашнего дня, после обеда.|З учорашнього дня, після обіду.|Since yesterday afternoon.|Empezaron ayer por la tarde.
 ¿Tiene algún otro síntoma?|Есть ли ещё симптомы?|Чи є ще симптоми?|Do you have any other symptoms?|¿Nota algo más?
 No, de momento no.|Нет, пока нет.|Ні, поки що ні.|No, not at the moment.|Por ahora, nada más.
 `,'Médico|Paciente'),
@@ -213,15 +220,31 @@ necesito ayuda|мне нужна помощь|мені потрібна допо
 no puedo respirar bien|мне трудно дышать|мені важко дихати|I can't breathe properly|tengo dificultad para respirar
 se ha caído|он / она упал(а)|він / вона впав (впала)|he / she has fallen|ha sufrido una caída
 está consciente|он / она в сознании|він / вона при свідомості|he / she is conscious|no ha perdido el conocimiento
-no responde|он / она не отвечает|він / вона не відповідає|he / she isn't responding|no reacciona al hablarle
+no responde|он / она не реагирует|він / вона не реагує|he / she isn't responding|no reacciona al hablarle
+necesito una ambulancia|мне нужна скорая помощь|мені потрібна швидка допомога|I need an ambulance|necesito que venga una ambulancia
+le cuesta mucho respirar|ему / ей очень трудно дышать|йому / їй дуже важко дихати|he / she is struggling to breathe|tiene mucha dificultad para respirar
+no respira con normalidad|он / она дышит ненормально|він / вона дихає ненормально|he / she is not breathing normally|su respiración no es normal
+no respira|он / она не дышит|він / вона не дихає|he / she is not breathing|no toma ni expulsa aire
+le duele mucho el pecho|у него / неё сильная боль в груди|у нього / неї сильно болить у грудях|he / she has severe chest pain|siente un dolor intenso en el pecho
+tiene náuseas y un dolor fuerte en el pecho|его / её тошнит и сильно болит в груди|його / її нудить і сильно болить у грудях|he / she feels nauseous and has severe chest pain|tiene ganas de vomitar y le duele mucho el pecho
+está vomitando sangre|у него / неё рвота с кровью|у нього / неї блювання з кров’ю|he / she is vomiting blood|hay sangre en lo que vomita
+ha perdido el conocimiento|он / она потерял(а) сознание|він / вона знепритомнів (знепритомніла)|he / she has lost consciousness|ha dejado de estar consciente
+tiene convulsiones|у него / неё судороги|у нього / неї судоми|he / she is having convulsions|tiene sacudidas involuntarias del cuerpo
+sangra mucho|у него / неё сильное кровотечение|у нього / неї сильна кровотеча|he / she is bleeding heavily|está perdiendo mucha sangre
+de repente no puede hablar|он / она внезапно не может говорить|він / вона раптом не може говорити|he / she has suddenly become unable to speak|ha perdido de forma repentina la capacidad de hablar
+no puede mover un lado del cuerpo|он / она не может двигать одной стороной тела|він / вона не може рухати однією половиною тіла|he / she cannot move one side of the body|no puede mover la mitad derecha o izquierda del cuerpo
+le ha empezado de golpe un dolor de cabeza muy fuerte|у него / неё внезапно началась сильная головная боль|у нього / неї раптово почався сильний головний біль|he / she has developed a sudden severe headache|ha comenzado de repente a dolerle muchísimo la cabeza
+tiene un dolor abdominal intenso y repentino|у него / неё внезапная сильная боль в животе|у нього / неї раптовий сильний біль у животі|he / she has sudden severe abdominal pain|le ha empezado de repente un dolor muy fuerte en el abdomen
+tiene los labios hinchados y le cuesta respirar|у него / неё опухли губы и трудно дышать|у нього / неї набрякли губи й важко дихати|his / her lips are swollen and he / she is struggling to breathe|se le han hinchado los labios y tiene dificultad para respirar
+ha empeorado de repente|его / её состояние внезапно ухудшилось|його / її стан раптово погіршився|his / her condition has suddenly worsened|se encuentra mucho peor de forma repentina
 `,`
-Necesito ayuda. Una persona se ha caído.|Мне нужна помощь. Человек упал.|Мені потрібна допомога. Людина впала.|I need help. Someone has fallen.|Hay una persona que ha sufrido una caída.
-¿Dónde se encuentra usted?|Где вы находитесь?|Де ви перебуваєте?|Where are you?|¿En qué lugar está?
-Estoy delante de la entrada del edificio.|Я перед входом в здание.|Я перед входом до будівлі.|I'm in front of the building entrance.|Estoy frente a la puerta del edificio.
-¿Puede darme la dirección exacta?|Можете назвать точный адрес?|Можете назвати точну адресу?|Can you give me the exact address?|¿Puede indicar la calle y el número?
-Sí, voy a leer el nombre de la calle y el número.|Да, я прочитаю название улицы и номер дома.|Так, я прочитаю назву вулиці та номер будинку.|Yes, I'll read the street name and building number.|Sí, voy a decirle la dirección.
-Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я слухаю.|Thank you. I'm listening.|Gracias, dígame.
-`,'Persona que llama|Operador')
+Emergencias 112. ¿Qué ha ocurrido?|Служба 112. Что случилось?|Служба 112. Що сталося?|Emergency services, 112. What has happened?|Servicio de emergencias. ¿Qué ha pasado?
+Mi padre se ha caído y no responde.|Мой отец упал и не реагирует.|Мій батько впав і не реагує.|My father has fallen and is not responding.|Mi padre ha sufrido una caída y no reacciona.
+¿Me puede indicar la dirección exacta?|Можете назвать точный адрес?|Можете назвати точну адресу?|Can you give me the exact address?|¿En qué calle y número se encuentra?
+Estamos en la calle Mayor, número diez.|Мы на улице Майор, дом десять.|Ми на вулиці Майор, будинок десять.|We are at number ten, Calle Mayor.|Nos encontramos en el número diez de la calle Mayor.
+¿Respira con normalidad?|Он дышит нормально?|Він дихає нормально?|Is he breathing normally?|¿Su respiración es normal?
+Sí, respira con normalidad, pero sigue sin responder.|Да, он дышит нормально, но по-прежнему не реагирует.|Так, він дихає нормально, але досі не реагує.|Yes, he is breathing normally, but he is still unresponsive.|Sí, respira bien, pero aún no reacciona.
+`,'Operador|Persona que llama')
     ]
   };
   health.lessons[0].variants={'el médico de familia':[{es:'el médico de cabecera',register:{ru:'разговорный вариант',uk:'розмовний варіант',en:'everyday usage',es:'uso cotidiano'}}]};
@@ -268,9 +291,9 @@ Gracias. Estoy escuchando.|Спасибо. Я слушаю.|Дякую. Я сл�
       ['Al terminar la consulta le indicaré la fecha.','Le diré la fecha cuando termine la consulta.']
     ],
     urgent:[
-      ['Necesito ayuda. Alguien se ha caído.','Necesito ayuda. Una persona ha sufrido una caída.'],
-      ['Estoy frente a la entrada del edificio.','Me encuentro delante de la entrada del edificio.'],
-      ['Sí, leeré el nombre de la calle y el número.','Sí, voy a leer el nombre de la calle y el número del edificio.']
+      ['Emergencias 112. ¿Qué ha pasado?','Emergencias 112. ¿Qué le ha ocurrido?'],
+      ['¿Puede indicarme la dirección exacta?','¿Me puede dar la dirección exacta?','¿Puede decirme la dirección exacta?'],
+      ['¿Respira normalmente?','¿Está respirando con normalidad?','¿Está respirando normalmente?']
     ]
   };
   for(const item of health.lessons)item.homeworkAlternatives=homeworkAlternatives[item.id];

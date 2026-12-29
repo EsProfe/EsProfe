@@ -4,7 +4,7 @@ const {health}=require('../life-work/health-data.js');
 const engine=require('../life-work/engine.js');
 test('complete scenario catalogue and four languages',()=>{
  assert.equal(health.lessons.length,7);
- assert.equal(health.lessons.reduce((n,l)=>n+l.words.length,0),153);
+ assert.equal(health.lessons.reduce((n,l)=>n+l.words.length,0),176);
  assert.equal(new Set(health.lessons.map(l=>l.id)).size,7);
  for(const l of health.lessons){
   assert.equal(l.title.length,4);assert.equal(l.roles.length,2);
@@ -41,7 +41,7 @@ test('screen flow, guest boundary, signed-in result isolated from A1, dictionary
  vm.runInNewContext(fs.readFileSync(require.resolve('../life-work/app.js'),'utf8'),sandbox);
  const app=sandbox.window.EsProfeLifeWork;
  const click=(action,attrs={})=>{const btn={dataset:{lw:action,...attrs}};for(const fn of handlers.click)fn({target:{closest:()=>btn}})};
- app.open({course:'health'});assert.match(panel.innerHTML,/153/);
+ app.open({course:'health'});assert.match(panel.innerHTML,/176/);
  app.open({course:'health',lesson:'appointment'});assert.doesNotMatch(panel.innerHTML,/lw-glossary-legend/);
  click('lesson',{id:'pharmacy'});assert.equal(opened,1);
  user={id:'test'};for(const fn of handlers['esprofe:accountChanged'])fn();assert.equal(app.resumeAccount(),true);assert.match(panel.innerHTML,/В аптеке/);assert.match(panel.innerHTML,/Добавить в личный словарь для повторения/);assert.match(panel.innerHTML,/title="Добавить в личный словарь для повторения"/);
@@ -292,4 +292,25 @@ test('pharmacy includes everyday pastilla as a variant of comprimido without com
    }
   }
  } finally {Math.random=old;}
+});
+
+test('urgent and routine symptom vocabulary use distinct contexts in every language',()=>{
+ const routine=health.lessons.find(l=>l.id==='symptoms'), urgent=health.lessons.find(l=>l.id==='urgent');
+ for(const phrase of ['tengo náuseas','he vomitado','tengo escalofríos','tengo diarrea','me duele la cabeza','tengo fiebre','me siento débil']){
+  assert.ok(routine.words.some(r=>r[0]===phrase),phrase);
+  assert.ok(!urgent.words.some(r=>r[0]===phrase),phrase);
+ }
+ for(const phrase of ['necesito una ambulancia','le cuesta mucho respirar','no respira con normalidad','no respira','le duele mucho el pecho','tiene náuseas y un dolor fuerte en el pecho','está vomitando sangre','ha perdido el conocimiento','tiene convulsiones','sangra mucho','de repente no puede hablar','no puede mover un lado del cuerpo','le ha empezado de golpe un dolor de cabeza muy fuerte','tiene un dolor abdominal intenso y repentino','tiene los labios hinchados y le cuesta respirar','ha empeorado de repente']){
+  const i=urgent.words.findIndex(r=>r[0]===phrase);assert.ok(i>=0,phrase);
+  for(const lang of ['ru','uk','en','es']){
+   const questions=engine.practice(urgent,lang).filter(q=>q.id.startsWith('urgent-v-'+i+'-'));
+   assert.equal(questions.length,2);
+   for(const q of questions){assert.equal(q.options.length,4);assert.ok(q.options.includes(q.answer));}
+  }
+ }
+ assert.equal(urgent.roles[0],'Operador');
+ assert.match(urgent.dialogue[0][0],/112/);
+ assert.match(urgent.dialogue[1][0],/no responde/);
+ assert.match(routine.dialogue[1][0],/náuseas.*vomitado/);
+ for(const l of [routine,urgent])for(const lang of ['ru','uk','en','es'])assert.equal(engine.homeworkRows(l,lang).length,3);
 });
