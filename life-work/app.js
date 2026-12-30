@@ -43,7 +43,10 @@ const familyRoles={
   Secretaría:['Канцелярия школы','Канцелярія школи','School office','Secretaría'],
   Docente:['Учитель','Учитель','Teacher','Docente'],
   Pediatra:['Педиатр','Педіатр','Paediatrician','Pediatra'],
-  Monitor:['Инструктор','Інструктор','Instructor','Monitor']
+  Monitor:['Инструктор','Інструктор','Instructor','Monitor'],
+  Solicitante:['Заявитель','Заявник','Applicant','Solicitante'],
+  Funcionario:['Сотрудник учреждения','Працівник установи','Civil servant','Funcionario'],
+  Soporte:['Служба поддержки','Служба підтримки','Support','Soporte']
 };
 const roleName=role=>familyRoles[role]?.[localIndex()]||L(roleIndex[role])||role;
 const roleIndex={'Paciente':50,'Recepción':51,'Médico':52,'Personal sanitario':53,'Cliente':54,'Farmacéutico':55,'Persona que llama':56,'Operador':57};
@@ -101,12 +104,12 @@ function hero(item){
   return '<article class="lw-card lw-hero"><div><h2>'+esc(title(item))+'</h2><p>'+count(item)+' '+esc(L(26))+' · '+item.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p>'+b(L(23),'select-course','data-course="'+esc(item.id)+'"')+'</div><img src="'+esc(item.image)+'" alt="" width="128" height="94"></article>';
 }
 function courses(){
-  return '<div class="lw-catalog">'+Object.values(catalog).map(hero).join('')+'</div><div class="lw-grid">'+(catalog.parents?[36,37,38,39]:[35,36,37,38,39]).map(i=>'<article class="lw-card"><strong>'+esc(L(i))+'</strong><p class="lw-muted">'+esc(L(34))+'</p></article>').join('')+'</div>';
+  return '<div class="lw-catalog">'+Object.values(catalog).map(hero).join('')+'</div><div class="lw-grid">'+([[35,"parents"],[36,"documents"],[37,"housing"],[38,"shopping"],[39,"work"]].filter(([,id])=>!catalog[id]).map(([i])=>i)).map(i=>'<article class="lw-card"><strong>'+esc(L(i))+'</strong><p class="lw-muted">'+esc(L(34))+'</p></article>').join('')+'</div>';
 }
 function programme(){
   const stats=signed()?lookup():{}, size=window.innerWidth&&window.innerWidth<700?4:course.lessons.length, total=Math.ceil(course.lessons.length/size);
   routePage=Math.min(routePage,total-1);
-  return '<div class="lw-card lw-hero"><div><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p><p class="lw-muted">'+esc(course.id==='parents'?(['Учебные ситуации. Условия записи уточняйте в конкретном учреждении.','Навчальні ситуації. Умови запису уточнюйте в конкретному закладі.','Learning scenarios. Check enrolment conditions with the institution.','Situaciones didácticas. Consulta las condiciones de inscripción en cada centro.'][localIndex()]):L(28))+'</p></div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></div><div class="lw-grid">'+course.lessons.slice(routePage*size,routePage*size+size).map((l,k)=>{const i=k+routePage*size;return '<article class="lw-card lw-lesson"><strong>'+ (i+1)+'. '+esc(title(l))+'</strong><small class="lw-muted">'+l.words.length+' '+esc(L(26))+(stats[l.id]?.cleared?' · ✓ '+esc(L(22)):'')+'</small>'+b(!signed()&&i>0?L(25):L(23),'lesson','data-id="'+l.id+'"')+'</article>';}).join('')+'</div>'+(total>1?'<div class="lw-nav">'+b(L(8),'route-prev',routePage===0?'disabled':'','lw-secondary')+'<span>'+ (routePage+1)+' / '+total+'</span>'+b(L(9),'route-next',routePage+1===total?'disabled':'')+'</div>':'');
+  return '<div class="lw-card lw-hero"><div><p>'+count()+' '+esc(L(26))+' · '+course.lessons.length+' '+esc(L(27))+' · A1–A2</p><p>'+esc(L(24))+'</p><p class="lw-muted">'+esc(course.id==='documents'?(['Учебные ситуации. Актуальные требования уточняйте в соответствующем госучреждении.','Навчальні ситуації. Актуальні вимоги уточнюйте у відповідній держустанові.','Learning scenarios. Check current requirements with the relevant public authority.','Situaciones didácticas. Consulta los requisitos vigentes con el organismo competente.'][localIndex()]):course.id==='parents'?(['Учебные ситуации. Условия записи уточняйте в конкретном учреждении.','Навчальні ситуації. Умови запису уточнюйте в конкретному закладі.','Learning scenarios. Check enrolment conditions with the institution.','Situaciones didácticas. Consulta las condiciones de inscripción en cada centro.'][localIndex()]):L(28))+'</p></div><img src="'+esc(course.image)+'" alt="" width="128" height="94"></div><div class="lw-grid">'+course.lessons.slice(routePage*size,routePage*size+size).map((l,k)=>{const i=k+routePage*size;return '<article class="lw-card lw-lesson"><strong>'+ (i+1)+'. '+esc(title(l))+'</strong><small class="lw-muted">'+l.words.length+' '+esc(L(26))+(stats[l.id]?.cleared?' · ✓ '+esc(L(22)):'')+'</small>'+b(!signed()&&i>0?L(25):L(23),'lesson','data-id="'+l.id+'"')+'</article>';}).join('')+'</div>'+(total>1?'<div class="lw-nav">'+b(L(8),'route-prev',routePage===0?'disabled':'','lw-secondary')+'<span>'+ (routePage+1)+' / '+total+'</span>'+b(L(9),'route-next',routePage+1===total?'disabled':'')+'</div>':'');
 }
 function tabs(){
   return '<div class="lw-tabs">'+[['glossary',3],['dialogue',4],['practice',5],['test',6],['homework',7]].map(([p,i])=>b(L(i),p,'',page===p?'lw-active':'lw-secondary')).join('')+'</div>';
@@ -260,3 +263,4 @@ document.addEventListener('esprofe:accountChanged',()=>{if(!running)return;const
 document.addEventListener('esprofe:progressChanged',()=>{if(running&&(page==='programme'||page==='glossary'))render();});
 window.EsProfeLifeWork={open,close,get active(){return running;},resumeAccount(){if(!running)return false;accountId=signed()?.id||null;const id=pending;pending=null;if(id&&signed())openLesson(id);else render();return true;}};
 })();
+
