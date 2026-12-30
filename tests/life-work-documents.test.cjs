@@ -68,5 +68,5 @@ test('documents: opens direct route, first lesson remains public, private progre
  }
  const html=fs.readFileSync('index.html','utf8'), shell=fs.readFileSync('js/platform-shell.js','utf8');
  assert.ok(html.indexOf('life-work/documents-data.js')<html.indexOf('life-work/app.js'));
- assert.ok(shell.includes('["health","parents","documents"].includes(url.get("special"))'));
+ assert.match(shell,/\["health","parents","documents"(?:,"housing")?\]\.includes\(url\.get\("special"\)\)/);
 });
