@@ -390,3 +390,17 @@ test('lesson 11 translation pictures remain visible before and after checking, w
   assert(s.root.innerHTML.includes('images/'+file));assert(s.root.innerHTML.includes(item.a));assert(s.root.querySelector('#ep-task-next'));
  }
 });
+
+
+test('training cone translation accepts both word orders and numerals and repairs an earlier false error',async()=>{
+ const position={...completedState(),stage:5,modelSeen:true,positions:{3:0,4:0,5:5,6:0},records:{},drafts:{},tokens:{}};
+ for(const [answer,ok] of [['En el campo hay 2 conos',true],['en el campo hay dos conos.',true],['Hay 2 conos en el campo.',true],['Hay dos conos en el campo.',true],['En el campo hay 3 conos',false],['En el campo no hay 2 conos',false],['En el campo hay 2 balones',false]]){
+  const s=await lessonSetup(position,'football-training-a1');s.root.querySelector('#ep-answer').value=answer;s.root.querySelector('#ep-check').onclick();
+  assert.equal(JSON.parse(s.storage.get(s.key)).records['ft1-tr1'].ok,ok,answer);
+ }
+ const answer='en el campo hay 2 conos';
+ const bad={picked:answer,ok:false,last:{picked:answer,ok:false},resolved:false,wrongCount:1,history:[{picked:answer,ok:false,phase:'first'}]};
+ const s=await lessonSetup({...position,records:{'ft1-tr1':bad}},'football-training-a1');
+ const record=JSON.parse(s.storage.get(s.key)).records['ft1-tr1'];
+ assert.equal(record.ok,true);assert.equal(record.last.ok,true);assert.equal(record.wrongCount,0);assert.equal(record.resolved,true);
+});

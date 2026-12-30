@@ -631,7 +631,9 @@
           "en": "There are two cones on the pitch."
         },
         "accepted": [
-          "En el campo hay dos conos."
+          "En el campo hay dos conos.",
+          "En el campo hay 2 conos.",
+          "Hay 2 conos en el campo."
         ],
         "translation": true,
         "pByLanguage": {
