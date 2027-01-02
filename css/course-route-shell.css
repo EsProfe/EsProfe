@@ -619,3 +619,48 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
 @media(max-width:374px){
  .a1-lesson.a1-lesson .a1-stepper {grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* Width utilisation: text must not occupy an empty reserved column.
+   Keep intentional comparison tables, maps and illustrations intact. */
+.a1-lesson .a2-source-explanation,
+.a1-lesson .a2-source-explanation .content,
+.a1-lesson .a2-source-explanation :is(.lesson-three-rules,.compact-rules),
+.a1-lesson .a1-rule-grid {box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+.a1-lesson .a2-source-explanation .content > :only-child,
+.a1-lesson .a2-source-explanation .content:not(:has(>.rule~.rule)) > .rule,
+.a1-lesson .a2-source-explanation :is(.lesson-three-rules,.compact-rules) > :last-child:nth-child(odd),
+.a1-lesson :is(.a1-rule-grid,.a1-stress-rules,.b1-mistake-items) > :last-child:nth-child(odd),
+.b1-topic-grid > :last-child:nth-child(odd) {grid-column:1/-1}
+.a1-lesson .a2-source-explanation :is(.lesson-three-rules,.compact-rules) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
+.a1-lesson .a2-source-explanation :is(.lesson-three-rules,.compact-rules) > .rule,
+.a1-lesson .a2-source-explanation .content > .rule {min-width:0;max-width:100%;overflow-wrap:break-word}
+.a1-lesson .a2-source-explanation .rule > table:not(.forms) {width:100%;max-width:100%;overflow-wrap:break-word}
+/* Exercise example cards keep their usual density, filling their final row. */
+.a1-lesson .a1-example-grid.a1-balanced-examples {--fit-example-columns:var(--example-columns,2);display:flex;flex-wrap:wrap;gap:6px}
+.a1-lesson .a1-balanced-examples > .personal-example-wrap {flex:1 1 calc(100% / var(--fit-example-columns) - 6px);min-width:0;max-width:100%}
+.a1-lesson .a1-balanced-examples > .personal-example-wrap .a1-example {overflow-wrap:anywhere}
+@media(min-width:1000px){
+ .a1-lesson .a1-balanced-examples.b1-six-examples {--fit-example-columns:6}
+ .a1-lesson .a1-balanced-examples:is(.b1-vocabulary-examples,.a1-numbers-examples) {--fit-example-columns:5}
+}
+@media(min-width:721px) and (max-width:999px){
+ .a1-lesson .a1-balanced-examples:is(.b1-six-examples,.b1-vocabulary-examples) {--fit-example-columns:3}
+}
+@media(max-width:850px){
+ .a1-lesson .a2-source-explanation .content,
+ .a1-lesson .a2-source-explanation :is(.lesson-three-rules,.compact-rules),
+ .a1-lesson .a1-rule-grid {grid-template-columns:minmax(0,1fr)}
+ .a1-lesson .a2-source-explanation .content > :not(.lesson-art) {min-width:0;max-width:100%}
+}
+@media(max-width:720px){.a1-lesson .a1-example-grid.a1-balanced-examples {--fit-example-columns:2}}
+@media(max-width:360px){.a1-lesson .a1-example-grid.a1-balanced-examples {--fit-example-columns:1}}
+/* Catalog cards and topic lists fill the available width, including final rows.
+   Vocabulary tables and sentence-building controls retain their semantic layout. */
+.a1-topic-grid {display:flex;flex-wrap:wrap;gap:8px}
+.a1-topic-grid > .a1-topic-card {flex:1 1 260px;min-width:0;max-width:100%}
+@media(max-width:640px){.a1-topic-grid > .a1-topic-card {flex-basis:100%}}
+#lifeWork .lw-grid {display:flex;flex-wrap:wrap;gap:8px}
+#lifeWork .lw-grid > * {flex:1 1 calc((100% - 16px)/3);min-width:0;max-width:100%}
+#lifeWork .lw-catalog > :last-child:nth-child(odd),#lifeWork .lw-options > :last-child:nth-child(odd) {grid-column:1/-1}
+@media(max-width:700px){#lifeWork .lw-grid {gap:6px}#lifeWork .lw-grid > * {flex-basis:calc((100% - 6px)/2)}}
+@media(max-width:360px){#lifeWork .lw-grid > * {flex-basis:100%}}

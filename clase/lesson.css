@@ -247,3 +247,7 @@ body{margin:0;padding:8px;background:#eef7fc;overflow:hidden}button{cursor:point
  #esprofe-football.photo-own .hint,#esprofe-football.photo-own p{font-size:14px}
  #esprofe-football.photo-own .own{margin:2px 0}
 }
+
+/* Fill the row for an unpaired text/vocabulary card, but retain paired photo tasks. */
+#esprofe-football .vocab:not(.color-vocab)>:last-child:nth-child(odd),
+#esprofe-football.photo-rule .kit-rule-examples>:last-child:nth-child(odd){grid-column:1/-1}
