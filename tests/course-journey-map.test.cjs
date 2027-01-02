@@ -24,7 +24,7 @@ for(const level of ['A1','A2','B1','B2']){
   assert.match(city(html,'Valencia'),/journey-visited-city/);assert.doesNotMatch(city(html,'Madrid'),/journey-visited-city/);assert.doesNotMatch(html,/course-map-focus/);
  }
 }
-for(const [level,file] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json']]){
+for(const [level,file] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json'],['B2','data/b2/catalog.json']]){
  const catalog=JSON.parse(fs.readFileSync(file,'utf8'));
  const ready=Object.entries(catalog.lessons).filter(([,e])=>e.status==='ready');
  for(const [id,e] of ready){

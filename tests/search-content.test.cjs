@@ -16,12 +16,13 @@ const c={fetch:async url=>({ok:true,json:async()=>url.includes('teacher')?teache
  r=await c.EsProfeCourseCatalog.searchContent('Adónde');assert.ok(r.some(x=>x.id==='question-4'&&x.level==='trainer'));
  r=await c.EsProfeCourseCatalog.searchContent('quinientas');assert.ok(r.some(x=>x.id==='numbers'&&x.level==='trainer'));
  r=await c.EsProfeCourseCatalog.searchContent('Habla paso a paso');assert.ok(r.some(x=>x.id==='habla-0'));
+ r=await c.EsProfeCourseCatalog.searchContent('el sesgo');assert.ok(r.some(x=>x.level==='B2'&&x.id==='b2-17'&&x.matches.some(y=>y.section==='examples')));
  const expanded=manifest.files.flatMap(p=>JSON.parse(fs.readFileSync(p,'utf8')).lessons);
- for(const [level,path] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json']]){
+ for(const [level,path] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json'],['B2','data/b2/catalog.json']]){
    const ready=Object.entries(JSON.parse(fs.readFileSync(path,'utf8')).lessons).filter(([,m])=>m.status==='ready').map(([id])=>id);
    assert.deepEqual(expanded.filter(x=>x.level===level).map(x=>x.id),ready);
  }
- assert.ok(expanded.every(x=>['A1','A2','B1','trainer','page','library'].includes(x.level)));
+ assert.ok(expanded.every(x=>['A1','A2','B1','B2','trainer','page','library'].includes(x.level)));
  assert.ok(expanded.filter(x=>x.level==='page').every(x=>x.id==='home'));
  r=await c.EsProfeCourseCatalog.searchContent('La cena en Sevilla');assert.ok(r.some(x=>x.level==='library'&&x.id==='ssi-la-cena-en-sevilla'));
  r=await c.EsProfeCourseCatalog.searchContent('Cuentos de la selva');assert.ok(r.some(x=>x.level==='library')); r=await c.EsProfeCourseCatalog.searchContent('Lola Lago');assert.ok(!r.some(x=>x.level==='library'));
