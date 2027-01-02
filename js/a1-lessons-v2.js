@@ -936,7 +936,7 @@
       const labels = {ru:['Назад','Далее','К примерам'],uk:['Назад','Далі','До прикладів'],en:['Back','Next','Examples'],es:['Atrás','Siguiente','Ejemplos']}[lang()] || ['Back','Next','Examples'];
       r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<h2 class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</h2><p class="a1-goal">${esc(t.goal)}</p><div class="a2-source-explanation" id="courseExplanation"></div><div class="a1-result-actions"><button type="button" id="courseExplanationPrev" ${explanationPageIndex === 0 ? 'disabled' : ''}>${esc(labels[0])}</button><span>${explanationPageIndex + 1} / ${pages.length}</span><button type="button" class="grammar-primary" id="courseExplanationNext">${esc(explanationPageIndex + 1 < pages.length ? labels[1] : labels[2])}</button>${homeworkShortcut}</div></div>`;
       document.getElementById('courseExplanation').appendChild(sanitizeExplanationMarkup(pages[explanationPageIndex]));
-      if (currentLevel() === "B1" && lesson.storyAudio?.pageIndex === explanationPageIndex && lesson.storyAudio.text) {
+      if (["B1","B2"].includes(currentLevel()) && lesson.storyAudio?.pageIndex === explanationPageIndex && lesson.storyAudio.text) {
         const box = document.getElementById('courseExplanation');
         const button = document.createElement('button');
         button.type = 'button';
@@ -961,7 +961,7 @@
       document.getElementById('courseExplanationNext').onclick = () => { if (explanationPageIndex + 1 < pages.length) { explanationPageIndex++; renderExplanation(); } else renderExamples(); };
       return;
     }
-    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : currentLevel() === "B1" ? "b1-compact-explanation" : ""}${lesson.id === "definite-articles" ? " a1-articles-fit" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button>${homeworkShortcut}</div>`;
+    r.innerHTML = `<div class="a1-lesson ${currentLevel() === "A1" ? "a1-explanation-font-trial" : ["B1","B2"].includes(currentLevel()) ? "b1-compact-explanation" : ""}${lesson.id === "definite-articles" ? " a1-articles-fit" : ""}">${stepper(stage)}<div class="a1-kicker">${esc(currentLevel())} · ${esc(t.title)}</div><h2>${esc(t.title)}</h2><div class="a1-lesson-intro">${lessonIllustrationHTML(t)}<div class="a1-lesson-intro-text"><p class="a1-goal">${esc(t.goal)}</p><p>${esc(t.intro)}</p></div></div>${questionWordsVisualHTML(t)}${numbersVisualHTML(t)}${pronounTableHTML(t)}<div class="a1-rule-grid">${(t.questionWordTables ? (t.rules || []).slice(2) : t.numberTables ? (t.rules || []).slice(3) : t.pronounTable ? (t.rules || []).filter((_, index) => index !== 0 && index !== 2) : (t.rules || [])).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("")}</div>${reflexiveVisualHTML()}${tenerExpressionVisualHTML()}${possessiveFormsHTML()}${possessiveVisualHTML()}${demonstrativeVisualHTML()}${prepositionVisualHTML()}${locationVisualHTML()}${cityVisualHTML()}${bootDiagramHTML()}${supplementHTML()}<button class="grammar-primary a1-main" id="a1Examples">${U().examples}</button>${homeworkShortcut}</div>`;
     document.getElementById("a1Examples").onclick = renderExamples;
     document.getElementById("b1HomeworkStart")?.addEventListener("click", () => renderHomework(0, true));
     initSupplements();
@@ -1412,19 +1412,20 @@
     const mistakes = [...lessonMistakes.values()];
     const mistakeSummary = mistakes.length ? `<section class="b1-mistake-summary"><h3>${esc(mistakeLabels[0])} · ${mistakes.length}</h3><div class="b1-mistake-items">${mistakes.map(({question:q})=>`<div><span>${esc(q.prompt?.[lang()] || q.prompt?.ru || q.prompt || "")}</span><small>${esc(mistakeLabels[1])}: ${esc(correctAnswer(q))}</small></div>`).join("")}</div></section>` : "";
     r.innerHTML = `<div class="a1-lesson">${stepper(stage)}<div class="a1-result"><div class="a1-score">${percent}%</div><h2>${esc(msg)}</h2><p>${esc(t.resultTitle)}: ${assessmentScore}/${total} · ${U().practice}: ${practiceScore}/${practiceTotal} · ${U().trainer}: ${trainerScore}/${trainerTotal}</p><h3>${U().weak}</h3><div class="a1-weak-list">${weakTags.length ? weakTags.map(([k, v]) => `<span>${esc(ruleForTag(k)[0])} · ${v}</span>`).join("") : esc(U().noWeak)}</div><div class="a1-result-actions">${hasHomework() ? `<button class="grammar-primary" id="b1Homework">${esc(({ru:"Домашняя работа",uk:"Домашнє завдання",en:"Homework",es:"Tarea"})[lang()] || "Homework")}</button>` : ""}${mistakes.length ? `<button class="grammar-primary" id="b1ReviewMistakes">${esc(mistakeLabels[2])}</button>` : weakTags.length ? `<button class="grammar-primary" id="a1Review">${U().reviewErrors}</button>` : ""}<button id="a1Repeat">${U().repeat}</button><button id="a1Route">${U().route.replace("A1", currentLevel())}</button></div>${mistakeSummary}</div></div>`;
-    if (currentLevel() === "B1" && window.EsProfeJourneyMap && window.EsProfeCourseCatalogs?.B1) {
+    const resultLevel = currentLevel();
+    if (["B1","B2"].includes(resultLevel) && window.EsProfeJourneyMap && window.EsProfeCourseCatalogs?.[resultLevel]) {
       const resultNode = r.querySelector(".a1-result");
       const mapNode = document.createElement("div");
       mapNode.className = "b1-result-map";
       resultNode?.appendChild(mapNode);
       const resultLessonId = lesson.id;
       const mode = document.documentElement.dataset.learningMode || "free";
-      window.EsProfeCourseCatalogs.B1.catalog().then(data => {
-        if (!mapNode.isConnected || lesson?.id !== resultLessonId || stage !== "result") return;
+      window.EsProfeCourseCatalogs[resultLevel].catalog().then(data => {
+        if (!mapNode.isConnected || lesson?.id !== resultLessonId || currentLevel() !== resultLevel || stage !== "result") return;
         mapNode.innerHTML = window.EsProfeJourneyMap.render(Object.entries(data.lessons || {}), {
-          level: "B1", mode, lang: lang(), progress: window.getProgressData?.()
+          level: resultLevel, mode, lang: lang(), progress: window.getProgressData?.()
         });
-      }).catch(error => console.error("Unable to load B1 result map", error));
+      }).catch(error => console.error("Unable to load result map", error));
     }
     document.getElementById("b1Homework")?.addEventListener("click", () => renderHomework(total));
     document.getElementById("b1ReviewMistakes")?.addEventListener("click", () => runFinalReview(total, true));
@@ -1661,3 +1662,4 @@
   window.openA1Lesson = open;
   window.openCourseLesson = (level, id, options = {}) => open(id, { ...options, level });
 })();
+

@@ -25,16 +25,16 @@ function collector(){
 }
 const files=[];
 function write(name,lessons){const path='data/search-public-'+name+'.json';fs.writeFileSync(path,JSON.stringify({version:1,lessons})+'\n');files.push(path);}
-for(const [level,path] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json']]){
+for(const [level,path] of [['A1','data/a1-catalog.json'],['A2','data/a2/catalog.json'],['B1','data/b1/catalog.json'],['B2','data/b2/catalog.json']]){
  const catalog=read(path),cache=new Map(),entries=[];
  for(const [id,meta] of Object.entries(catalog.lessons)){
   if(meta.status!=='ready')continue;
   if(!cache.has(meta.file))cache.set(meta.file,read(meta.file));
   const l=cache.get(meta.file)[id];if(!l)throw Error('Missing public lesson '+id);
   const {matches,add}=collector();
-  for(const lang of langs){add(meta[lang],'topic');if(level==='B1'){add(l.i18n?.[lang],'explanation');add(l.explanationPages?.[lang],'explanation')}}
+  for(const lang of langs){add(meta[lang],'topic');if(['B1','B2'].includes(level)){add(l.i18n?.[lang],'explanation');add(l.explanationPages?.[lang],'explanation')}}
   add(meta.city,'topic');
-  if(level==='B1'){
+  if(['B1','B2'].includes(level)){
    for(const k of ['supplements','reference','stemDiagram'])add(l[k],'explanation');
    add(l.examples,'examples');add(l.listening?.words,'examples');add(l.listening?.notes,'examples');
    add(l.questionBank,'practice');add(l.flashcards,'vocabulary');
@@ -89,3 +89,4 @@ for(const book of read('data/audiobooks.json').books){
 write('pages',pages);
 fs.writeFileSync('data/search-public-manifest.json',JSON.stringify({version:1,files})+'\n');
 console.log('Indexed public content: '+files.length+' chunks.');
+

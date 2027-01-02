@@ -1,0 +1,687 @@
+# Original B2 course. Titles and rules: RU|UK|EN|ES. Vocab: ES|RU|UK|EN|ES definition. Questions: prompt|answer|distractor|distractor. 14 practice, 8 homework per lesson.
+@01|Времена прошлого: перспектива и последовательность|Минулі часи: перспектива й послідовність|Past tenses: perspective and sequence|Tiempos del pasado: perspectiva y secuencia
+R|Indefinido представляет событие как завершённое: Ayer se cerró la oficina.|Indefinido подає подію як завершену: Ayer se cerró la oficina.|Indefinido presents a bounded completed event: Ayer se cerró la oficina.|El indefinido presenta un hecho delimitado: Ayer se cerró la oficina.
+R|Imperfecto описывает фон или привычку: Mientras llovía, leíamos.|Imperfecto описує тло або звичку: Mientras llovía, leíamos.|Imperfecto describes background or habit: Mientras llovía, leíamos.|El imperfecto describe el fondo o un hábito: Mientras llovía, leíamos.
+R|Pluscuamperfecto обозначает более раннее прошлое: Cuando llegué, ya se habían ido.|Pluscuamperfecto позначає попередню минулу дію: Cuando llegué, ya se habían ido.|Pluscuamperfecto expresses an earlier past: Cuando llegué, ya se habían ido.|El pluscuamperfecto sitúa un hecho anterior a otro pasado: Cuando llegué, ya se habían ido.
+V|el desenlace|развязка|розв'язка|outcome|resultado final de una historia
+V|el antecedente|предшествующее обстоятельство|попередня обставина|precedent|hecho anterior pertinente
+V|la trayectoria|путь развития|шлях розвитку|career path|recorrido vital o profesional
+V|de repente|внезапно|раптом|suddenly|de manera inesperada
+V|por aquel entonces|в ту пору|у ті часи|back then|en aquella época
+V|con anterioridad|заранее, прежде|попередньо|previously|antes de un momento mencionado
+V|a raíz de|вследствие|унаслідок|as a result of|como consecuencia de
+V|dar por concluido|считать завершённым|вважати завершеним|consider finished|considerar terminado
+Q|Cuando abrimos el local, los técnicos ya ___ (reparar) la instalación.|habían reparado|repararán|reparan
+Q|Mientras la gente ___ (esperar), el director salió a hablar.|esperaba|esperará|espera
+Q|Ayer el jurado ___ (dar) a conocer el fallo y después se disolvió.|dio|daba|dará
+Q|En mi infancia, cada verano (nosotros) ___ (visitar) a mis abuelos.|visitábamos|visitaremos|visitemos
+Q|Antes de que empezara la charla, (yo) ya ___ (leer) el informe.|había leído|leeré|leo
+Q|En el momento de la llamada, (ella) ___ (estar) trabajando.|estaba|estará|está
+Q|La reunión terminó y todos ___ (salir) del edificio.|salieron|saldrán|salen
+Q|Nunca antes de aquel viaje (yo) ___ (ver) un desierto.|había visto|veré|veo
+Q|La carretera ___ (estar) mojada cuando llegaron los agentes.|estaba|estará|está
+Q|Cuando me incorporé al equipo, Ana ya ___ (asumir) la dirección.|había asumido|asume|asumirá
+Q|De repente, se ___ (apagar) todas las luces.|apagaron|apagarán|apagan
+Q|Le conté que (yo) ya ___ (entregar) la documentación la víspera.|había entregado|entregaré|entrego
+Q|El reloj marcaba las ocho cuando el tren ___ (partir).|partió|partirá|parte
+Q|La obra se suspendió porque el contratista no ___ (cumplir) todavía los requisitos.|había cumplido|cumplirá|cumple
+H|Al llegar a la estación, (nosotros) ya ___ (perder) el último tren.|habíamos perdido|perderemos|perdemos
+H|En aquella época (ellos) ___ (trabajar) los sábados habitualmente.|trabajaban|trabajarán|trabajen
+H|El lunes pasado, el equipo ___ (presentar) su propuesta y se marchó.|presentó|presentará|presenta
+H|Cuando llamaste, (yo) ___ (preparar) la cena.|preparaba|prepararé|preparo
+H|Antes de mudarse, ella ya ___ (encontrar) empleo.|había encontrado|encuentra|encontrará
+H|La plaza estaba llena cuando ___ (empezar) el concierto.|empezó|empezará|empieza
+H|Mientras el ponente ___ (hablar), alguien abrió la puerta.|hablaba|hablará|habla
+H|El expediente no estaba allí porque lo ___ (archivar) el día anterior.|habían archivado|archivarán|archivan
+H|Hacía frío cuando (nosotros) ___ (salir) del teatro.|salimos|saldremos|salgamos
+H|Antes de aquella reunión (ella) ya ___ (redactar) las propuestas.|había redactado|redactará|redacta
+@02|Будущее и предположение|Майбутнє й припущення|Future and conjecture|Futuro y conjetura
+R|Futuro simple может выражать предположение о настоящем: Estará en casa (= probablemente está).|Futuro simple може виражати припущення про теперішнє: Estará en casa.|The simple future can express present conjecture: Estará en casa.|El futuro simple expresa también una conjetura sobre el presente: Estará en casa.
+R|Futuro compuesto — гипотеза о завершённом действии: Habrá perdido el tren.|Futuro compuesto — припущення про завершену дію: Habrá perdido el tren.|The future perfect can express conjecture about a completed event: Habrá perdido el tren.|El futuro compuesto permite conjeturar sobre un hecho ya concluido: Habrá perdido el tren.
+R|Condicional выражает приблизительную оценку в прошлом: Serían las ocho. Вместо уверенного утверждения — предположение.|Condicional виражає приблизну оцінку в минулому: Serían las ocho.|The conditional expresses past conjecture: Serían las ocho.|El condicional permite expresar una estimación en el pasado: Serían las ocho.
+V|la conjetura|предположение|припущення|conjecture|suposición sin certeza
+V|la previsión|прогноз|прогноз|forecast|estimación de hechos futuros
+V|el indicio|признак, улика|ознака, доказ|clue|señal que permite inferir algo
+V|a estas alturas|к этому моменту|на цей час|by now|en el momento actual de un proceso
+V|a ciencia cierta|с полной уверенностью|з цілковитою певністю|for certain|con plena seguridad
+V|cabe la posibilidad|существует возможность|існує можливість|there is a possibility|es posible
+V|no cabe duda|нет сомнения|немає сумніву|there is no doubt|es seguro
+V|aproximadamente|приблизительно|приблизно|approximately|de manera no exacta
+Q|No sé dónde está Luis; ___ (estar) en el despacho, supongo.|estará|estuvo|estuviera
+Q|Todavía no han llegado; quizá ___ (perder) el autobús. Usa futuro compuesto.|habrán perdido|perderán|perdían
+Q|No recuerdo la hora de ayer; ___ (ser) las nueve, calculo.|serían|serán|sean
+Q|El mes que viene (nosotros) ___ (concluir) el curso, según el calendario.|concluiremos|concluyamos|concluyéramos
+Q|¿Cuántos años tendrá? No lo sé: ___ (tener) unos cuarenta.|tendrá|tuvo|tuviera
+Q|¿Por qué no ha llamado? ___ (olvidar) la cita, imagino. Usa futuro compuesto.|Habrá olvidado|Olvidará|Olvidaba
+Q|Al conocerla en 2010, pensé: ___ (tener) unos veinte años.|tendría|tendrá|tenga
+Q|Para el próximo jueves, ya (ellos) ___ (terminar) el informe.|habrán terminado|terminaban|terminaron ayer
+Q|¿Dónde están las llaves? ___ (estar) en el cajón, supongo.|Estarán|Estuvieron|Estuvieran
+Q|No sabemos cuánto costó entonces; ___ (costar) unos mil euros.|costaría|costará|cueste
+Q|A estas alturas el paquete ya ___ (llegar), supongo. Usa futuro compuesto.|habrá llegado|llegará|llegaba
+Q|Mañana (yo) ___ (enviar) los resultados, según lo previsto.|enviaré|enviaba|enviara
+Q|¿Qué hora sería cuando ocurrió? ___ (ser) las tres, aproximadamente.|Serían|Serán|Sean
+Q|¿Qué le pasará? ___ (estar) cansado, me imagino.|Estará|Estuvo|Estuviera
+H|¿Por qué están cerradas las ventanas? ___ (hacer) frío, supongo.|Hará|Hizo|Hiciera
+H|Ayer no vi el precio; ___ (valer) unos veinte euros.|valdría|valdrá|valga
+H|No contesta al correo; ___ (salir) ya, imagino. Usa futuro compuesto.|habrá salido|saldrá|salía
+H|Para final de año (ellos) ya ___ (acabar) las obras.|habrán acabado|acababan|acabaron ayer
+H|La semana próxima (tú) ___ (recibir) una respuesta.|recibirás|recibiste|recibieras
+H|¿Quién llama ahora? ___ (ser) el mensajero, supongo.|Será|Fue|Fuera
+H|Ayer a esa hora ___ (haber) unas cien personas, calculo.|habría|habrá|haya
+H|No ha venido; ___ (tener) algún contratiempo, supongo. Usa futuro compuesto.|habrá tenido|tendrá|tenía
+@03|Indicativo и subjuntivo: мнение и сомнение|Indicativo й subjuntivo: думка та сумнів|Indicative and subjunctive: opinions and doubt|Indicativo y subjuntivo: opinión y duda
+R|С утверждением факта или убеждения обычно indicativo: Creo que tiene razón.|З твердженням факту або переконання зазвичай indicativo: Creo que tiene razón.|A factual assertion or belief normally takes indicative: Creo que tiene razón.|Una afirmación o creencia suele llevar indicativo: Creo que tiene razón.
+R|Отрицание убеждения и сомнение обычно требуют subjuntivo: No creo que tenga razón; Dudo que venga.|Заперечення переконання й сумнів зазвичай вимагають subjuntivo: No creo que tenga razón; Dudo que venga.|Negative belief and doubt normally take subjunctive: No creo que tenga razón; Dudo que venga.|La negación de una creencia y la duda suelen llevar subjuntivo: No creo que tenga razón; Dudo que venga.
+R|Оценка, желание и влияние: Es imprescindible que cambie; Te recomiendo que revises.|Оцінка, бажання та вплив: Es imprescindible que cambie; Te recomiendo que revises.|Evaluation, wishes and influence: Es imprescindible que cambie; Te recomiendo que revises.|Valoración, deseo e influencia: Es imprescindible que cambie; Te recomiendo que revises.
+V|poner en duda|ставить под сомнение|ставити під сумнів|question|cuestionar la certeza
+V|estar convencido de|быть убеждённым|бути переконаним|be convinced of|tener plena convicción
+V|imprescindible|необходимый|необхідний|essential|que no se puede prescindir de ello
+V|la discrepancia|разногласие|розбіжність|disagreement|diferencia de opiniones
+V|el criterio|критерий|критерій|criterion|principio para juzgar
+V|la objeción|возражение|заперечення|objection|argumento contrario
+V|dar por hecho|считать само собой разумеющимся|вважати само собою зрозумілим|take for granted|suponer algo como seguro
+V|tener en cuenta|принимать во внимание|брати до уваги|take into account|considerar algo al decidir
+Q|No creo que esta medida ___ (ser) suficiente.|sea|es|ser
+Q|Estoy convencido de que el plan ___ (funcionar) en la actualidad.|funciona|funcione|funcionar
+Q|Dudo que (ellos) ___ (aceptar) esas condiciones.|acepten|aceptan|aceptar
+Q|Es imprescindible que (tú) ___ (revisar) los datos.|revises|revisas|revisar
+Q|Sé que Marta ___ (tener) experiencia en el sector.|tiene|tenga|tener
+Q|Me preocupa que el presupuesto no ___ (alcanzar).|alcance|alcanza|alcanzar
+Q|Te recomiendo que ___ (consultar) varias fuentes.|consultes|consultas|consultar
+Q|Es evidente que la demanda ___ (crecer) cada año.|crece|crezca|crecer
+Q|No es seguro que (nosotros) ___ (poder) reunirnos.|podamos|podemos|poder
+Q|Me alegra que (vosotros) ___ (estar) aquí.|estéis|estáis|estar
+Q|Afirmo que el problema ___ (existir) en la actualidad.|existe|exista|existir
+Q|Quieren que (yo) ___ (hacer) una propuesta.|haga|hago|hacer
+Q|Es probable que el informe ___ (contener) errores.|contenga|contiene|contener
+Q|Está claro que el servicio ___ (necesitar) mejoras.|necesita|necesite|necesitar
+H|No considero que la oferta ___ (ser) razonable.|sea|es|ser
+H|Es necesario que (ellos) ___ (cumplir) el acuerdo.|cumplan|cumplen|cumplir
+H|Me sorprende que (tú) no ___ (saber) la respuesta.|sepas|sabes|saber
+H|Creo que la empresa ___ (disponer) de recursos suficientes.|dispone|disponga|disponer
+H|Dudo que esa solución ___ (resolver) el conflicto.|resuelva|resuelve|resolver
+H|Le aconsejo que ___ (pedir) una segunda opinión.|pida|pide|pedir
+H|Es cierto que nosotros ___ (vivir) cerca.|vivimos|vivamos|vivir
+H|Ojalá (ustedes) ___ (conseguir) el puesto.|consigan|consiguen|conseguir
+@04|Imperfecto de subjuntivo: согласование времён|Imperfecto de subjuntivo: узгодження часів|Imperfect subjunctive: sequence of tenses|Imperfecto de subjuntivo: concordancia temporal
+R|После глагола влияния или желания в прошлом обычно imperfecto: Me pidió que viniera.|Після дієслова впливу чи бажання в минулому зазвичай imperfecto: Me pidió que viniera.|A past verb of influence or desire normally takes imperfect subjunctive: Me pidió que viniera.|Tras un verbo de influencia o deseo en pasado suele ir imperfecto: Me pidió que viniera.
+R|Формы на -ra и -se в этих придаточных взаимозаменяемы: viniera/viniese.|Форми на -ra та -se у цих підрядних взаємозамінні: viniera/viniese.|The -ra and -se forms are interchangeable in these clauses: viniera/viniese.|Las formas en -ra y -se son equivalentes en estas subordinadas: viniera/viniese.
+R|Вежливое гипотетическое пожелание: Me gustaría que participaras.|Ввічливе гіпотетичне побажання: Me gustaría que participaras.|A polite hypothetical wish: Me gustaría que participaras.|Deseo hipotético cortés: Me gustaría que participaras.
+V|la petición|просьба|прохання|request|acción de pedir
+V|el encargo|поручение|доручення|assignment|tarea encomendada
+V|el ruego|настойчивая просьба|наполегливе прохання|plea|petición insistente
+V|la exigencia|требование|вимога|requirement|condición requerida
+V|la propuesta|предложение|пропозиція|proposal|idea presentada para decidir
+V|la autorización|разрешение|дозвіл|authorization|permiso formal
+V|reconsiderar|пересмотреть|переглянути|reconsider|volver a examinar una decisión
+V|intervenir|вмешаться, выступить|втрутитися, виступити|intervene|tomar parte en un asunto
+Q|El jefe pidió ayer que (nosotros) ___ (entregar) el informe antes de salir.|entregáramos|entregamos|entregaríamos
+Q|Me gustaría que (tú) ___ (venir) con nosotros.|vinieras|vienes|vendrías
+Q|Era importante que todos ___ (participar) en aquella reunión.|participaran|participaban|participarían
+Q|Nos aconsejó que no ___ (firmar) sin leer el contrato.|firmáramos|firmábamos|firmaríamos
+Q|El médico le recomendó que ___ (descansar) aquella semana.|descansara|descansaba|descansaría
+Q|Me sorprendió que (ella) no ___ (saber) nada entonces.|supiera|sabía|sabría
+Q|Queríamos que (vosotros) ___ (estar) presentes.|estuvierais|estabais|estaríais
+Q|Fue una pena que (ellos) no ___ (poder) asistir.|pudieran|podían|podrían
+Q|Preferiría que (usted) ___ (hablar) más despacio.|hablara|habla|hablaría
+Q|El comité exigió que el candidato ___ (presentar) su título.|presentase|presentaba|presentaría
+Q|No esperaba que el público ___ (reaccionar) así.|reaccionara|reaccionaba|reaccionaría
+Q|Ojalá (yo) ___ (tener) más tiempo ahora.|tuviera|tengo|tendría
+Q|Pidieron que (nosotros) ___ (hacer) menos ruido.|hiciéramos|hacíamos|haríamos
+Q|Temían que (él) ___ (perder) la oportunidad.|perdiera|perdía|perdería
+H|Quería que (tú) ___ (conocer) a mi familia.|conocieras|conocías|conocerías
+H|Nos sugirió que ___ (buscar) otra vivienda.|buscáramos|buscábamos|buscaríamos
+H|Era indispensable que el equipo ___ (cumplir) el plazo.|cumpliera|cumplía|cumpliría
+H|Me pidió que le ___ (enviar) un correo.|enviara|enviaba|enviaría
+H|Me pareció raro que (ella) no ___ (decir) nada.|dijera|decía|diría
+H|Preferiría que (nosotros) ___ (ir) en tren.|fuéramos|íbamos|iríamos
+H|El profesor insistió en que (vosotros) ___ (leer) el artículo.|leyerais|leíais|leeríais
+H|Esperaban que la lluvia ___ (cesar) antes de la fiesta.|cesase|cesaba|cesaría
+@05|Perfecto и pluscuamperfecto de subjuntivo|Perfecto та pluscuamperfecto de subjuntivo|Perfect and pluperfect subjunctive|Perfecto y pluscuamperfecto de subjuntivo
+R|Presente de subjuntivo de haber + participio выражает предшествование настоящей оценке: Me alegra que hayas venido.|Presente de subjuntivo від haber + participio виражає попередню дію: Me alegra que hayas venido.|Present subjunctive of haber + participle marks an earlier event: Me alegra que hayas venido.|Haya + participio expresa anterioridad a una valoración presente: Me alegra que hayas venido.
+R|Hubiera/hubiese + participio выражает предшествование прошлому: Dudaba que hubieran llegado.|Hubiera/hubiese + participio виражає передування минулій дії: Dudaba que hubieran llegado.|Hubiera/hubiese + participle marks anteriority to a past point: Dudaba que hubieran llegado.|Hubiera/hubiese + participio expresa anterioridad respecto de un pasado: Dudaba que hubieran llegado.
+R|Нереализованное сожаление: Ojalá hubiera aceptado aquella oferta.|Нездійснений жаль: Ojalá hubiera aceptado aquella oferta.|Unrealized regret: Ojalá hubiera aceptado aquella oferta.|Lamento por algo no realizado: Ojalá hubiera aceptado aquella oferta.
+V|el arrepentimiento|сожаление|жаль|regret|pesar por una decisión propia
+V|el contratiempo|непредвиденная помеха|непередбачена перешкода|setback|dificultad imprevista
+V|la rectificación|исправление|виправлення|rectification|corrección de algo anterior
+V|el logro|достижение|досягнення|achievement|resultado conseguido
+V|la oportunidad perdida|упущенная возможность|втрачена можливість|missed opportunity|ocasión que no se aprovechó
+V|lamentar|сожалеть|шкодувати|regret something|sentir pena por algo
+V|agradecer|благодарить|дякувати|be grateful for|mostrar gratitud
+V|dar marcha atrás|отыграть назад|дати задній хід|reverse a decision|deshacer una decisión
+Q|Me alegra que (tú) ___ (conseguir) el trabajo que solicitaste.|hayas conseguido|has conseguido|consigues
+Q|Dudaba entonces que (ellos) ___ (terminar) la tarea el día anterior.|hubieran terminado|terminarán|terminan
+Q|Es una pena que (ella) ___ (perder) ayer el vuelo.|haya perdido|ha perdido|perderá
+Q|Ojalá (yo) ___ (coger) aquel tren; ahora estaría allí.|hubiera cogido|he cogido|cogeré
+Q|No creo que (vosotros) ___ (recibir) ya la confirmación.|hayáis recibido|habéis recibido|recibiréis
+Q|Me sorprendió que (él) ya ___ (resolver) el problema antes de llegar nosotros.|hubiera resuelto|resolverá|resuelve
+Q|Espero que (ustedes) ___ (disfrutar) de la visita de hoy, que acaba de terminar.|hayan disfrutado|han disfrutado|disfrutarán
+Q|Era imposible que (ella) ___ (salir) antes de que sonara la alarma, según ellos.|hubiera salido|sale|saldrá
+Q|Lamento que (nosotros) no ___ (poder) asistir ayer.|hayamos podido|hemos podido|podremos
+Q|No esperaba que (tú) ya ___ (leer) el libro cuando te lo presté.|hubieras leído|leerás|lees
+Q|Me preocupa que (él) ___ (olvidar) enviar el documento que vencía ayer.|haya olvidado|ha olvidado|olvidará
+Q|Ojalá no se ___ (romper) el ordenador la semana pasada.|hubiera roto|ha roto|romperá
+Q|Es fantástico que (vosotros) ___ (completar) ya la inscripción.|hayáis completado|habéis completado|completaréis
+Q|No era seguro que el técnico ___ (reparar) la avería antes de aquella llamada.|hubiera reparado|repara|reparará
+H|Me alegro de que (ella) ___ (aprobar) el examen del lunes.|haya aprobado|ha aprobado|aprobará
+H|Dudaban de que (nosotros) ___ (reservar) antes del cierre.|hubiéramos reservado|reservaremos|reservamos
+H|Ojalá (tú) me ___ (avisar) ayer; habría ido.|hubieras avisado|has avisado|avisarás
+H|Es posible que (ellos) ___ (cambiar) ya de opinión.|hayan cambiado|han cambiado|cambiarán
+H|Lamenté que el avión ___ (despegar) antes de nuestra llegada.|hubiera despegado|despegue|despegará
+H|Agradezco que (usted) ___ (dedicar) tiempo a este asunto.|haya dedicado|ha dedicado|dedicará
+H|Me extrañó que (vosotros) no ___ (recibir) aún la carta cuando os llamé.|hubierais recibido|recibiréis|recibís
+H|No creo que (yo) ___ (cometer) ese error en la última versión.|haya cometido|he cometido|cometeré
+@06|Условные предложения: гипотезы и прошлое|Умовні речення: гіпотези й минуле|Conditionals: hypotheticals and counterfactuals|Condicionales: hipótesis y contrafactuales
+R|Реальная возможность: si + presente, затем presente/futuro/imperativo: Si llegas, avísame.|Реальна можливість: si + presente, потім presente/futuro/imperativo: Si llegas, avísame.|Real possibility: si + present, then present/future/imperative: Si llegas, avísame.|Posibilidad real: si + presente, presente/futuro/imperativo: Si llegas, avísame.
+R|Маловероятная гипотеза: si + imperfecto de subjuntivo, condicional: Si pudiera, iría.|Малоймовірна гіпотеза: si + imperfecto de subjuntivo, condicional: Si pudiera, iría.|Hypothetical present: si + imperfect subjunctive, conditional: Si pudiera, iría.|Hipótesis: si + imperfecto de subjuntivo, condicional: Si pudiera, iría.
+R|Нереальное прошлое: Si hubiera sabido, habría venido. Возможен результат в настоящем: ahora estaría aquí.|Нереальне минуле: Si hubiera sabido, habría venido. Можливий результат тепер: ahora estaría aquí.|Past counterfactual: Si hubiera sabido, habría venido; a present result is also possible: ahora estaría aquí.|Contrafactual pasado: Si hubiera sabido, habría venido; también resultado actual: ahora estaría aquí.
+V|la hipótesis|гипотеза|гіпотеза|hypothesis|suposición sometida a examen
+V|la condición|условие|умова|condition|circunstancia de la que depende algo
+V|la consecuencia|последствие|наслідок|consequence|resultado de una acción
+V|el supuesto|допущение|припущення|assumption|caso imaginado
+V|de lo contrario|в противном случае|інакше|otherwise|si no ocurre lo anterior
+V|en tal caso|в таком случае|у такому разі|in that case|si se da esa circunstancia
+V|a falta de|при отсутствии|за відсутності|in the absence of|cuando no se dispone de
+V|sopesar|взвешивать|зважувати|weigh up|valorar ventajas y desventajas
+Q|Si (yo) ___ (tener) más tiempo ahora, aprendería otro idioma.|tuviera|tendría|tuve
+Q|Si hubiéramos reservado, no ___ (perder) la plaza ayer.|habríamos perdido|perderemos|perdíamos
+Q|Si mañana (tú) ___ (llegar) temprano, avísame.|llegas|llegarás|llegarías
+Q|Si el local fuera más grande, (nosotros) ___ (organizar) conciertos.|organizaríamos|organizaremos|organizáramos
+Q|Si (ella) ___ (estudiar) más el año pasado, habría aprobado.|hubiera estudiado|estudiará|estudia
+Q|Si (vosotros) ___ (poder) cambiar algo ahora, ¿qué cambiaríais?|pudierais|podéis|podríais
+Q|Si me hubieras llamado, ahora (yo) ___ (estar) contigo.|estaría|estuve|estaré ayer
+Q|Si mañana hay plazas, (yo) ___ (reservar) una.|reservaré|reservara|habría reservado
+Q|Si (ellos) ___ (conocer) las normas entonces, no habrían cometido ese error.|hubieran conocido|conocerán|conocen
+Q|Si tuviera coche, (él) ___ (conducir) hasta el trabajo.|conduciría|conducirá|condujera
+Q|Si el precio baja esta tarde, (nosotros) ___ (comprar) las entradas mañana.|compraremos|compráramos|habríamos comprado
+Q|Si no ___ (llover) ayer, habríamos salido.|hubiera llovido|lloverá|llueve
+Q|Si (tú) ___ (ser) director, ¿qué harías?|fueras|serías|fuiste
+Q|Si hubieran aceptado, el proyecto ___ (acabar) la semana pasada.|habría acabado|acabará|acaba mañana
+H|Si (yo) ___ (saber) la respuesta, te la diría.|supiera|sabría|supe
+H|Si (tú) ___ (avisar) ayer, habría preparado comida.|hubieras avisado|avisas|avisarás
+H|Si hay una incidencia mañana, ___ (llamar) al responsable. (tú, imperativo)|llama|llamaste|llamarías
+H|Si la sala fuera luminosa, (ella) la ___ (alquilar).|alquilaría|alquiló|alquilará ayer
+H|Si (nosotros) ___ (salir) antes, no habríamos llegado tarde.|hubiéramos salido|saldremos|salimos mañana
+H|Si (usted) ___ (poder) elegir ahora, ¿qué elegiría?|pudiera|podría|pudo
+H|Si no hubiera perdido el móvil, ahora (él) lo ___ (tener).|tendría|tuviera|tendrá
+H|Si hoy consigues el permiso, mañana (nosotros) ___ (empezar).|empezaremos|empezáramos|habríamos empezado
+@07|Время и будущее: cuando, hasta que, antes de que|Час і майбутнє: cuando, hasta que, antes de que|Time clauses: when, until, before|Temporales: cuando, hasta que, antes de que
+R|Будущее в придаточном времени — subjuntivo: Te aviso cuando llegue; привычка — indicativo: Cuando llego, llamo.|Майбутнє у підрядному часу — subjuntivo: Te aviso cuando llegue; звичка — indicativo: Cuando llego, llamo.|Future time clauses take subjunctive: Te aviso cuando llegue; habitual events take indicative: Cuando llego, llamo.|Tiempo futuro: subjuntivo (Te aviso cuando llegue); hábito: indicativo (Cuando llego, llamo).
+R|Antes de que требует subjuntivo. При одном субъекте возможно antes de + infinitivo: Antes de salir, cierra la puerta.|Antes de que вимагає subjuntivo. За одного суб'єкта можливий інфінітив: Antes de salir, cierra la puerta.|Antes de que takes subjunctive; with the same subject, antes de + infinitive is possible.|Antes de que exige subjuntivo; con el mismo sujeto cabe antes de + infinitivo.
+R|Как только: en cuanto, nada más + infinitivo. Пока не наступит событие: hasta que + subjuntivo.|Щойно: en cuanto, nada más + infinitivo. До майбутньої події: hasta que + subjuntivo.|As soon as: en cuanto, nada más + infinitive; until a future event: hasta que + subjunctive.|En cuanto expresa inmediatez; nada más + infinitivo; hasta que + subjuntivo si el hecho está pendiente.
+V|el plazo|срок|строк|deadline|límite temporal
+V|la demora|задержка|затримка|delay|retraso en una acción
+V|a tiempo|вовремя|вчасно|on time|sin retraso
+V|con antelación|заблаговременно|завчасно|in advance|antes del momento previsto
+V|de inmediato|немедленно|негайно|immediately|sin esperar
+V|mientras tanto|тем временем|тим часом|meanwhile|durante ese intervalo
+V|a medida que|по мере того как|у міру того як|as something progresses|según avanza un proceso
+V|posponer|отложить|відкласти|postpone|dejar para más adelante
+Q|Te llamaré cuando (yo) ___ (llegar) a casa.|llegue|llego|llegaré
+Q|Siempre que (yo) ___ (tener) tiempo, paseo.|tengo|tenga|tendré
+Q|No saldremos hasta que ___ (dejar) de llover.|deje|deja|dejará
+Q|Antes de que (ellos) ___ (venir), prepara las sillas.|vengan|vienen|vendrán
+Q|En cuanto (tú) ___ (recibir) la carta, avísame.|recibas|recibes|recibirás
+Q|Ayer, cuando (ella) ___ (llegar), cerramos la oficina.|llegó|llegue|llegará
+Q|Nada más ___ (terminar) la reunión, salí.|terminar|termine|terminó
+Q|Mientras (nosotros) ___ (vivir) allí, visitábamos el mercado cada día.|vivíamos|vivamos|viviremos
+Q|Cuando (ustedes) ___ (estar) preparados, comenzaremos.|estén|están|estarán
+Q|Antes de ___ (firmar), lee el contrato. (mismo sujeto)|firmar|firmes|firmó
+Q|A medida que la ciudad ___ (crecer), aumentó el tráfico.|crecía|crezca|crecerá
+Q|Esperaré aquí hasta que (vosotros) ___ (regresar).|regreséis|regresáis|regresaréis
+Q|Tan pronto como (ella) ___ (saber) algo, nos escribirá.|sepa|sabe|sabrá
+Q|Cada vez que (él) ___ (venir), trae flores.|viene|venga|vendrá
+H|Te enviaré el recibo en cuanto (yo) ___ (poder).|pueda|puedo|podré
+H|Antes de que ___ (empezar) la película, apaga el móvil.|empiece|empieza|empezará
+H|No nos iremos hasta que (tú) ___ (acabar).|acabes|acabas|acabarás
+H|Cuando (ella) ___ (ser) niña, vivía en Cádiz.|era|sea|será
+H|Nada más ___ (entrar), saluda a todos.|entrar|entres|entró
+H|Cuando (nosotros) ___ (obtener) el permiso, iniciaremos las obras.|obtengamos|obtenemos|obtendremos
+H|Ayer, mientras (yo) ___ (leer), sonó el teléfono.|leía|lea|leeré
+H|Antes de ___ (salir), comprueba las llaves. (mismo sujeto)|salir|salgas|salió
+@08|Уступка и противопоставление|Допуст і протиставлення|Concession and contrast|Concesión y contraste
+R|Aunque + indicativo сообщает подтверждённый факт; subjuntivo — гипотезу или несущественную для результата информацию.|Aunque + indicativo повідомляє підтверджений факт; subjuntivo — гіпотезу або несуттєву інформацію.|Aunque + indicative presents a fact; subjunctive presents hypothetical or irrelevant information.|Aunque + indicativo presenta un hecho; subjuntivo plantea hipótesis o información irrelevante para el resultado.
+R|Por mucho que, por más que + subjuntivo выражают уступку в гипотезе: Por mucho que insistas, no cambiaré.|Por mucho que, por más que + subjuntivo виражають допуст у гіпотезі.|Por mucho que, por más que + subjunctive express hypothetical concession.|Por mucho/más que + subjuntivo expresa concesión hipotética: Por mucho que insistas, no cambiaré.
+R|A pesar de + sustantivo/infinitivo; a pesar de que + verbo conjugado. Sin embargo соединяет противоположные утверждения.|A pesar de + іменник/інфінітив; a pesar de que + дієслово. Sin embargo поєднує протилежні твердження.|A pesar de + noun/infinitive; a pesar de que + finite verb. Sin embargo links contrasting statements.|A pesar de + nombre/infinitivo; a pesar de que + verbo. Sin embargo conecta afirmaciones opuestas.
+V|la contrapartida|обратная сторона|зворотний бік|trade-off|aspecto que compensa otro
+V|el inconveniente|недостаток|недолік|drawback|aspecto desfavorable
+V|la ventaja|преимущество|перевага|advantage|aspecto favorable
+V|aun así|несмотря на это|попри це|even so|pese a lo anterior
+V|en cambio|зато, напротив|натомість|by contrast|a diferencia de lo anterior
+V|no obstante|тем не менее|проте|nevertheless|sin embargo
+V|por el contrario|наоборот|навпаки|on the contrary|en sentido opuesto
+V|salvar un obstáculo|преодолеть препятствие|подолати перешкоду|overcome an obstacle|superar una dificultad
+Q|___ la lluvia, salimos a caminar.|A pesar de|Aunque|Sin embargo
+Q|Por mucho que (tú) ___ (insistir), no cambiaré de opinión.|insistas|insistes|insistirás
+Q|Aunque mañana ___ (llover), iremos; todavía no sabemos el tiempo.|llueva|llovió|lloverá
+Q|La oferta es atractiva; ___, resulta demasiado cara.|sin embargo|a causa de|para que
+Q|A pesar de ___ (tener) poco tiempo, acabó el trabajo.|tener|tenía|tenga
+Q|Por más difícil que ___ (ser), lo intentaremos.|sea|es|será
+Q|No faltó por enfermedad, ___ por un problema de transporte.|sino|pero que|aunque
+Q|El autobús tarda mucho; el metro, ___, es rápido.|en cambio|ya que|de modo que
+Q|Aunque sé que es caro, lo compro. ¿Se presenta el precio como confirmado?|Sí, confirmado.|No, hipotético.|Se niega que sea caro.
+Q|Por muy caro que ___ (resultar), no excederemos el presupuesto.|resulte|resulta|resultará
+Q|El equipo no se rindió ___ las dificultades.|a pesar de|aunque|no obstante que
+Q|___ el método es lento, ha dado resultados.|Aunque|A pesar de|Sin embargo
+Q|El hotel era cómodo; ___, estaba lejos de la estación.|no obstante|para que|debido a
+Q|Por más que (ellos) ___ (protestar), la decisión seguirá vigente.|protesten|protestan|protestarán
+H|___ su cansancio, terminó la presentación.|A pesar de|Aunque|En cambio
+H|Por mucho que (yo) ___ (intentar), no lograré convencerlo.|intente|intento|intentaré
+H|Aunque no ___ (haber) sitio mañana, iremos a preguntar.|haya|hubo|habrá
+H|La casa tiene terraza; ___, carece de ascensor.|sin embargo|por lo tanto|a causa de
+H|No compró el billete, ___ que lo reservó su hermana.|sino|pero|aunque
+H|A pesar de ___ (trabajar) mucho, no acabó.|trabajar|trabaja|trabaje
+H|Por muy lejos que ___ (estar), iremos.|esté|está|estará
+H|El primer informe es detallado; el segundo, ___, resulta escueto.|en cambio|para que|puesto que
+@09|Цель, условие и ограничения|Мета, умова й обмеження|Purpose, conditions and exceptions|Finalidad, condición y excepción
+R|Para que + subjuntivo при разных субъектах: Te llamo para que vengas. Para + infinitivo — действие того же субъекта.|Para que + subjuntivo за різних суб'єктів; para + infinitivo — дія того самого суб'єкта.|Para que + subjunctive when subjects differ; para + infinitive with same subject.|Para que + subjuntivo con sujetos distintos; para + infinitivo si coinciden.
+R|Con tal de que, siempre y cuando, a condición de que вводят условие: subjuntivo.|Con tal de que, siempre y cuando, a condición de que вводять умову: subjuntivo.|Con tal de que, siempre y cuando, a condición de que introduce conditions with subjunctive.|Con tal de que, siempre y cuando, a condición de que introducen condición con subjuntivo.
+R|A menos que и salvo que выражают исключение; en caso de + infinitivo / en caso de que + subjuntivo.|A menos que та salvo que виражають виняток; en caso de + infinitivo / en caso de que + subjuntivo.|A menos que and salvo que introduce exceptions; en caso de + infinitive / en caso de que + subjunctive.|A menos que y salvo que expresan excepción; en caso de + infinitivo / en caso de que + subjuntivo.
+V|el propósito|цель|мета|purpose|intención perseguida
+V|el requisito|требование|вимога|prerequisite|condición necesaria
+V|la excepción|исключение|виняток|exception|caso excluido de una regla
+V|la restricción|ограничение|обмеження|restriction|límite impuesto
+V|la finalidad|назначение|призначення|aim|fin al que se dirige una acción
+V|la cláusula|пункт договора|пункт договору|clause|disposición de un acuerdo
+V|garantizar|гарантировать|гарантувати|guarantee|asegurar un resultado
+V|ajustarse a|соответствовать|відповідати|comply with|adaptarse a una norma
+Q|Te mando el plano para que (tú) ___ (encontrar) el lugar.|encuentres|encuentras|encontrarás
+Q|Estudio para ___ (mejorar) mi español. (mismo sujeto)|mejorar|mejore|mejoro
+Q|Puedes entrar siempre y cuando ___ (mostrar) tu acreditación.|muestres|muestras|mostrarás
+Q|No cancelaremos el viaje a menos que ___ (haber) un aviso oficial.|haya|hay|habrá
+Q|En caso de que (usted) ___ (necesitar) ayuda, llámenos.|necesite|necesita|necesitará
+Q|Reservó una sala para que todos ___ (caber).|cupieran|cabían|cabrían
+Q|Aceptaré con tal de que (ellos) ___ (respetar) el acuerdo.|respeten|respetan|respetarán
+Q|En caso de ___ (perder) la tarjeta, comuníquelo.|perder|pierda|perdió
+Q|Te presto el ordenador a condición de que lo ___ (cuidar).|cuides|cuidas|cuidarás
+Q|Compré una agenda para ___ (organizar) mi trabajo.|organizar|organizo|organice
+Q|El evento tendrá lugar salvo que ___ (surgir) un problema.|surja|surge|surgirá
+Q|El profesor repitió la frase para que (nosotros) la ___ (entender).|entendiéramos|entendíamos|entenderíamos
+Q|Lo firmaremos siempre y cuando se ___ (incluir) esa garantía.|incluya|incluye|incluirá
+Q|Abre la ventana para que ___ (entrar) aire.|entre|entra|entrará
+H|Hablamos bajo para que el bebé no se ___ (despertar).|despierte|despierta|despertará
+H|Puedes venir con tal de que ___ (avisar) antes.|avises|avisas|avisarás
+H|Salvo que (ellos) ___ (cambiar) la hora, estaremos allí.|cambien|cambian|cambiarán
+H|Fui a la biblioteca para ___ (consultar) un manual.|consultar|consulte|consulté
+H|En caso de que el sistema ___ (fallar), llama al soporte.|falle|falla|fallará
+H|Te ayudaremos a condición de que (tú) ___ (colaborar).|colabores|colaboras|colaborarás
+H|Les dieron las instrucciones para que las ___ (seguir).|siguieran|seguían|seguirían
+H|No podremos avanzar a menos que se ___ (aprobar) el presupuesto.|apruebe|aprueba|aprobará
+@10|Относительные предложения: известное и неизвестное|Відносні речення: відоме й невідоме|Relative clauses: known and sought referents|Relativas: referente conocido o buscado
+R|Известный существующий предмет — indicativo: Tengo un libro que explica esto. Искомый, не подтверждённый — subjuntivo: Busco un libro que lo explique.|Відомий предмет — indicativo; шуканий або непідтверджений — subjuntivo.|Known referent: indicative; sought or unconfirmed referent: subjunctive.|Referente identificado: indicativo; buscado o no confirmado: subjuntivo.
+R|Предлог сохраняется: la persona con la que hablé; el lugar del que venimos.|Прийменник зберігається: la persona con la que hablé; el lugar del que venimos.|Keep the preposition: la persona con la que hablé; el lugar del que venimos.|Se conserva la preposición: la persona con la que hablé; el lugar del que venimos.
+R|Cuyo согласуется с принадлежащим предметом, не с владельцем: una autora cuyos libros leí.|Cuyo узгоджується з предметом володіння: una autora cuyos libros leí.|Cuyo agrees with the possessed noun, not the owner.|Cuyo concuerda con lo poseído: una autora cuyos libros leí.
+V|el referente|объект отсылки|об'єкт посилання|referent|entidad a la que se alude
+V|la vacante|вакансия|вакансія|vacancy|puesto sin cubrir
+V|el perfil|профиль|профіль|profile|conjunto de características
+V|el ámbito|сфера|сфера|field|área de actividad
+V|la sede|штаб-квартира|штаб-квартира|headquarters|lugar principal de una entidad
+V|el vínculo|связь|зв'язок|link|relación entre elementos
+V|la entidad|организация|організація|entity|organización con identidad propia
+V|acreditar|подтверждать документально|підтверджувати документально|certify|demostrar formalmente
+Q|Busco un profesor que ___ (saber) explicar bien; aún no he encontrado a nadie.|sepa|sabe|sabrá
+Q|Conozco a una profesora que ___ (dominar) el tema.|domina|domine|dominar
+Q|No hay ningún candidato que ___ (cumplir) los requisitos.|cumpla|cumple|cumplirá
+Q|La investigadora ___ artículos leí ayer viene mañana.|cuyos|cuya|cuyo
+Q|El amigo ___ el que viajé vive en Lugo.|con|de|por
+Q|Necesito una aplicación que ___ (funcionar) sin internet; no conozco ninguna.|funcione|funciona|funcionará
+Q|Esa es la oficina ___ la que trabajo.|en|desde|hacia
+Q|El edificio ___ fachada restauraron está protegido.|cuya|cuyo|cuyos
+Q|Tengo un vecino que ___ (hablar) portugués.|habla|hable|hablar
+Q|¿Hay alguien que ___ (poder) ayudarme? No veo a nadie.|pueda|puede|podrá
+Q|La cuestión ___ la que estamos hablando es delicada.|de|en|hacia
+Q|Quienquiera que ___ (venir) será bien recibido.|venga|viene|vendrá
+Q|La persona ___ nombre olvidé me llamó ayer.|cuyo|cuya|cuyas
+Q|No encuentro un sitio que ___ (estar) abierto a estas horas.|esté|está|estará
+H|Han entrevistado a un escritor ___ novelas se traducen mucho.|cuyas|cuyo|cuya
+H|Buscamos una casa que ___ (tener) jardín; todavía no sabemos cuál.|tenga|tiene|tendrá
+H|La empresa ___ la que colaboro está en Sevilla.|con|desde|hacia
+H|Esta es la máquina que ___ (hacer) el trabajo automáticamente.|hace|haga|hacer
+H|No veo nada que me ___ (interesar).|interese|interesa|interesará
+H|El alumno ___ trabajo premiaron es de Vigo.|cuyo|cuya|cuyas
+H|La reunión ___ la que asistí fue útil.|a|en|con
+H|Elige cualquier fecha que te ___ (convenir).|convenga|conviene|convendrá
+@11|Косвенная речь и изменение перспективы|Непряма мова та зміна перспективи|Reported speech and shifting perspective|Estilo indirecto y cambio de perspectiva
+R|При пересказе в прошлом presente часто становится imperfecto: Dijo: «Estoy cansado» → Dijo que estaba cansado.|При переказі в минулому presente часто стає imperfecto.|In past reporting, present frequently shifts to imperfect: Dijo que estaba cansado.|Al transmitir en pasado, el presente suele pasar a imperfecto.
+R|Будущее становится condicional, более раннее завершённое действие — pluscuamperfecto: Dijo que vendría; dijo que había llegado.|Майбутнє стає condicional, попередня дія — pluscuamperfecto.|Future shifts to conditional and an earlier event to pluperfect.|El futuro pasa a condicional; un hecho anterior pasa a pluscuamperfecto.
+R|Вопросы без вопросительного порядка: Preguntó dónde vivía. Просьба: Me pidió que fuera. Учитывай дату, место и говорящего.|Питання без прямого порядку: Preguntó dónde vivía. Прохання: Me pidió que fuera.|Reported questions use normal word order; requests take subjunctive. Adapt time, place and speaker.|Preguntó dónde vivía; me pidió que fuera. Ajusta las referencias temporales, espaciales y personales.
+V|afirmar|утверждать|стверджувати|state|exponer algo como cierto
+V|negar|отрицать|заперечувати|deny|decir que algo no es cierto
+V|advertir|предупреждать|попереджати|warn|avisar de un riesgo
+V|admitir|признавать|визнавати|admit|reconocer un hecho
+V|asegurar|заверять|запевняти|assure|afirmar con seguridad
+V|aclarar|уточнять|уточнювати|clarify|hacer comprensible algo
+V|la víspera|накануне|напередодні|the previous day|día anterior
+V|al día siguiente|на следующий день|наступного дня|the following day|día posterior
+Q|Ayer dijo: «Vendré mañana». Ayer dijo que ___ al día siguiente.|vendría|vendrá|venía ayer
+Q|Ana dijo: «Estoy cansada». Ana dijo que ___ cansada en aquel momento.|estaba|estará|esté
+Q|Luis dijo: «Ya he llegado». Luis dijo que ya ___.|había llegado|llegaría|llegue
+Q|Pidió: «Cierra la puerta». Me pidió que la ___.|cerrara|cerré|cerraría
+Q|Preguntó: «¿Dónde vives?». Me preguntó dónde ___ entonces.|vivía|¿vivo?|viviré
+Q|Preguntó: «¿Tienes tiempo?». Me preguntó ___ tenía tiempo.|si|que si no|qué
+Q|Dijo ayer: «Lo hice anteayer». Dijo que lo había hecho ___.|dos días antes|mañana|dos días después
+Q|Anunció: «Abriremos en mayo». Anunció que ___ en mayo.|abrirían|abrieron|abran
+Q|Ordenó: «No salgan». Ordenó que no ___.|salieran|salían|saldrían
+Q|Comentó: «No puedo asistir». Comentó que no ___ asistir en aquel momento.|podía|podrá|pueda
+Q|Dijo: «Terminé la tarea». Dijo que ___ la tarea antes.|había terminado|terminaría|terminará
+Q|Preguntó: «¿Cuánto cuesta?». Preguntó cuánto ___ entonces.|costaba|costará|costase
+Q|Me sugirió: «Llama a Ana». Me sugirió que ___ a Ana.|llamara|llamé|llamaría
+Q|El lunes dijo: «Llegaré el martes». Dijo que llegaría ___.|al día siguiente|la víspera|dos días antes
+H|Ayer dijo: «Estoy ocupado». Dijo que ___ ocupado entonces.|estaba|estará|estuviera
+H|Anunció: «Volveremos pronto». Anunció que ___ pronto.|volverían|volvían ayer|vuelvan
+H|Me dijo: «He revisado los datos». Me dijo que ___ los datos.|había revisado|revisaría|revise
+H|Me pidió: «Ayúdame». Me pidió que le ___.|ayudara|ayudé|ayudaría
+H|Preguntó: «¿Cuándo sales?». Preguntó cuándo ___ yo.|salía|saldré|saliera
+H|Dijo el viernes: «Llegué ayer». Dijo que había llegado ___.|la víspera|al día siguiente|dos días después
+H|La profesora dijo: «No habléis». Nos pidió que no ___.|habláramos|hablábamos|hablaríamos
+H|Preguntó: «¿Está abierto?». Preguntó ___ estaba abierto.|si|qué|dónde
+@12|Пассив, безличные конструкции и se|Пасив, безособові конструкції та se|Passive voice, impersonals and se|Pasiva, impersonales y se
+R|Ser + participio: действие; согласование причастия с подлежащим: Las cartas fueron enviadas.|Ser + participio: дія; узгодження дієприкметника: Las cartas fueron enviadas.|Ser + participle describes an action; agreement with subject.|Ser + participio expresa acción; el participio concuerda con el sujeto.
+R|Pasiva refleja: Se venden pisos (множественное согласование). Impersonal con se: Se entrevistó a los candidatos (единственное число).|Pasiva refleja: Se venden pisos; impersonal con se: Se entrevistó a los candidatos.|Reflex passive agrees in number; impersonal se stays singular before a personal object with a.|Pasiva refleja concuerda: Se venden pisos. Impersonal: Se entrevistó a los candidatos.
+R|Estar + participio описывает состояние или результат: Las puertas están cerradas.|Estar + participio описує стан чи результат: Las puertas están cerradas.|Estar + participle expresses the resulting state.|Estar + participio expresa estado resultante: Las puertas están cerradas.
+V|la convocatoria|объявление о наборе|оголошення про набір|call for applications|anuncio para participar
+V|la resolución|решение|рішення|formal decision|decisión adoptada
+V|el procedimiento|процедура|процедура|procedure|conjunto de pasos
+V|la adjudicación|присуждение|присудження|award of a contract|asignación formal
+V|la normativa|нормативные правила|нормативні правила|regulations|conjunto de normas
+V|tramitar|оформлять процедуру|оформлювати процедуру|process|gestionar un trámite
+V|notificar|уведомлять|повідомляти|notify|comunicar oficialmente
+V|prescindir de|обходиться без|обходитися без|dispense with|dejar de utilizar
+Q|Las solicitudes fueron ___ por el comité. (revisar)|revisadas|revisados|revisando
+Q|Se ___ pisos en este edificio. (vender, pasiva refleja)|venden|vende|vendido
+Q|Se ___ a los participantes ayer. (entrevistar, impersonal)|entrevistó|entrevistaron|entrevistada
+Q|Los documentos están ___ en el archivo. (guardar)|guardados|guardadas|guardando
+Q|La propuesta fue ___ por unanimidad. (aprobar)|aprobada|aprobado|aprobar
+Q|Se ___ dos plazas disponibles. (ofrecer, pasiva refleja)|ofrecen|ofrece|ofrecido
+Q|Se ___ a los clientes por orden de llegada. (atender, impersonal)|atiende|atienden|atendido
+Q|Las puertas están ___ desde anoche. (cerrar)|cerradas|cerrados|cerrar
+Q|El edificio fue ___ en 1990. (construir)|construido|construida|construyendo
+Q|Se ___ las instrucciones antes de comenzar. (explicar, pasiva refleja)|explican|explica|explicado
+Q|Se ___ a las familias afectadas. (ayudar, impersonal)|ayuda|ayudan|ayudadas
+Q|La carretera está ___ por obras. (cortar)|cortada|cortado|cortando
+Q|Los premios fueron ___ durante la gala. (entregar)|entregados|entregadas|entregando
+Q|Se ___ de un tema delicado. (tratar, impersonal)|trata|tratan|tratado
+H|Las obras fueron ___ por el arquitecto. (supervisar)|supervisadas|supervisados|supervisando
+H|Se ___ bicicletas usadas. (alquilar, pasiva refleja)|alquilan|alquila|alquilado
+H|Se ___ a los invitados a las ocho. (recibir, impersonal)|recibe|reciben|recibidos
+H|El informe está ___. (terminar)|terminado|terminada|terminando
+H|La decisión fue ___ ayer. (comunicar)|comunicada|comunicado|comunicar
+H|Se ___ nuevas medidas. (anunciar, pasiva refleja)|anuncian|anuncia|anunciado
+H|Se ___ a los vecinos sobre el corte. (informar, impersonal)|informó|informaron|informados
+H|Las entradas están ___. (agotar)|agotadas|agotados|agotando
+@13|Местоимения и возвратные конструкции|Займенники та зворотні конструкції|Pronouns and pronominal structures|Pronombres y construcciones pronominales
+R|Перед lo/la/los/las косвенные le/les превращаются в se: Se lo expliqué.|Перед lo/la/los/las непрямі le/les стають se: Se lo expliqué.|Le/les become se before lo/la/los/las: Se lo expliqué.|Le/les se convierten en se ante lo/la/los/las: Se lo expliqué.
+R|Местоимения присоединяются к утвердительному императиву: Explícaselo; при отрицании стоят перед глаголом: No se lo expliques.|Займенники приєднуються до стверджувального наказового способу: Explícaselo; при запереченні стоять перед дієсловом.|Pronouns attach to affirmative commands and precede negative commands: Explícaselo; No se lo expliques.|Los pronombres se posponen en el imperativo afirmativo y se anteponen en el negativo: Explícaselo; No se lo expliques.
+R|У некоторых глаголов se меняет управление или значение: acordarse de, darse cuenta de, olvidarse de.|У деяких дієслів se змінює керування чи значення: acordarse de, darse cuenta de, olvidarse de.|Some pronominal verbs change meaning or complement pattern: acordarse de, darse cuenta de, olvidarse de.|Algunos verbos pronominales cambian de régimen o significado: acordarse de, darse cuenta de, olvidarse de.
+V|darse cuenta de|осознать|усвідомити|realise|advertir algo
+V|acordarse de|вспомнить|згадати|remember|tener presente algo
+V|quejarse de|жаловаться на|скаржитися на|complain about|expresar descontento por algo
+V|arrepentirse de|раскаиваться|каятися|regret|lamentar lo hecho
+V|atreverse a|осмелиться|наважитися|dare to|tener valor para hacer algo
+V|negarse a|отказываться|відмовлятися|refuse to|no aceptar hacer algo
+V|hacerse cargo de|взять ответственность за|взяти відповідальність за|take charge of|asumir la responsabilidad de algo
+V|enterarse de|узнать о|дізнатися про|find out about|recibir noticia de algo
+Q|¿Le has dado el informe a Ana? Sí, ___ he dado.|se lo|le lo|lo se
+Q|¿Les has enviado las cartas? Sí, ___ he enviado.|se las|les las|las se
+Q|Dale el documento a Pablo: ___.|Dáselo|Dále lo|Se dalo
+Q|No ___ (contar eso a Juan).|se lo cuentes|cuéntaselo|le lo cuentes
+Q|Me di cuenta ___ que faltaba una página.|de|a|por
+Q|¿Te acuerdas ___ la dirección?|de|en|a
+Q|Se negó ___ firmar el contrato.|a|de|en
+Q|Me arrepiento ___ haberlo dicho.|de|a|con
+Q|¿Has explicado la norma a tus alumnos? Sí, ___ he explicado.|se la|les la|la se
+Q|No ___ todavía (entregar las llaves a ella).|se las entregues|entrégaselas|le las entregues
+Q|Mi compañera se atreve ___ hablar en público.|a|de|en
+Q|Nos quejamos ___ ruido.|del|al|en el
+Q|Encárgate del asunto: hazte cargo ___ él.|de|a|por
+Q|Me enteré ___ la noticia ayer.|de|en|a
+H|¿Le diste las entradas a María? Sí, ___ di.|se las|le las|las se
+H|No ___ (decir la verdad a ellos).|se la digas|dísela|les la digas
+H|Entrega el paquete a Luis: ___.|Entrégaselo|Le lo entrega|Entrega se lo
+H|Nos dimos cuenta ___ nuestro error.|de|a|en
+H|Se arrepintió ___ su decisión.|de|a|por
+H|Me niego ___ pagar dos veces.|a|de|en
+H|¿Le has contado el secreto a Marta? Sí, ___ he contado.|se lo|le lo|lo se
+H|¿Te acuerdas ___ aquella conversación?|de|a|en
+@14|Глагольные перифразы и течение действия|Дієслівні перифрази й перебіг дії|Verbal periphrases and aspect|Perífrasis verbales y desarrollo de la acción
+R|Acabar de + infinitivo обозначает недавнее завершение; dejar de — прекращение; volver a — повторение.|Acabar de + infinitivo означає щойно завершену дію; dejar de — припинення; volver a — повторення.|Acabar de + infinitive means just having done; dejar de means stopping; volver a means doing again.|Acabar de + infinitivo indica pasado reciente; dejar de, cese; volver a, repetición.
+R|Llevar + время + gerundio описывает длительность до настоящего: Llevo dos años estudiando.|Llevar + час + gerundio описує тривалість до теперішнього: Llevo dos años estudiando.|Llevar + time + gerund expresses duration up to now: Llevo dos años estudiando.|Llevar + tiempo + gerundio expresa duración: Llevo dos años estudiando.
+R|Seguir + gerundio — продолжение; estar a punto de + infinitivo — действие вот-вот произойдёт.|Seguir + gerundio — продовження; estar a punto de + infinitivo — дія ось-ось відбудеться.|Seguir + gerund means continuing; estar a punto de + infinitive means about to happen.|Seguir + gerundio indica continuidad; estar a punto de + infinitivo, inminencia.
+V|llevar a cabo|осуществить|здійснити|carry out|realizar algo
+V|dar lugar a|привести к|призвести до|give rise to|originar algo
+V|estar a punto de|быть на грани действия|ось-ось зробити|be about to|estar muy cerca de hacer algo
+V|dejar de|перестать|припинити|stop doing|cesar una actividad
+V|volver a|сделать снова|зробити знову|do again|repetir una acción
+V|acabar de|только что сделать|щойно зробити|have just done|haber hecho algo hace poco
+V|ponerse a|приняться за|взятися до|start doing|comenzar una actividad
+V|seguir adelante|двигаться дальше|рухатися далі|keep going|continuar pese a las dificultades
+Q|Llevo tres meses ___ (aprender) alemán.|aprendiendo|aprendido|aprender
+Q|Ha dejado ___ fumar.|de|a|en
+Q|Sigue ___ (trabajar) en la misma empresa.|trabajando|trabajado|trabajar
+Q|El tren está a punto ___ salir.|de|a|en
+Q|Acabo ___ recibir tu mensaje.|de|a|por
+Q|Volvieron ___ intentarlo tras el fracaso.|a|de|en
+Q|Se puso ___ llorar de alegría.|a|de|por
+Q|Llevamos dos horas ___ (esperar).|esperando|esperar|esperado
+Q|No dejes ___ practicar.|de|a|por
+Q|El equipo sigue ___ (buscar) una solución.|buscando|buscar|buscado
+Q|Acabamos ___ llegar a casa.|de|a|en
+Q|La reunión está a punto ___ comenzar.|de|a|con
+Q|Después de la pausa volvió ___ hablar.|a|de|en
+Q|Llevaba semanas ___ (preparar) el examen.|preparando|preparado|preparar
+H|Llevo veinte minutos ___ (intentar) llamar.|intentando|intentar|intentado
+H|Ana ha dejado ___ comer carne.|de|a|en
+H|El avión está a punto ___ despegar.|de|a|por
+H|Sigue ___ (vivir) en Valencia.|viviendo|vivir|vivido
+H|Acabamos ___ cerrar la tienda.|de|a|en
+H|Se puso ___ ordenar la habitación.|a|de|por
+H|Volví ___ leer el informe.|a|de|en
+H|Llevan dos años ___ (construir) el puente.|construyendo|construir|construido
+@15|Управление глаголов и устойчивые сочетания|Керування дієслів і сталі сполучення|Verb complements and collocations|Régimen verbal y colocaciones
+R|Предлог является частью конструкции: insistir en, depender de, contribuir a, contar con.|Прийменник є частиною конструкції: insistir en, depender de, contribuir a, contar con.|Learn the preposition as part of the verb: insistir en, depender de, contribuir a, contar con.|La preposición forma parte del régimen: insistir en, depender de, contribuir a, contar con.
+R|De que обязательно, если глагол или имя требует de: Estoy seguro de que vendrá. Но Creo que vendrá.|De que обов'язкове, якщо слово вимагає de: Estoy seguro de que vendrá. Але Creo que vendrá.|De que is required if the governing expression takes de: Estoy seguro de que vendrá. But Creo que vendrá.|De que es necesario cuando el régimen exige de: Estoy seguro de que vendrá. Pero Creo que vendrá.
+R|Запоминайте естественные сочетания целиком: tomar una decisión, plantear una duda, alcanzar un acuerdo.|Запам'ятовуйте сталі сполучення цілком: tomar una decisión, plantear una duda, alcanzar un acuerdo.|Learn natural collocations as units: tomar una decisión, plantear una duda, alcanzar un acuerdo.|Aprende las colocaciones como unidades: tomar una decisión, plantear una duda, alcanzar un acuerdo.
+V|tomar una decisión|принять решение|ухвалити рішення|make a decision|decidir entre opciones
+V|plantear una duda|задать вопрос, выразить сомнение|висловити сумнів|raise a doubt|formular una cuestión
+V|alcanzar un acuerdo|достичь соглашения|досягти згоди|reach an agreement|llegar a un pacto
+V|cumplir un requisito|выполнить требование|виконати вимогу|meet a requirement|satisfacer una condición exigida
+V|asumir un compromiso|взять обязательство|взяти зобов'язання|make a commitment|aceptar una obligación
+V|prestar atención|обратить внимание|звернути увагу|pay attention|atender cuidadosamente
+V|tener en cuenta|учитывать|брати до уваги|take into account|considerar algo al decidir
+V|sacar una conclusión|сделать вывод|зробити висновок|draw a conclusion|deducir un resultado
+Q|El resultado depende ___ la financiación.|de|a|en
+Q|Insistió ___ revisar las cifras.|en|a|de
+Q|La iniciativa contribuye ___ reducir el consumo.|a|de|en
+Q|Contamos ___ tu colaboración.|con|de|a
+Q|Estoy convencido ___ que funcionará.|de|a|por
+Q|Creo ___ habrá cambios.|que|de que|en que
+Q|Debemos prestar ___ a los detalles.|atención|decisión|acuerdo
+Q|Finalmente hemos alcanzado ___ con el proveedor.|un acuerdo|una duda|una atención
+Q|No cumple ___ mínimo exigido.|el requisito|la atención|la duda
+Q|Confío ___ que sabrás resolverlo.|en|de|a
+Q|Se trata ___ un problema complejo.|de|a|con
+Q|Se opone ___ la medida propuesta.|a|de|en
+Q|Has de tener ___ cuenta el presupuesto.|en|de|a
+Q|La conclusión se basa ___ datos fiables.|en|a|de
+H|Me alegro ___ que estés aquí.|de|en|a
+H|Pienso ___ debemos esperar.|que|de que|a que
+H|La propuesta consiste ___ reducir el gasto.|en|de|a
+H|No podemos depender ___ una sola persona.|de|con|a
+H|Es necesario tomar ___ definitiva.|una decisión|una atención|un requisito
+H|El proyecto carece ___ financiación.|de|a|en
+H|Han renunciado ___ sus cargos.|a|de|en
+H|Presta ___ a las instrucciones.|atención|un acuerdo|una decisión
+@16|Связность речи: аргументы и выводы|Зв'язність мовлення: аргументи й висновки|Cohesion: arguments and conclusions|Cohesión: argumentos y conclusiones
+R|Для добавления: además, asimismo, por otra parte; для противопоставления: sin embargo, no obstante, en cambio.|Для додавання: además, asimismo, por otra parte; для протиставлення: sin embargo, no obstante, en cambio.|Addition: además, asimismo, por otra parte; contrast: sin embargo, no obstante, en cambio.|Adición: además, asimismo, por otra parte; contraste: sin embargo, no obstante, en cambio.
+R|Причина: debido a + имя, dado que + предложение. Следствие: por consiguiente, de ahí que + subjuntivo.|Причина: debido a + ім'я, dado que + речення. Наслідок: por consiguiente, de ahí que + subjuntivo.|Cause: debido a + noun, dado que + clause. Result: por consiguiente, de ahí que + subjunctive.|Causa: debido a + sustantivo, dado que + oración. Consecuencia: por consiguiente, de ahí que + subjuntivo.
+R|Стройте аргумент: en primer lugar → ejemplo → contraste → en definitiva. Не заменяйте логику количеством связок.|Будуйте аргумент: en primer lugar → ejemplo → contraste → en definitiva. Не замінюйте логіку кількістю сполучників.|Build an argument: en primer lugar → example → contrast → en definitiva. Connectors must reflect the logic.|Organiza el argumento: en primer lugar → ejemplo → contraste → en definitiva. Los conectores deben reflejar la lógica.
+V|asimismo|также|також|likewise|también
+V|no obstante|тем не менее|тим не менш|nevertheless|a pesar de ello
+V|por consiguiente|следовательно|отже|consequently|como resultado
+V|en definitiva|в конечном счёте|зрештою|ultimately|en conclusión
+V|desde mi punto de vista|с моей точки зрения|з моєї точки зору|from my perspective|según mi opinión
+V|en cuanto a|что касается|щодо|as for|respecto de
+V|a modo de ejemplo|в качестве примера|як приклад|by way of example|para ilustrar una idea
+V|de ahí que|отсюда то, что|звідси те, що|hence the fact that|por esa razón ocurre que
+Q|El coste es elevado; ___, la calidad es excelente.|sin embargo|por consiguiente|es decir
+Q|Se agotaron las plazas; ___, no pudimos inscribirnos.|por consiguiente|en cambio|a modo de ejemplo
+Q|___ la falta de recursos, aplazaron el proyecto.|Debido a|Dado que|De ahí que
+Q|___ no había fondos, se canceló la obra.|Dado que|Debido a|En cuanto a
+Q|Hay pocas plazas; de ahí que ___ (ser) tan difícil entrar.|sea|es|ser
+Q|El texto es claro y, ___, incluye ejemplos útiles.|además|sin embargo|en cambio
+Q|___, considero que merece la pena. (opinión personal)|Desde mi punto de vista|Debido a|De ahí que
+Q|___ los costes, debemos revisarlos cada mes.|En cuanto a|Dado que|De ahí que
+Q|El primer barrio tiene metro; el segundo, ___, carece de él.|en cambio|asimismo|por consiguiente
+Q|Todos los datos apuntan a lo mismo. ___, el plan funciona. (conclusión)|En definitiva|En primer lugar|A modo de ejemplo
+Q|La empresa exige experiencia; ___ exige idiomas. (adición)|asimismo|en cambio|sin embargo
+Q|El plazo terminó; de ahí que no ___ (poder, nosotros) admitir solicitudes.|podamos|podemos|poder
+Q|Está lloviendo; ___ llevaré paraguas.|por consiguiente|no obstante|en cambio
+Q|El piso es pequeño; ___, está bien situado.|no obstante|por consiguiente|es decir
+H|No hay presupuesto; ___, debemos reducir gastos.|por consiguiente|en cambio|sin embargo
+H|___ el mal tiempo, suspendieron el evento.|Debido a|Dado que|De ahí que
+H|El informe es breve; ___, contiene datos suficientes.|no obstante|por consiguiente|es decir
+H|No hay espacio; de ahí que ___ (hacer) falta otra sala.|haga|hace|hacer
+H|___ la normativa, conviene leer el artículo quinto.|En cuanto a|De ahí que|Dado que
+H|La oferta es barata y, ___, incluye transporte.|además|sin embargo|en cambio
+H|___ hubo un error, revisaron todo el proceso.|Dado que|Debido a|En cuanto a
+H|___, esta es la mejor opción después de comparar las demás.|En definitiva|En primer lugar|A modo de ejemplo
+@17|Чтение и СМИ: факты, оценка и источник|Читання та медіа: факти, оцінка й джерело|Reading and media: facts, opinions and sources|Lectura y medios: hechos, opiniones y fuentes
+R|Различайте факт, мнение и гипотезу. Según el informe вводит источник, al parecer — неопределённость.|Розрізняйте факт, думку й гіпотезу. Según el informe вводить джерело, al parecer — невизначеність.|Distinguish fact, opinion and speculation. Según el informe introduces a source; al parecer signals uncertainty.|Distingue hecho, opinión e hipótesis. Según el informe introduce una fuente; al parecer indica incertidumbre.
+R|Ищите тезис, подтверждение и ограничение: aunque, sin embargo, a falta de datos.|Шукайте тезу, підтвердження й обмеження: aunque, sin embargo, a falta de datos.|Look for the claim, evidence and limitation: aunque, sin embargo, a falta de datos.|Busca la tesis, las pruebas y las limitaciones: aunque, sin embargo, a falta de datos.
+R|Не добавляйте сведения, которых автор не сообщал. Para comprobar una afirmación, contrasta fuentes.|Не додавайте відомості, яких автор не повідомляв. Para comprobar una afirmación, contrasta fuentes.|Do not infer facts the author did not give. To verify a claim, compare sources.|No añadas datos que el autor no ha dado. Para comprobar una afirmación, contrasta fuentes.
+S|El ayuntamiento ha anunciado que ampliará la red de autobuses a partir de abril. Según el comunicado, la medida pretende reducir el tráfico en el centro. Los comerciantes celebran la iniciativa, aunque algunos temen que las obras dificulten el acceso durante las primeras semanas. Por ahora no se ha publicado el presupuesto definitivo. La asociación vecinal pide que se evalúen los resultados antes de extender el proyecto a otros barrios.
+V|el comunicado|официальное сообщение|офіційне повідомлення|statement|nota pública oficial
+V|la fuente|источник|джерело|source|origen de una información
+V|el titular|заголовок|заголовок|headline|título de una noticia
+V|el sesgo|предвзятость|упередженість|bias|inclinación que altera la objetividad
+V|contrastar|сопоставлять для проверки|зіставляти для перевірки|cross-check|comparar para comprobar
+V|el alcance|масштаб|масштаб|scope|extensión de una medida
+V|el indicio|косвенный признак|непряма ознака|clue|señal que permite inferir algo
+V|la repercusión|резонанс, последствия|резонанс, наслідки|impact|efecto producido por algo
+Q|Según el texto de la lección, ¿qué quiere reducir el ayuntamiento?|El tráfico|El número de comercios|El número de barrios
+Q|Según el texto, ¿qué no se ha publicado?|El presupuesto definitivo|El anuncio municipal|La intención del proyecto
+Q|¿Qué preocupa a algunos comerciantes?|El acceso durante las obras|El cierre definitivo de los comercios|La eliminación del transporte
+Q|¿Qué solicita la asociación vecinal?|Evaluar los resultados|Cancelar el plan|Subir el precio del billete
+Q|«Al parecer, se ha retrasado» expresa…|una información no confirmada|una certeza absoluta|una orden
+Q|«Según el informe» introduce…|la fuente de la información|una opinión personal obligatoria|un saludo formal
+Q|«En 2025 se inauguró el centro» es, si se verifica…|un hecho|una propuesta|una valoración estética
+Q|«La medida me parece injusta» expresa…|una opinión|una fecha|una cifra
+Q|Si dos informaciones difieren, conviene ___ las fuentes.|contrastar|ignorar|inventar
+Q|«No se ha publicado el importe» permite afirmar que…|no conocemos el importe oficial|el proyecto no cuesta nada|el proyecto se ha cancelado
+Q|«Algunos vecinos discrepan» significa que…|no todos están de acuerdo|todos están de acuerdo|nadie ha opinado
+Q|«El proyecto pretende mejorar el servicio» indica…|su finalidad|su éxito demostrado|su finalización
+Q|«A falta de datos, no se puede concluir» expresa…|una limitación|un resultado confirmado|una felicitación
+Q|«La noticia tuvo mucha repercusión» significa que…|produjo un efecto notable|no la leyó nadie|se borró inmediatamente
+H|«Según fuentes municipales» indica…|el origen de la información|la fecha definitiva|una orden
+H|«Es posible que se retrase» expresa…|incertidumbre|certeza absoluta|una prohibición
+H|«Los datos son insuficientes» significa que…|faltan datos|sobran pruebas|el resultado está demostrado
+H|«El titular no refleja el contenido» aconseja…|leer el artículo completo|creer solo el titular|ignorar las fuentes
+H|«La autora considera útil la medida» expresa…|una valoración|una cifra|una obligación jurídica
+H|«La investigación sigue abierta» implica que…|no ha concluido|ya hay sentencia|se ha archivado
+H|«Se prevé un aumento» indica…|una previsión|un resultado ya medido|una disculpa
+H|«La fuente no es identificable» indica…|que falta información sobre su origen|que es necesariamente oficial|que es siempre verdadera
+@18|Деловое общение и формальный регистр|Ділове спілкування й офіційний регістр|Professional communication and formal register|Comunicación profesional y registro formal
+R|В официальном письме: Estimado/a…, Me pongo en contacto con usted…, Atentamente. Выбирайте единое обращение usted.|В офіційному листі: Estimado/a…, Me pongo en contacto con usted…, Atentamente. Дотримуйтеся звертання usted.|Formal messages: Estimado/a…, Me pongo en contacto con usted…, Atentamente. Use usted consistently.|En cartas formales: Estimado/a…, Me pongo en contacto con usted…, Atentamente. Mantén el tratamiento de usted.
+R|Вежливая просьба: Le agradecería que + imperfecto de subjuntivo; ¿Podría + infinitivo?|Ввічливе прохання: Le agradecería que + imperfecto de subjuntivo; ¿Podría + infinitivo?|Polite requests: Le agradecería que + imperfect subjunctive; ¿Podría + infinitive?|Petición cortés: Le agradecería que + imperfecto de subjuntivo; ¿Podría + infinitivo?
+R|Уточните причину, просьбу и срок: Debido a…, solicito…, antes del viernes. Не смешивайте письмо с разговорными формулами.|Уточніть причину, прохання й термін: Debido a…, solicito…, antes del viernes. Не змішуйте регістри.|State reason, request and deadline: Debido a…, solicito…, antes del viernes. Keep the register consistent.|Precisa motivo, petición y plazo: Debido a…, solicito…, antes del viernes. Mantén el registro.
+S|Estimada señora Ruiz: Me pongo en contacto con usted en relación con el pedido recibido ayer. Hemos comprobado que faltan dos unidades. Le agradecería que nos indicara cómo proceder y si sería posible recibirlas antes del próximo viernes. Adjunto una copia del albarán. Quedo a la espera de su respuesta. Atentamente, Laura Martín.
+V|el albarán|накладная|накладна|delivery note|documento que acredita la entrega
+V|el plazo|срок|строк|deadline|periodo fijado para algo
+V|adjuntar|прикрепить|долучити|attach|acompañar un documento
+V|la incidencia|сбой, проблема|інцидент, проблема|issue|problema surgido durante un proceso
+V|solicitar|запрашивать|запитувати|request|pedir formalmente
+V|tramitar|оформлять, обрабатывать|оформлювати|process|gestionar un procedimiento
+V|la reclamación|претензия|претензія|complaint|petición de reparación de un perjuicio
+V|quedar a la espera|ожидать ответа|чекати на відповідь|await a reply|esperar una contestación
+Q|Le agradecería que me ___ (enviar) los datos.|enviara|envía|enviar
+Q|¿Podría ___ (confirmar) la cita?|confirmar|confirme|confirmando
+Q|¿Qué falta en el pedido de la carta?|Dos unidades|El albarán|La dirección
+Q|¿Qué documento adjunta Laura?|El albarán|Su currículo|La factura de otra empresa
+Q|¿Para cuándo desea recibir las unidades?|Antes del próximo viernes|Dentro de un año|Después del viernes
+Q|Seleccione el saludo formal.|Estimada señora Ruiz:|¡Qué pasa, colega!|Hasta mañana.
+Q|Seleccione el cierre formal.|Atentamente,|¿Qué tal?|Oye, tío.
+Q|Me pongo en contacto ___ usted.|con|de|a
+Q|Le agradeceríamos que nos ___ (informar).|informara|informa|informar
+Q|Quedo a la espera ___ su respuesta.|de|a|por
+Q|Quisiera solicitar ___ ampliación del plazo.|una|un|unos
+Q|El documento va ___ a este mensaje.|adjunto|adjuntar|adjuntando
+Q|¿Cuál es una petición cortés?|¿Podría indicarme el procedimiento?|¡Dímelo ya!|No me importa.
+Q|En relación ___ su solicitud, le informamos de lo siguiente.|con|a|por
+H|Le agradecería que ___ (revisar) la factura.|revisara|revisa|revisar
+H|¿Podría ___ (facilitar) una copia?|facilitar|facilite|facilitado
+H|Quedo a la espera ___ noticias.|de|a|en
+H|Me pongo en contacto ___ usted.|con|a|de
+H|Seleccione el cierre de una carta formal.|Atentamente,|¿Qué hay?|Chao, colega.
+H|Le rogamos que ___ (adjuntar) el documento.|adjunte|adjunta|adjuntar
+H|Adjunto ___ copia del contrato.|una|un|unos
+H|En relación ___ el pedido, necesitamos confirmar el plazo.|con|a|por
+@19|Дискуссия: обосновать мнение и возразить|Дискусія: обґрунтувати думку й заперечити|Discussion: justify an opinion and respond|Debate: defender una opinión y responder
+R|Мнение можно смягчить: Desde mi punto de vista…, Diría que…, No estoy del todo de acuerdo.|Думку можна пом'якшити: Desde mi punto de vista…, Diría que…, No estoy del todo de acuerdo.|Soften a view: Desde mi punto de vista…, Diría que…, No estoy del todo de acuerdo.|Matiza la opinión: Desde mi punto de vista…, Diría que…, No estoy del todo de acuerdo.
+R|Уступка признаёт часть аргумента: Es cierto que…, pero…; Si bien…, conviene recordar que…|Допуст визнає частину аргументу: Es cierto que…, pero…; Si bien…, conviene recordar que…|Concede part of the argument: Es cierto que…, pero…; Si bien…, conviene recordar que…|La concesión reconoce parte del argumento: Es cierto que…, pero…; Si bien…, conviene recordar que…
+R|Сформулируйте тезис, приведите пример, рассмотрите возражение и предложите решение. Устно: говорите 90 секунд; письменно: 120–150 слов. Сравните с критериями, без автоматической оценки свободного текста.|Сформулюйте тезу, приклад, заперечення й рішення. Усно: 90 секунд; письмово: 120–150 слів. Самоперевірка за критеріями, без автоматичного оцінювання вільного тексту.|State a claim, give an example, address a counterargument and suggest a solution. Speak for 90 seconds; write 120–150 words. Self-check, not automatic free-text scoring.|Formula una tesis, da un ejemplo, aborda una objeción y propone una solución. Habla 90 segundos; escribe 120–150 palabras. Autoevalúa los criterios, sin evaluación automática del texto libre.
+S|¿Debería limitarse el acceso de coches al centro de las ciudades? Por una parte, la reducción del tráfico mejoraría la calidad del aire. Por otra, podría perjudicar a personas con movilidad reducida si no se ofrecen alternativas. A mi juicio, sería razonable ampliar primero el transporte público y establecer excepciones justificadas. La decisión debería basarse en pruebas y revisarse después de un periodo de prueba.
+V|la objeción|возражение|заперечення|objection|argumento contrario
+V|el inconveniente|недостаток|недолік|drawback|aspecto desfavorable
+V|la ventaja|преимущество|перевага|advantage|aspecto favorable
+V|matizar|уточнять с нюансами|уточнювати з нюансами|qualify|introducir distinciones en una afirmación
+V|rebatir|опровергать|спростовувати|refute|combatir un argumento con razones
+V|el consenso|согласие|згода|consensus|acuerdo general
+V|la viabilidad|осуществимость|здійсненність|feasibility|posibilidad real de realización
+V|la medida|мера|захід|measure|acción adoptada para un fin
+Q|¿Qué ventaja menciona el texto?|Mejorar la calidad del aire|Subir el precio del transporte|Aumentar el tráfico
+Q|¿Qué inconveniente señala?|Dificultades para personas con movilidad reducida|Exceso de pruebas|Ausencia total de calles
+Q|¿Qué propone el autor antes de limitar coches?|Ampliar el transporte público|Cerrar todos los comercios|Eliminar las excepciones
+Q|¿Qué significa «A mi juicio»?|En mi opinión|Por obligación|Según una sentencia citada
+Q|Seleccione un desacuerdo respetuoso.|No estoy del todo de acuerdo.|¡No tienes ni idea!|Cállate.
+Q|Es cierto que resulta caro, ___ puede ser útil.|pero|sino|de que
+Q|No creo que la propuesta ___ (ser) viable sin fondos.|sea|es|ser
+Q|Es imprescindible que se ___ (tener) en cuenta las excepciones.|tengan|tienen|tener
+Q|¿Qué conector expresa un contraste explícito?|Sin embargo|En primer lugar|Por último
+Q|___, propondría un periodo de prueba. (opinión)|Desde mi punto de vista|Debido a|De ahí que
+Q|Si bien hay inconvenientes, ___ que existen ventajas.|conviene recordar|a pesar de|debido a
+Q|Elige una propuesta razonada.|Probemos la medida y evaluemos los datos.|Hagamos cualquier cosa.|Todo el mundo piensa igual.
+Q|Por muy caro que ___ (ser), tiene ventajas.|sea|es|ser
+Q|No se trata de prohibir, ___ de regular.|sino|pero que|aunque que
+H|No comparto del todo tu ___ (sentido: punto de vista).|opinión|plazo|albarán
+H|Es cierto que hay riesgos, ___ también oportunidades.|pero|sino que|de que
+H|No considero que esto ___ (resolver) el problema.|resuelva|resuelve|resolver
+H|Es necesario que se ___ (evaluar) los resultados.|evalúen|evalúan|evaluar
+H|Por muy difícil que ___ (parecer), podemos intentarlo.|parezca|parece|parecer
+H|No propone cerrar el centro, ___ limitar el tráfico.|sino|pero que|de que
+H|Elige un cierre argumentativo.|En definitiva, conviene evaluar las alternativas.|Hola, ¿qué tal?|No tengo nada que decir.
+H|Le agradecería que ___ (explicar) su propuesta.|explicara|explica|explicar
+@20|Итоговый урок B2: комплексное повторение|Підсумковий урок B2: комплексне повторення|B2 final lesson: integrated review|Lección final B2: repaso integrado
+R|Сначала определите время и перспективу: факт, гипотеза, желание, оценка. Затем выберите наклонение и форму.|Спочатку визначте час і перспективу: факт, гіпотеза, бажання, оцінка. Потім оберіть спосіб і форму.|First identify time and perspective: fact, hypothesis, desire, evaluation. Then select mood and tense.|Identifica primero tiempo y perspectiva: hecho, hipótesis, deseo, valoración. Después elige modo y tiempo.
+R|Проверьте управление, местоимения и логические связи между предложениями.|Перевірте керування, займенники й логічні зв'язки між реченнями.|Check verb complements, pronouns and logical links between sentences.|Comprueba régimen verbal, pronombres y relaciones lógicas entre oraciones.
+R|Самопроверка: изложите содержание текста своими словами; предложите решение и возражение; напишите формальное сообщение. Оценивайте ясность, точность, связность и регистр.|Самоперевірка: перекажіть текст, запропонуйте рішення й заперечення, напишіть офіційне повідомлення. Оцініть ясність, точність, зв'язність і регістр.|Self-check: summarise the text, propose a solution and counterargument, and write a formal message. Check clarity, accuracy, cohesion and register.|Autoevaluación: resume el texto, plantea una solución y una objeción, y redacta un mensaje formal. Revisa claridad, precisión, cohesión y registro.
+S|Una biblioteca municipal estudia ampliar su horario. Aunque la demanda ha aumentado, el presupuesto es limitado. La dirección propone abrir los domingos durante tres meses para comprobar si la iniciativa resulta viable. El personal advierte que será necesario reorganizar los turnos. Si el proyecto tuviera éxito, podría mantenerse durante todo el año. Antes de decidir, se consultará a los usuarios y se publicarán los resultados.
+V|la demanda|спрос|попит|demand|cantidad de solicitudes o necesidades
+V|el presupuesto|бюджет|бюджет|budget|previsión de recursos económicos
+V|reorganizar|реорганизовать|реорганізувати|reorganise|organizar de nuevo
+V|el turno|смена|зміна|shift|periodo asignado de trabajo
+V|la iniciativa|инициатива|ініціатива|initiative|propuesta de actuación
+V|consultar|советоваться, опрашивать|радитися, опитувати|consult|pedir opinión o información
+V|el resultado|результат|результат|result|efecto de una acción
+V|mantener|сохранять|зберігати|maintain|conservar o continuar algo
+Q|¿Qué quiere estudiar la biblioteca?|Ampliar su horario|Vender el edificio|Cerrar todo el año
+Q|¿Cuánto duraría la prueba?|Tres meses|Tres días|Un año desde el principio
+Q|¿Qué advierte el personal?|Que habrá que reorganizar turnos|Que sobran recursos|Que no habrá usuarios
+Q|Si hubiera habido fondos, se ___ (ampliar) el servicio el año pasado.|habría ampliado|ampliará|amplía
+Q|Antes de que se ___ (tomar) la decisión, habrá consultas.|tome|toma|tomar
+Q|Me alegro de que ___ (llegar, tú) ya.|hayas llegado|has llegado|llegar
+Q|Buscamos una solución que ___ (permitir) ahorrar sin recortar servicios.|permita|permitir|permitió
+Q|Si el proyecto tuviera éxito, ___ (poder) continuar.|podría|podrá|pudo
+Q|¿Les diste los datos? Sí, ___ di.|se los|les los|los se
+Q|Los resultados se ___ (publicar) mañana. (futuro simple)|publicarán|publicarían|publicaron
+Q|No creo que ___ (haber) fondos suficientes.|haya|hay|haber
+Q|Llevamos meses ___ (estudiar) el problema.|estudiando|estudiar|estudiado
+Q|Todavía no hay decisión y se buscan opiniones; ___, la consulta sigue abierta.|por consiguiente|en cambio|a modo de ejemplo
+Q|Le agradecería que me ___ (enviar) su comentario.|enviara|envía|enviar
+H|Cuando ___ (terminar) la consulta, se publicarán los datos.|termine|termina|terminar
+H|Si tuviéramos más personal, ___ (abrir, nosotros) los domingos.|abriríamos|abriremos|abrir
+H|Es importante que los usuarios ___ (participar).|participen|participan|participar
+H|No se trata de cerrar, ___ de mejorar el servicio.|sino|pero que|aunque que
+H|¿Le has dado el informe? Sí, ___ he dado.|se lo|le lo|lo se
+H|El plazo depende ___ los recursos.|de|a|en
+H|Estaba a punto ___ terminar el informe.|de|a|por
+H|Le agradeceríamos que nos ___ (responder).|respondiera|responde|responder

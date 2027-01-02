@@ -88,7 +88,7 @@
           else if(/^habla-\d+$/.test(id)) window.location.href="https://trainer.esprofe.es/";
           return;
         }
-        if (level === "teacher") { const lang = language() === "es" ? "en" : language(); window.location.href = "/clase/?lesson=" + encodeURIComponent(id) + "&lang=" + encodeURIComponent(lang) + "&search=" + encodeURIComponent(query) + (hit ? "&section=" + encodeURIComponent(hit.section) + (Number.isInteger(hit.index) ? "&match=" + hit.index : "") : ""); return; } if (level === "A2" || level === "B1") await window.EsProfePlatform.openSharedLesson(level, id); else await window.EsProfePlatform.openLesson(id); if (hit && window.EsProfeShowSearchMatch) window.EsProfeShowSearchMatch({ query, hit, highlighted }); }
+        if (level === "teacher") { const lang = language() === "es" ? "en" : language(); window.location.href = "/clase/?lesson=" + encodeURIComponent(id) + "&lang=" + encodeURIComponent(lang) + "&search=" + encodeURIComponent(query) + (hit ? "&section=" + encodeURIComponent(hit.section) + (Number.isInteger(hit.index) ? "&match=" + hit.index : "") : ""); return; } if (["A2","B1","B2"].includes(level)) await window.EsProfePlatform.openSharedLesson(level, id); else await window.EsProfePlatform.openLesson(id); if (hit && window.EsProfeShowSearchMatch) window.EsProfeShowSearchMatch({ query, hit, highlighted }); }
       catch (error) { console.error("EsProfe search navigation failed", error); }
     }
     input.addEventListener("input", search);
@@ -120,3 +120,4 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
   else init();
 })();
+

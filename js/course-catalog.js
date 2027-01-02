@@ -1,6 +1,6 @@
 "use strict";
 (function () {
-  const STRUCTURE_URL = "data/course-structure.json?v=20260924-platform1";
+  const STRUCTURE_URL = "data/course-structure.json?v=20270102-b2";
   const CACHE = new Map();
 
   const A1_TRACKS = {
@@ -92,9 +92,9 @@
 
   let publicSearchIndex;
   async function loadPublicSearchIndex() {
-    const [base, teacher, manifest] = await Promise.all([fetchJson("data/search-index.json?v=20261202-search2"), fetchJson("data/search-teacher-index.json?v=20261221-search"), fetchJson("data/search-public-manifest.json?v=20261222-library")]);
+    const [base, teacher, manifest] = await Promise.all([fetchJson("data/search-index.json?v=20261202-search2"), fetchJson("data/search-teacher-index.json?v=20261221-search"), fetchJson("data/search-public-manifest.json?v=20270102-b2")]);
     const paths = (manifest.files || []).filter(path => /^data\/search-public-[a-z0-9-]+\.json$/.test(path));
-    const sources = [base, teacher, ...await Promise.all(paths.map(path => fetchJson(path + "?v=20261222-library")))];
+    const sources = [base, teacher, ...await Promise.all(paths.map(path => fetchJson(path + "?v=20270102-b2")))];
     const indexed = new Map();
     for (const data of sources) for (const item of data.lessons || []) {
       const key=(item.level || "A1")+":"+item.id, prior=indexed.get(key);
@@ -122,3 +122,4 @@
     localized
   };
 })();
+
