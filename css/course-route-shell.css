@@ -603,3 +603,19 @@ footer{margin-left:190px;padding:6px 12px;font-size:11px}
  .trainer-menu--nav .trainer-menu-links a{flex-wrap:wrap;justify-content:center;text-align:center;padding:8px 4px;font-size:12px}
 }
 @media(max-width:380px){.trainer-menu--nav>.trainer-menu-links{grid-template-columns:1fr}.trainer-menu--nav .trainer-menu-links a{justify-content:flex-start;text-align:left;padding:8px}}
+
+/* Explicit, persistent correction and non-overlapping lesson tabs. */
+.a1-lesson .a1-answer-feedback {display:flex;flex-direction:column;gap:4px;padding:8px 10px;border:1px solid #b7d7c8;border-radius:9px;background:#edf8f1;color:#145333;overflow-wrap:anywhere}
+.a1-lesson .a1-answer-feedback.is-wrong {background:#fff2f1;border-color:#e4a5a0;color:#912d27}
+.a1-lesson .a1-feedback-right {color:#185b38}
+.a1-lesson .a1-answer-feedback .a1-answer-explanation {color:inherit;font-weight:400}
+.a1-lesson .a1-feedback-next {margin:8px 0 0;min-height:40px}
+.a1-lesson :is(.a1-options,.a1-inline-options) .is-answer-correct:disabled {background:#e2f5e8;border-color:#65a87b;color:#185b38;opacity:1}
+.a1-lesson :is(.a1-options,.a1-inline-options) .is-answer-wrong:disabled {background:#fde5e3;border-color:#d97c75;color:#912d27;opacity:1}
+@media(max-width:640px){
+ .a1-lesson.a1-lesson .a1-stepper {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%;min-width:0;max-width:100%;overflow:visible}
+ .a1-lesson.a1-lesson .a1-stepper button {box-sizing:border-box;min-width:0;width:100%;max-width:100%;margin:0;padding:5px 3px;white-space:normal;overflow-wrap:anywhere;line-height:1.15;font-size:12px;min-height:36px}
+}
+@media(max-width:374px){
+ .a1-lesson.a1-lesson .a1-stepper {grid-template-columns:repeat(3,minmax(0,1fr))}
+}

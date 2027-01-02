@@ -63,7 +63,7 @@ async function environment(vocabulary = false, level = "A1") {
     setTimeout: (fn, delay) => { const id = ++nextTimer; timers.set(id, { fn, delay }); return id; },
     clearTimeout: id => timers.delete(id),
     EsProfeA1Catalog: { lesson: async () => lesson },
-    EsProfeCourseCatalogs: { A2: { lesson: async () => lesson }, B1: { lesson: async () => lesson, entry: async () => ({ city: 'Vigo' }) } },
+    EsProfeCourseCatalogs: { A2: { lesson: async () => lesson }, B2: { lesson: async () => lesson, entry: async () => ({ city: 'Zamora' }) }, B1: { lesson: async () => lesson, entry: async () => ({ city: 'Vigo' }) } },
     EsProfeLearningProgress: {
       recordLessonResult: (_, __, result) => saved.push(result),
       clearWeakSpot: (_, __, tag) => resolved.push(tag), recordPracticeAnswer: ok => answers.push(ok)
@@ -77,6 +77,13 @@ async function environment(vocabulary = false, level = "A1") {
   else await c.openCourseLesson(level, lesson.id);
   const clickId = id => { const n = document.getElementById(id); assert.ok(n?.onclick, id); n.onclick(); };
   function advance() {
+    const manual = document.getElementById('a1FeedbackNext');
+    if (manual) {
+      assert.equal(timers.size, 0, 'Wrong answers never auto-advance');
+      assert.match(root.html, /is-wrong/);
+      assert.ok(manual.onclick, 'Explicit correction action is available');
+      manual.onclick(); return;
+    }
     const entry = [...timers].sort((a, b) => a[1].delay - b[1].delay)[0];
     assert.ok(entry, 'A pending transition exists'); timers.delete(entry[0]); entry[1].fn();
   }
@@ -183,7 +190,7 @@ test('a vocabulary mistake returns later, retains its first-attempt score and tr
   assert.ok(e.saved[0].reviewTags.includes('vocabulary'));
 });
 
-for (const level of ['A1', 'A2', 'B1']) test(`${level}: every wrong answer returns after other questions and scores the first attempt`, async () => {
+for (const level of ['A1', 'A2', 'B1', 'B2']) test(`${level}: every wrong answer returns after other questions and scores the first attempt`, async () => {
   const e = await environment(false, level); e.clickId('a1Examples'); e.clickId('a1Start');
   for (let i=0; i<6; i++) { e.answer(); e.advance(); }
   assert.match(e.root.html, /trainer-ru/);

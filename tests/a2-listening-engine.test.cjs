@@ -16,4 +16,6 @@ vm.runInNewContext(fs.readFileSync(file,'utf8'),{document,window,console,SpeechS
 (async()=>{await window.openCourseLesson('A2','a2-31');controls.a1Examples.onclick();controls.a1Start.onclick();assert.match(html,/Послушай/);assert.ok(options.every(x=>x.disabled));
 controls.courseListen.onclick();assert.equal(events.at(-1).text,'¿A qué hora sále?');assert.equal(events.at(-1).lang,'es-ES');assert.ok(options.every(x=>!x.disabled));
 options.find(x=>x.dataset.listeningIndex==='0').onclick();assert.match(html,/Испанская фраза/);assert.match(html,/¿A qué hora sale/);assert.equal(timers.size,1);const advance=[...timers.values()][0];timers.clear();advance();assert.match(html,/2 \/ 3/);
-controls.courseListen.onclick();assert.equal(events.at(-1).text,'Estoy cansado. cansada.');console.log('Listening choice, progression and Spanish speech normalization passed');})().catch(e=>{console.error(e);process.exitCode=1});
+controls.courseListen.onclick();assert.equal(events.at(-1).text,'Estoy cansado. cansada.');
+options.find(x=>x.dataset.listeningIndex==='0').onclick();assert.match(html,/2 \/ 3/);assert.match(html,/Неправильно/);assert.match(html,/Правильный ответ/);assert.match(html,/Ваш ответ/);assert.equal(timers.size,0);controls.courseListenNext.onclick();assert.match(html,/3 \/ 3/);
+console.log('Listening choice, progression and Spanish speech normalization passed');})().catch(e=>{console.error(e);process.exitCode=1});
