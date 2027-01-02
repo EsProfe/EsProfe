@@ -11,7 +11,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Presente: правильные глаголы на -AR",
+        "title": "Presente de indicativo: правильные глаголы на -AR",
         "goal": "Цель: образовывать и употреблять формы правильных глаголов на -AR в настоящем времени.",
         "intro": "Чтобы спрягать правильный глагол на -AR, убери -ar и добавь окончание, соответствующее лицу. Основа не меняется: hablar → habl-.",
         "rules": [
@@ -41,7 +41,7 @@
         "nextTitle": "Следующий урок: глаголы на -ER"
       },
       "uk": {
-        "title": "Presente: правильні дієслова на -AR",
+        "title": "Presente de indicativo: правильні дієслова на -AR",
         "goal": "Мета: утворювати й уживати форми правильних дієслів на -AR у теперішньому часі.",
         "intro": "Щоб відмінювати правильне дієслово на -AR, відкинь -ar і додай закінчення відповідної особи. Основа не змінюється: hablar → habl-.",
         "rules": [
@@ -71,8 +71,8 @@
         "nextTitle": "Наступний урок: дієслова на -ER"
       },
       "en": {
-        "title": "Present tense: regular -AR verbs",
-        "goal": "Goal: form and use the present tense of regular -AR verbs.",
+        "title": "Present indicative: regular -AR verbs",
+        "goal": "Goal: form and use the present indicative of regular -AR verbs.",
         "intro": "To conjugate a regular -AR verb, remove -ar and add the ending for the subject. The stem does not change: hablar → habl-.",
         "rules": [
           [
@@ -101,8 +101,8 @@
         "nextTitle": "Next lesson: -ER verbs"
       },
       "es": {
-        "title": "Presente: verbos regulares en -AR",
-        "goal": "Objetivo: formar y usar el presente de los verbos regulares en -AR.",
+        "title": "Presente de indicativo: verbos regulares en -AR",
+        "goal": "Objetivo: formar y usar el presente de indicativo de los verbos regulares en -AR.",
         "intro": "Para conjugar un verbo regular en -AR, se elimina -ar y se añade la terminación correspondiente a la persona. La raíz no cambia: hablar → habl-.",
         "rules": [
           [
@@ -500,7 +500,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Presente: правильные глаголы на -ER",
+        "title": "Presente de indicativo: правильные глаголы на -ER",
         "goal": "Цель: образовывать и употреблять формы правильных глаголов на -ER.",
         "intro": "У правильных глаголов на -ER убираем -er и добавляем личные окончания. Основа сохраняется: comer → com-.",
         "rules": [
@@ -530,7 +530,7 @@
         "nextTitle": "Следующий урок: глаголы на -IR"
       },
       "uk": {
-        "title": "Presente: правильні дієслова на -ER",
+        "title": "Presente de indicativo: правильні дієслова на -ER",
         "goal": "Мета: утворювати й уживати форми правильних дієслів на -ER.",
         "intro": "У правильних дієслів на -ER відкидаємо -er і додаємо особові закінчення. Основа зберігається: comer → com-.",
         "rules": [
@@ -560,8 +560,8 @@
         "nextTitle": "Наступний урок: дієслова на -IR"
       },
       "en": {
-        "title": "Present tense: regular -ER verbs",
-        "goal": "Goal: form and use the present tense of regular -ER verbs.",
+        "title": "Present indicative: regular -ER verbs",
+        "goal": "Goal: form and use the present indicative of regular -ER verbs.",
         "intro": "For regular -ER verbs, remove -er and add the personal endings. The stem stays the same: comer → com-.",
         "rules": [
           [
@@ -590,8 +590,8 @@
         "nextTitle": "Next lesson: -IR verbs"
       },
       "es": {
-        "title": "Presente: verbos regulares en -ER",
-        "goal": "Objetivo: formar y usar el presente de los verbos regulares en -ER.",
+        "title": "Presente de indicativo: verbos regulares en -ER",
+        "goal": "Objetivo: formar y usar el presente de indicativo de los verbos regulares en -ER.",
         "intro": "En los verbos regulares en -ER se elimina -er y se añaden las terminaciones personales. La raíz se mantiene: comer → com-.",
         "rules": [
           [
@@ -989,7 +989,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Presente: правильные глаголы на -IR",
+        "title": "Presente de indicativo: правильные глаголы на -IR",
         "goal": "Цель: образовывать и употреблять формы правильных глаголов на -IR.",
         "intro": "У правильных глаголов на -IR убираем -ir и добавляем личные окончания. В единственном числе они совпадают с -ER, но формы nosotros и vosotros отличаются.",
         "rules": [
@@ -1019,7 +1019,7 @@
         "nextTitle": "Следующий урок: смешанная практика"
       },
       "uk": {
-        "title": "Presente: правильні дієслова на -IR",
+        "title": "Presente de indicativo: правильні дієслова на -IR",
         "goal": "Мета: утворювати й уживати форми правильних дієслів на -IR.",
         "intro": "У правильних дієслів на -IR відкидаємо -ir і додаємо особові закінчення. В однині вони збігаються з -ER, але форми nosotros та vosotros відрізняються.",
         "rules": [
@@ -1049,8 +1049,8 @@
         "nextTitle": "Наступний урок: змішана практика"
       },
       "en": {
-        "title": "Present tense: regular -IR verbs",
-        "goal": "Goal: form and use the present tense of regular -IR verbs.",
+        "title": "Present indicative: regular -IR verbs",
+        "goal": "Goal: form and use the present indicative of regular -IR verbs.",
         "intro": "For regular -IR verbs, remove -ir and add the personal endings. The singular endings match -ER, but the nosotros and vosotros forms differ.",
         "rules": [
           [
@@ -1079,8 +1079,8 @@
         "nextTitle": "Next lesson: mixed practice"
       },
       "es": {
-        "title": "Presente: verbos regulares en -IR",
-        "goal": "Objetivo: formar y usar el presente de los verbos regulares en -IR.",
+        "title": "Presente de indicativo: verbos regulares en -IR",
+        "goal": "Objetivo: formar y usar el presente de indicativo de los verbos regulares en -IR.",
         "intro": "En los verbos regulares en -IR se elimina -ir y se añaden las terminaciones personales. En singular coinciden con -ER, pero las formas de nosotros y vosotros son diferentes.",
         "rules": [
           [
@@ -1506,7 +1506,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Presente: смешанная практика -AR / -ER / -IR",
+        "title": "Presente de indicativo: смешанная практика -AR / -ER / -IR",
         "goal": "Цель: быстро определять группу правильного глагола и выбирать нужное окончание.",
         "intro": "Сначала посмотри на инфинитив: -ar, -er или -ir. Затем убери эти две буквы и добавь окончание нужной группы и лица.",
         "rules": [
@@ -1536,7 +1536,7 @@
         "nextTitle": "Следующий урок: итоговый тренажёр"
       },
       "uk": {
-        "title": "Presente: змішана практика -AR / -ER / -IR",
+        "title": "Presente de indicativo: змішана практика -AR / -ER / -IR",
         "goal": "Мета: швидко визначати групу правильного дієслова й обирати потрібне закінчення.",
         "intro": "Спочатку подивись на інфінітив: -ar, -er або -ir. Потім відкинь ці дві літери й додай закінчення потрібної групи та особи.",
         "rules": [
@@ -1566,7 +1566,7 @@
         "nextTitle": "Наступний урок: підсумковий тренажер"
       },
       "en": {
-        "title": "Present tense: mixed -AR / -ER / -IR practice",
+        "title": "Present indicative: mixed -AR / -ER / -IR practice",
         "goal": "Goal: quickly identify a regular verb group and choose the correct ending.",
         "intro": "First look at the infinitive ending: -ar, -er or -ir. Remove those two letters, then add the ending for the correct group and subject.",
         "rules": [
@@ -1596,7 +1596,7 @@
         "nextTitle": "Next lesson: final trainer"
       },
       "es": {
-        "title": "Presente: práctica mixta de -AR / -ER / -IR",
+        "title": "Presente de indicativo: práctica mixta de -AR / -ER / -IR",
         "goal": "Objetivo: identificar rápidamente el grupo de un verbo regular y elegir la terminación correcta.",
         "intro": "Primero se observa el infinitivo: -ar, -er o -ir. Después se eliminan esas dos letras y se añade la terminación del grupo y la persona correspondientes.",
         "rules": [
@@ -2027,7 +2027,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Тренажёр правильных глаголов в presente",
+        "title": "Тренажёр правильных глаголов в presente de indicativo",
         "goal": "Цель: уверенно спрягать частотные правильные глаголы на -AR, -ER и -IR.",
         "intro": "Работай по трём шагам: определи группу по инфинитиву, выдели основу, выбери окончание по лицу. Не угадывай форму целиком — собирай её осознанно.",
         "rules": [
@@ -2057,7 +2057,7 @@
         "nextTitle": "Следующий модуль: основные неправильные глаголы"
       },
       "uk": {
-        "title": "Тренажер правильних дієслів у presente",
+        "title": "Тренажер правильних дієслів у presente de indicativo",
         "goal": "Мета: упевнено відмінювати частотні правильні дієслова на -AR, -ER та -IR.",
         "intro": "Працюй у три кроки: визнач групу за інфінітивом, виділи основу, обери закінчення за особою. Не вгадуй цілу форму — утворюй її усвідомлено.",
         "rules": [
@@ -2087,7 +2087,7 @@
         "nextTitle": "Наступний модуль: основні неправильні дієслова"
       },
       "en": {
-        "title": "Regular present-tense verb trainer",
+        "title": "Regular present indicative verb trainer",
         "goal": "Goal: confidently conjugate common regular -AR, -ER and -IR verbs.",
         "intro": "Use three steps: identify the infinitive group, isolate the stem and choose the ending for the subject. Do not guess the whole form; build it deliberately.",
         "rules": [
@@ -2117,7 +2117,7 @@
         "nextTitle": "Next module: core irregular verbs"
       },
       "es": {
-        "title": "Entrenador de verbos regulares en presente",
+        "title": "Entrenador de verbos regulares en presente de indicativo",
         "goal": "Objetivo: conjugar con seguridad verbos frecuentes regulares en -AR, -ER e -IR.",
         "intro": "Sigue tres pasos: identifica el grupo por el infinitivo, separa la raíz y elige la terminación de la persona. No adivines la forma completa: constrúyela de manera consciente.",
         "rules": [

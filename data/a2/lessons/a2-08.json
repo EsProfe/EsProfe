@@ -8,17 +8,17 @@
     },
     "i18n": {
       "ru": {
-        "title": "Indefinido и imperfecto: рассказываем о прошлом",
+        "title": "Pretérito indefinido de indicativo и pretérito imperfecto de indicativo: рассказываем о прошлом",
         "goal": "Сравнить завершённые события с привычками и фоном в прошлом.",
         "intro": "Выбор времени зависит от того, как говорящий представляет ситуацию.",
         "rules": [
           [
             "Привычка",
-            "De niño, iba al parque cada día. — В детстве я каждый день ходил(а) в парк. Imperfecto показывает привычку."
+            "De niño, iba al parque cada día. — В детстве я каждый день ходил(а) в парк. Pretérito imperfecto de indicativo показывает привычку."
           ],
           [
             "Событие",
-            "Ayer fui al parque. — Вчера я сходил(а) в парк. Indefinido показывает завершённое событие."
+            "Ayer fui al parque. — Вчера я сходил(а) в парк. Pretérito indefinido de indicativo показывает завершённое событие."
           ],
           [
             "Фон и событие",
@@ -26,10 +26,10 @@
           ],
           [
             "Описание и действие",
-            "Hacía frío, así que cerré la ventana. — Было холодно, поэтому я закрыл(а) окно. Описание — imperfecto; действие — indefinido."
+            "Hacía frío, así que cerré la ventana. — Было холодно, поэтому я закрыл(а) окно. Описание — pretérito imperfecto de indicativo; действие — pretérito indefinido de indicativo."
           ],
           [
-            "Indefinido и imperfecto: рассказываем о прошлом",
+            "Pretérito indefinido de indicativo и pretérito imperfecto de indicativo: рассказываем о прошлом",
             "Выбор времени зависит от того, как говорящий представляет ситуацию."
           ]
         ],
@@ -41,17 +41,17 @@
         "reviewTitle": "Повторение"
       },
       "uk": {
-        "title": "Indefinido та imperfecto: розповідаємо про минуле",
+        "title": "Pretérito indefinido de indicativo та pretérito imperfecto de indicativo: розповідаємо про минуле",
         "goal": "Порівняти завершені події зі звичками й тлом у минулому.",
         "intro": "Вибір часу залежить від того, як мовець представляє ситуацію.",
         "rules": [
           [
             "Звичка",
-            "De niño, iba al parque cada día. — У дитинстві я щодня ходив(ла) до парку. Imperfecto показує звичку."
+            "De niño, iba al parque cada día. — У дитинстві я щодня ходив(ла) до парку. Pretérito imperfecto de indicativo показує звичку."
           ],
           [
             "Подія",
-            "Ayer fui al parque. — Учора я сходив(ла) до парку. Indefinido показує завершену подію."
+            "Ayer fui al parque. — Учора я сходив(ла) до парку. Pretérito indefinido de indicativo показує завершену подію."
           ],
           [
             "Тло і подія",
@@ -59,10 +59,10 @@
           ],
           [
             "Опис і дія",
-            "Hacía frío, así que cerré la ventana. — Було холодно, тому я зачинив(ла) вікно. Опис — imperfecto; дія — indefinido."
+            "Hacía frío, así que cerré la ventana. — Було холодно, тому я зачинив(ла) вікно. Опис — pretérito imperfecto de indicativo; дія — pretérito indefinido de indicativo."
           ],
           [
-            "Indefinido та imperfecto: розповідаємо про минуле",
+            "Pretérito indefinido de indicativo та pretérito imperfecto de indicativo: розповідаємо про минуле",
             "Вибір часу залежить від того, як мовець представляє ситуацію."
           ]
         ],
@@ -74,17 +74,17 @@
         "reviewTitle": "Повторення"
       },
       "en": {
-        "title": "Indefinido and imperfecto: talking about the past",
+        "title": "Pretérito indefinido de indicativo and pretérito imperfecto de indicativo: talking about the past",
         "goal": "Compare completed events with past habits and background.",
         "intro": "The choice of tense depends on how the speaker presents the situation.",
         "rules": [
           [
             "Habit",
-            "De niño, iba al parque cada día. — As a child, I went to the park every day. Imperfecto expresses a habit."
+            "De niño, iba al parque cada día. — As a child, I went to the park every day. Pretérito imperfecto de indicativo expresses a habit."
           ],
           [
             "Event",
-            "Ayer fui al parque. — I went to the park yesterday. Indefinido presents a completed event."
+            "Ayer fui al parque. — I went to the park yesterday. Pretérito indefinido de indicativo presents a completed event."
           ],
           [
             "Background and event",
@@ -92,10 +92,10 @@
           ],
           [
             "Description and action",
-            "Hacía frío, así que cerré la ventana. — It was cold, so I closed the window. Description: imperfecto; action: indefinido."
+            "Hacía frío, así que cerré la ventana. — It was cold, so I closed the window. Description: pretérito imperfecto de indicativo; action: pretérito indefinido de indicativo."
           ],
           [
-            "Indefinido and imperfecto: talking about the past",
+            "Pretérito indefinido de indicativo and pretérito imperfecto de indicativo: talking about the past",
             "The choice of tense depends on how the speaker presents the situation."
           ]
         ],
@@ -107,17 +107,17 @@
         "reviewTitle": "Review"
       },
       "es": {
-        "title": "Indefinido e imperfecto: contamos el pasado",
+        "title": "Pretérito indefinido de indicativo e pretérito imperfecto de indicativo: contamos el pasado",
         "goal": "Comparar hechos terminados con hábitos y situaciones de fondo.",
         "intro": "La elección del tiempo depende de cómo el hablante presenta la situación.",
         "rules": [
           [
             "Hábito",
-            "De niño, iba al parque cada día. Imperfecto expresa una costumbre."
+            "De niño, iba al parque cada día. Pretérito imperfecto de indicativo expresa una costumbre."
           ],
           [
             "Hecho",
-            "Ayer fui al parque. Indefinido presenta un hecho terminado."
+            "Ayer fui al parque. Pretérito indefinido de indicativo presenta un hecho terminado."
           ],
           [
             "Fondo y hecho",
@@ -125,10 +125,10 @@
           ],
           [
             "Descripción y acción",
-            "Hacía frío, así que cerré la ventana. Descripción: imperfecto; acción: indefinido."
+            "Hacía frío, así que cerré la ventana. Descripción: pretérito imperfecto de indicativo; acción: pretérito indefinido de indicativo."
           ],
           [
-            "Indefinido e imperfecto: contamos el pasado",
+            "Pretérito indefinido de indicativo e pretérito imperfecto de indicativo: contamos el pasado",
             "La elección del tiempo depende de cómo el hablante presenta la situación."
           ]
         ],
@@ -555,16 +555,16 @@
     },
     "explanationPages": {
       "ru": [
-        "<div class=\"content lesson-three\"><h2>Как строится форма</h2><p>Выбор времени зависит от того, как говорящий представляет ситуацию.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Привычка</b><p>De niño, iba al parque cada día. — В детстве я каждый день ходил(а) в парк. Imperfecto показывает привычку.</p></div><div class=\"rule\"><b>Событие</b><p>Ayer fui al parque. — Вчера я сходил(а) в парк. Indefinido показывает завершённое событие.</p></div><div class=\"rule\"><b>Фон и событие</b><p>Leía cuando sonó el teléfono. — Я читал(а), когда зазвонил телефон. Leía — действие в процессе; sonó — произошедшее событие.</p></div><div class=\"rule\"><b>Описание и действие</b><p>Hacía frío, así que cerré la ventana. — Было холодно, поэтому я закрыл(а) окно. Описание — imperfecto; действие — indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Как строится форма</h2><p>Выбор времени зависит от того, как говорящий представляет ситуацию.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Привычка</b><p>De niño, iba al parque cada día. — В детстве я каждый день ходил(а) в парк. Pretérito imperfecto de indicativo показывает привычку.</p></div><div class=\"rule\"><b>Событие</b><p>Ayer fui al parque. — Вчера я сходил(а) в парк. Pretérito indefinido de indicativo показывает завершённое событие.</p></div><div class=\"rule\"><b>Фон и событие</b><p>Leía cuando sonó el teléfono. — Я читал(а), когда зазвонил телефон. Leía — действие в процессе; sonó — произошедшее событие.</p></div><div class=\"rule\"><b>Описание и действие</b><p>Hacía frío, así que cerré la ventana. — Было холодно, поэтому я закрыл(а) окно. Описание — pretérito imperfecto de indicativo; действие — pretérito indefinido de indicativo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
       ],
       "uk": [
-        "<div class=\"content lesson-three\"><h2>Як утворюється форма</h2><p>Вибір часу залежить від того, як мовець представляє ситуацію.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Звичка</b><p>De niño, iba al parque cada día. — У дитинстві я щодня ходив(ла) до парку. Imperfecto показує звичку.</p></div><div class=\"rule\"><b>Подія</b><p>Ayer fui al parque. — Учора я сходив(ла) до парку. Indefinido показує завершену подію.</p></div><div class=\"rule\"><b>Тло і подія</b><p>Leía cuando sonó el teléfono. — Я читав(ла), коли задзвонив телефон. Leía — дія в процесі; sonó — подія.</p></div><div class=\"rule\"><b>Опис і дія</b><p>Hacía frío, así que cerré la ventana. — Було холодно, тому я зачинив(ла) вікно. Опис — imperfecto; дія — indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Як утворюється форма</h2><p>Вибір часу залежить від того, як мовець представляє ситуацію.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Звичка</b><p>De niño, iba al parque cada día. — У дитинстві я щодня ходив(ла) до парку. Pretérito imperfecto de indicativo показує звичку.</p></div><div class=\"rule\"><b>Подія</b><p>Ayer fui al parque. — Учора я сходив(ла) до парку. Pretérito indefinido de indicativo показує завершену подію.</p></div><div class=\"rule\"><b>Тло і подія</b><p>Leía cuando sonó el teléfono. — Я читав(ла), коли задзвонив телефон. Leía — дія в процесі; sonó — подія.</p></div><div class=\"rule\"><b>Опис і дія</b><p>Hacía frío, así que cerré la ventana. — Було холодно, тому я зачинив(ла) вікно. Опис — pretérito imperfecto de indicativo; дія — pretérito indefinido de indicativo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
       ],
       "en": [
-        "<div class=\"content lesson-three\"><h2>How to form it</h2><p>The choice of tense depends on how the speaker presents the situation.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Habit</b><p>De niño, iba al parque cada día. — As a child, I went to the park every day. Imperfecto expresses a habit.</p></div><div class=\"rule\"><b>Event</b><p>Ayer fui al parque. — I went to the park yesterday. Indefinido presents a completed event.</p></div><div class=\"rule\"><b>Background and event</b><p>Leía cuando sonó el teléfono. — I was reading when the phone rang. Leía is the ongoing action; sonó is the event.</p></div><div class=\"rule\"><b>Description and action</b><p>Hacía frío, así que cerré la ventana. — It was cold, so I closed the window. Description: imperfecto; action: indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>How to form it</h2><p>The choice of tense depends on how the speaker presents the situation.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Habit</b><p>De niño, iba al parque cada día. — As a child, I went to the park every day. Pretérito imperfecto de indicativo expresses a habit.</p></div><div class=\"rule\"><b>Event</b><p>Ayer fui al parque. — I went to the park yesterday. Pretérito indefinido de indicativo presents a completed event.</p></div><div class=\"rule\"><b>Background and event</b><p>Leía cuando sonó el teléfono. — I was reading when the phone rang. Leía is the ongoing action; sonó is the event.</p></div><div class=\"rule\"><b>Description and action</b><p>Hacía frío, así que cerré la ventana. — It was cold, so I closed the window. Description: pretérito imperfecto de indicativo; action: pretérito indefinido de indicativo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
       ],
       "es": [
-        "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>La elección del tiempo depende de cómo el hablante presenta la situación.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hábito</b><p>De niño, iba al parque cada día. Imperfecto expresa una costumbre.</p></div><div class=\"rule\"><b>Hecho</b><p>Ayer fui al parque. Indefinido presenta un hecho terminado.</p></div><div class=\"rule\"><b>Fondo y hecho</b><p>Leía cuando sonó el teléfono. Leía presenta la acción en desarrollo; sonó, el hecho que ocurrió.</p></div><div class=\"rule\"><b>Descripción y acción</b><p>Hacía frío, así que cerré la ventana. Descripción: imperfecto; acción: indefinido.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>La elección del tiempo depende de cómo el hablante presenta la situación.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hábito</b><p>De niño, iba al parque cada día. Pretérito imperfecto de indicativo expresa una costumbre.</p></div><div class=\"rule\"><b>Hecho</b><p>Ayer fui al parque. Pretérito indefinido de indicativo presenta un hecho terminado.</p></div><div class=\"rule\"><b>Fondo y hecho</b><p>Leía cuando sonó el teléfono. Leía presenta la acción en desarrollo; sonó, el hecho que ocurrió.</p></div><div class=\"rule\"><b>Descripción y acción</b><p>Hacía frío, así que cerré la ventana. Descripción: pretérito imperfecto de indicativo; acción: pretérito indefinido de indicativo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
     },
     "homeworkBank": [

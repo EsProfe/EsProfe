@@ -726,19 +726,19 @@
       "status": "ready",
       "icon": "🟰",
       "ru": [
-        "Ser: формы в presente",
+        "Ser: формы в presente de indicativo",
         "soy · eres · es · somos · sois · son"
       ],
       "uk": [
-        "Ser: форми в presente",
+        "Ser: форми в presente de indicativo",
         "soy · eres · es · somos · sois · son"
       ],
       "en": [
-        "Ser: present-tense forms",
+        "Ser: present indicative forms",
         "soy · eres · es · somos · sois · son"
       ],
       "es": [
-        "Ser: formas del presente",
+        "Ser: formas del presente de indicativo",
         "soy · eres · es · somos · sois · son"
       ],
       "illustration": {
@@ -805,19 +805,19 @@
       "status": "ready",
       "icon": "📍",
       "ru": [
-        "Estar: формы в presente",
+        "Estar: формы в presente de indicativo",
         "estoy · estás · está · estamos · estáis · están"
       ],
       "uk": [
-        "Estar: форми в presente",
+        "Estar: форми в presente de indicativo",
         "estoy · estás · está · estamos · estáis · están"
       ],
       "en": [
-        "Estar: present-tense forms",
+        "Estar: present indicative forms",
         "estoy · estás · está · estamos · estáis · están"
       ],
       "es": [
-        "Estar: formas del presente",
+        "Estar: formas del presente de indicativo",
         "estoy · estás · está · estamos · estáis · están"
       ],
       "illustration": {
@@ -964,19 +964,19 @@
       "status": "ready",
       "icon": "🟠",
       "ru": [
-        "Presente: глаголы на -AR",
+        "Presente de indicativo: глаголы на -AR",
         "основа · -o/-as/-a/-amos/-áis/-an"
       ],
       "uk": [
-        "Presente: дієслова на -AR",
+        "Presente de indicativo: дієслова на -AR",
         "основа · -o/-as/-a/-amos/-áis/-an"
       ],
       "en": [
-        "Present: regular -AR verbs",
+        "Present indicative: regular -AR verbs",
         "stem · -o/-as/-a/-amos/-áis/-an"
       ],
       "es": [
-        "Presente: verbos regulares en -AR",
+        "Presente de indicativo: verbos regulares en -AR",
         "raíz · -o/-as/-a/-amos/-áis/-an"
       ],
       "illustration": {
@@ -1003,19 +1003,19 @@
       "status": "ready",
       "icon": "🟢",
       "ru": [
-        "Presente: глаголы на -ER",
+        "Presente de indicativo: глаголы на -ER",
         "основа · -o/-es/-e/-emos/-éis/-en"
       ],
       "uk": [
-        "Presente: дієслова на -ER",
+        "Presente de indicativo: дієслова на -ER",
         "основа · -o/-es/-e/-emos/-éis/-en"
       ],
       "en": [
-        "Present: regular -ER verbs",
+        "Present indicative: regular -ER verbs",
         "stem · -o/-es/-e/-emos/-éis/-en"
       ],
       "es": [
-        "Presente: verbos regulares en -ER",
+        "Presente de indicativo: verbos regulares en -ER",
         "raíz · -o/-es/-e/-emos/-éis/-en"
       ],
       "illustration": {
@@ -1043,19 +1043,19 @@
       "status": "ready",
       "icon": "🔵",
       "ru": [
-        "Presente: глаголы на -IR",
+        "Presente de indicativo: глаголы на -IR",
         "основа · -o/-es/-e/-imos/-ís/-en"
       ],
       "uk": [
-        "Presente: дієслова на -IR",
+        "Presente de indicativo: дієслова на -IR",
         "основа · -o/-es/-e/-imos/-ís/-en"
       ],
       "en": [
-        "Present: regular -IR verbs",
+        "Present indicative: regular -IR verbs",
         "stem · -o/-es/-e/-imos/-ís/-en"
       ],
       "es": [
-        "Presente: verbos regulares en -IR",
+        "Presente de indicativo: verbos regulares en -IR",
         "raíz · -o/-es/-e/-imos/-ís/-en"
       ],
       "illustration": {
@@ -1514,19 +1514,19 @@
       "status": "ready",
       "icon": "🛁",
       "ru": [
-        "Возвратные глаголы в presente",
+        "Возвратные глаголы в presente de indicativo",
         "me levanto · te levantas · se levanta"
       ],
       "uk": [
-        "Зворотні дієслова в presente",
+        "Зворотні дієслова в presente de indicativo",
         "me levanto · te levantas · se levanta"
       ],
       "en": [
-        "Reflexive verbs in the present",
+        "Reflexive verbs in the present indicative",
         "me levanto · te levantas · se levanta"
       ],
       "es": [
-        "Verbos reflexivos en presente",
+        "Verbos reflexivos en presente de indicativo",
         "me levanto · te levantas · se levanta"
       ],
       "illustration": {
@@ -3081,11 +3081,11 @@
       "icon": "✅",
       "ru": [
         "Контроль грамматики A1",
-        "ser / estar / hay · артикли · presente · конструкции"
+        "ser / estar / hay · артикли · presente de indicativo · конструкции"
       ],
       "uk": [
         "Контроль граматики A1",
-        "ser / estar / hay · артиклі · presente · конструкції"
+        "ser / estar / hay · артиклі · presente de indicativo · конструкції"
       ],
       "en": [
         "A1 grammar check",
@@ -3093,7 +3093,7 @@
       ],
       "es": [
         "Control de gramática A1",
-        "ser / estar / hay · artículos · presente · estructuras"
+        "ser / estar / hay · artículos · presente de indicativo · estructuras"
       ],
       "illustration": {
         "src": "assets/lessons/a1/identity.webp",

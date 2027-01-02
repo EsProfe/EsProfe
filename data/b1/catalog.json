@@ -45,19 +45,19 @@
       "image": "a2/assets/a2-01-valencia.webp",
       "ru": [
         "Недавний опыт и завершённые события",
-        "Рассказать об опыте и событиях, выбирая pretérito perfecto или indefinido по контексту."
+        "Рассказать об опыте и событиях, выбирая pretérito perfecto compuesto de indicativo или pretérito indefinido de indicativo по контексту."
       ],
       "uk": [
         "Нещодавній досвід і завершені події",
-        "Розповісти про досвід і події, обираючи pretérito perfecto або indefinido за контекстом."
+        "Розповісти про досвід і події, обираючи pretérito perfecto compuesto de indicativo або pretérito indefinido de indicativo за контекстом."
       ],
       "en": [
         "Recent experience and completed events",
-        "Talk about experiences and events using pretérito perfecto or indefinido in context."
+        "Talk about experiences and events using pretérito perfecto compuesto de indicativo or pretérito indefinido de indicativo in context."
       ],
       "es": [
         "Experiencias recientes y hechos terminados",
-        "Hablar de experiencias y acontecimientos con pretérito perfecto o indefinido según el contexto."
+        "Hablar de experiencias y acontecimientos con pretérito perfecto compuesto de indicativo o pretérito indefinido de indicativo según el contexto."
       ]
     },
     "b1-03": {
@@ -95,19 +95,19 @@
       "image": "a2/assets/a2-11-zaragoza.webp",
       "ru": [
         "Планы и прогнозы",
-        "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple."
+        "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple de indicativo."
       ],
       "uk": [
         "Плани та прогнози",
-        "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple."
+        "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple de indicativo."
       ],
       "en": [
         "Plans and predictions",
-        "Talk about intentions and predictions using ir a + infinitive and futuro simple."
+        "Talk about intentions and predictions using ir a + infinitive and futuro simple de indicativo."
       ],
       "es": [
         "Planes y predicciones",
-        "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple."
+        "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple de indicativo."
       ]
     },
     "b1-05": {
@@ -194,19 +194,19 @@
       "longitude": -3.5986,
       "image": "a2/assets/a2-07-granada.webp",
       "ru": [
-        "Что произошло раньше: pluscuamperfecto",
+        "Что произошло раньше: pretérito pluscuamperfecto de indicativo",
         "Рассказать о действии, которое уже произошло до другого события в прошлом."
       ],
       "uk": [
-        "Що сталося раніше: pluscuamperfecto",
+        "Що сталося раніше: pretérito pluscuamperfecto de indicativo",
         "Розповісти про дію, яка вже сталася до іншої події в минулому."
       ],
       "en": [
-        "What happened earlier: pluscuamperfecto",
+        "What happened earlier: pretérito pluscuamperfecto de indicativo",
         "Describe an action that had already happened before another past event."
       ],
       "es": [
-        "Qué ocurrió antes: pluscuamperfecto",
+        "Qué ocurrió antes: pretérito pluscuamperfecto de indicativo",
         "Contar una acción que ya había sucedido antes de otro hecho pasado."
       ]
     },
@@ -219,19 +219,19 @@
       "longitude": -3.5986,
       "image": "a2/assets/a2-07-granada.webp",
       "ru": [
-        "Ранее в прошлом: причины и последствия (pretérito pluscuamperfecto)",
+        "Ранее в прошлом: причины и последствия (pretérito pluscuamperfecto de indicativo)",
         "Объяснить, как предыдущее действие связано с последующим событием."
       ],
       "uk": [
-        "Раніше в минулому: причини та наслідки (pretérito pluscuamperfecto)",
+        "Раніше в минулому: причини та наслідки (pretérito pluscuamperfecto de indicativo)",
         "Пояснити, як попередня дія пов’язана з подальшою подією."
       ],
       "en": [
-        "Earlier in the past: causes and consequences (pretérito pluscuamperfecto)",
+        "Earlier in the past: causes and consequences (pretérito pluscuamperfecto de indicativo)",
         "Explain how an earlier action relates to a later event."
       ],
       "es": [
-        "Causas y consecuencias (pretérito pluscuamperfecto)",
+        "Causas y consecuencias (pretérito pluscuamperfecto de indicativo)",
         "Explicar cómo una acción anterior se relaciona con un hecho posterior."
       ]
     },
@@ -343,19 +343,19 @@
       "image": "a2/assets/a2-16-salamanca.webp",
       "ru": [
         "Вежливые просьбы и советы: condicional",
-        "Использовать condicional simple для вежливой просьбы, желания и совета."
+        "Использовать condicional simple de indicativo для вежливой просьбы, желания и совета."
       ],
       "uk": [
         "Ввічливі прохання й поради: condicional",
-        "Використовувати condicional simple для ввічливого прохання, бажання та поради."
+        "Використовувати condicional simple de indicativo для ввічливого прохання, бажання та поради."
       ],
       "en": [
         "Polite requests and advice: conditional",
-        "Use the simple conditional to make polite requests, express wishes and give advice."
+        "Use the simple conditional indicative to make polite requests, express wishes and give advice."
       ],
       "es": [
         "Peticiones y consejos: condicional",
-        "Usar el condicional simple para pedir con cortesía, expresar deseos y aconsejar."
+        "Usar el condicional simple de indicativo para pedir con cortesía, expresar deseos y aconsejar."
       ]
     },
     "b1-15": {
@@ -539,19 +539,19 @@
       "latitude": 42.1401,
       "longitude": -0.4089,
       "ru": [
-        "Реальные условия: si + presente",
+        "Реальные условия: si + presente de indicativo",
         "Говорить о реальном или возможном условии и его результате."
       ],
       "uk": [
-        "Реальні умови: si + presente",
+        "Реальні умови: si + presente de indicativo",
         "Говорити про реальну або можливу умову та її результат."
       ],
       "en": [
-        "Real conditions: si + present",
+        "Real conditions: si + present indicative",
         "Talk about a real or possible condition and its result."
       ],
       "es": [
-        "Condiciones reales: si + presente",
+        "Condiciones reales: si + presente de indicativo",
         "Hablar de una condición real o posible y de su resultado."
       ]
     },

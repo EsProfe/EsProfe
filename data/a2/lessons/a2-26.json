@@ -341,10 +341,10 @@
       },
       {
         "prompt": {
-          "ru": "Vosotros ___ más pacientes. (volverse, indefinido) — Вы стали терпеливее.",
-          "uk": "Vosotros ___ más pacientes. (volverse, indefinido) — Ви стали терплячішими.",
-          "en": "Vosotros ___ más pacientes. (volverse, indefinido) — You all became more patient.",
-          "es": "Vosotros ___ más pacientes. (volverse, indefinido)"
+          "ru": "Vosotros ___ más pacientes. (volverse, pretérito indefinido de indicativo) — Вы стали терпеливее.",
+          "uk": "Vosotros ___ más pacientes. (volverse, pretérito indefinido de indicativo) — Ви стали терплячішими.",
+          "en": "Vosotros ___ más pacientes. (volverse, pretérito indefinido de indicativo) — You all became more patient.",
+          "es": "Vosotros ___ más pacientes. (volverse, pretérito indefinido de indicativo)"
         },
         "answer": "os volvisteis",
         "options": [
@@ -753,10 +753,10 @@
     "homeworkReview": [
       {
         "prompt": {
-          "ru": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "uk": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "en": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "es": "Esta semana yo ___ español. (estudiar, perfecto)"
+          "ru": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "uk": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "en": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "es": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)"
         },
         "answer": "he estudiado",
         "options": [
@@ -769,10 +769,10 @@
       },
       {
         "prompt": {
-          "ru": "Ayer yo ___ español. (estudiar, indefinido)",
-          "uk": "Ayer yo ___ español. (estudiar, indefinido)",
-          "en": "Ayer yo ___ español. (estudiar, indefinido)",
-          "es": "Ayer yo ___ español. (estudiar, indefinido)"
+          "ru": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "uk": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "en": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "es": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)"
         },
         "answer": "estudié",
         "options": [

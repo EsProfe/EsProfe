@@ -669,10 +669,10 @@
     "homeworkReview": [
       {
         "prompt": {
-          "ru": "Ana ___ nerviosa. (ponerse, indefinido) — Ана разволновалась.",
-          "uk": "Ana ___ nerviosa. (ponerse, indefinido) — Ана схвилювалася.",
-          "en": "Ana ___ nerviosa. (ponerse, indefinido) — Ana became nervous.",
-          "es": "Ana ___ nerviosa. (ponerse, indefinido)"
+          "ru": "Ana ___ nerviosa. (ponerse, pretérito indefinido de indicativo) — Ана разволновалась.",
+          "uk": "Ana ___ nerviosa. (ponerse, pretérito indefinido de indicativo) — Ана схвилювалася.",
+          "en": "Ana ___ nerviosa. (ponerse, pretérito indefinido de indicativo) — Ana became nervous.",
+          "es": "Ana ___ nerviosa. (ponerse, pretérito indefinido de indicativo)"
         },
         "answer": "se puso",
         "options": [
@@ -685,10 +685,10 @@
       },
       {
         "prompt": {
-          "ru": "Yo ___ triste. (ponerse, indefinido) — Я загрустил(а).",
-          "uk": "Yo ___ triste. (ponerse, indefinido) — Я засмутився / засмутилася.",
-          "en": "Yo ___ triste. (ponerse, indefinido) — I became sad.",
-          "es": "Yo ___ triste. (ponerse, indefinido)"
+          "ru": "Yo ___ triste. (ponerse, pretérito indefinido de indicativo) — Я загрустил(а).",
+          "uk": "Yo ___ triste. (ponerse, pretérito indefinido de indicativo) — Я засмутився / засмутилася.",
+          "en": "Yo ___ triste. (ponerse, pretérito indefinido de indicativo) — I became sad.",
+          "es": "Yo ___ triste. (ponerse, pretérito indefinido de indicativo)"
         },
         "answer": "me puse",
         "options": [

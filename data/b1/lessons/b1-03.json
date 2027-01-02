@@ -13,11 +13,11 @@
         "intro": "Сравните действие в процессе или описание с завершённым событием.",
         "rules": [
           [
-            "Фон: imperfecto",
+            "Фон: pretérito imperfecto de indicativo",
             "Estaba en casa y llovía. — Я был(а) дома, и шёл дождь. Описание ситуации."
           ],
           [
-            "Событие: indefinido",
+            "Событие: pretérito indefinido de indicativo",
             "Sonó el teléfono. — Зазвонил телефон. Отдельное завершённое событие."
           ],
           [
@@ -42,11 +42,11 @@
         "intro": "Порівняйте дію в процесі або опис із завершеною подією.",
         "rules": [
           [
-            "Тло: imperfecto",
+            "Тло: pretérito imperfecto de indicativo",
             "Estaba en casa y llovía. — Я був / була вдома, і йшов дощ. Опис ситуації."
           ],
           [
-            "Подія: indefinido",
+            "Подія: pretérito indefinido de indicativo",
             "Sonó el teléfono. — Задзвонив телефон. Окрема завершена подія."
           ],
           [
@@ -71,11 +71,11 @@
         "intro": "Compare an ongoing action or description with a completed event.",
         "rules": [
           [
-            "Background: imperfecto",
+            "Background: pretérito imperfecto de indicativo",
             "Estaba en casa y llovía. — I was at home and it was raining. This describes the situation."
           ],
           [
-            "Event: indefinido",
+            "Event: pretérito indefinido de indicativo",
             "Sonó el teléfono. — The phone rang. A separate completed event."
           ],
           [
@@ -100,11 +100,11 @@
         "intro": "Compara una acción en desarrollo o una descripción con un hecho terminado.",
         "rules": [
           [
-            "Contexto: imperfecto",
+            "Contexto: pretérito imperfecto de indicativo",
             "Estaba en casa y llovía. Describe la situación de fondo."
           ],
           [
-            "Hecho: indefinido",
+            "Hecho: pretérito indefinido de indicativo",
             "Sonó el teléfono. Presenta un acontecimiento terminado."
           ],
           [

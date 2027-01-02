@@ -8,7 +8,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Что произошло раньше: pluscuamperfecto",
+        "title": "Что произошло раньше: pretérito pluscuamperfecto de indicativo",
         "goal": "Рассказать о действии, которое уже произошло до другого события в прошлом.",
         "intro": "Сначала определите два события и их порядок: что произошло раньше?",
         "rules": [
@@ -18,7 +18,7 @@
           ],
           [
             "Как образуется",
-            "Imperfecto глагола haber + причастие: había, habías, había, habíamos, habíais, habían + participio."
+            "Pretérito imperfecto de indicativo глагола haber + причастие: había, habías, había, habíamos, habíais, habían + participio."
           ],
           [
             "Примеры форм",
@@ -37,7 +37,7 @@
         "reviewTitle": "Повторение"
       },
       "uk": {
-        "title": "Що сталося раніше: pluscuamperfecto",
+        "title": "Що сталося раніше: pretérito pluscuamperfecto de indicativo",
         "goal": "Розповісти про дію, яка вже сталася до іншої події в минулому.",
         "intro": "Спочатку визначте дві події та їхній порядок: що сталося раніше?",
         "rules": [
@@ -47,7 +47,7 @@
           ],
           [
             "Як утворюється",
-            "Imperfecto дієслова haber + дієприкметник: había, habías, había, habíamos, habíais, habían + participio."
+            "Pretérito imperfecto de indicativo дієслова haber + дієприкметник: había, habías, había, habíamos, habíais, habían + participio."
           ],
           [
             "Приклади форм",
@@ -66,7 +66,7 @@
         "reviewTitle": "Повторення"
       },
       "en": {
-        "title": "What happened earlier: pluscuamperfecto",
+        "title": "What happened earlier: pretérito pluscuamperfecto de indicativo",
         "goal": "Describe an action that had already happened before another past event.",
         "intro": "First identify the two events and their order: which happened earlier?",
         "rules": [
@@ -76,7 +76,7 @@
           ],
           [
             "How to form it",
-            "Imperfecto of haber + past participle: había, habías, había, habíamos, habíais, habían + participio."
+            "Pretérito imperfecto de indicativo of haber + past participle: había, habías, había, habíamos, habíais, habían + participio."
           ],
           [
             "Examples",
@@ -95,7 +95,7 @@
         "reviewTitle": "Review"
       },
       "es": {
-        "title": "Qué ocurrió antes: pluscuamperfecto",
+        "title": "Qué ocurrió antes: pretérito pluscuamperfecto de indicativo",
         "goal": "Contar una acción que ya había sucedido antes de otro hecho pasado.",
         "intro": "Primero identifica los dos hechos y su orden: ¿cuál ocurrió antes?",
         "rules": [
@@ -105,7 +105,7 @@
           ],
           [
             "Formación",
-            "Imperfecto de haber + participio: había, habías, había, habíamos, habíais, habían + participio."
+            "Pretérito imperfecto de indicativo de haber + participio: había, habías, había, habíamos, habíais, habían + participio."
           ],
           [
             "Ejemplos",

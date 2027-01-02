@@ -44,20 +44,20 @@
       "longitude": -0.3584,
       "image": "a2/assets/a2-02-valencia.webp",
       "ru": [
-        "Pretérito perfecto · Часть 2: неправильные причастия",
-        "Научиться использовать основные неправильные причастия с haber в pretérito perfecto."
+        "Pretérito perfecto compuesto de indicativo · Часть 2: неправильные причастия",
+        "Научиться использовать основные неправильные причастия с haber в pretérito perfecto compuesto de indicativo."
       ],
       "uk": [
-        "Pretérito perfecto · Частина 2: неправильні дієприкметники",
-        "Навчитися вживати основні неправильні дієприкметники з haber у pretérito perfecto."
+        "Pretérito perfecto compuesto de indicativo · Частина 2: неправильні дієприкметники",
+        "Навчитися вживати основні неправильні дієприкметники з haber у pretérito perfecto compuesto de indicativo."
       ],
       "en": [
-        "Pretérito perfecto · Part 2: irregular participles",
-        "Use the main irregular participles with haber in the pretérito perfecto."
+        "Pretérito perfecto compuesto de indicativo · Part 2: irregular participles",
+        "Use the main irregular participles with haber in the pretérito perfecto compuesto de indicativo."
       ],
       "es": [
-        "Pretérito perfecto · Parte 2: participios irregulares",
-        "Utilizar los principales participios irregulares con haber en el pretérito perfecto."
+        "Pretérito perfecto compuesto de indicativo · Parte 2: participios irregulares",
+        "Utilizar los principales participios irregulares con haber en el pretérito perfecto compuesto de indicativo."
       ]
     },
     "a2-03": {
@@ -95,19 +95,19 @@
       "image": "a2/assets/a2-04-madrid.webp",
       "ru": [
         "Эта неделя, этот месяц: говорим о времени",
-        "Использовать временные выражения с pretérito perfecto в понятном контексте."
+        "Использовать временные выражения с pretérito perfecto compuesto de indicativo в понятном контексте."
       ],
       "uk": [
         "Цей тиждень, цей місяць: говоримо про час",
-        "Вживати часові вирази з pretérito perfecto у зрозумілому контексті."
+        "Вживати часові вирази з pretérito perfecto compuesto de indicativo у зрозумілому контексті."
       ],
       "en": [
         "This week, this month: talking about time",
-        "Use time expressions with pretérito perfecto in a clear context."
+        "Use time expressions with pretérito perfecto compuesto de indicativo in a clear context."
       ],
       "es": [
         "Esta semana, este mes: hablamos del tiempo",
-        "Usar expresiones temporales con el pretérito perfecto en un contexto claro."
+        "Usar expresiones temporales con el pretérito perfecto compuesto de indicativo en un contexto claro."
       ]
     },
     "a2-05": {
@@ -119,19 +119,19 @@
       "longitude": -5.9565,
       "image": "a2/assets/a2-05-sevilla.webp",
       "ru": [
-        "Pretérito indefinido: завершённое прошлое",
+        "Pretérito indefinido de indicativo: завершённое прошлое",
         "Говорить о завершённых событиях в законченном периоде."
       ],
       "uk": [
-        "Pretérito indefinido: завершене минуле",
+        "Pretérito indefinido de indicativo: завершене минуле",
         "Говорити про завершені події в завершеному періоді."
       ],
       "en": [
-        "Pretérito indefinido: completed past",
+        "Pretérito indefinido de indicativo: completed past",
         "Talk about completed events in a finished period."
       ],
       "es": [
-        "Pretérito indefinido: hechos terminados",
+        "Pretérito indefinido de indicativo: hechos terminados",
         "Hablar de hechos terminados en un período pasado."
       ]
     },
@@ -144,19 +144,19 @@
       "longitude": -5.9565,
       "image": "a2/assets/a2-06-sevilla.webp",
       "ru": [
-        "Pretérito indefinido · Неправильные глаголы",
+        "Pretérito indefinido de indicativo · Неправильные глаголы",
         "Узнать частые неправильные формы и применять их в прошлом."
       ],
       "uk": [
-        "Pretérito indefinido · Неправильні дієслова",
+        "Pretérito indefinido de indicativo · Неправильні дієслова",
         "Вивчити часті неправильні форми та вживати їх у минулому."
       ],
       "en": [
-        "Pretérito indefinido · Irregular verbs",
+        "Pretérito indefinido de indicativo · Irregular verbs",
         "Learn and use common irregular past forms."
       ],
       "es": [
-        "Pretérito indefinido · Verbos irregulares",
+        "Pretérito indefinido de indicativo · Verbos irregulares",
         "Aprender y usar formas irregulares frecuentes del pasado."
       ]
     },
@@ -169,19 +169,19 @@
       "longitude": -3.5914,
       "image": "a2/assets/a2-07-granada.webp",
       "ru": [
-        "Pretérito imperfecto: привычки в прошлом",
+        "Pretérito imperfecto de indicativo: привычки в прошлом",
         "Рассказывать о привычных действиях и описывать прошлое."
       ],
       "uk": [
-        "Pretérito imperfecto: звички в минулому",
+        "Pretérito imperfecto de indicativo: звички в минулому",
         "Розповідати про звичні дії й описувати минуле."
       ],
       "en": [
-        "Pretérito imperfecto: past habits",
+        "Pretérito imperfecto de indicativo: past habits",
         "Describe past habits and situations."
       ],
       "es": [
-        "Pretérito imperfecto: hábitos en el pasado",
+        "Pretérito imperfecto de indicativo: hábitos en el pasado",
         "Hablar de hábitos y describir situaciones pasadas."
       ]
     },
@@ -194,19 +194,19 @@
       "longitude": -4.7018,
       "image": "a2/assets/a2-08-cordoba.webp",
       "ru": [
-        "Indefinido и imperfecto: рассказываем о прошлом",
+        "Pretérito indefinido de indicativo и pretérito imperfecto de indicativo: рассказываем о прошлом",
         "Сравнить завершённые события с привычками и фоном в прошлом."
       ],
       "uk": [
-        "Indefinido та imperfecto: розповідаємо про минуле",
+        "Pretérito indefinido de indicativo та pretérito imperfecto de indicativo: розповідаємо про минуле",
         "Порівняти завершені події зі звичками й тлом у минулому."
       ],
       "en": [
-        "Indefinido and imperfecto: talking about the past",
+        "Pretérito indefinido de indicativo and pretérito imperfecto de indicativo: talking about the past",
         "Compare completed events with past habits and background."
       ],
       "es": [
-        "Indefinido e imperfecto: contamos el pasado",
+        "Pretérito indefinido de indicativo e pretérito imperfecto de indicativo: contamos el pasado",
         "Comparar hechos terminados con hábitos y situaciones de fondo."
       ]
     },
@@ -244,19 +244,19 @@
       "longitude": -4.4239,
       "image": "a2/assets/a2-10-malaga.webp",
       "ru": [
-        "Futuro simple: будущее время",
+        "Futuro simple de indicativo: будущее время",
         "Говорить о будущих действиях."
       ],
       "uk": [
-        "Futuro simple: майбутній час",
+        "Futuro simple de indicativo: майбутній час",
         "Говорити про майбутні дії."
       ],
       "en": [
-        "Futuro simple: the future",
+        "Futuro simple de indicativo: the future",
         "Talk about future actions."
       ],
       "es": [
-        "Futuro simple",
+        "Futuro simple de indicativo",
         "Hablar de acciones futuras."
       ]
     },
@@ -494,19 +494,19 @@
       "longitude": -6.2664,
       "image": "a2/assets/a2-19-cadiz.webp",
       "ru": [
-        "Реальное условие: si + presente",
+        "Реальное условие: si + presente de indicativo",
         "Говорить о возможном условии и результате."
       ],
       "uk": [
-        "Реальна умова: si + presente",
+        "Реальна умова: si + presente de indicativo",
         "Говорити про можливу умову та результат."
       ],
       "en": [
-        "Real conditions: si + present",
+        "Real conditions: si + present indicative",
         "Talk about a possible condition and result."
       ],
       "es": [
-        "Condición real: si + presente",
+        "Condición real: si + presente de indicativo",
         "Hablar de una condición posible y su resultado."
       ]
     },

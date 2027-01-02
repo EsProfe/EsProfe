@@ -11,8 +11,8 @@
     "i18n": {
       "ru": {
         "title": "Эта неделя, этот месяц: говорим о времени",
-        "goal": "Использовать временные выражения с pretérito perfecto в понятном контексте.",
-        "intro": "В распространённом в Испании употреблении pretérito perfecto часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона.",
+        "goal": "Использовать временные выражения с pretérito perfecto compuesto de indicativo в понятном контексте.",
+        "intro": "В распространённом в Испании употреблении pretérito perfecto compuesto de indicativo часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона.",
         "rules": [
           [
             "Hoy — сегодня",
@@ -32,7 +32,7 @@
           ],
           [
             "Эта неделя, этот месяц: говорим о времени",
-            "В распространённом в Испании употреблении pretérito perfecto часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона."
+            "В распространённом в Испании употреблении pretérito perfecto compuesto de indicativo часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона."
           ]
         ],
         "examplesTitle": "Прочитай примеры",
@@ -45,8 +45,8 @@
       },
       "uk": {
         "title": "Цей тиждень, цей місяць: говоримо про час",
-        "goal": "Вживати часові вирази з pretérito perfecto у зрозумілому контексті.",
-        "intro": "У поширеному в Іспанії вживанні pretérito perfecto часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону.",
+        "goal": "Вживати часові вирази з pretérito perfecto compuesto de indicativo у зрозумілому контексті.",
+        "intro": "У поширеному в Іспанії вживанні pretérito perfecto compuesto de indicativo часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону.",
         "rules": [
           [
             "Hoy — сьогодні",
@@ -66,7 +66,7 @@
           ],
           [
             "Цей тиждень, цей місяць: говоримо про час",
-            "У поширеному в Іспанії вживанні pretérito perfecto часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону."
+            "У поширеному в Іспанії вживанні pretérito perfecto compuesto de indicativo часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону."
           ]
         ],
         "examplesTitle": "Прочитай приклади",
@@ -79,8 +79,8 @@
       },
       "en": {
         "title": "This week, this month: talking about time",
-        "goal": "Use time expressions with pretérito perfecto in a clear context.",
-        "intro": "In a common usage in Spain, pretérito perfecto is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region.",
+        "goal": "Use time expressions with pretérito perfecto compuesto de indicativo in a clear context.",
+        "intro": "In a common usage in Spain, pretérito perfecto compuesto de indicativo is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region.",
         "rules": [
           [
             "Hoy — today",
@@ -100,7 +100,7 @@
           ],
           [
             "This week, this month: talking about time",
-            "In a common usage in Spain, pretérito perfecto is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region."
+            "In a common usage in Spain, pretérito perfecto compuesto de indicativo is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region."
           ]
         ],
         "examplesTitle": "Read the examples",
@@ -113,8 +113,8 @@
       },
       "es": {
         "title": "Esta semana, este mes: hablamos del tiempo",
-        "goal": "Usar expresiones temporales con el pretérito perfecto en un contexto claro.",
-        "intro": "En un uso frecuente en España, el pretérito perfecto se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región.",
+        "goal": "Usar expresiones temporales con el pretérito perfecto compuesto de indicativo en un contexto claro.",
+        "intro": "En un uso frecuente en España, el pretérito perfecto compuesto de indicativo se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región.",
         "rules": [
           [
             "Hoy",
@@ -134,7 +134,7 @@
           ],
           [
             "Esta semana, este mes: hablamos del tiempo",
-            "En un uso frecuente en España, el pretérito perfecto se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región."
+            "En un uso frecuente en España, el pretérito perfecto compuesto de indicativo se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región."
           ]
         ],
         "examplesTitle": "Lee los ejemplos",
@@ -660,16 +660,16 @@
     },
     "explanationPages": {
       "ru": [
-        "<div class=\"content lesson-three\"><h2>Как строится форма</h2><p>В распространённом в Испании употреблении pretérito perfecto часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — сегодня</b><p>Hoy he hablado con Ana. — Сегодня я поговорил(а) с Аной. День ещё продолжается.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana — слово женского рода: esta; mes — мужского: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — В этом году я ездил(а) в Валенсию. Год ещё продолжается.</p></div><div class=\"rule\"><b>Контекст важен</b><p>Esta mañana означает «сегодня утром». Говорящий может воспринимать утро как продолжающийся или завершённый период; употребление зависит от ситуации и региона.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Как строится форма</h2><p>В распространённом в Испании употреблении pretérito perfecto compuesto de indicativo часто связывают с периодом, который ещё продолжается: hoy, esta semana, este mes, este año. Выбор времени зависит от контекста и региона.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — сегодня</b><p>Hoy he hablado con Ana. — Сегодня я поговорил(а) с Аной. День ещё продолжается.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana — слово женского рода: esta; mes — мужского: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — В этом году я ездил(а) в Валенсию. Год ещё продолжается.</p></div><div class=\"rule\"><b>Контекст важен</b><p>Esta mañana означает «сегодня утром». Говорящий может воспринимать утро как продолжающийся или завершённый период; употребление зависит от ситуации и региона.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
       ],
       "uk": [
-        "<div class=\"content lesson-three\"><h2>Як утворюється форма</h2><p>У поширеному в Іспанії вживанні pretérito perfecto часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — сьогодні</b><p>Hoy he hablado con Ana. — Сьогодні я поговорив(ла) з Аною. День ще триває.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana — слово жіночого роду: esta; mes — чоловічого: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — Цього року я їздив(ла) до Валенсії. Рік ще триває.</p></div><div class=\"rule\"><b>Контекст важливий</b><p>Esta mañana означає «сьогодні вранці». Мовець може сприймати ранок як період, що триває, або як завершений; уживання залежить від ситуації та регіону.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Як утворюється форма</h2><p>У поширеному в Іспанії вживанні pretérito perfecto compuesto de indicativo часто пов’язують із періодом, що ще триває: hoy, esta semana, este mes, este año. Вибір часу залежить від контексту та регіону.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — сьогодні</b><p>Hoy he hablado con Ana. — Сьогодні я поговорив(ла) з Аною. День ще триває.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana — слово жіночого роду: esta; mes — чоловічого: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — Цього року я їздив(ла) до Валенсії. Рік ще триває.</p></div><div class=\"rule\"><b>Контекст важливий</b><p>Esta mañana означає «сьогодні вранці». Мовець може сприймати ранок як період, що триває, або як завершений; уживання залежить від ситуації та регіону.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
       ],
       "en": [
-        "<div class=\"content lesson-three\"><h2>How to form it</h2><p>In a common usage in Spain, pretérito perfecto is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — today</b><p>Hoy he hablado con Ana. — I have spoken with Ana today. The day is still ongoing.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana is feminine: esta; mes is masculine: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — I have travelled to Valencia this year. The year is still ongoing.</p></div><div class=\"rule\"><b>Context matters</b><p>Esta mañana means “this morning”. The speaker may view the morning as ongoing or finished; usage depends on the situation and region.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>How to form it</h2><p>In a common usage in Spain, pretérito perfecto compuesto de indicativo is often linked to an ongoing period: hoy, esta semana, este mes, este año. The choice of tense depends on context and region.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy — today</b><p>Hoy he hablado con Ana. — I have spoken with Ana today. The day is still ongoing.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana is feminine: esta; mes is masculine: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. — I have travelled to Valencia this year. The year is still ongoing.</p></div><div class=\"rule\"><b>Context matters</b><p>Esta mañana means “this morning”. The speaker may view the morning as ongoing or finished; usage depends on the situation and region.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
       ],
       "es": [
-        "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>En un uso frecuente en España, el pretérito perfecto se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy</b><p>Hoy he hablado con Ana. El día todavía continúa.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana es femenino: esta; mes es masculino: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. El año todavía continúa.</p></div><div class=\"rule\"><b>El contexto importa</b><p>Esta mañana se puede interpretar como un período aún abierto o terminado. El uso depende de la situación y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+        "<div class=\"content lesson-three\"><h2>Cómo se forma</h2><p>En un uso frecuente en España, el pretérito perfecto compuesto de indicativo se relaciona con un período que aún continúa: hoy, esta semana, este mes, este año. La elección del tiempo depende del contexto y de la región.</p><div class=\"lesson-three-rules\"><div class=\"rule\"><b>Hoy</b><p>Hoy he hablado con Ana. El día todavía continúa.</p></div><div class=\"rule\"><b>Esta semana / este mes</b><p>Esta semana hemos trabajado mucho. Este mes he visitado Madrid. Semana es femenino: esta; mes es masculino: este.</p></div><div class=\"rule\"><b>Este año</b><p>Este año he viajado a Valencia. El año todavía continúa.</p></div><div class=\"rule\"><b>El contexto importa</b><p>Esta mañana se puede interpretar como un período aún abierto o terminado. El uso depende de la situación y de la región.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
     },
     "homeworkBank": [

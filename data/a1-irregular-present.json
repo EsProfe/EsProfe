@@ -38,7 +38,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Tener в presente",
+        "title": "Tener в presente de indicativo",
         "goal": "Цель: правильно употреблять формы tener и основные конструкции с этим глаголом.",
         "intro": "Tener означает не только «иметь». С ним говорят о возрасте, ощущениях и необходимости. Формы: tengo, tienes, tiene, tenemos, tenéis, tienen.",
         "rules": [
@@ -67,7 +67,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Tener у presente",
+        "title": "Tener у presente de indicativo",
         "goal": "Мета: правильно вживати форми tener та основні конструкції з цим дієсловом.",
         "intro": "Tener означає не лише «мати». З ним говорять про вік, відчуття й необхідність. Форми: tengo, tienes, tiene, tenemos, tenéis, tienen.",
         "rules": [
@@ -96,7 +96,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Tener in the present tense",
+        "title": "Tener in the present indicative",
         "goal": "Goal: use the forms of tener and its essential structures correctly.",
         "intro": "Tener means more than “to have”. It is used for age, physical sensations and necessity. Forms: tengo, tienes, tiene, tenemos, tenéis, tienen.",
         "rules": [
@@ -125,7 +125,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Tener en presente",
+        "title": "Tener en presente de indicativo",
         "goal": "Objetivo: usar correctamente las formas de tener y sus estructuras esenciales.",
         "intro": "Tener no solo expresa posesión. También se usa para la edad, sensaciones y necesidad. Formas: tengo, tienes, tiene, tenemos, tenéis, tienen.",
         "rules": [
@@ -579,7 +579,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Ir в presente",
+        "title": "Ir в presente de indicativo",
         "goal": "Цель: употреблять формы ir для движения и конструкции ближайшего будущего.",
         "intro": "Ir — полностью неправильный глагол: voy, vas, va, vamos, vais, van. Его формы нужно выучить как единый ряд.",
         "rules": [
@@ -608,7 +608,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Ir у presente",
+        "title": "Ir у presente de indicativo",
         "goal": "Мета: вживати форми ir для руху та конструкції найближчого майбутнього.",
         "intro": "Ir — повністю неправильне дієслово: voy, vas, va, vamos, vais, van. Його форми треба вивчити як єдиний ряд.",
         "rules": [
@@ -637,7 +637,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Ir in the present tense",
+        "title": "Ir in the present indicative",
         "goal": "Goal: use ir for movement and the near-future structure.",
         "intro": "Ir is fully irregular: voy, vas, va, vamos, vais, van. Learn its forms as a complete set.",
         "rules": [
@@ -666,7 +666,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Ir en presente",
+        "title": "Ir en presente de indicativo",
         "goal": "Objetivo: usar ir para expresar movimiento y futuro próximo.",
         "intro": "Ir es un verbo completamente irregular: voy, vas, va, vamos, vais, van. Conviene aprender sus formas como una serie completa.",
         "rules": [
@@ -1092,7 +1092,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Hacer в presente",
+        "title": "Hacer в presente de indicativo",
         "goal": "Цель: употреблять hacer в значении «делать» и в основных безличных выражениях.",
         "intro": "У hacer особая форма yo: hago. Остальные формы следуют окончаниям -ER: haces, hace, hacemos, hacéis, hacen.",
         "rules": [
@@ -1121,7 +1121,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Hacer у presente",
+        "title": "Hacer у presente de indicativo",
         "goal": "Мета: вживати hacer у значенні «робити» та в основних безособових виразах.",
         "intro": "У hacer особлива форма yo: hago. Інші форми мають закінчення -ER: haces, hace, hacemos, hacéis, hacen.",
         "rules": [
@@ -1150,7 +1150,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Hacer in the present tense",
+        "title": "Hacer in the present indicative",
         "goal": "Goal: use hacer for doing and making and in essential impersonal expressions.",
         "intro": "Hacer has a special yo form: hago. The other forms use the regular -ER endings: haces, hace, hacemos, hacéis, hacen.",
         "rules": [
@@ -1179,7 +1179,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Hacer en presente",
+        "title": "Hacer en presente de indicativo",
         "goal": "Objetivo: usar hacer para acciones y en expresiones impersonales esenciales.",
         "intro": "Hacer tiene una forma especial en yo: hago. Las demás formas siguen las terminaciones de -ER: haces, hace, hacemos, hacéis, hacen.",
         "rules": [
@@ -1604,7 +1604,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Venir в presente",
+        "title": "Venir в presente de indicativo",
         "goal": "Цель: употреблять формы venir и различать направление «сюда» и «туда».",
         "intro": "Venir сочетает две особенности: yo vengo и изменение e → ie в формах «сапожка». Nosotros и vosotros сохраняют ven-.",
         "rules": [
@@ -1633,7 +1633,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Venir у presente",
+        "title": "Venir у presente de indicativo",
         "goal": "Мета: вживати форми venir і розрізняти напрямок «сюди» та «туди».",
         "intro": "Venir поєднує дві особливості: yo vengo та зміну e → ie у формах «чобітка». Nosotros і vosotros зберігають ven-.",
         "rules": [
@@ -1662,7 +1662,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Venir in the present tense",
+        "title": "Venir in the present indicative",
         "goal": "Goal: use the forms of venir and distinguish movement here from movement there.",
         "intro": "Venir combines two irregularities: yo vengo and the e → ie stem change in the boot forms. Nosotros and vosotros keep ven-.",
         "rules": [
@@ -1691,7 +1691,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Venir en presente",
+        "title": "Venir en presente de indicativo",
         "goal": "Objetivo: usar las formas de venir y distinguir el movimiento hacia aquí del movimiento hacia allí.",
         "intro": "Venir combina dos irregularidades: yo vengo y el cambio e → ie en las formas del «zapato». Nosotros y vosotros mantienen ven-.",
         "rules": [
@@ -2144,7 +2144,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Querer в presente",
+        "title": "Querer в presente de indicativo",
         "goal": "Цель: употреблять querer для желаний, намерений и отношения к людям.",
         "intro": "Querer меняет e → ie в формах «сапожка». Nosotros и vosotros сохраняют quer-: queremos, queréis.",
         "rules": [
@@ -2173,7 +2173,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Querer у presente",
+        "title": "Querer у presente de indicativo",
         "goal": "Мета: вживати querer для бажань, намірів і ставлення до людей.",
         "intro": "Querer змінює e → ie у формах «чобітка». Nosotros і vosotros зберігають quer-: queremos, queréis.",
         "rules": [
@@ -2202,7 +2202,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Querer in the present tense",
+        "title": "Querer in the present indicative",
         "goal": "Goal: use querer for wishes, intentions and affection towards people.",
         "intro": "Querer changes e → ie in the boot forms. Nosotros and vosotros keep quer-: queremos, queréis.",
         "rules": [
@@ -2231,7 +2231,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Querer en presente",
+        "title": "Querer en presente de indicativo",
         "goal": "Objetivo: usar querer para expresar deseos, intenciones y afecto hacia personas.",
         "intro": "Querer cambia e → ie en las formas del «zapato». Nosotros y vosotros mantienen quer-: queremos, queréis.",
         "rules": [
@@ -2712,7 +2712,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Poder в presente",
+        "title": "Poder в presente de indicativo",
         "goal": "Цель: употреблять poder для возможности, способности, разрешения и просьбы.",
         "intro": "Poder меняет o → ue в формах «сапожка». Nosotros и vosotros сохраняют pod-: podemos, podéis.",
         "rules": [
@@ -2741,7 +2741,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Poder у presente",
+        "title": "Poder у presente de indicativo",
         "goal": "Мета: вживати poder для можливості, здатності, дозволу та прохання.",
         "intro": "Poder змінює o → ue у формах «чобітка». Nosotros і vosotros зберігають pod-: podemos, podéis.",
         "rules": [
@@ -2770,7 +2770,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Poder in the present tense",
+        "title": "Poder in the present indicative",
         "goal": "Goal: use poder for possibility, ability, permission and requests.",
         "intro": "Poder changes o → ue in the boot forms. Nosotros and vosotros keep pod-: podemos, podéis.",
         "rules": [
@@ -2799,7 +2799,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Poder en presente",
+        "title": "Poder en presente de indicativo",
         "goal": "Objetivo: usar poder para expresar posibilidad, capacidad, permiso y peticiones.",
         "intro": "Poder cambia o → ue en las formas del «zapato». Nosotros y vosotros mantienen pod-: podemos, podéis.",
         "rules": [
@@ -3280,7 +3280,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Decir в presente",
+        "title": "Decir в presente de indicativo",
         "goal": "Цель: употреблять формы decir в основных моделях «сказать что» и «сказать кому».",
         "intro": "Decir имеет особую форму yo digo и изменение e → i в формах tú, él/ella/usted и ellos/ellas/ustedes. Nosotros и vosotros сохраняют dec-.",
         "rules": [
@@ -3309,7 +3309,7 @@
         "reviewTitle": "Что повторить"
       },
       "uk": {
-        "title": "Decir у presente",
+        "title": "Decir у presente de indicativo",
         "goal": "Мета: вживати форми decir в основних моделях «сказати що» і «сказати кому».",
         "intro": "Decir має особливу форму yo digo та зміну e → i у формах tú, él/ella/usted і ellos/ellas/ustedes. Nosotros і vosotros зберігають dec-.",
         "rules": [
@@ -3338,7 +3338,7 @@
         "reviewTitle": "Що повторити"
       },
       "en": {
-        "title": "Decir in the present tense",
+        "title": "Decir in the present indicative",
         "goal": "Goal: use decir in the essential patterns “say what” and “say something to someone”.",
         "intro": "Decir has the special yo form digo and the e → i change in tú, él/ella/usted and ellos/ellas/ustedes. Nosotros and vosotros keep dec-.",
         "rules": [
@@ -3367,7 +3367,7 @@
         "reviewTitle": "What to review"
       },
       "es": {
-        "title": "Decir en presente",
+        "title": "Decir en presente de indicativo",
         "goal": "Objetivo: usar decir en los modelos esenciales «decir qué» y «decir algo a alguien».",
         "intro": "Decir tiene la forma especial yo digo y el cambio e → i en tú, él/ella/usted y ellos/ellas/ustedes. Nosotros y vosotros mantienen dec-.",
         "rules": [

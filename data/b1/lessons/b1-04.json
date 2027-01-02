@@ -9,7 +9,7 @@
     "i18n": {
       "ru": {
         "title": "Планы и прогнозы",
-        "goal": "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple.",
+        "goal": "Рассказать о намерениях и прогнозах, используя ir a + infinitivo и futuro simple de indicativo.",
         "intro": "Обе конструкции могут выражать будущее. Выбор зависит от смысла и контекста.",
         "rules": [
           [
@@ -17,7 +17,7 @@
             "Voy a estudiar mañana. — Завтра я собираюсь заниматься. Форма ir меняется по лицам: voy, vas, va, vamos, vais, van."
           ],
           [
-            "Прогноз: futuro simple",
+            "Прогноз: futuro simple de indicativo",
             "Mañana lloverá. — Завтра будет дождь. Для регулярной формы добавляем к инфинитиву окончания é, ás, á, emos, éis, án."
           ],
           [
@@ -38,7 +38,7 @@
       },
       "uk": {
         "title": "Плани та прогнози",
-        "goal": "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple.",
+        "goal": "Розповісти про наміри та прогнози, використовуючи ir a + infinitivo і futuro simple de indicativo.",
         "intro": "Обидві конструкції можуть виражати майбутнє. Вибір залежить від змісту й контексту.",
         "rules": [
           [
@@ -46,7 +46,7 @@
             "Voy a estudiar mañana. — Завтра я збираюся вчитися. Форма ir змінюється за особами: voy, vas, va, vamos, vais, van."
           ],
           [
-            "Прогноз: futuro simple",
+            "Прогноз: futuro simple de indicativo",
             "Mañana lloverá. — Завтра буде дощ. До інфінітива додаємо закінчення é, ás, á, emos, éis, án."
           ],
           [
@@ -67,7 +67,7 @@
       },
       "en": {
         "title": "Plans and predictions",
-        "goal": "Talk about intentions and predictions using ir a + infinitive and futuro simple.",
+        "goal": "Talk about intentions and predictions using ir a + infinitive and futuro simple de indicativo.",
         "intro": "Both constructions can express the future. The choice depends on meaning and context.",
         "rules": [
           [
@@ -75,7 +75,7 @@
             "Voy a estudiar mañana. — I am going to study tomorrow. Conjugate ir: voy, vas, va, vamos, vais, van."
           ],
           [
-            "Prediction: futuro simple",
+            "Prediction: futuro simple de indicativo",
             "Mañana lloverá. — It will rain tomorrow. Add é, ás, á, emos, éis, án to the regular infinitive."
           ],
           [
@@ -96,7 +96,7 @@
       },
       "es": {
         "title": "Planes y predicciones",
-        "goal": "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple.",
+        "goal": "Hablar de intenciones y predicciones con ir a + infinitivo y futuro simple de indicativo.",
         "intro": "Ambas construcciones pueden expresar futuro. La elección depende del sentido y del contexto.",
         "rules": [
           [
@@ -104,7 +104,7 @@
             "Voy a estudiar mañana. Se conjuga ir: voy, vas, va, vamos, vais, van."
           ],
           [
-            "Predicción: futuro simple",
+            "Predicción: futuro simple de indicativo",
             "Mañana lloverá. En los verbos regulares añadimos al infinitivo é, ás, á, emos, éis, án."
           ],
           [

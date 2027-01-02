@@ -9,8 +9,8 @@
     "i18n": {
       "ru": {
         "title": "Вежливые просьбы и советы: condicional",
-        "goal": "Использовать condicional simple для вежливой просьбы, желания и совета.",
-        "intro": "Condicional simple помогает смягчить просьбу, выразить желание или дать совет.",
+        "goal": "Использовать condicional simple de indicativo для вежливой просьбы, желания и совета.",
+        "intro": "Condicional simple de indicativo помогает смягчить просьбу, выразить желание или дать совет.",
         "rules": [
           [
             "Образование",
@@ -42,8 +42,8 @@
       },
       "uk": {
         "title": "Ввічливі прохання й поради: condicional",
-        "goal": "Використовувати condicional simple для ввічливого прохання, бажання та поради.",
-        "intro": "Condicional simple допомагає пом’якшити прохання, висловити бажання або дати пораду.",
+        "goal": "Використовувати condicional simple de indicativo для ввічливого прохання, бажання та поради.",
+        "intro": "Condicional simple de indicativo допомагає пом’якшити прохання, висловити бажання або дати пораду.",
         "rules": [
           [
             "Утворення",
@@ -75,8 +75,8 @@
       },
       "en": {
         "title": "Polite requests and advice: conditional",
-        "goal": "Use the simple conditional to make polite requests, express wishes and give advice.",
-        "intro": "The simple conditional can soften a request, express a wish or give advice.",
+        "goal": "Use the simple conditional indicative to make polite requests, express wishes and give advice.",
+        "intro": "The simple conditional indicative can soften a request, express a wish or give advice.",
         "rules": [
           [
             "Form",
@@ -108,8 +108,8 @@
       },
       "es": {
         "title": "Peticiones y consejos: condicional",
-        "goal": "Usar el condicional simple para pedir con cortesía, expresar deseos y aconsejar.",
-        "intro": "El condicional simple permite suavizar una petición, expresar un deseo o dar un consejo.",
+        "goal": "Usar el condicional simple de indicativo para pedir con cortesía, expresar deseos y aconsejar.",
+        "intro": "El condicional simple de indicativo permite suavizar una petición, expresar un deseo o dar un consejo.",
         "rules": [
           [
             "Formación",

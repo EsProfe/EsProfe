@@ -8,9 +8,9 @@
     },
     "i18n": {
       "ru": {
-        "title": "Реальное условие: si + presente",
+        "title": "Реальное условие: si + presente de indicativo",
         "goal": "Говорить о возможном условии и результате.",
-        "intro": "Для реального условия используем si + presente; результат может быть в настоящем или будущем времени.",
+        "intro": "Для реального условия используем si + presente de indicativo; результат может быть в настоящем или будущем времени.",
         "rules": [
           [
             "Условие и результат",
@@ -26,11 +26,11 @@
           ],
           [
             "Важно",
-            "В этой модели после si используется presente: si tengo tiempo, iré; не si tendré tiempo."
+            "В этой модели после si используется presente de indicativo: si tengo tiempo, iré; не si tendré tiempo."
           ],
           [
-            "Реальное условие: si + presente",
-            "Для реального условия используем si + presente; результат может быть в настоящем или будущем времени."
+            "Реальное условие: si + presente de indicativo",
+            "Для реального условия используем si + presente de indicativo; результат может быть в настоящем или будущем времени."
           ]
         ],
         "examplesTitle": "Примеры",
@@ -41,9 +41,9 @@
         "reviewTitle": "Повторение"
       },
       "uk": {
-        "title": "Реальна умова: si + presente",
+        "title": "Реальна умова: si + presente de indicativo",
         "goal": "Говорити про можливу умову та результат.",
-        "intro": "Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі.",
+        "intro": "Для реальної умови вживаємо si + presente de indicativo; результат може бути в теперішньому або майбутньому часі.",
         "rules": [
           [
             "Умова і результат",
@@ -59,11 +59,11 @@
           ],
           [
             "Важливо",
-            "У цій моделі після si вживаємо presente: si tengo tiempo, iré; не si tendré tiempo."
+            "У цій моделі після si вживаємо presente de indicativo: si tengo tiempo, iré; не si tendré tiempo."
           ],
           [
-            "Реальна умова: si + presente",
-            "Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі."
+            "Реальна умова: si + presente de indicativo",
+            "Для реальної умови вживаємо si + presente de indicativo; результат може бути в теперішньому або майбутньому часі."
           ]
         ],
         "examplesTitle": "Приклади",
@@ -74,9 +74,9 @@
         "reviewTitle": "Повторення"
       },
       "en": {
-        "title": "Real conditions: si + present",
+        "title": "Real conditions: si + present indicative",
         "goal": "Talk about a possible condition and result.",
-        "intro": "For a real condition use si + present; the result may be in the present or future.",
+        "intro": "For a real condition use si + present indicative; the result may be in the present indicative or future.",
         "rules": [
           [
             "Condition and result",
@@ -92,11 +92,11 @@
           ],
           [
             "Remember",
-            "In this pattern use present after si: si tengo tiempo, iré, not si tendré tiempo."
+            "In this pattern use present indicative after si: si tengo tiempo, iré, not si tendré tiempo."
           ],
           [
-            "Real conditions: si + present",
-            "For a real condition use si + present; the result may be in the present or future."
+            "Real conditions: si + present indicative",
+            "For a real condition use si + present indicative; the result may be in the present indicative or future."
           ]
         ],
         "examplesTitle": "Examples",
@@ -107,9 +107,9 @@
         "reviewTitle": "Review"
       },
       "es": {
-        "title": "Condición real: si + presente",
+        "title": "Condición real: si + presente de indicativo",
         "goal": "Hablar de una condición posible y su resultado.",
-        "intro": "Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.",
+        "intro": "Para una condición real usamos si + presente de indicativo; el resultado puede ir en presente de indicativo o futuro.",
         "rules": [
           [
             "Condición y resultado",
@@ -125,11 +125,11 @@
           ],
           [
             "Recuerda",
-            "En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo."
+            "En esta estructura usamos presente de indicativo después de si: si tengo tiempo, iré; no si tendré tiempo."
           ],
           [
-            "Condición real: si + presente",
-            "Para una condición real usamos si + presente; el resultado puede ir en presente o futuro."
+            "Condición real: si + presente de indicativo",
+            "Para una condición real usamos si + presente de indicativo; el resultado puede ir en presente de indicativo o futuro."
           ]
         ],
         "examplesTitle": "Ejemplos",
@@ -510,7 +510,7 @@
           "ru": "Собери: Если у меня есть время, я звоню тебе.",
           "uk": "Склади: Якщо маю час, я тобі телефоную.",
           "en": "Build: If I have time, I call you.",
-          "es": "Ordena: condición y resultado en presente."
+          "es": "Ordena: condición y resultado en presente de indicativo."
         },
         "tag": "topic"
       }
@@ -556,16 +556,16 @@
     },
     "explanationPages": {
       "ru": [
-        "<div class=\"content\"><h2>Как строится форма</h2><p>Для реального условия используем si + presente; результат может быть в настоящем или будущем времени.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, visito Cádiz. — Если у меня есть время, я посещаю Кадис.</p></div><div class=\"rule\"><b>Будущий результат</b><p>Si mañana hace sol, iremos a la playa. — Если завтра будет солнечно, мы пойдём на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Условие можно поставить первым или вторым: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важно</b><p>В этой модели после si используется presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
+        "<div class=\"content\"><h2>Как строится форма</h2><p>Для реального условия используем si + presente de indicativo; результат может быть в настоящем или будущем времени.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, visito Cádiz. — Если у меня есть время, я посещаю Кадис.</p></div><div class=\"rule\"><b>Будущий результат</b><p>Si mañana hace sol, iremos a la playa. — Если завтра будет солнечно, мы пойдём на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Условие можно поставить первым или вторым: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важно</b><p>В этой модели после si используется presente de indicativo: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далее →</button></div></div>"
       ],
       "uk": [
-        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Для реальної умови вживаємо si + presente; результат може бути в теперішньому або майбутньому часі.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, visito Cádiz. — Якщо маю час, я відвідую Кадіс.</p></div><div class=\"rule\"><b>Майбутній результат</b><p>Si mañana hace sol, iremos a la playa. — Якщо завтра буде сонячно, ми підемо на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Умову можна поставити першою чи другою: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важливо</b><p>У цій моделі після si вживаємо presente: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
+        "<div class=\"content\"><h2>Як утворюється форма</h2><p>Для реальної умови вживаємо si + presente de indicativo; результат може бути в теперішньому або майбутньому часі.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, visito Cádiz. — Якщо маю час, я відвідую Кадіс.</p></div><div class=\"rule\"><b>Майбутній результат</b><p>Si mañana hace sol, iremos a la playa. — Якщо завтра буде сонячно, ми підемо на пляж.</p></div><div class=\"rule\"><b>Порядок</b><p>Умову можна поставити першою чи другою: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Важливо</b><p>У цій моделі після si вживаємо presente de indicativo: si tengo tiempo, iré; не si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Далі →</button></div></div>"
       ],
       "en": [
-        "<div class=\"content\"><h2>How to form it</h2><p>For a real condition use si + present; the result may be in the present or future.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, visito Cádiz. — If I have time, I visit Cádiz.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana hace sol, iremos a la playa. — If it is sunny tomorrow, we will go to the beach.</p></div><div class=\"rule\"><b>Order</b><p>The condition can come first or second: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Remember</b><p>In this pattern use present after si: si tengo tiempo, iré, not si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
+        "<div class=\"content\"><h2>How to form it</h2><p>For a real condition use si + present indicative; the result may be in the present indicative or future.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, visito Cádiz. — If I have time, I visit Cádiz.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana hace sol, iremos a la playa. — If it is sunny tomorrow, we will go to the beach.</p></div><div class=\"rule\"><b>Order</b><p>The condition can come first or second: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Remember</b><p>In this pattern use present indicative after si: si tengo tiempo, iré, not si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Next →</button></div></div>"
       ],
       "es": [
-        "<div class=\"content\"><h2>Cómo se forma</h2><p>Para una condición real usamos si + presente; el resultado puede ir en presente o futuro.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, visito Cádiz.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana hace sol, iremos a la playa.</p></div><div class=\"rule\"><b>Orden</b><p>La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Recuerda</b><p>En esta estructura usamos presente después de si: si tengo tiempo, iré; no si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
+        "<div class=\"content\"><h2>Cómo se forma</h2><p>Para una condición real usamos si + presente de indicativo; el resultado puede ir en presente de indicativo o futuro.</p><div class=\"compact-rules\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, visito Cádiz.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana hace sol, iremos a la playa.</p></div><div class=\"rule\"><b>Orden</b><p>La condición puede ir delante o detrás: Si tengo tiempo, te llamo. / Te llamo si tengo tiempo.</p></div><div class=\"rule\"><b>Recuerda</b><p>En esta estructura usamos presente de indicativo después de si: si tengo tiempo, iré; no si tendré tiempo.</p></div></div><div class=\"actions\"><button id=\"go\">Siguiente →</button></div></div>"
       ]
     },
     "homeworkBank": [

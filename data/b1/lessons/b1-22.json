@@ -8,7 +8,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Реальные условия: si + presente",
+        "title": "Реальные условия: si + presente de indicativo",
         "goal": "Говорить о реальном или возможном условии и его результате.",
         "intro": "",
         "rules": [
@@ -18,7 +18,7 @@
           ],
           [
             "Будущее",
-            "Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente, в результате возможно будущее."
+            "Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente de indicativo, в результате возможно будущее."
           ],
           [
             "Совет или просьба",
@@ -37,7 +37,7 @@
         "reviewTitle": "Повторение"
       },
       "uk": {
-        "title": "Реальні умови: si + presente",
+        "title": "Реальні умови: si + presente de indicativo",
         "goal": "Говорити про реальну або можливу умову та її результат.",
         "intro": "",
         "rules": [
@@ -47,7 +47,7 @@
           ],
           [
             "Майбутнє",
-            "Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente; у результаті можливий майбутній час."
+            "Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente de indicativo; у результаті можливий майбутній час."
           ],
           [
             "Порада або прохання",
@@ -66,17 +66,17 @@
         "reviewTitle": "Повторення"
       },
       "en": {
-        "title": "Real conditions: si + present",
+        "title": "Real conditions: si + present indicative",
         "goal": "Talk about a real or possible condition and its result.",
         "intro": "",
         "rules": [
           [
             "Condition and result",
-            "Si tengo tiempo, te llamo. — If I have time, I call you. Use the present tense after si in the condition."
+            "Si tengo tiempo, te llamo. — If I have time, I call you. Use the present indicative after si in the condition."
           ],
           [
             "Future result",
-            "Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present after si; the result can be in the future."
+            "Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present indicative after si; the result can be in the future."
           ],
           [
             "Advice or request",
@@ -95,17 +95,17 @@
         "reviewTitle": "Review"
       },
       "es": {
-        "title": "Condiciones reales: si + presente",
+        "title": "Condiciones reales: si + presente de indicativo",
         "goal": "Hablar de una condición real o posible y de su resultado.",
         "intro": "",
         "rules": [
           [
             "Condición y resultado",
-            "Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente."
+            "Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente de indicativo."
           ],
           [
             "Resultado futuro",
-            "Si mañana llueve, iremos en autobús. Después de si usamos el presente; el resultado puede ir en futuro."
+            "Si mañana llueve, iremos en autobús. Después de si usamos el presente de indicativo; el resultado puede ir en futuro."
           ],
           [
             "Consejo o petición",
@@ -126,22 +126,22 @@
     },
     "explanationPages": {
       "ru": [
-        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, te llamo. — Если у меня есть время, я тебе звоню. В условии после si используем настоящее время.</p></div><div class=\"rule\"><b>Будущее</b><p>Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente, в результате возможно будущее.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Условие и результат</b><p>Si tengo tiempo, te llamo. — Если у меня есть время, я тебе звоню. В условии после si используем настоящее время.</p></div><div class=\"rule\"><b>Будущее</b><p>Si mañana llueve, iremos en autobús. — Если завтра пойдёт дождь, мы поедем на автобусе. После si — presente de indicativo, в результате возможно будущее.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Совет или просьба</b><p>Si puedes, llámame. — Если можешь, позвони мне. В результате также возможно повелительное наклонение.</p></div><div class=\"rule\"><b>Порядок частей</b><p>Te llamaré si tengo tiempo. — Я позвоню тебе, если у меня будет время. Если условие впереди, после него ставится запятая.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Короткая история</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Завтра Марта приедет к Пабло. Если будет хорошая погода, они погуляют по центру. Если пойдёт дождь, они посетят музей.</p></div><div class=\"rule\"><b>Слова</b><p>hacer buen tiempo — стоять хорошей погоде<br>pasear — гулять<br>visitar — посещать<br>el centro — центр города</p></div></div></div>"
       ],
       "uk": [
-        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, te llamo. — Якщо я маю час, я тобі телефоную. Після si в умові вживаємо теперішній час.</p></div><div class=\"rule\"><b>Майбутнє</b><p>Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente; у результаті можливий майбутній час.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Умова і результат</b><p>Si tengo tiempo, te llamo. — Якщо я маю час, я тобі телефоную. Після si в умові вживаємо теперішній час.</p></div><div class=\"rule\"><b>Майбутнє</b><p>Si mañana llueve, iremos en autobús. — Якщо завтра піде дощ, ми поїдемо автобусом. Після si — presente de indicativo; у результаті можливий майбутній час.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Порада або прохання</b><p>Si puedes, llámame. — Якщо можеш, зателефонуй мені. У результаті можливий також наказовий спосіб.</p></div><div class=\"rule\"><b>Порядок частин</b><p>Te llamaré si tengo tiempo. — Я зателефоную тобі, якщо матиму час. Якщо умова стоїть першою, після неї ставимо кому.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Коротка історія</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Завтра Марта приїде до Пабло. Якщо буде гарна погода, вони прогуляються центром. Якщо піде дощ, вони відвідають музей.</p></div><div class=\"rule\"><b>Слова</b><p>hacer buen tiempo — бути гарній погоді<br>pasear — гуляти<br>visitar — відвідувати<br>el centro — центр міста</p></div></div></div>"
       ],
       "en": [
-        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, te llamo. — If I have time, I call you. Use the present tense after si in the condition.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present after si; the result can be in the future.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condition and result</b><p>Si tengo tiempo, te llamo. — If I have time, I call you. Use the present indicative after si in the condition.</p></div><div class=\"rule\"><b>Future result</b><p>Si mañana llueve, iremos en autobús. — If it rains tomorrow, we will go by bus. Use the present indicative after si; the result can be in the future.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Advice or request</b><p>Si puedes, llámame. — If you can, call me. The result can also be an imperative.</p></div><div class=\"rule\"><b>Clause order</b><p>Te llamaré si tengo tiempo. — I will call you if I have time. Use a comma when the condition comes first.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>A short story</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>Tomorrow Marta is visiting Pablo. If the weather is good, they will walk around the centre. If it rains, they will visit the museum.</p></div><div class=\"rule\"><b>Words</b><p>hacer buen tiempo — for the weather to be good<br>pasear — walk<br>visitar — visit<br>el centro — town centre</p></div></div></div>"
       ],
       "es": [
-        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana llueve, iremos en autobús. Después de si usamos el presente; el resultado puede ir en futuro.</p></div></div></div>",
+        "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Condición y resultado</b><p>Si tengo tiempo, te llamo. En la condición, después de si, usamos el presente de indicativo.</p></div><div class=\"rule\"><b>Resultado futuro</b><p>Si mañana llueve, iremos en autobús. Después de si usamos el presente de indicativo; el resultado puede ir en futuro.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Consejo o petición</b><p>Si puedes, llámame. El resultado también puede expresarse con un imperativo.</p></div><div class=\"rule\"><b>Orden de las partes</b><p>Te llamaré si tengo tiempo. Cuando la condición va primero, se separa con una coma.</p></div></div></div>",
         "<div class=\"content\"><div class=\"lesson-three-rules b1-lesson7-vocab\"><div class=\"rule\"><b>Una historia breve</b><p>Mañana Marta visita a Pablo. Si hace buen tiempo, pasearán por el centro. Si llueve, visitarán el museo.<br>El plan depende del tiempo.</p></div><div class=\"rule\"><b>Palabras</b><p>hacer buen tiempo — tener un tiempo agradable<br>pasear — caminar por placer<br>visitar — ir a ver un lugar o a una persona<br>el centro — zona central de la ciudad</p></div></div></div>"
       ]

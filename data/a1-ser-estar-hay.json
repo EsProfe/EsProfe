@@ -12,7 +12,7 @@
     "i18n": {
       "ru": {
         "title": "Ser в настоящем времени",
-        "goal": "Цель: узнавать и правильно употреблять шесть форм глагола ser в presente.",
+        "goal": "Цель: узнавать и правильно употреблять шесть форм глагола ser в presente de indicativo.",
         "intro": "Ser — один из самых употребительных и неправильных глаголов испанского языка. Его формы нужно выучить целиком: soy, eres, es, somos, sois, son.",
         "rules": [
           [
@@ -42,7 +42,7 @@
       },
       "uk": {
         "title": "Ser у теперішньому часі",
-        "goal": "Мета: розпізнавати й правильно вживати шість форм дієслова ser у presente.",
+        "goal": "Мета: розпізнавати й правильно вживати шість форм дієслова ser у presente de indicativo.",
         "intro": "Ser — одне з найуживаніших і неправильних дієслів іспанської мови. Його форми треба вивчити повністю: soy, eres, es, somos, sois, son.",
         "rules": [
           [
@@ -71,8 +71,8 @@
         "nextTitle": "Наступний урок: базове вживання ser"
       },
       "en": {
-        "title": "Ser in the present tense",
-        "goal": "Goal: recognise and correctly use the six present-tense forms of ser.",
+        "title": "Ser in the present indicative",
+        "goal": "Goal: recognise and correctly use the six present indicative forms of ser.",
         "intro": "Ser is one of the most common and irregular Spanish verbs. Learn its forms as a complete set: soy, eres, es, somos, sois, son.",
         "rules": [
           [
@@ -101,8 +101,8 @@
         "nextTitle": "Next lesson: basic uses of ser"
       },
       "es": {
-        "title": "Ser en presente",
-        "goal": "Objetivo: reconocer y usar correctamente las seis formas de ser en presente.",
+        "title": "Ser en presente de indicativo",
+        "goal": "Objetivo: reconocer y usar correctamente las seis formas de ser en presente de indicativo.",
         "intro": "Ser es uno de los verbos más frecuentes e irregulares del español. Conviene aprender sus formas como un conjunto completo: soy, eres, es, somos, sois, son.",
         "rules": [
           [
@@ -1058,7 +1058,7 @@
     "i18n": {
       "ru": {
         "title": "Estar в настоящем времени",
-        "goal": "Цель: узнавать и правильно употреблять шесть форм глагола estar в presente.",
+        "goal": "Цель: узнавать и правильно употреблять шесть форм глагола estar в presente de indicativo.",
         "intro": "Estar — неправильный глагол. Его формы: estoy, estás, está, estamos, estáis, están. Обрати внимание на тильды.",
         "rules": [
           [
@@ -1088,7 +1088,7 @@
       },
       "uk": {
         "title": "Estar у теперішньому часі",
-        "goal": "Мета: розпізнавати й правильно вживати шість форм дієслова estar у presente.",
+        "goal": "Мета: розпізнавати й правильно вживати шість форм дієслова estar у presente de indicativo.",
         "intro": "Estar — неправильне дієслово. Його форми: estoy, estás, está, estamos, estáis, están. Зверни увагу на тильди.",
         "rules": [
           [
@@ -1117,8 +1117,8 @@
         "nextTitle": "Наступний урок: базове вживання estar"
       },
       "en": {
-        "title": "Estar in the present tense",
-        "goal": "Goal: recognise and correctly use the six present-tense forms of estar.",
+        "title": "Estar in the present indicative",
+        "goal": "Goal: recognise and correctly use the six present indicative forms of estar.",
         "intro": "Estar is irregular. Its forms are estoy, estás, está, estamos, estáis, están. Notice the written accents.",
         "rules": [
           [
@@ -1147,8 +1147,8 @@
         "nextTitle": "Next lesson: basic uses of estar"
       },
       "es": {
-        "title": "Estar en presente",
-        "goal": "Objetivo: reconocer y usar correctamente las seis formas de estar en presente.",
+        "title": "Estar en presente de indicativo",
+        "goal": "Objetivo: reconocer y usar correctamente las seis formas de estar en presente de indicativo.",
         "intro": "Estar es un verbo irregular. Sus formas son estoy, estás, está, estamos, estáis, están. Hay que prestar atención a las tildes.",
         "rules": [
           [
@@ -2195,7 +2195,7 @@
       "es": {
         "title": "Hay: existencia y disponibilidad",
         "goal": "Objetivo: informar y preguntar si existe o se encuentra disponible una persona o cosa en un lugar.",
-        "intro": "Hay es la forma invariable de haber en presente que expresa existencia: Hay un supermercado aquí.",
+        "intro": "Hay es la forma invariable de haber en presente de indicativo que expresa existencia: Hay un supermercado aquí.",
         "rules": [
           [
             "Una sola forma",
@@ -2679,7 +2679,7 @@
         "assessmentTitle": "Итоговый контроль",
         "resultTitle": "Результат",
         "reviewTitle": "Что повторить",
-        "nextTitle": "Следующий модуль: правильные глаголы в presente"
+        "nextTitle": "Следующий модуль: правильные глаголы в presente de indicativo"
       },
       "uk": {
         "title": "Ser, estar чи hay?",
@@ -2709,7 +2709,7 @@
         "assessmentTitle": "Підсумковий контроль",
         "resultTitle": "Результат",
         "reviewTitle": "Що повторити",
-        "nextTitle": "Наступний модуль: правильні дієслова в presente"
+        "nextTitle": "Наступний модуль: правильні дієслова в presente de indicativo"
       },
       "en": {
         "title": "Ser, estar or hay?",
@@ -2739,7 +2739,7 @@
         "assessmentTitle": "Final assessment",
         "resultTitle": "Result",
         "reviewTitle": "What to review",
-        "nextTitle": "Next module: regular verbs in the present tense"
+        "nextTitle": "Next module: regular verbs in the present indicative"
       },
       "es": {
         "title": "¿Ser, estar o hay?",
@@ -2769,7 +2769,7 @@
         "assessmentTitle": "Evaluación final",
         "resultTitle": "Resultado",
         "reviewTitle": "Qué repasar",
-        "nextTitle": "Siguiente módulo: verbos regulares en presente"
+        "nextTitle": "Siguiente módulo: verbos regulares en presente de indicativo"
       }
     },
     "examples": [

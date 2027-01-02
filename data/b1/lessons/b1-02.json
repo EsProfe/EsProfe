@@ -9,7 +9,7 @@
     "i18n": {
       "ru": {
         "title": "Недавний опыт и завершённые события",
-        "goal": "Рассказать об опыте и событиях, выбирая pretérito perfecto или indefinido по контексту.",
+        "goal": "Рассказать об опыте и событиях, выбирая pretérito perfecto compuesto de indicativo или pretérito indefinido de indicativo по контексту.",
         "intro": "Сравните типичное употребление в Испании: опыт без указания времени, незавершённый и завершённый периоды.",
         "rules": [
           [
@@ -26,7 +26,7 @@
           ],
           [
             "Различия по регионам",
-            "Во многих районах Латинской Америки для недавнего прошлого чаще используют indefinido; в Испании употребление тоже различается."
+            "Во многих районах Латинской Америки для недавнего прошлого чаще используют pretérito indefinido de indicativo; в Испании употребление тоже различается."
           ]
         ],
         "examplesTitle": "Примеры",
@@ -38,7 +38,7 @@
       },
       "uk": {
         "title": "Нещодавній досвід і завершені події",
-        "goal": "Розповісти про досвід і події, обираючи pretérito perfecto або indefinido за контекстом.",
+        "goal": "Розповісти про досвід і події, обираючи pretérito perfecto compuesto de indicativo або pretérito indefinido de indicativo за контекстом.",
         "intro": "Порівняйте типове вживання в Іспанії: досвід без уточнення часу, незавершений і завершений періоди.",
         "rules": [
           [
@@ -55,7 +55,7 @@
           ],
           [
             "Регіональні відмінності",
-            "У багатьох районах Латинської Америки для недавнього минулого частіше вживають indefinido; в Іспанії вживання теж різниться."
+            "У багатьох районах Латинської Америки для недавнього минулого частіше вживають pretérito indefinido de indicativo; в Іспанії вживання теж різниться."
           ]
         ],
         "examplesTitle": "Приклади",
@@ -67,7 +67,7 @@
       },
       "en": {
         "title": "Recent experience and completed events",
-        "goal": "Talk about experiences and events using pretérito perfecto or indefinido in context.",
+        "goal": "Talk about experiences and events using pretérito perfecto compuesto de indicativo or pretérito indefinido de indicativo in context.",
         "intro": "Compare common usage in Spain: experience without a specific time, an unfinished period and a finished period.",
         "rules": [
           [
@@ -84,7 +84,7 @@
           ],
           [
             "Regional variation",
-            "In many Latin American regions indefinido is more common for recent events; usage also varies within Spain."
+            "In many Latin American regions pretérito indefinido de indicativo is more common for recent events; usage also varies within Spain."
           ]
         ],
         "examplesTitle": "Examples",
@@ -96,7 +96,7 @@
       },
       "es": {
         "title": "Experiencias recientes y hechos terminados",
-        "goal": "Hablar de experiencias y acontecimientos con pretérito perfecto o indefinido según el contexto.",
+        "goal": "Hablar de experiencias y acontecimientos con pretérito perfecto compuesto de indicativo o pretérito indefinido de indicativo según el contexto.",
         "intro": "Compara el uso habitual en España: experiencia sin fecha concreta, periodo abierto y periodo cerrado.",
         "rules": [
           [
@@ -113,7 +113,7 @@
           ],
           [
             "Variación regional",
-            "En muchas zonas de América Latina es más frecuente el indefinido para hechos recientes; también hay diferencias dentro de España."
+            "En muchas zonas de América Latina es más frecuente el pretérito indefinido de indicativo para hechos recientes; también hay diferencias dentro de España."
           ]
         ],
         "examplesTitle": "Ejemplos",

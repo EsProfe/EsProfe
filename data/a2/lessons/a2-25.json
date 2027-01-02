@@ -181,10 +181,10 @@
     "questionBank": [
       {
         "prompt": {
-          "ru": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "uk": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "en": "Esta semana yo ___ español. (estudiar, perfecto)",
-          "es": "Esta semana yo ___ español. (estudiar, perfecto)"
+          "ru": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "uk": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "en": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)",
+          "es": "Esta semana yo ___ español. (estudiar, pretérito perfecto compuesto de indicativo)"
         },
         "answer": "he estudiado",
         "options": [
@@ -197,10 +197,10 @@
       },
       {
         "prompt": {
-          "ru": "Ayer yo ___ español. (estudiar, indefinido)",
-          "uk": "Ayer yo ___ español. (estudiar, indefinido)",
-          "en": "Ayer yo ___ español. (estudiar, indefinido)",
-          "es": "Ayer yo ___ español. (estudiar, indefinido)"
+          "ru": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "uk": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "en": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)",
+          "es": "Ayer yo ___ español. (estudiar, pretérito indefinido de indicativo)"
         },
         "answer": "estudié",
         "options": [
@@ -213,10 +213,10 @@
       },
       {
         "prompt": {
-          "ru": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
-          "uk": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
-          "en": "De pequeño yo ___ en el parque. (jugar, imperfecto)",
-          "es": "De pequeño yo ___ en el parque. (jugar, imperfecto)"
+          "ru": "De pequeño yo ___ en el parque. (jugar, pretérito imperfecto de indicativo)",
+          "uk": "De pequeño yo ___ en el parque. (jugar, pretérito imperfecto de indicativo)",
+          "en": "De pequeño yo ___ en el parque. (jugar, pretérito imperfecto de indicativo)",
+          "es": "De pequeño yo ___ en el parque. (jugar, pretérito imperfecto de indicativo)"
         },
         "answer": "jugaba",
         "options": [

@@ -8,7 +8,7 @@
     },
     "i18n": {
       "ru": {
-        "title": "Ранее в прошлом: причины и последствия (pretérito pluscuamperfecto)",
+        "title": "Ранее в прошлом: причины и последствия (pretérito pluscuamperfecto de indicativo)",
         "goal": "Объяснить, как предыдущее действие связано с последующим событием.",
         "intro": "Найдите сначала последствие, затем его возможную причину в прошлом.",
         "rules": [
@@ -37,7 +37,7 @@
         "reviewTitle": "Повторение"
       },
       "uk": {
-        "title": "Раніше в минулому: причини та наслідки (pretérito pluscuamperfecto)",
+        "title": "Раніше в минулому: причини та наслідки (pretérito pluscuamperfecto de indicativo)",
         "goal": "Пояснити, як попередня дія пов’язана з подальшою подією.",
         "intro": "Знайдіть спочатку наслідок, а потім його можливу причину в минулому.",
         "rules": [
@@ -66,7 +66,7 @@
         "reviewTitle": "Повторення"
       },
       "en": {
-        "title": "Earlier in the past: causes and consequences (pretérito pluscuamperfecto)",
+        "title": "Earlier in the past: causes and consequences (pretérito pluscuamperfecto de indicativo)",
         "goal": "Explain how an earlier action relates to a later event.",
         "intro": "Identify the consequence and then its possible earlier cause.",
         "rules": [
@@ -95,7 +95,7 @@
         "reviewTitle": "Review"
       },
       "es": {
-        "title": "Causas y consecuencias (pretérito pluscuamperfecto)",
+        "title": "Causas y consecuencias (pretérito pluscuamperfecto de indicativo)",
         "goal": "Explicar cómo una acción anterior se relaciona con un hecho posterior.",
         "intro": "Identifica la consecuencia y después su posible causa anterior.",
         "rules": [
