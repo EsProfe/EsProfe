@@ -257,6 +257,30 @@
         "Utilizar las estructuras y el vocabulario del tema en contexto."
       ]
     },
+    "b2-21": {
+      "file": "data/b2/lessons/b2-21.json",
+      "status": "ready",
+      "icon": "📘",
+      "city": "Zamora",
+      "latitude": 41.5163,
+      "longitude": -5.8055,
+      "ru": [
+        "Согласование времён (Concordancia de tiempos)",
+        "Выбирать время главного и зависимого глагола по смыслу и точке отсчёта."
+      ],
+      "uk": [
+        "Узгодження часів (Concordancia de tiempos)",
+        "Обирати час головного й залежного дієслова за змістом і точкою відліку."
+      ],
+      "en": [
+        "Sequence of tenses (Concordancia de tiempos)",
+        "Choose main and subordinate verb tenses by meaning and reference point."
+      ],
+      "es": [
+        "Concordancia de tiempos verbales",
+        "Elegir los tiempos del verbo principal y subordinado según el sentido y la referencia temporal."
+      ]
+    },
     "b2-11": {
       "file": "data/b2/lessons/b2-11.json",
       "status": "ready",
